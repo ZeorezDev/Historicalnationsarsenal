@@ -1,0 +1,24 @@
+#! Reichsbahn cap
+o=#0b0d14
+w=#1e2433
+l=#252b3c
+k=#121214
+p=#a32a2a
+c=#c9a24a
+g=#111111
+................
+................
+................
+.....ooooooooo..
+..oolllllllwwwo.
+.olwwwwwwwwwwwwo
+.oppppppppppppo.
+..owwwwwwwwwwo..
+..opppppppppppo.
+..ogggggggggggo.
+..occccccccgggo.
+..oppppppppppo..
+okkkkkoooooooo..
+okkkko..........
+ooooo...........
+................

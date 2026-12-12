@@ -1,0 +1,24 @@
+{
+ "finish": "pixel",
+ "ao": 0.5,
+ "bevel": 0.8,
+ "vary": 0.03,
+ "seed": 1939,
+ "materials": [
+  {
+   "match": "butt|stock|grip_panel",
+   "material": "metal",
+   "color": "#3a2a20"
+  },
+  {
+   "match": "leg|foot|bipod|cover|lip",
+   "material": "metal",
+   "color": "#2a2d30"
+  },
+  {
+   "match": ".",
+   "material": "metal",
+   "color": "#3a3e42"
+  }
+ ]
+}

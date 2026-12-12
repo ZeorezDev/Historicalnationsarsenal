@@ -1,0 +1,267 @@
+{
+ "id": "de_lw_flight_helmet",
+ "subject": "Luftwaffe brown leather flying helmet (LKp W101 type) with round ear cups, chin strap and goggles resting on the forehead",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#5a3b24",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "crown",
+   "from": [
+    -4,
+    30.8,
+    -4
+   ],
+   "to": [
+    4,
+    32,
+    4
+   ],
+   "parent": "head",
+   "inflate": 0.45
+  },
+  {
+   "name": "back",
+   "from": [
+    -4,
+    25,
+    1
+   ],
+   "to": [
+    4,
+    30.8,
+    4
+   ],
+   "parent": "head",
+   "inflate": 0.45
+  },
+  {
+   "name": "forehead",
+   "from": [
+    -4,
+    30,
+    -4
+   ],
+   "to": [
+    4,
+    30.8,
+    -3
+   ],
+   "parent": "head",
+   "inflate": 0.45
+  },
+  {
+   "name": "side_right",
+   "from": [
+    3.2,
+    24.6,
+    -2.6
+   ],
+   "to": [
+    4,
+    30.8,
+    1
+   ],
+   "parent": "head",
+   "inflate": 0.45
+  },
+  {
+   "name": "side_left",
+   "from": [
+    -4,
+    24.6,
+    -2.6
+   ],
+   "to": [
+    -3.2,
+    30.8,
+    1
+   ],
+   "parent": "head",
+   "inflate": 0.45
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "ear_cup_right",
+    "from": [
+     4.4,
+     25.6,
+     -1.7
+    ],
+    "to": [
+     5.3,
+     28.5,
+     0.9
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "ear_cup_left",
+    "from": [
+     -5.3,
+     25.6,
+     -1.7
+    ],
+    "to": [
+     -4.4,
+     28.5,
+     0.9
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "lens_right",
+    "from": [
+     0.6,
+     30.7,
+     -4.95
+    ],
+    "to": [
+     3.2,
+     32.0,
+     -4.45
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "lens_left",
+    "from": [
+     -3.2,
+     30.7,
+     -4.95
+    ],
+    "to": [
+     -0.6,
+     32.0,
+     -4.45
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "chin_strap_right",
+    "from": [
+     3.5,
+     23.8,
+     -2.4
+    ],
+    "to": [
+     4.5,
+     24.8,
+     -1.4
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "chin_strap_left",
+    "from": [
+     -4.5,
+     23.8,
+     -2.4
+    ],
+    "to": [
+     -3.5,
+     24.8,
+     -1.4
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "goggle_strap",
+    "from": [
+     -4,
+     30.9,
+     -4
+    ],
+    "to": [
+     4,
+     31.7,
+     4
+    ],
+    "parent": "head",
+    "inflate": 0.55
+   },
+   {
+    "name": "goggle_bridge",
+    "from": [
+     -0.6,
+     31.0,
+     -4.8
+    ],
+    "to": [
+     0.6,
+     31.6,
+     -4.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "seam_crown",
+    "from": [
+     -0.25,
+     32.45,
+     -4.2
+    ],
+    "to": [
+     0.25,
+     32.6,
+     4.2
+    ],
+    "parent": "head"
+   }
+  ]
+ ],
+ "thicken": "lens|chin_strap|goggle_bridge|seam|ear_cup",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 53,
+  "materials": [
+   {
+    "match": "lens",
+    "material": "glass",
+    "color": "#7d9aa6"
+   },
+   {
+    "match": "goggle_strap|goggle_bridge",
+    "material": "leather",
+    "color": "#2a2a2a"
+   },
+   {
+    "match": "ear_cup",
+    "material": "leather",
+    "color": "#4a2f1c"
+   },
+   {
+    "match": "chin_strap",
+    "material": "leather",
+    "color": "#3a2618"
+   },
+   {
+    "match": "seam",
+    "material": "matte",
+    "color": "#3f2919"
+   },
+   {
+    "match": ".*",
+    "material": "leather",
+    "color": "#5a3b24"
+   }
+  ]
+ }
+}

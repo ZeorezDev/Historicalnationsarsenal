@@ -1,0 +1,25 @@
+#! General's greatcoat
+o=#262a20
+w=#5c6450
+l=#6b735c
+s=#4a5141
+c=#2f3d33
+b=#4a3020
+k=#b8963e
+f=#a8302e
+................
+....oooccooo....
+..oowwcffcwwoo..
+.owwwfffffwwwwo.
+.owwkwffwkwwwwo.
+owwwwwwwwwwwwwwo
+owwkwwwwwwkwwwwo
+owwwowbkbbowwwwo
+owwwowwwwwowwwwo
+owwwowkwwkowwwwo
+..oowwwwwwwwoo..
+...owwwwswwwo...
+...owkwwswkwo...
+...owwwwswwwo...
+...oooooooooo...
+................

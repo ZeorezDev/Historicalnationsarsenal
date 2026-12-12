@@ -1,0 +1,692 @@
+{
+ "file": "weapons.json",
+ "items": [
+  {
+   "id": "de_kar98k",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Karabiner 98k",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Adopted 1935."
+   },
+   "gameplay": {
+    "type": "rifle",
+    "ammo": "de_rifle_ammo",
+    "magazine": 5,
+    "damage": 14,
+    "range": 96,
+    "interval": 22,
+    "reload_ticks": 50,
+    "spread": 4,
+    "aim_spread": 0.3,
+    "recoil": 4,
+    "durability": 900,
+    "sound": "shot.rifle",
+    "reload_sound": "reload.bolt"
+   },
+   "references": [
+    {
+     "title": "Karabiner 98k rifle",
+     "institution": "Imperial War Museums",
+     "url": "https://www.iwm.org.uk/collections/item/object/30035946",
+     "note": "Waffenfabrik Mauser, Oberndorf, 1939"
+    },
+    {
+     "title": "Mauser Kar 98k Rifle: German Army",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/C1262244",
+     "note": ""
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_kar98k.geo.json",
+    "texture": "textures/item/model/de_kar98k.png",
+    "animation": "animations/item/de_kar98k.animation.json",
+    "blockbench": "art/blockbench/weapons/de_kar98k.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "Karabiner 98k",
+    "Standard bolt-action service rifle of the German army from 1935."
+   ],
+   "tr": [
+    "Karabiner 98k",
+    "1935'ten itibaren Alman ordusunun standart sürgü mekanizmalı hizmet tüfeği."
+   ]
+  },
+  {
+   "id": "de_gewehr43",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Gewehr 43",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Introduced 1943."
+   },
+   "gameplay": {
+    "type": "rifle",
+    "ammo": "de_rifle_ammo",
+    "magazine": 10,
+    "damage": 12,
+    "range": 90,
+    "interval": 8,
+    "reload_ticks": 45,
+    "spread": 4,
+    "aim_spread": 0.6,
+    "recoil": 3.5,
+    "durability": 700,
+    "sound": "shot.rifle",
+    "reload_sound": "reload.magazine"
+   },
+   "references": [
+    {
+     "title": "Gewehr 43 rifle with ZF 4 sight",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/C236768",
+     "note": "REL/05157, made 1945"
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_gewehr43.geo.json",
+    "texture": "textures/item/model/de_gewehr43.png",
+    "animation": "animations/item/de_gewehr43.animation.json",
+    "blockbench": "art/blockbench/weapons/de_gewehr43.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "Gewehr 43",
+    "Self-loading rifle introduced in 1943."
+   ],
+   "tr": [
+    "Gewehr 43",
+    "1943'te kullanıma giren yarı otomatik tüfek."
+   ]
+  },
+  {
+   "id": "de_luger_p08",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Pistole 08",
+   "availability": {
+    "introduced": "1908",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Adopted 1908."
+   },
+   "gameplay": {
+    "type": "pistol",
+    "ammo": "de_pistol_ammo",
+    "magazine": 8,
+    "damage": 7,
+    "range": 40,
+    "interval": 6,
+    "reload_ticks": 30,
+    "spread": 5,
+    "aim_spread": 2,
+    "recoil": 2.5,
+    "durability": 600,
+    "sound": "shot.pistol",
+    "reload_sound": "reload.pistol"
+   },
+   "references": [
+    {
+     "title": "Luger P08 Pistol",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/C1006959",
+     "note": ""
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_luger_p08.geo.json",
+    "texture": "textures/item/model/de_luger_p08.png",
+    "animation": "animations/item/de_luger_p08.animation.json",
+    "blockbench": "art/blockbench/weapons/de_luger_p08.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "Pistole 08",
+    "Service pistol adopted in 1908, still widely issued in 1936."
+   ],
+   "tr": [
+    "Pistole 08",
+    "1908'de kabul edilen, 1936'da hâlâ yaygın olan hizmet tabancası."
+   ]
+  },
+  {
+   "id": "de_walther_p38",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Walther P 38",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Issued from 1940."
+   },
+   "gameplay": {
+    "type": "pistol",
+    "ammo": "de_pistol_ammo",
+    "magazine": 8,
+    "damage": 7,
+    "range": 40,
+    "interval": 6,
+    "reload_ticks": 28,
+    "spread": 5,
+    "aim_spread": 2,
+    "recoil": 2.5,
+    "durability": 650,
+    "sound": "shot.pistol",
+    "reload_sound": "reload.pistol"
+   },
+   "references": [
+    {
+     "title": "Pistole Walther P.38",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/IOBHWSZE2V6YLJ6FEYPA2PLAY5DSVSY7",
+     "note": "Inv. W 69/4, 1938–45"
+    },
+    {
+     "title": "Walther P38 pistol",
+     "institution": "Royal Museums Greenwich",
+     "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-221950",
+     "note": ""
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_walther_p38.geo.json",
+    "texture": "textures/item/model/de_walther_p38.png",
+    "animation": "animations/item/de_walther_p38.animation.json",
+    "blockbench": "art/blockbench/weapons/de_walther_p38.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "Walther P 38",
+    "Service pistol issued from 1940 alongside the P 08."
+   ],
+   "tr": [
+    "Walther P 38",
+    "1940'tan itibaren P 08 ile birlikte dağıtılan hizmet tabancası."
+   ]
+  },
+  {
+   "id": "de_mp40",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Maschinenpistole 40",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Introduced 1940 (MP 38 from 1938)."
+   },
+   "gameplay": {
+    "type": "smg",
+    "ammo": "de_pistol_ammo",
+    "magazine": 32,
+    "damage": 5,
+    "range": 48,
+    "interval": 3,
+    "automatic": true,
+    "reload_ticks": 45,
+    "spread": 6,
+    "aim_spread": 3,
+    "recoil": 1.5,
+    "durability": 1200,
+    "sound": "shot.smg",
+    "reload_sound": "reload.magazine"
+   },
+   "references": [
+    {
+     "title": "Magazin für Maschinenpistolen MP 38 und MP 40",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/V6RFYLHSDEY6HP3OXQ6I6FEI3FYTHU4W",
+     "note": "Inv. W 93/23, probably 1943"
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_mp40.geo.json",
+    "texture": "textures/item/model/de_mp40.png",
+    "animation": "animations/item/de_mp40.animation.json",
+    "blockbench": "art/blockbench/weapons/de_mp40.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "MP 40",
+    "Submachine gun introduced in 1940, successor of the MP 38."
+   ],
+   "tr": [
+    "MP 40",
+    "1940'ta MP 38'in yerine gelen hafif makineli tabanca."
+   ]
+  },
+  {
+   "id": "de_mg34",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Maschinengewehr 34",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Adopted 1936."
+   },
+   "gameplay": {
+    "type": "mg",
+    "ammo": "de_rifle_ammo",
+    "magazine": 50,
+    "damage": 8,
+    "range": 96,
+    "interval": 2,
+    "automatic": true,
+    "reload_ticks": 90,
+    "spread": 7,
+    "aim_spread": 3,
+    "recoil": 2,
+    "durability": 2000,
+    "sound": "shot.mg",
+    "reload_sound": "reload.belt"
+   },
+   "references": [
+    {
+     "title": "MG34 machine gun captured at Tobruk",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/C375022",
+     "note": "Captured in Libya, 14 April 1941"
+    },
+    {
+     "title": "German MG34 machine gun",
+     "institution": "US Navy History and Heritage Command",
+     "url": "https://www.history.navy.mil/our-collections/artifacts/arms-and-ordnance/small-arms/automatic-weapons/german-mg34-machine-gun.html",
+     "note": ""
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_mg34.geo.json",
+    "texture": "textures/item/model/de_mg34.png",
+    "animation": "animations/item/de_mg34.animation.json",
+    "blockbench": "art/blockbench/weapons/de_mg34.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "MG 34",
+    "General-purpose machine gun adopted in 1936."
+   ],
+   "tr": [
+    "MG 34",
+    "1936'da kabul edilen genel amaçlı makineli tüfek."
+   ]
+  },
+  {
+   "id": "de_mg42",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Maschinengewehr 42",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Introduced 1942."
+   },
+   "gameplay": {
+    "type": "mg",
+    "ammo": "de_rifle_ammo",
+    "magazine": 50,
+    "damage": 8,
+    "range": 96,
+    "interval": 1,
+    "automatic": true,
+    "reload_ticks": 90,
+    "spread": 8,
+    "aim_spread": 3.5,
+    "recoil": 2.2,
+    "durability": 1800,
+    "sound": "shot.mg",
+    "reload_sound": "reload.belt"
+   },
+   "references": [
+    {
+     "title": "MG42 machine gun",
+     "institution": "Royal Armouries",
+     "url": "https://royalarmouries.org/objects-and-stories/up-close-online-exhibition/mg42-machine-gun",
+     "note": ""
+    },
+    {
+     "title": "Mitrailleuse modèle MG 42",
+     "institution": "Musée de l'Armée (via Google Arts & Culture)",
+     "url": "https://artsandculture.google.com/asset/mitrailleuse-modèle-mg-42-gustloff-werke-manufacturer/lQEkTRKXDFT1MA",
+     "note": ""
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_mg42.geo.json",
+    "texture": "textures/item/model/de_mg42.png",
+    "animation": "animations/item/de_mg42.animation.json",
+    "blockbench": "art/blockbench/weapons/de_mg42.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "MG 42",
+    "Machine gun introduced in 1942, built largely from stamped steel."
+   ],
+   "tr": [
+    "MG 42",
+    "1942'de kullanıma giren, büyük ölçüde preslenmiş çelikten makineli tüfek."
+   ]
+  },
+  {
+   "id": "de_stg44",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Sturmgewehr 44",
+   "availability": {
+    "introduced": "1944",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Designated 1944 (MP 43 from 1943)."
+   },
+   "gameplay": {
+    "type": "assault",
+    "ammo": "de_short_rifle_ammo",
+    "magazine": 30,
+    "damage": 8,
+    "range": 72,
+    "interval": 4,
+    "automatic": true,
+    "reload_ticks": 45,
+    "spread": 5,
+    "aim_spread": 1.5,
+    "recoil": 2,
+    "durability": 1200,
+    "sound": "shot.assault",
+    "reload_sound": "reload.magazine"
+   },
+   "references": [
+    {
+     "title": "Sturmgewehr 44",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/3EI4QNHKJ7YIOOXMCWVKC4LD4G4B6OTT",
+     "note": "Inv. W 72/16"
+    },
+    {
+     "title": "StG44 Assault Rifle",
+     "institution": "Australian War Memorial",
+     "url": "https://awm.gov.au/collection/C1081085",
+     "note": "RELAWM29292.001, 1945"
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_stg44.geo.json",
+    "texture": "textures/item/model/de_stg44.png",
+    "animation": "animations/item/de_stg44.animation.json",
+    "blockbench": "art/blockbench/weapons/de_stg44.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "StG 44",
+    "Assault rifle designated in 1944 (earlier MP 43)."
+   ],
+   "tr": [
+    "StG 44",
+    "1944'te bu adı alan saldırı tüfeği (önceki adı MP 43)."
+   ]
+  },
+  {
+   "id": "de_panzerfaust",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Panzerfaust 30",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Introduced 1943."
+   },
+   "gameplay": {
+    "type": "launcher",
+    "single_use": true,
+    "stack": 1,
+    "power": 3,
+    "velocity": 1.6,
+    "interval": 20,
+    "recoil": 6,
+    "sound": "shot.launcher"
+   },
+   "references": [
+    {
+     "title": "Reaktive Panzerabwehrwaffe Panzerfaust 30 m (klein)",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/KSHW3PY35LSFHDBLIYEDZ2VV7OTS6MWW",
+     "note": "Inv. 1989/1505.1"
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_panzerfaust.geo.json",
+    "texture": "textures/item/model/de_panzerfaust.png",
+    "animation": "animations/item/de_panzerfaust.animation.json",
+    "blockbench": "art/blockbench/weapons/de_panzerfaust.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "Panzerfaust 30",
+    "Single-use anti-tank launcher, introduced in 1943. One shot, then discarded."
+   ],
+   "tr": [
+    "Panzerfaust 30",
+    "1943'te kullanıma giren tek kullanımlık tanksavar. Bir atıştan sonra atılır."
+   ]
+  },
+  {
+   "id": "de_stick_grenade",
+   "category": "weapon",
+   "behavior": "firearm",
+   "historical_name": "Stielhandgranate 24",
+   "availability": {
+    "introduced": "1924",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Introduced 1924."
+   },
+   "gameplay": {
+    "type": "grenade",
+    "stack": 4,
+    "fuse": 80,
+    "power": 2,
+    "velocity": 1.0,
+    "interval": 30,
+    "sound": "grenade.throw"
+   },
+   "references": [
+    {
+     "title": "Model 1924 stick hand grenade",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/C302032",
+     "note": "REL24253"
+    },
+    {
+     "title": "Type 24 stick grenade",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/C222193",
+     "note": "REL/16085, dated 1938"
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_stick_grenade.geo.json",
+    "texture": "textures/item/model/de_stick_grenade.png",
+    "blockbench": "art/blockbench/weapons/de_stick_grenade.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "Stick Grenade M24",
+    "Standard German hand grenade, introduced in 1924. Explosions never break blocks."
+   ],
+   "tr": [
+    "M24 Saplı El Bombası",
+    "1924'te kullanıma giren standart Alman el bombası. Patlamalar blok kırmaz."
+   ]
+  },
+  {
+   "id": "de_rifle_ammo",
+   "category": "equipment",
+   "behavior": "equipment",
+   "historical_name": "Gewehrpatronen",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Fictional game ammunition: one item is one shot."
+   },
+   "gameplay": {
+    "function": "ammunition",
+    "stack": 64
+   },
+   "references": [
+    {
+     "title": "Patronenkasten 15, ammunition box: MG34 and MG42",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/REL32728",
+     "note": ""
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_rifle_ammo.geo.json",
+    "texture": "textures/item/model/de_rifle_ammo.png",
+    "blockbench": "art/blockbench/equipment/de_rifle_ammo.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "Rifle Cartridges",
+    "Game ammunition for the Kar98k, G43, MG 34 and MG 42."
+   ],
+   "tr": [
+    "Tüfek Fişekleri",
+    "Kar98k, G43, MG 34 ve MG 42 için oyun mühimmatı."
+   ]
+  },
+  {
+   "id": "de_pistol_ammo",
+   "category": "equipment",
+   "behavior": "equipment",
+   "historical_name": "Pistolenpatronen",
+   "availability": {
+    "introduced": "1908",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Fictional game ammunition: one item is one shot."
+   },
+   "gameplay": {
+    "function": "ammunition",
+    "stack": 64
+   },
+   "references": [
+    {
+     "title": "Magazin für Maschinenpistolen MP 38 und MP 40",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/V6RFYLHSDEY6HP3OXQ6I6FEI3FYTHU4W",
+     "note": "Inv. W 93/23"
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_pistol_ammo.geo.json",
+    "texture": "textures/item/model/de_pistol_ammo.png",
+    "blockbench": "art/blockbench/equipment/de_pistol_ammo.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "Pistol Cartridges",
+    "Game ammunition for the P 08, P 38 and MP 40."
+   ],
+   "tr": [
+    "Tabanca Fişekleri",
+    "P 08, P 38 ve MP 40 için oyun mühimmatı."
+   ]
+  },
+  {
+   "id": "de_short_rifle_ammo",
+   "category": "equipment",
+   "behavior": "equipment",
+   "historical_name": "Kurzpatronen",
+   "availability": {
+    "introduced": "1944",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Fictional game ammunition: one item is one shot."
+   },
+   "gameplay": {
+    "function": "ammunition",
+    "stack": 64
+   },
+   "references": [
+    {
+     "title": "StG44 Assault Rifle",
+     "institution": "Australian War Memorial",
+     "url": "https://awm.gov.au/collection/C1081085",
+     "note": ""
+    }
+   ],
+   "model": {
+    "model": "geo/item/de_short_rifle_ammo.geo.json",
+    "texture": "textures/item/model/de_short_rifle_ammo.png",
+    "blockbench": "art/blockbench/equipment/de_short_rifle_ammo.bbmodel"
+   },
+   "integrations": [
+    "recruits"
+   ],
+   "en": [
+    "Short Rifle Cartridges",
+    "Game ammunition for the StG 44."
+   ],
+   "tr": [
+    "Kısa Tüfek Fişekleri",
+    "StG 44 için oyun mühimmatı."
+   ]
+  }
+ ]
+}

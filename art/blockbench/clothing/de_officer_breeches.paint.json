@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.012,
+ "seed": 61,
+ "materials": [
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#8a8c84"
+  },
+  {
+   "match": "seam|slit",
+   "material": "matte",
+   "color": "#9c3a3a"
+  },
+  {
+   "match": "patch",
+   "material": "leather",
+   "color": "#4f514a"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#5b5d56",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#4a4c45",
+     "density": 0.05
+    }
+   ]
+  }
+ ]
+}

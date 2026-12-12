@@ -1,0 +1,22 @@
+#! DRK nurse dress
+o=#3a4658
+w=#e6e6e0
+s=#5f78a0
+c=#eeeee8
+a=#f4f4ee
+................
+....oooccooo....
+..oowwccccwwoo..
+.owswwccccwwswo.
+.owwwsaaaaswwwo.
+owswwwaaaawwswwo
+owwwswaaaaswwwwo
+owswwwaaaawwswwo
+.ooowaaaaaawooo.
+...oaaaaaaaao...
+...osaaaaaaso...
+..owaaaaaaaawo..
+..osaaaaaaaaso..
+..owaaaaaaaawo..
+..oooooooooooo..
+................

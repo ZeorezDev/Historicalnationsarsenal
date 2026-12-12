@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 114,
+ "materials": [
+  {
+   "match": "button",
+   "material": "matte",
+   "color": "#2f4a32"
+  },
+  {
+   "match": "pen_clip",
+   "material": "metal",
+   "color": "#a8aaa6"
+  },
+  {
+   "match": "collar|placket|pocket|cuff",
+   "material": "matte",
+   "color": "#85857e"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#7a7a74",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#6c6c66",
+     "density": 0.06
+    }
+   ]
+  }
+ ]
+}

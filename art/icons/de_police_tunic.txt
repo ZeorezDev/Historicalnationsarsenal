@@ -1,0 +1,24 @@
+#! Schutzpolizei tunic
+o=#222a1e
+w=#55654a
+l=#61724f
+s=#4a5841
+c=#5e4330
+b=#151515
+k=#b4b6b0
+................
+....oooccooo....
+..oowwccccwwoo..
+.owwwwwccwwwwwo.
+.owllwwkwwllwwo.
+owwllwwswwllwwwo
+owwkwwwkwwwkwwwo
+owswowwswwoswswo
+owswowwkwwoswswo
+owwwowllllowwwwo
+owwwowllllowwwwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

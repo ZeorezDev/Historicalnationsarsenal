@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 123,
+ "materials": [
+  {
+   "match": "band",
+   "material": "matte",
+   "color": "#0e0e10"
+  },
+  {
+   "match": "sweatband",
+   "material": "leather",
+   "color": "#4a2e1a"
+  },
+  {
+   "match": "eyelet",
+   "material": "metal",
+   "color": "#8a8a84"
+  },
+  {
+   "match": "edge|curl|dip|round",
+   "material": "matte",
+   "color": "#202022"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#18181a",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#202022",
+     "density": 0.05
+    }
+   ]
+  }
+ ]
+}

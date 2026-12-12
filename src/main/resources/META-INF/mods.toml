@@ -1,0 +1,46 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="GPL-3.0"
+
+[[mods]]
+modId="historical_nations_arsenal"
+version="${version}"
+displayName="Historical Nations Arsenal"
+authors="ZeorezDev"
+description='''Historically accurate equipment, uniforms and weapons (1936–1950) for the Hearts of Steel server.
+Historical Nations Core remains the only geopolitical authority.'''
+
+[[dependencies.historical_nations_arsenal]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.historical_nations_arsenal]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.historical_nations_arsenal]]
+modId="historical_nations"
+mandatory=false
+versionRange="[14.2.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.historical_nations_arsenal]]
+modId="recruits"
+mandatory=false
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.historical_nations_arsenal]]
+modId="workers"
+mandatory=false
+versionRange="*"
+ordering="AFTER"
+side="BOTH"

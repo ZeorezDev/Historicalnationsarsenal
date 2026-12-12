@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 34,
+ "materials": [
+  {
+   "match": "cockade",
+   "material": "metal",
+   "color": "#9a9a92"
+  },
+  {
+   "match": "notch|stitch",
+   "material": "matte",
+   "color": "#4b5140"
+  },
+  {
+   "match": "curtain",
+   "material": "matte",
+   "color": "#5a614b"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#5f6650",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#4b5140",
+     "density": 0.08
+    }
+   ]
+  }
+ ]
+}

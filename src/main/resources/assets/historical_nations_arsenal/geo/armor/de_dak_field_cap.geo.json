@@ -1,0 +1,38 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.de_dak_field_cap",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 30, -4], "size": [8, 4.2, 8], "inflate": 0.35, "uv": [0, 0]},
+						{"origin": [-3.8, 34.2, -3.9], "size": [7.6, 0.5, 7.8], "inflate": 0.2, "uv": [0, 24]},
+						{"origin": [-3.6, 29.7, -7.8], "size": [7.2, 0.5, 3.6], "pivot": [0, 30, -4.2], "rotation": [10, 0, 0], "uv": [0, 33]},
+						{"origin": [-4.2, 30, -4.2], "size": [8.4, 1.4, 8.4], "inflate": 0.4, "uv": [0, 13]},
+						{"origin": [-0.5, 32.4, -4.75], "size": [1, 1, 1], "uv": [54, 33]},
+						{"origin": [-0.2, 33.8, -3.9], "size": [0.4, 1, 7.8], "uv": [32, 24]},
+						{"origin": [-3.4, 29.55, -7.6], "size": [6.8, 0.15, 3.4], "pivot": [0, 30, -4.2], "rotation": [10, 0, 0], "uv": [24, 33]},
+						{"origin": [-4.55, 32, -1.6], "size": [1, 1, 1], "uv": [58, 33]},
+						{"origin": [3.55, 32, -1.6], "size": [1, 1, 1], "uv": [0, 38]},
+						{"origin": [-4.55, 32, 0.6], "size": [1, 1, 1], "uv": [4, 38]},
+						{"origin": [3.55, 32, 0.6], "size": [1, 1, 1], "uv": [8, 38]},
+						{"origin": [-4.45, 31.4, -0.2], "size": [1, 2.8, 0.4], "uv": [46, 33]},
+						{"origin": [3.45, 31.4, -0.2], "size": [1, 2.8, 0.4], "uv": [50, 33]},
+						{"origin": [-3.65, 29.6, -7.9], "size": [7.3, 0.15, 0.2], "pivot": [0, 30, -4.2], "rotation": [10, 0, 0], "uv": [12, 38]},
+						{"origin": [-0.5, 34.6, -0.5], "size": [1, 0.3, 1], "inflate": 0.05, "uv": [30, 38]}
+					]
+				}
+			]
+		}
+	]
+}

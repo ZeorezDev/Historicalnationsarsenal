@@ -1,0 +1,24 @@
+#! Schirmmuetze (officer), side view facing left
+o=#1e211a
+w=#5f6650
+l=#757c63
+g=#2f3d33
+p=#e6e4d8
+k=#141414
+c=#b9bcb8
+................
+................
+................
+.....ooooooooo..
+..oolllllllwwwo.
+.olwwwwwwwwwwwwo
+.oppppppppppppo.
+..owwwwwwwwwwo..
+..opppppppppppo.
+..ogggggggggggo.
+..occccccccgggo.
+..oppppppppppo..
+okkkkkoooooooo..
+okkkko..........
+ooooo...........
+................

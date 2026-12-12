@@ -1,0 +1,46 @@
+{
+ "finish": "pixel",
+ "ao": 0.6,
+ "bevel": 0.9,
+ "vary": 0.02,
+ "seed": 42,
+ "materials": [
+  {
+   "match": "chinstrap_buckle",
+   "material": "metal",
+   "color": "#8a8a82"
+  },
+  {
+   "match": "chinstrap",
+   "material": "leather",
+   "color": "#2e221a"
+  },
+  {
+   "match": "liner",
+   "material": "leather",
+   "color": "#5a3b24"
+  },
+  {
+   "match": "vent|rivet",
+   "material": "metal",
+   "color": "#33362f"
+  },
+  {
+   "match": "rim_bead",
+   "material": "metal",
+   "color": "#43483c"
+  },
+  {
+   "match": ".*",
+   "material": "metal",
+   "color": "#585c4f",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#46493f",
+     "density": 0.14
+    }
+   ]
+  }
+ ]
+}

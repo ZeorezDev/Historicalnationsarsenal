@@ -1,0 +1,26 @@
+#! Afrikakorps tunic
+o=#2e2c1c
+w=#757049
+l=#85805a
+s=#625e3c
+c=#757049
+f=#85805a
+t=#7d7652
+b=#5a4a30
+k=#8a8a7c
+................
+....oooccooo....
+..oowfcttcfwoo..
+.owwwwfttfwwwwo.
+.owllwfttfllwwo.
+owwllwwftwllwwwo
+owwkwwwkwwwkwwwo
+owswowwswwoswswo
+owswowwkwwoswswo
+owwwowllllowwwwo
+owwwowllllowwwwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

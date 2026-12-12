@@ -1,0 +1,279 @@
+{
+ "id": "de_dak_trousers",
+ "subject": "Afrikakorps olive cotton long trousers with tie tapes at the ankles and a front thigh pocket",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#757049",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "waistband",
+   "from": [
+    -4,
+    11.2,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.28
+  },
+  {
+   "name": "leg_right",
+   "from": [
+    -0.1,
+    1.8,
+    -2
+   ],
+   "to": [
+    3.9,
+    12,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "leg_left",
+   "from": [
+    -3.9,
+    1.8,
+    -2
+   ],
+   "to": [
+    0.1,
+    12,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "ankle_right",
+   "from": [
+    -0.1,
+    0.6,
+    -2
+   ],
+   "to": [
+    3.9,
+    2.0,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.34
+  },
+  {
+   "name": "ankle_left",
+   "from": [
+    -3.9,
+    0.6,
+    -2
+   ],
+   "to": [
+    0.1,
+    2.0,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.34
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "thigh_pocket_right",
+    "from": [
+     0.4,
+     7.0,
+     -2.5
+    ],
+    "to": [
+     3.4,
+     9.8,
+     -2.25
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "thigh_pocket_flap_right",
+    "from": [
+     0.30000000000000004,
+     9.2,
+     -2.75
+    ],
+    "to": [
+     3.5,
+     10.2,
+     -2.45
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "ankle_tie_right",
+    "from": [
+     1.2999999999999998,
+     0.8,
+     -2.65
+    ],
+    "to": [
+     2.5,
+     1.8,
+     -2.4
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "thigh_pocket_left",
+    "from": [
+     -3.4,
+     7.0,
+     -2.5
+    ],
+    "to": [
+     -0.4,
+     9.8,
+     -2.25
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "thigh_pocket_flap_left",
+    "from": [
+     -3.5,
+     9.2,
+     -2.75
+    ],
+    "to": [
+     -0.30000000000000004,
+     10.2,
+     -2.45
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "ankle_tie_left",
+    "from": [
+     -2.5,
+     0.8,
+     -2.65
+    ],
+    "to": [
+     -1.2999999999999998,
+     1.8,
+     -2.4
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "seam_right",
+    "from": [
+     4.08,
+     0.8,
+     -0.2
+    ],
+    "to": [
+     4.2,
+     12,
+     0.2
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "seam_left",
+    "from": [
+     -4.2,
+     0.8,
+     -0.2
+    ],
+    "to": [
+     -4.08,
+     12,
+     0.2
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "fly_button",
+    "from": [
+     -0.5,
+     11.5,
+     -2.6
+    ],
+    "to": [
+     0.5,
+     12.5,
+     -2.3
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "pocket|tie|seam|fly_button",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 43,
+  "materials": [
+   {
+    "match": "button",
+    "material": "metal",
+    "color": "#8a8a7c"
+   },
+   {
+    "match": "tie|seam",
+    "material": "matte",
+    "color": "#625e3c"
+   },
+   {
+    "match": "pocket",
+    "material": "matte",
+    "color": "#85805a"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#757049",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#625e3c",
+      "density": 0.07
+     }
+    ]
+   }
+  ]
+ }
+}

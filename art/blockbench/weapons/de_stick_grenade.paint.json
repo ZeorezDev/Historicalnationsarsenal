@@ -1,0 +1,29 @@
+{
+ "finish": "pixel",
+ "ao": 0.5,
+ "bevel": 0.8,
+ "vary": 0.03,
+ "seed": 24,
+ "materials": [
+  {
+   "match": "^handle$",
+   "material": "wood",
+   "color": "#a9844f"
+  },
+  {
+   "match": "handle_band",
+   "material": "wood",
+   "color": "#6e5434"
+  },
+  {
+   "match": "cap|ferrule|clip|seam|plate|lip",
+   "material": "metal",
+   "color": "#5d6058"
+  },
+  {
+   "match": ".",
+   "material": "metal",
+   "color": "#55583e"
+  }
+ ]
+}

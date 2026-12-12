@@ -1,0 +1,444 @@
+{
+  "items": [
+    {
+      "id": "de_binoculars",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Dienstglas 6×30",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Service pattern in use before 1936."
+      },
+      "gameplay": {
+        "function": "binoculars",
+        "zoom": 0.2,
+        "sound": "equipment.binoculars"
+      },
+      "references": [
+        {
+          "title": "Fernglas (Dienst-Fernglas der Wehrmacht 1940)",
+          "institution": "Museum Platkow (via museum-digital)",
+          "url": "https://global.museum-digital.org/object/2002950",
+          "note": "Inv. kI-06"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_binoculars.geo.json",
+        "texture": "textures/item/model/de_binoculars.png",
+        "blockbench": "art/blockbench/equipment/de_binoculars.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_field_telephone",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Feldfernsprecher 33",
+      "availability": {
+        "introduced": "1933",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Adopted 1933."
+      },
+      "gameplay": {
+        "function": "field_telephone",
+        "cooldown": 200,
+        "sound": "equipment.telephone"
+      },
+      "references": [
+        {
+          "title": "Feldfernsprecher 33",
+          "institution": "Einrichmuseum (via museum-digital)",
+          "url": "https://global.museum-digital.org/object/3128458",
+          "note": "Inv. 00523, Ferdinand Schuchardt 1939"
+        },
+        {
+          "title": "Feldfernsprecher FF 33",
+          "institution": "museum comp:ex, Ratingen (via museum-digital)",
+          "url": "https://rheinland.museum-digital.de/object/23473",
+          "note": "1938"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_field_telephone.geo.json",
+        "texture": "textures/item/model/de_field_telephone.png",
+        "blockbench": "art/blockbench/equipment/de_field_telephone.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_tornister",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Tornister 34",
+      "availability": {
+        "introduced": "1934",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Introduced 1934."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 3,
+        "sound": "equipment.pack"
+      },
+      "references": [
+        {
+          "title": "Tornister 34 der Wehrmacht",
+          "institution": "Museum Berlin-Karlshorst (via museum-digital)",
+          "url": "https://berlin.museum-digital.de/object/82394",
+          "note": "Inv. 209285, after 1934; cowhide-covered flap"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_tornister.geo.json",
+        "texture": "textures/item/model/de_tornister.png",
+        "blockbench": "art/blockbench/equipment/de_tornister.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_bread_bag",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Brotbeutel",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Pattern in use from before 1936."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 1,
+        "sound": "equipment.pack"
+      },
+      "references": [
+        {
+          "title": "Brotbeutel eines Infanteristen der Wehrmacht",
+          "institution": "Museum Berlin-Karlshorst (via museum-digital)",
+          "url": "https://berlin.museum-digital.de/object/73196",
+          "note": "Inv. 200083, 1940/41"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_bread_bag.geo.json",
+        "texture": "textures/item/model/de_bread_bag.png",
+        "blockbench": "art/blockbench/equipment/de_bread_bag.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_cartridge_pouches",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Patronentaschen",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Three-cell pattern in use before 1936."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 1,
+        "sound": "equipment.pack"
+      },
+      "references": [
+        {
+          "title": "Patronentasche eines Infanteristen der Wehrmacht",
+          "institution": "Museum Berlin-Karlshorst (via museum-digital)",
+          "url": "https://berlin.museum-digital.de/object/73199",
+          "note": "Inv. 200086, 1940"
+        },
+        {
+          "title": "Koppel mit zwei dreiteiligen Patronentaschen",
+          "institution": "Museum Berlin-Karlshorst (via museum-digital)",
+          "url": "https://berlin.museum-digital.de/object/81886",
+          "note": "Inv. 208777-1, before 1936"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_cartridge_pouches.geo.json",
+        "texture": "textures/item/model/de_cartridge_pouches.png",
+        "blockbench": "art/blockbench/equipment/de_cartridge_pouches.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_canteen",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Feldflasche",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Pattern in use from before 1936."
+      },
+      "gameplay": {
+        "function": "canteen",
+        "durability": 8,
+        "food": 1,
+        "saturation": 0.6
+      },
+      "references": [
+        {
+          "title": "Feldflasche eines Infanteristen der Wehrmacht",
+          "institution": "Museum Berlin-Karlshorst (via museum-digital)",
+          "url": "https://berlin.museum-digital.de/object/73198",
+          "note": "Inv. 200085, 1940/41; aluminium with felt cover"
+        },
+        {
+          "title": "Feldflasche",
+          "institution": "Museum Berlin-Karlshorst (via museum-digital)",
+          "url": "https://berlin.museum-digital.de/object/77492",
+          "note": "Inv. 204382, before 1945; with cup"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_canteen.geo.json",
+        "texture": "textures/item/model/de_canteen.png",
+        "blockbench": "art/blockbench/equipment/de_canteen.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_field_spade",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Feldspaten",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Fixed-handle pattern in use before 1936."
+      },
+      "gameplay": {
+        "function": "shovel",
+        "durability": 300,
+        "speed": 5.0,
+        "attack_bonus": 1.5,
+        "tier": 2
+      },
+      "references": [
+        {
+          "title": "Feldspaten",
+          "institution": "Gedenkstätte Seelower Höhen (via museum-digital)",
+          "url": "https://global.museum-digital.org/object/28531",
+          "note": "Fixed-handle Wehrmacht spade"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_field_spade.geo.json",
+        "texture": "textures/item/model/de_field_spade.png",
+        "blockbench": "art/blockbench/equipment/de_field_spade.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_medical_bag",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Sanitätstasche",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Medical orderly's pouch; dating pending a museum record."
+      },
+      "gameplay": {
+        "function": "medical_kit",
+        "durability": 16,
+        "heal": 6,
+        "regeneration_ticks": 100,
+        "cooldown": 100,
+        "sound": "equipment.bandage"
+      },
+      "references": [
+        {
+          "title": "PENDING: Verbandtasche einer freiwilligen Sanitätskolonne",
+          "institution": "Historisches Museum der Pfalz (via museum-digital)",
+          "url": "https://global.museum-digital.org/object/62733",
+          "note": "1914–18 visual reference; a dated 1936–45 record is still needed"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_medical_bag.geo.json",
+        "texture": "textures/item/model/de_medical_bag.png",
+        "blockbench": "art/blockbench/equipment/de_medical_bag.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_pistol_holster",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Pistolentasche",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "1930s pattern."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 1,
+        "sound": "equipment.pack"
+      },
+      "references": [
+        {
+          "title": "Pistolentasche der Wehrmacht",
+          "institution": "Museum Berlin-Karlshorst (via museum-digital)",
+          "url": "https://berlin.museum-digital.de/object/77963",
+          "note": "Inv. 204854, 1930s; brown leather"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_pistol_holster.geo.json",
+        "texture": "textures/item/model/de_pistol_holster.png",
+        "blockbench": "art/blockbench/equipment/de_pistol_holster.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_mining_pick",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Doppelkeilhaue",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Traditional tool, in use throughout the period."
+      },
+      "gameplay": {
+        "function": "pickaxe",
+        "durability": 400,
+        "speed": 6.0,
+        "attack_bonus": 2.0,
+        "tier": 2
+      },
+      "references": [
+        {
+          "title": "Spitzhacke, Doppelkeilhaue",
+          "institution": "Hammerschmiede Reichenbach (via museum-digital)",
+          "url": "https://global.museum-digital.org/object/2412645",
+          "note": "Inv. RE-2021-2-0007, 20th century"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_mining_pick.geo.json",
+        "texture": "textures/item/model/de_mining_pick.png",
+        "blockbench": "art/blockbench/equipment/de_mining_pick.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_weapon_toolkit",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Waffenreinigungsgerät",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Cleaning kit pattern; dating pending a museum record."
+      },
+      "gameplay": {
+        "function": "toolkit",
+        "durability": 32,
+        "repair": 150,
+        "cooldown": 40,
+        "sound": "equipment.toolkit"
+      },
+      "references": [
+        {
+          "title": "PENDING: Werkzeugtasche für Reparaturschlosser",
+          "institution": "Museum des Heimatvereins Hörde (via museum-digital)",
+          "url": "https://global.museum-digital.org/object/2193565",
+          "note": "1960s visual reference only; a dated rifle cleaning kit record is still needed"
+        }
+      ],
+      "model": {
+        "model": "geo/item/de_weapon_toolkit.geo.json",
+        "texture": "textures/item/model/de_weapon_toolkit.png",
+        "blockbench": "art/blockbench/equipment/de_weapon_toolkit.bbmodel"
+      },
+      "integrations": [
+        "recruits"
+      ],
+      "country": "germany"
+    }
+  ]
+}

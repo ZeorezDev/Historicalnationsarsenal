@@ -1,0 +1,270 @@
+{
+ "subject": "German Army M1943 standard field cap (Einheitsfeldmuetze), soft crown, long cloth peak, two-button turn-down flap",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#62645a",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "crown",
+   "from": [
+    -4.0,
+    30.0,
+    -4.0
+   ],
+   "to": [
+    4.0,
+    34.0,
+    4.0
+   ],
+   "parent": "head",
+   "inflate": 0.35
+  },
+  {
+   "name": "crown_top",
+   "from": [
+    -3.8,
+    34.0,
+    -3.9
+   ],
+   "to": [
+    3.8,
+    34.5,
+    3.9
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "flap_side",
+   "from": [
+    4.35,
+    30.0,
+    -4.0
+   ],
+   "to": [
+    4.85,
+    31.7,
+    4.0
+   ],
+   "parent": "head",
+   "mirror": true
+  },
+  {
+   "name": "flap_back",
+   "from": [
+    -4.35,
+    30.0,
+    4.35
+   ],
+   "to": [
+    4.35,
+    31.7,
+    4.85
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "flap_front",
+   "from": [
+    -4.35,
+    30.6,
+    -4.85
+   ],
+   "to": [
+    4.35,
+    31.9,
+    -4.35
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "peak",
+   "from": [
+    -3.6,
+    29.7,
+    -7.2
+   ],
+   "to": [
+    3.6,
+    30.2,
+    -4.2
+   ],
+   "parent": "head",
+   "rotation": [
+    -8,
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    30,
+    -4.2
+   ]
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "button",
+    "from": [
+     0.15,
+     30.75,
+     -5.05
+    ],
+    "to": [
+     1.15,
+     31.75,
+     -4.8
+    ],
+    "parent": "head",
+    "mirror": true
+   },
+   {
+    "name": "cockade",
+    "from": [
+     -0.55,
+     32.2,
+     -4.75
+    ],
+    "to": [
+     0.55,
+     33.2,
+     -4.4
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "peak_edge",
+    "from": [
+     -3.65,
+     29.6,
+     -7.3
+    ],
+    "to": [
+     3.65,
+     29.75,
+     -7.1
+    ],
+    "parent": "head",
+    "rotation": [
+     -8,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     30,
+     -4.2
+    ]
+   },
+   {
+    "name": "seam",
+    "from": [
+     -0.2,
+     34.4,
+     -3.9
+    ],
+    "to": [
+     0.2,
+     34.6,
+     3.9
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "seam_side",
+    "from": [
+     4.3,
+     31.8,
+     -0.2
+    ],
+    "to": [
+     4.45,
+     34.0,
+     0.2
+    ],
+    "parent": "head",
+    "mirror": true
+   },
+   {
+    "name": "peak_under",
+    "from": [
+     -3.4,
+     29.55,
+     -7.0
+    ],
+    "to": [
+     3.4,
+     29.7,
+     -4.2
+    ],
+    "parent": "head",
+    "rotation": [
+     -8,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     30,
+     -4.2
+    ]
+   }
+  ]
+ ],
+ "thicken": "button|cockade|seam|badge|flap",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 43,
+  "materials": [
+   {
+    "match": "button",
+    "material": "metal",
+    "color": "#6f7366"
+   },
+   {
+    "match": "cockade|badge",
+    "material": "metal",
+    "color": "#a3a39a"
+   },
+   {
+    "match": "peak",
+    "material": "matte",
+    "color": "#4d4f46"
+   },
+   {
+    "match": "flap",
+    "material": "matte",
+    "color": "#4d4f46"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#62645a",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#4d4f46",
+      "density": 0.08
+     }
+    ]
+   }
+  ]
+ },
+ "id": "de_m43_field_cap"
+}

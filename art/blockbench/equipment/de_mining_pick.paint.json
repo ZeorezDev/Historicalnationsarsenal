@@ -1,0 +1,24 @@
+{
+ "finish": "pixel",
+ "ao": 0.5,
+ "bevel": 0.8,
+ "vary": 0.03,
+ "seed": 41,
+ "materials": [
+  {
+   "match": "^handle$|handle_band",
+   "material": "wood",
+   "color": "#9a7448"
+  },
+  {
+   "match": "point",
+   "material": "metal",
+   "color": "#7a7c7e"
+  },
+  {
+   "match": ".",
+   "material": "metal",
+   "color": "#4a4c4e"
+  }
+ ]
+}

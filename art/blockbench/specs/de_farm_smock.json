@@ -1,0 +1,338 @@
+{
+ "id": "de_farm_smock",
+ "subject": "German blue cotton carter's and farm worker's smock (Fuhrmannskittel): long loose pullover smock with a gathered yoke, stand collar, short button placket with silver buttons and full sleeves",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#3a5a8a",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "yoke",
+   "from": [
+    -4,
+    20.0,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.35
+  },
+  {
+   "name": "smock",
+   "from": [
+    -4,
+    7.2,
+    -2
+   ],
+   "to": [
+    4,
+    20.2,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.6
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.0,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.5
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.0,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.5
+  },
+  {
+   "name": "cuff_right",
+   "from": [
+    4,
+    12.0,
+    -2
+   ],
+   "to": [
+    8,
+    13.4,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.38
+  },
+  {
+   "name": "cuff_left",
+   "from": [
+    -8,
+    12.0,
+    -2
+   ],
+   "to": [
+    -4,
+    13.4,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.38
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "collar",
+    "from": [
+     -3.0,
+     23.4,
+     -2.3
+    ],
+    "to": [
+     3.0,
+     24.8,
+     2.3
+    ],
+    "parent": "body",
+    "inflate": 0.38
+   },
+   {
+    "name": "placket",
+    "from": [
+     -0.6,
+     18.4,
+     -2.8
+    ],
+    "to": [
+     0.6,
+     23.4,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "yoke_seam",
+    "from": [
+     -4,
+     19.8,
+     -2
+    ],
+    "to": [
+     4,
+     20.4,
+     2
+    ],
+    "parent": "body",
+    "inflate": 0.62
+   },
+   {
+    "name": "button_1",
+    "from": [
+     -0.5,
+     19.0,
+     -3.1
+    ],
+    "to": [
+     0.5,
+     20.0,
+     -2.85
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_2",
+    "from": [
+     -0.5,
+     21.0,
+     -3.1
+    ],
+    "to": [
+     0.5,
+     22.0,
+     -2.85
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_3",
+    "from": [
+     -0.5,
+     22.6,
+     -3.1
+    ],
+    "to": [
+     0.5,
+     23.6,
+     -2.85
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "gather_2",
+    "from": [
+     -2.8,
+     16.6,
+     -2.95
+    ],
+    "to": [
+     -2.1999999999999997,
+     19.8,
+     -2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "gather_14",
+    "from": [
+     -1.6,
+     16.6,
+     -2.95
+    ],
+    "to": [
+     -1.0,
+     19.8,
+     -2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "gather_40",
+    "from": [
+     1.0,
+     16.6,
+     -2.95
+    ],
+    "to": [
+     1.6,
+     19.8,
+     -2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "gather_52",
+    "from": [
+     2.2,
+     16.6,
+     -2.95
+    ],
+    "to": [
+     2.8000000000000003,
+     19.8,
+     -2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "side_slit_right",
+    "from": [
+     4.55,
+     7.4,
+     -0.4
+    ],
+    "to": [
+     4.75,
+     10.0,
+     0.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "side_slit_left",
+    "from": [
+     -4.75,
+     7.4,
+     -0.4
+    ],
+    "to": [
+     -4.55,
+     10.0,
+     0.4
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "placket|button|gather|side_slit",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 118,
+  "materials": [
+   {
+    "match": "button",
+    "material": "metal",
+    "color": "#b8bab4"
+   },
+   {
+    "match": "gather|seam",
+    "material": "matte",
+    "color": "#30507e"
+   },
+   {
+    "match": "collar|placket|cuff",
+    "material": "matte",
+    "color": "#42649a"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#3a5a8a",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#324f7a",
+      "density": 0.06
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+#! Suit jacket
+o=#1a1410
+w=#3e3229
+l=#463930
+s=#352a22
+c=#463930
+b=#2a211b
+k=#2a211b
+t=#6b2a2a
+f=#e4e2d8
+................
+....oooccooo....
+..oowfcttcfwoo..
+.owwwwfttfwwwwo.
+.owllwfttfllwwo.
+owwllwwftwllwwwo
+owwkwwwkwwwkwwwo
+owswowwswwoswswo
+owswowwkwwoswswo
+owwwowllllowwwwo
+owwwowllllowwwwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

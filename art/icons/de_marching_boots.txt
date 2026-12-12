@@ -1,0 +1,22 @@
+#! Marschstiefel, side view
+o=#0e0d0c
+b=#1d1b19
+l=#3a3530
+s=#2a221c
+n=#6e6a62
+................
+................
+...oooo...oooo..
+...ollo...ollo..
+...obbo...obbo..
+...obbo...obbo..
+...obbo...obbo..
+...obbo...obbo..
+...obbo...obbo..
+...obbo...obbo..
+..obbbo..obbbo..
+.obbbbo.obbbbo..
+obbbbbooobbbbo..
+osssssooosssso..
+onoonoo.onoono..
+................

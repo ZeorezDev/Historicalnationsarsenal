@@ -1,0 +1,51 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 36,
+ "materials": [
+  {
+   "match": "belt_buckle",
+   "material": "metal",
+   "color": "#7d7f74"
+  },
+  {
+   "match": "^button",
+   "material": "metal",
+   "color": "#6f7366"
+  },
+  {
+   "match": "^belt",
+   "material": "leather",
+   "color": "#1e1c1a"
+  },
+  {
+   "match": "collar|shoulder_strap",
+   "material": "matte",
+   "color": "#2f3d33"
+  },
+  {
+   "match": "pleat|placket",
+   "material": "matte",
+   "color": "#4b5140"
+  },
+  {
+   "match": "flap",
+   "material": "matte",
+   "color": "#737a62"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#5f6650",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#4b5140",
+     "density": 0.08
+    }
+   ]
+  }
+ ]
+}

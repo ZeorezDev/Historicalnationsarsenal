@@ -1,0 +1,526 @@
+{
+ "file": "workwear.json",
+ "items": [
+  {
+   "id": "de_work_jacket",
+   "category": "industrial_clothing",
+   "historical_name": "Arbeitsanzug, Jacke",
+   "availability": {
+    "introduced": "1945",
+    "periods": [
+     "occupation",
+     "two_states"
+    ],
+    "note": "Grey corduroy work suit catalogued 1945–50."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 1,
+    "durability": 180,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Jacke zu Arbeitsanzug / Hose zu Arbeitsanzug",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/SXXTKH3KDVEZRA3JXRSGUT3JTYCWP7RC",
+     "note": "Inv. KTe 68/92.1–.2, 1945–50; grey cotton corduroy, grey plastic buttons"
+    }
+   ],
+   "en": [
+    "Work Jacket",
+    "Grey corduroy work jacket with turn-down collar, plastic buttons and patch pockets."
+   ],
+   "tr": [
+    "İş Ceketi",
+    "Yatık yakalı, plastik düğmeli ve yama cepli gri fitilli kadife iş ceketi."
+   ]
+  },
+  {
+   "id": "de_work_trousers",
+   "category": "industrial_clothing",
+   "historical_name": "Arbeitsanzug, Hose",
+   "availability": {
+    "introduced": "1945",
+    "periods": [
+     "occupation",
+     "two_states"
+    ],
+    "note": "Trousers of the grey corduroy work suit catalogued 1945–50."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 1,
+    "durability": 170,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Hose zu Arbeitsanzug",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/SXXTKH3KDVEZRA3JXRSGUT3JTYCWP7RC",
+     "note": "Inv. KTe 68/92.2, 1945–50"
+    }
+   ],
+   "en": [
+    "Work Trousers",
+    "Grey corduroy work trousers with straight legs, side pockets and a button fly."
+   ],
+   "tr": [
+    "İş Pantolonu",
+    "Düz paçalı, yan cepli ve düğmeli fermuar yerli gri fitilli kadife iş pantolonu."
+   ]
+  },
+  {
+   "id": "de_bib_overalls",
+   "category": "industrial_clothing",
+   "historical_name": "Latzhose (Arbeitshose)",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Blue bib work trousers were common factory and workshop wear; the catalogued example is undated, so the date is still to be confirmed."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 1,
+    "durability": 180,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "PENDING: dated blue Latzhose record",
+     "institution": "Heimatmuseum Borsdorf (museum-digital)",
+     "url": "",
+     "note": "Inv. 2023/044, blue denim-type bib work trousers; date not given in the record"
+    }
+   ],
+   "en": [
+    "Bib Overalls",
+    "Blue cotton bib overalls with crossed braces, chest pocket and a tool pocket on the leg."
+   ],
+   "tr": [
+    "Askılı İş Tulumu",
+    "Çapraz askılı, göğüs cepli ve bacağında alet cebi olan mavi pamuklu askılı tulum."
+   ]
+  },
+  {
+   "id": "de_workshop_coat",
+   "category": "industrial_clothing",
+   "historical_name": "Arbeitskittel",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Workshop coat; catalogued example about 1950, a long-standing workshop garment."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 1,
+    "durability": 150,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Arbeitskittel für Herren",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/OB5NNDTFZCOS4SCQIBFSOVM2F3BJRQRS",
+     "note": "Inv. KT 2019/31, c. 1950; grey cotton twill, dark green buttons"
+    }
+   ],
+   "en": [
+    "Workshop Coat",
+    "Long grey twill workshop coat with dark green buttons, patch pockets and a pen in the breast pocket."
+   ],
+   "tr": [
+    "Atölye Önlüğü",
+    "Koyu yeşil düğmeli, yama cepli ve göğüs cebinde kalem olan uzun gri dimi atölye önlüğü."
+   ]
+  },
+  {
+   "id": "de_miner_jacket",
+   "category": "industrial_clothing",
+   "historical_name": "Arbeitsjacke (Bergmann)",
+   "availability": {
+    "introduced": "1945",
+    "periods": [
+     "occupation",
+     "two_states"
+    ],
+    "note": "Haulage miner's work jacket catalogued 1945–55."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 1,
+    "durability": 180,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Arbeitsjacke eines Gedingeschleppers",
+     "institution": "Deutsches Bergbau-Museum Bochum",
+     "url": "https://global.museum-digital.org/object/1932923",
+     "note": "Inv. 030007251002, 1945–55; sand-coloured, two rows of five buttons"
+    }
+   ],
+   "en": [
+    "Miner's Work Jacket",
+    "Sand-coloured miner's work jacket with two rows of buttons, patch pockets and a neckerchief."
+   ],
+   "tr": [
+    "Madenci İş Ceketi",
+    "İki sıra düğmeli, yama cepli, boyun atkılı kum rengi madenci iş ceketi."
+   ]
+  },
+  {
+   "id": "de_miner_trousers",
+   "category": "industrial_clothing",
+   "historical_name": "Arbeitshose (Bergmann)",
+   "availability": {
+    "introduced": "1945",
+    "periods": [
+     "occupation",
+     "two_states"
+    ],
+    "note": "Trousers of the 1945–55 haulage miner's work clothing."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 1,
+    "durability": 170,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Arbeitshose eines Gedingeschleppers",
+     "institution": "Deutsches Bergbau-Museum Bochum",
+     "url": "https://global.museum-digital.org/object/1932923",
+     "note": "Inv. 030007251003, 1945–55"
+    }
+   ],
+   "en": [
+    "Miner's Work Trousers",
+    "Sand-coloured miner's work trousers with reinforced knees and a leather belt."
+   ],
+   "tr": [
+    "Madenci İş Pantolonu",
+    "Dizleri takviyeli, deri kemerli kum rengi madenci iş pantolonu."
+   ]
+  },
+  {
+   "id": "de_miner_leather_helmet",
+   "category": "helmet",
+   "historical_name": "Lederhelm (Bergbau)",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Miner's leather helmet catalogued 1926–39."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 1,
+    "durability": 160,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Lederhelm",
+     "institution": "Deutsches Bergbau-Museum Bochum",
+     "url": "https://global.museum-digital.org/object/1934017",
+     "note": "Inv. 037000402001, 1926–39; brown leather, centre ridge, two vents per side"
+    }
+   ],
+   "en": [
+    "Miner's Leather Helmet",
+    "Brown leather miner's helmet with a reinforced centre ridge, side vents and a lamp bracket."
+   ],
+   "tr": [
+    "Madenci Deri Kaskı",
+    "Ortası takviyeli, yan havalandırmalı ve lamba tutuculu kahverengi deri madenci kaskı."
+   ]
+  },
+  {
+   "id": "de_farm_smock",
+   "category": "industrial_clothing",
+   "historical_name": "Fuhrmannskittel",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Carter's smock, catalogued 1920; this pullover smock stayed in rural use."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 0,
+    "durability": 130,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Fuhrmannskittel",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/DHACZE37NV66LGXAJ56CH7OMA6XQTAIK",
+     "note": "Inv. KTe 64/37, 1920; blue cotton, silver buttons"
+    }
+   ],
+   "en": [
+    "Farm Worker's Smock",
+    "Long blue cotton pullover smock with a gathered yoke and silver buttons, worn by carters and farm workers."
+   ],
+   "tr": [
+    "Çiftçi Gömleği",
+    "Büzgülü omuz parçalı, gümüş düğmeli, arabacı ve çiftlik işçilerinin giydiği uzun mavi pamuklu gömlek."
+   ]
+  },
+  {
+   "id": "de_rubber_boots",
+   "category": "industrial_clothing",
+   "historical_name": "Gummistiefel (Sicherheitsstiefel)",
+   "availability": {
+    "introduced": "1945",
+    "periods": [
+     "occupation",
+     "two_states"
+    ],
+    "note": "Rubber safety boots catalogued 1945–55."
+   },
+   "gameplay": {
+    "slot": "feet",
+    "protection": 1,
+    "durability": 180,
+    "equip_sound": "generic",
+    "repair_item": "minecraft:dried_kelp"
+   },
+   "references": [
+    {
+     "title": "Gummistiefel (Sicherheitsstiefel)",
+     "institution": "Deutsches Bergbau-Museum Bochum",
+     "url": "https://global.museum-digital.org/object/1933534",
+     "note": "Inv. 030007756006, 1945–55; black rubber, toe caps"
+    }
+   ],
+   "en": [
+    "Rubber Safety Boots",
+    "Black rubber safety boots with toe caps and a deep tread."
+   ],
+   "tr": [
+    "Kauçuk İş Çizmesi",
+    "Burnu korumalı, derin tabanlı siyah kauçuk iş çizmesi."
+   ]
+  },
+  {
+   "id": "de_work_shoes",
+   "category": "industrial_clothing",
+   "historical_name": "Arbeitsschuhe",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Work shoes catalogued c. 1945 (DHM) and 1945 (Osterburg)."
+   },
+   "gameplay": {
+    "slot": "feet",
+    "protection": 1,
+    "durability": 150,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Arbeitsschuhe",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/U6PZ37RR3UCDUKTRPI4Z3FA7ABI2TRV7",
+     "note": "Inv. KTe 90/1312, c. 1945"
+    },
+    {
+     "title": "Männer-Arbeitsschuhe",
+     "institution": "Kreismuseum Osterburg",
+     "url": "https://global.museum-digital.org/object/29613",
+     "note": "Inv. I 6832, 1945; side strap and buckle"
+    }
+   ],
+   "en": [
+    "Work Shoes",
+    "Black leather work shoes with a side strap and buckle and a thick nailed sole."
+   ],
+   "tr": [
+    "İş Ayakkabısı",
+    "Yan kayışlı ve tokalı, kalın çivili tabanlı siyah deri iş ayakkabısı."
+   ]
+  },
+  {
+   "id": "de_protective_helmet",
+   "category": "helmet",
+   "historical_name": "Grubenhelm (Kunststoff)",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "occupation",
+     "two_states"
+    ],
+    "note": "Early plastic protective helmet catalogued 1946–55."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 2,
+    "durability": 200,
+    "equip_sound": "generic",
+    "repair_item": "minecraft:iron_ingot"
+   },
+   "references": [
+    {
+     "title": "Grubenhelm [Schutzhelm]",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/T5BQJ2KTUQISVAUPKHTJ32HY4LWRP5LN",
+     "note": "Inv. KTe 90/670, 1946–55; grey plastic"
+    }
+   ],
+   "en": [
+    "Protective Work Helmet",
+    "Grey early plastic protective helmet with moulded ridges, short peak and a lamp bracket."
+   ],
+   "tr": [
+    "Koruyucu İş Kaskı",
+    "Kalıp sırtlı, kısa siperlikli ve lamba tutuculu gri erken dönem plastik koruyucu kask."
+   ]
+  },
+  {
+   "id": "de_carpenter_trousers",
+   "category": "industrial_clothing",
+   "historical_name": "Zunfthose (Zimmermann)",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Carpenter's guild trousers. No surviving garment record found; drawn from a 1929 painting and period photographs."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 1,
+    "durability": 150,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Junger Zimmermann (painting)",
+     "institution": "Museum Bautzen",
+     "url": "https://global.museum-digital.org/object/3006510",
+     "note": "Inv. 16362, 1929; visual reference only"
+    }
+   ],
+   "en": [
+    "Carpenter's Bell Trousers",
+    "Black corduroy bell-bottom carpenter's trousers with a buttoned front flap."
+   ],
+   "tr": [
+    "Marangoz Pantolonu",
+    "Önü düğmeli kapaklı, siyah fitilli kadife İspanyol paça marangoz pantolonu."
+   ]
+  },
+  {
+   "id": "de_carpenter_hat",
+   "category": "hat",
+   "historical_name": "Zimmermannshut",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Carpenter's wide-brimmed hat, drawn from a 1929 painting and period photographs."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 0,
+    "durability": 80,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Junger Zimmermann (painting)",
+     "institution": "Museum Bautzen",
+     "url": "https://global.museum-digital.org/object/3006510",
+     "note": "Inv. 16362, 1929; wide-brim hat, visual reference only"
+    }
+   ],
+   "en": [
+    "Carpenter's Hat",
+    "Wide-brimmed black felt carpenter's hat with a low round crown."
+   ],
+   "tr": [
+    "Marangoz Şapkası",
+    "Alçak yuvarlak tepeli, geniş kenarlı siyah keçe marangoz şapkası."
+   ]
+  },
+  {
+   "id": "de_track_worker_cap",
+   "category": "hat",
+   "historical_name": "Gleisarbeitermütze",
+   "availability": {
+    "introduced": "1950",
+    "periods": [
+     "two_states"
+    ],
+    "note": "Track worker's cap catalogued 1950–65."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 0,
+    "durability": 90,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Gleisarbeitermütze",
+     "institution": "depot 5 Nahverkehrsmuseum Rhein-Neckar",
+     "url": "https://global.museum-digital.org/object/3946564",
+     "note": "Inv. M 0032, 1950–65; dark blue, grey reflective band"
+    }
+   ],
+   "en": [
+    "Track Worker's Cap",
+    "Dark blue wool peaked cap with a grey button-on reflective band, worn by railway track crews."
+   ],
+   "tr": [
+    "Ray İşçisi Kasketi",
+    "Demiryolu hat ekiplerinin giydiği, düğmeli gri yansıtıcı bantlı koyu mavi yün kasket."
+   ]
+  }
+ ]
+}

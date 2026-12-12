@@ -1,0 +1,293 @@
+{
+ "id": "de_civ_suit_trousers",
+ "subject": "German men's 1930s dark brown suit trousers with turn-ups, front crease and side pockets",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#3e3229",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "waistband",
+   "from": [
+    -4,
+    11.2,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.28
+  },
+  {
+   "name": "leg_right",
+   "from": [
+    -0.1,
+    0.7,
+    -2
+   ],
+   "to": [
+    3.9,
+    12,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "leg_left",
+   "from": [
+    -3.9,
+    0.7,
+    -2
+   ],
+   "to": [
+    0.1,
+    12,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.25
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "crease_right",
+    "from": [
+     1.7,
+     1.6,
+     -2.45
+    ],
+    "to": [
+     2.1,
+     10.5,
+     -2.25
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "turn_up_right",
+    "from": [
+     -0.1,
+     0.6,
+     -2
+    ],
+    "to": [
+     3.9,
+     1.6,
+     2
+    ],
+    "parent": "right_leg",
+    "inflate": 0.36
+   },
+   {
+    "name": "pocket_slit_right",
+    "from": [
+     3.9,
+     9.0,
+     -1.6
+    ],
+    "to": [
+     4.2,
+     11.6,
+     -1.2
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "crease_left",
+    "from": [
+     -2.1,
+     1.6,
+     -2.45
+    ],
+    "to": [
+     -1.7,
+     10.5,
+     -2.25
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "turn_up_left",
+    "from": [
+     -3.9,
+     0.6,
+     -2
+    ],
+    "to": [
+     0.1,
+     1.6,
+     2
+    ],
+    "parent": "left_leg",
+    "inflate": 0.36
+   },
+   {
+    "name": "pocket_slit_left",
+    "from": [
+     -4.2,
+     9.0,
+     -1.6
+    ],
+    "to": [
+     -3.9,
+     11.6,
+     -1.2
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "brace_button_right",
+    "from": [
+     1.6,
+     11.6,
+     -2.7
+    ],
+    "to": [
+     2.6,
+     12.6,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "brace_button_left",
+    "from": [
+     -2.6,
+     11.6,
+     -2.7
+    ],
+    "to": [
+     -1.6,
+     12.6,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "fly_seam",
+    "from": [
+     -0.25,
+     9.2,
+     -2.55
+    ],
+    "to": [
+     0.25,
+     11.2,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "back_pocket",
+    "from": [
+     0.6,
+     9.6,
+     2.25
+    ],
+    "to": [
+     3.0,
+     10.8,
+     2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt_loop_right",
+    "from": [
+     3.0,
+     11.0,
+     -2.55
+    ],
+    "to": [
+     3.6,
+     12.4,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt_loop_left",
+    "from": [
+     -3.6,
+     11.0,
+     -2.55
+    ],
+    "to": [
+     -3.0,
+     12.4,
+     -2.3
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "crease|slit|brace_button|fly_seam|back_pocket|belt_loop",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 102,
+  "materials": [
+   {
+    "match": "button",
+    "material": "metal",
+    "color": "#2a211b"
+   },
+   {
+    "match": "crease|slit|fly",
+    "material": "matte",
+    "color": "#2f261f"
+   },
+   {
+    "match": "turn_up",
+    "material": "matte",
+    "color": "#463930"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#3e3229",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#352a22",
+      "density": 0.06
+     }
+    ]
+   }
+  ]
+ }
+}

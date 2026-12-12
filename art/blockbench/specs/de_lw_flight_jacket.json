@@ -1,0 +1,340 @@
+{
+ "id": "de_lw_flight_jacket",
+ "subject": "Luftwaffe dark blue zipped flight jacket: waist length, knitted cuffs and waistband, turn-down collar, slanted zip chest pockets",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#2c3442",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    12.4,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.4
+  },
+  {
+   "name": "waistband",
+   "from": [
+    -4,
+    11.0,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.48
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.4,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.42
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.4,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.42
+  },
+  {
+   "name": "cuff_right",
+   "from": [
+    4,
+    12.0,
+    -2
+   ],
+   "to": [
+    8,
+    13.6,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.5
+  },
+  {
+   "name": "cuff_left",
+   "from": [
+    -8,
+    12.0,
+    -2
+   ],
+   "to": [
+    -4,
+    13.6,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.5
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "collar",
+    "from": [
+     -3.6,
+     23.0,
+     -2.6
+    ],
+    "to": [
+     3.6,
+     24.8,
+     2.6
+    ],
+    "parent": "body",
+    "inflate": 0.4
+   },
+   {
+    "name": "zip",
+    "from": [
+     -0.3,
+     11.2,
+     -2.75
+    ],
+    "to": [
+     0.3,
+     23.2,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "zip_pull",
+    "from": [
+     -0.45,
+     22.0,
+     -2.95
+    ],
+    "to": [
+     0.45,
+     23.0,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "chest_zip_right",
+    "from": [
+     1.0,
+     17.2,
+     -2.65
+    ],
+    "to": [
+     3.6,
+     18.2,
+     -2.4
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     20
+    ],
+    "origin": [
+     2.3,
+     17.7,
+     -2.5
+    ]
+   },
+   {
+    "name": "chest_zip_left",
+    "from": [
+     -3.6,
+     17.2,
+     -2.65
+    ],
+    "to": [
+     -1.0,
+     18.2,
+     -2.4
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -20
+    ],
+    "origin": [
+     -2.3,
+     17.7,
+     -2.5
+    ]
+   },
+   {
+    "name": "collar_point_right",
+    "from": [
+     1.2,
+     22.4,
+     -2.95
+    ],
+    "to": [
+     3.8,
+     23.4,
+     -2.6
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -18
+    ],
+    "origin": [
+     2.5,
+     22.9,
+     -2.8
+    ]
+   },
+   {
+    "name": "collar_point_left",
+    "from": [
+     -3.8,
+     22.4,
+     -2.95
+    ],
+    "to": [
+     -1.2,
+     23.4,
+     -2.6
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     18
+    ],
+    "origin": [
+     -2.5,
+     22.9,
+     -2.8
+    ]
+   },
+   {
+    "name": "elbow_seam_right",
+    "from": [
+     3.8,
+     18.0,
+     -0.2
+    ],
+    "to": [
+     4.0,
+     18.3,
+     0.2
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "elbow_seam_left",
+    "from": [
+     -4.0,
+     18.0,
+     -0.2
+    ],
+    "to": [
+     -3.8,
+     18.3,
+     0.2
+    ],
+    "parent": "left_arm"
+   }
+  ]
+ ],
+ "thicken": "zip|collar_point|seam|chest_zip",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 0.9,
+  "vary": 0.015,
+  "seed": 54,
+  "materials": [
+   {
+    "match": "zip",
+    "material": "metal",
+    "color": "#9a9a92"
+   },
+   {
+    "match": "waistband|cuff",
+    "material": "matte",
+    "color": "#232a36"
+   },
+   {
+    "match": "collar",
+    "material": "matte",
+    "color": "#262d39"
+   },
+   {
+    "match": "seam",
+    "material": "matte",
+    "color": "#1f2530"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#2c3442",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#252c38",
+      "density": 0.03
+     }
+    ]
+   }
+  ]
+ }
+}

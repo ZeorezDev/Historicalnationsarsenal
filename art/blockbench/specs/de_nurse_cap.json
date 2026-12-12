@@ -1,0 +1,268 @@
+{
+ "id": "de_nurse_cap",
+ "subject": "German Red Cross nurse's white cap worn on the back of the head, with a red cross on the front fold",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#efefe9",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "crown",
+   "from": [
+    -3.8,
+    30.6,
+    -1.8
+   ],
+   "to": [
+    3.8,
+    32.6,
+    4.4
+   ],
+   "parent": "head",
+   "inflate": 0.25
+  },
+  {
+   "name": "front_fold",
+   "from": [
+    -4.1,
+    30.2,
+    -2.7
+   ],
+   "to": [
+    4.1,
+    31.8,
+    -1.7
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "back_drape",
+   "from": [
+    -3.6,
+    26.6,
+    3.8
+   ],
+   "to": [
+    3.6,
+    30.8,
+    4.6
+   ],
+   "parent": "head"
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "red_cross_v",
+    "from": [
+     -0.5,
+     30.3,
+     -2.95
+    ],
+    "to": [
+     0.5,
+     31.7,
+     -2.7
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "red_cross_h",
+    "from": [
+     -1.0,
+     30.6,
+     -2.95
+    ],
+    "to": [
+     1.0,
+     31.4,
+     -2.7
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "top_seam",
+    "from": [
+     -0.2,
+     32.8,
+     -1.6
+    ],
+    "to": [
+     0.2,
+     32.95,
+     4.4
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "drape_hem",
+    "from": [
+     -3.65,
+     26.4,
+     4.4
+    ],
+    "to": [
+     3.65,
+     27.0,
+     4.75
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "hair_band",
+    "from": [
+     -4.15,
+     30.1,
+     -1.8
+    ],
+    "to": [
+     4.15,
+     30.6,
+     1.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "side_pleat_right",
+    "from": [
+     3.95,
+     30.8,
+     0.0
+    ],
+    "to": [
+     4.1,
+     32.4,
+     2.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "side_pleat_left",
+    "from": [
+     -4.1,
+     30.8,
+     0.0
+    ],
+    "to": [
+     -3.95,
+     32.4,
+     2.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "fold_corner_right",
+    "from": [
+     3.6,
+     30.0,
+     -2.8
+    ],
+    "to": [
+     4.3,
+     31.0,
+     -2.2
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "fold_corner_left",
+    "from": [
+     -4.3,
+     30.0,
+     -2.8
+    ],
+    "to": [
+     -3.6,
+     31.0,
+     -2.2
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "back_gather",
+    "from": [
+     -3.0,
+     30.8,
+     4.55
+    ],
+    "to": [
+     3.0,
+     32.2,
+     4.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "pin_right",
+    "from": [
+     3.3,
+     31.6,
+     -1.6
+    ],
+    "to": [
+     3.9,
+     32.2,
+     -1.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "pin_left",
+    "from": [
+     -3.9,
+     31.6,
+     -1.6
+    ],
+    "to": [
+     -3.3,
+     32.2,
+     -1.0
+    ],
+    "parent": "head"
+   }
+  ]
+ ],
+ "thicken": "red_cross|seam|drape_hem|pleat|back_gather|pin",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.4,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 98,
+  "materials": [
+   {
+    "match": "red_cross",
+    "material": "matte",
+    "color": "#b3262a"
+   },
+   {
+    "match": "seam|hem|pleat|band",
+    "material": "matte",
+    "color": "#dcdcd5"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#efefe9",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#e2e2db",
+      "density": 0.03
+     }
+    ]
+   }
+  ]
+ }
+}

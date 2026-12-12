@@ -1,0 +1,286 @@
+{
+ "id": "de_carpenter_hat",
+ "subject": "German carpenter's wide-brimmed black felt hat (Zimmermannshut) with a low round crown and band",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#18181a",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "crown",
+   "from": [
+    -3.7,
+    31.0,
+    -3.7
+   ],
+   "to": [
+    3.7,
+    33.6,
+    3.7
+   ],
+   "parent": "head",
+   "inflate": 0.25
+  },
+  {
+   "name": "top",
+   "from": [
+    -3.3,
+    33.6,
+    -3.3
+   ],
+   "to": [
+    3.3,
+    34.2,
+    3.3
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "brim",
+   "from": [
+    -6.8,
+    30.5,
+    -6.8
+   ],
+   "to": [
+    6.8,
+    31.0,
+    6.8
+   ],
+   "parent": "head"
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "band",
+    "from": [
+     -3.7,
+     31.0,
+     -3.7
+    ],
+    "to": [
+     3.7,
+     31.8,
+     3.7
+    ],
+    "parent": "head",
+    "inflate": 0.36
+   },
+   {
+    "name": "brim_edge",
+    "from": [
+     -6.85,
+     30.45,
+     -6.85
+    ],
+    "to": [
+     6.85,
+     30.65,
+     6.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "sweatband",
+    "from": [
+     -3.85,
+     30.7,
+     -3.85
+    ],
+    "to": [
+     3.85,
+     31.0,
+     3.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "top_round",
+    "from": [
+     -2.6,
+     34.2,
+     -2.6
+    ],
+    "to": [
+     2.6,
+     34.5,
+     2.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_front_dip",
+    "from": [
+     -4.0,
+     30.2,
+     -6.9
+    ],
+    "to": [
+     4.0,
+     30.6,
+     -5.6
+    ],
+    "parent": "head",
+    "rotation": [
+     -8,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     30.5,
+     -5.6
+    ]
+   },
+   {
+    "name": "brim_curl_right",
+    "from": [
+     6.0,
+     31.0,
+     -6.0
+    ],
+    "to": [
+     6.8,
+     31.4,
+     6.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_curl_left",
+    "from": [
+     -6.8,
+     31.0,
+     -6.0
+    ],
+    "to": [
+     -6.0,
+     31.4,
+     6.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "band_eyelet_right",
+    "from": [
+     3.95,
+     31.1,
+     -0.5
+    ],
+    "to": [
+     4.2,
+     31.7,
+     0.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "band_eyelet_left",
+    "from": [
+     -4.2,
+     31.1,
+     -0.5
+    ],
+    "to": [
+     -3.95,
+     31.7,
+     0.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "crown_crease",
+    "from": [
+     -0.3,
+     33.4,
+     -3.9
+    ],
+    "to": [
+     0.3,
+     34.0,
+     -3.75
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_back_dip",
+    "from": [
+     -4.0,
+     30.2,
+     5.6
+    ],
+    "to": [
+     4.0,
+     30.6,
+     6.9
+    ],
+    "parent": "head",
+    "rotation": [
+     8,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     30.5,
+     5.6
+    ]
+   }
+  ]
+ ],
+ "thicken": "brim_edge|sweatband|top_round|eyelet|brim_front_dip|crown_crease|brim_back_dip",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 123,
+  "materials": [
+   {
+    "match": "band",
+    "material": "matte",
+    "color": "#0e0e10"
+   },
+   {
+    "match": "sweatband",
+    "material": "leather",
+    "color": "#4a2e1a"
+   },
+   {
+    "match": "eyelet",
+    "material": "metal",
+    "color": "#8a8a84"
+   },
+   {
+    "match": "edge|curl|dip|round",
+    "material": "matte",
+    "color": "#202022"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#18181a",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#202022",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ }
+}

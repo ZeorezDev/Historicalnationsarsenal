@@ -1,0 +1,45 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.de_lw_flying_boots",
+				"texture_width": 64,
+				"texture_height": 32,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "right_leg",
+					"pivot": [-1.9, 12, 0],
+					"cubes": [
+						{"origin": [-3.9, 1.2, -2], "size": [4, 7.8, 4], "inflate": 0.7, "uv": [0, 0]},
+						{"origin": [-3.9, 0, -2], "size": [4, 1.3, 4], "inflate": 0.85, "uv": [24, 12]},
+						{"origin": [-4.45, -0.25, -3.35], "size": [5.1, 0.4, 5.95], "inflate": 0.05, "uv": [40, 0]},
+						{"origin": [-4.4, -0.3, 1], "size": [5, 0.6, 1.6], "inflate": 0.15, "uv": [32, 19]},
+						{"origin": [-3.9, 8.4, -2], "size": [4, 1.2, 4], "inflate": 0.83, "uv": [40, 12]},
+						{"origin": [-4.65, 1.4, -0.3], "size": [1, 7, 0.6], "uv": [32, 0]},
+						{"origin": [-4, 2.4, -2.8], "size": [4.2, 0.6, 1], "inflate": 0.05, "uv": [0, 25]},
+						{"origin": [-2.3, 2.2, -3], "size": [1, 1, 1], "uv": [12, 25]}
+					]
+				},
+				{
+					"name": "left_leg",
+					"pivot": [1.9, 12, 0],
+					"cubes": [
+						{"origin": [-0.1, 1.2, -2], "size": [4, 7.8, 4], "inflate": 0.65, "uv": [16, 0]},
+						{"origin": [-0.1, 0, -2], "size": [4, 1.3, 4], "inflate": 0.8, "uv": [0, 19]},
+						{"origin": [-0.65, -0.25, -3.35], "size": [5.1, 0.4, 5.95], "uv": [0, 12]},
+						{"origin": [-0.6, -0.3, 1], "size": [5, 0.6, 1.6], "inflate": 0.1, "uv": [46, 19]},
+						{"origin": [-0.1, 8.4, -2], "size": [4, 1.2, 4], "inflate": 0.78, "uv": [16, 19]},
+						{"origin": [3.65, 1.4, -0.3], "size": [1, 7, 0.6], "uv": [36, 0]},
+						{"origin": [-0.2, 2.4, -2.8], "size": [4.2, 0.6, 1], "uv": [16, 25]},
+						{"origin": [1.5, 2.2, -3], "size": [1, 1, 1], "uv": [28, 25]}
+					]
+				}
+			]
+		}
+	]
+}

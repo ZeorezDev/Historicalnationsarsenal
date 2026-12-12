@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 83,
+ "materials": [
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#2a2a2e"
+  },
+  {
+   "match": "seam|crease",
+   "material": "matte",
+   "color": "#151925"
+  },
+  {
+   "match": "flap",
+   "material": "matte",
+   "color": "#1b2030"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#1f2433",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#181c28",
+     "density": 0.05
+    }
+   ]
+  }
+ ]
+}

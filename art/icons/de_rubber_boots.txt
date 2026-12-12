@@ -1,0 +1,21 @@
+#! Rubber boots
+o=#060607
+b=#1c1c1e
+l=#2a2a2c
+s=#121213
+................
+..oooo....oooo..
+..ollo....ollo..
+..obbo....obbo..
+..obbo....obbo..
+..oblo....oblo..
+..obbo....obbo..
+..obbo....obbo..
+..obbo....obbo..
+..oblo....oblo..
+.obbbo...obbbo..
+obbbbo..obbbbo..
+obbbbboobbbbbo..
+osssssoosssso...
+oooooo.ooooooo..
+................

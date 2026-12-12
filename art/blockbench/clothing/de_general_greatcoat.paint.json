@@ -1,0 +1,56 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.012,
+ "seed": 71,
+ "materials": [
+  {
+   "match": "button|belt_buckle",
+   "material": "metal",
+   "color": "#b8963e"
+  },
+  {
+   "match": "shoulder_board",
+   "material": "metal",
+   "color": "#b8963e"
+  },
+  {
+   "match": "collar_patch",
+   "material": "matte",
+   "color": "#a8302e"
+  },
+  {
+   "match": "lapel_facing",
+   "material": "matte",
+   "color": "#a8302e"
+  },
+  {
+   "match": "^belt",
+   "material": "leather",
+   "color": "#4a3020"
+  },
+  {
+   "match": "collar",
+   "material": "matte",
+   "color": "#2f3d33"
+  },
+  {
+   "match": "vent",
+   "material": "matte",
+   "color": "#4a5141"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#5c6450",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#4f5645",
+     "density": 0.05
+    }
+   ]
+  }
+ ]
+}

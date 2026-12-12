@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.4,
+ "bevel": 0.9,
+ "vary": 0.012,
+ "seed": 39,
+ "materials": [
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#3a3b3e"
+  },
+  {
+   "match": "piping",
+   "material": "matte",
+   "color": "#c98a9c"
+  },
+  {
+   "match": "collar_patch",
+   "material": "matte",
+   "color": "#303136"
+  },
+  {
+   "match": "lapel|wrap",
+   "material": "matte",
+   "color": "#25262a"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#1f2023",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#2b2c30",
+     "density": 0.06
+    }
+   ]
+  }
+ ]
+}

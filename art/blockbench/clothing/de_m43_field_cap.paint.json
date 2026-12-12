@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 43,
+ "materials": [
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#6f7366"
+  },
+  {
+   "match": "cockade|badge",
+   "material": "metal",
+   "color": "#a3a39a"
+  },
+  {
+   "match": "peak",
+   "material": "matte",
+   "color": "#4d4f46"
+  },
+  {
+   "match": "flap",
+   "material": "matte",
+   "color": "#4d4f46"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#62645a",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#4d4f46",
+     "density": 0.08
+    }
+   ]
+  }
+ ]
+}

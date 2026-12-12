@@ -1,0 +1,24 @@
+{
+ "finish": "pixel",
+ "ao": 0.5,
+ "bevel": 0.8,
+ "vary": 0.03,
+ "seed": 37,
+ "materials": [
+  {
+   "match": "stud|d_ring",
+   "material": "metal",
+   "color": "#6b6e70"
+  },
+  {
+   "match": "flap",
+   "material": "leather",
+   "color": "#1e1b19"
+  },
+  {
+   "match": ".",
+   "material": "leather",
+   "color": "#262220"
+  }
+ ]
+}

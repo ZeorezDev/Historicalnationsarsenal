@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 96,
+ "materials": [
+  {
+   "match": "button|collar_badge",
+   "material": "metal",
+   "color": "#c9a24a"
+  },
+  {
+   "match": "^belt",
+   "material": "leather",
+   "color": "#151515"
+  },
+  {
+   "match": "collar",
+   "material": "matte",
+   "color": "#1a1f2c"
+  },
+  {
+   "match": "wrap|flap",
+   "material": "matte",
+   "color": "#252b3c"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#1e2433",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#181d2a",
+     "density": 0.05
+    }
+   ]
+  }
+ ]
+}

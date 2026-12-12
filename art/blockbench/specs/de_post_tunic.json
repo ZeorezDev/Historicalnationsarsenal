@@ -1,0 +1,381 @@
+{
+ "id": "de_post_tunic",
+ "subject": "German Reichspost official's dark blue service tunic: red collar, red front piping and shoulder straps, copper-coloured buttons, flapped hip pockets",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#23283a",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    12.5,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.3
+  },
+  {
+   "name": "hem",
+   "from": [
+    -4,
+    10.6,
+    -2
+   ],
+   "to": [
+    4,
+    12.5,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.42
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.2,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.35
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.2,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.35
+  },
+  {
+   "name": "cuff_right",
+   "from": [
+    4,
+    12.0,
+    -2
+   ],
+   "to": [
+    8,
+    13.4,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.47
+  },
+  {
+   "name": "cuff_left",
+   "from": [
+    -8,
+    12.0,
+    -2
+   ],
+   "to": [
+    -4,
+    13.4,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.47
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "collar",
+    "from": [
+     -3.0,
+     23.3,
+     -2.15
+    ],
+    "to": [
+     3.0,
+     24.5,
+     2.15
+    ],
+    "parent": "body",
+    "inflate": 0.38
+   },
+   {
+    "name": "piping_front",
+    "from": [
+     -0.15,
+     11.0,
+     -2.55
+    ],
+    "to": [
+     0.85,
+     23.2,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_1",
+    "from": [
+     -1.1,
+     12.0,
+     -2.8
+    ],
+    "to": [
+     -0.09999999999999998,
+     13.0,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_2",
+    "from": [
+     -1.1,
+     14.2,
+     -2.8
+    ],
+    "to": [
+     -0.09999999999999998,
+     15.2,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_3",
+    "from": [
+     -1.1,
+     16.4,
+     -2.8
+    ],
+    "to": [
+     -0.09999999999999998,
+     17.4,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_4",
+    "from": [
+     -1.1,
+     18.6,
+     -2.8
+    ],
+    "to": [
+     -0.09999999999999998,
+     19.6,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_5",
+    "from": [
+     -1.1,
+     20.8,
+     -2.8
+    ],
+    "to": [
+     -0.09999999999999998,
+     21.8,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_flap_right",
+    "from": [
+     1.4,
+     13.6,
+     -2.8
+    ],
+    "to": [
+     3.8,
+     14.6,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_flap_left",
+    "from": [
+     -3.8,
+     13.6,
+     -2.8
+    ],
+    "to": [
+     -1.4,
+     14.6,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cuff_button_right",
+    "from": [
+     6.4,
+     12.4,
+     -2.65
+    ],
+    "to": [
+     7.4,
+     13.4,
+     -2.35
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "cuff_button_left",
+    "from": [
+     -7.4,
+     12.4,
+     -2.65
+    ],
+    "to": [
+     -6.4,
+     13.4,
+     -2.35
+    ],
+    "parent": "left_arm"
+   },
+   {
+    "name": "piping_cuff_right",
+    "from": [
+     4,
+     13.4,
+     -2
+    ],
+    "to": [
+     8,
+     13.8,
+     2
+    ],
+    "parent": "right_arm",
+    "inflate": 0.48
+   },
+   {
+    "name": "piping_cuff_left",
+    "from": [
+     -8,
+     13.4,
+     -2
+    ],
+    "to": [
+     -4,
+     13.8,
+     2
+    ],
+    "parent": "left_arm",
+    "inflate": 0.48
+   },
+   {
+    "name": "shoulder_strap_right",
+    "from": [
+     4.6,
+     23.65,
+     -0.9
+    ],
+    "to": [
+     7.4,
+     24.65,
+     0.9
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "shoulder_strap_left",
+    "from": [
+     -7.4,
+     23.65,
+     -0.9
+    ],
+    "to": [
+     -4.6,
+     24.65,
+     0.9
+    ],
+    "parent": "left_arm"
+   }
+  ]
+ ],
+ "thicken": "piping|button|hip_flap|shoulder_strap",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 95,
+  "materials": [
+   {
+    "match": "button",
+    "material": "metal",
+    "color": "#b56f3e"
+   },
+   {
+    "match": "collar|piping|shoulder_strap",
+    "material": "matte",
+    "color": "#a32a2a"
+   },
+   {
+    "match": "flap",
+    "material": "matte",
+    "color": "#2a3044"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#23283a",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#1c2030",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ }
+}

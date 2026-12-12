@@ -1,0 +1,279 @@
+{
+ "id": "de_km_sailor_cap",
+ "subject": "Kriegsmarine sailor's round navy cap (Matrosenmuetze) with black cap tally band and two long ribbons hanging at the back",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#1f2433",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "band",
+   "from": [
+    -4.2,
+    30.0,
+    -4.2
+   ],
+   "to": [
+    4.2,
+    31.6,
+    4.2
+   ],
+   "parent": "head",
+   "inflate": 0.12
+  },
+  {
+   "name": "crown_body",
+   "from": [
+    -4.4,
+    31.6,
+    -4.4
+   ],
+   "to": [
+    4.4,
+    32.4,
+    4.4
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "crown_top",
+   "from": [
+    -4.9,
+    32.4,
+    -4.9
+   ],
+   "to": [
+    4.9,
+    33.2,
+    4.9
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "ribbon_right",
+   "from": [
+    0.3,
+    25.8,
+    4.3
+   ],
+   "to": [
+    1.3,
+    30.4,
+    4.6
+   ],
+   "parent": "head",
+   "rotation": [
+    8,
+    0,
+    -6
+   ],
+   "origin": [
+    0.8,
+    30.2,
+    4.45
+   ]
+  },
+  {
+   "name": "ribbon_left",
+   "from": [
+    -1.3,
+    25.8,
+    4.3
+   ],
+   "to": [
+    -0.3,
+    30.4,
+    4.6
+   ],
+   "parent": "head",
+   "rotation": [
+    8,
+    0,
+    6
+   ],
+   "origin": [
+    -0.8,
+    30.2,
+    4.45
+   ]
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "tally",
+    "from": [
+     -4.35,
+     30.3,
+     -4.35
+    ],
+    "to": [
+     4.35,
+     31.2,
+     4.35
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "cockade",
+    "from": [
+     -0.55,
+     31.65,
+     -5.05
+    ],
+    "to": [
+     0.55,
+     32.65,
+     -4.75
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "crown_piping",
+    "from": [
+     -4.95,
+     32.35,
+     -4.95
+    ],
+    "to": [
+     4.95,
+     32.55,
+     4.95
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "ribbon_knot",
+    "from": [
+     -0.9,
+     30.0,
+     4.3
+    ],
+    "to": [
+     0.9,
+     31.4,
+     4.7
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "crown_seam",
+    "from": [
+     -0.2,
+     33.15,
+     -4.9
+    ],
+    "to": [
+     0.2,
+     33.3,
+     4.9
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "tally_end_right",
+    "from": [
+     3.9,
+     30.2,
+     -1.0
+    ],
+    "to": [
+     4.5,
+     31.4,
+     1.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "tally_end_left",
+    "from": [
+     -4.5,
+     30.2,
+     -1.0
+    ],
+    "to": [
+     -3.9,
+     31.4,
+     1.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "crown_side_seam_right",
+    "from": [
+     4.4,
+     31.6,
+     -0.2
+    ],
+    "to": [
+     4.55,
+     32.4,
+     0.2
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "crown_side_seam_left",
+    "from": [
+     -4.55,
+     31.6,
+     -0.2
+    ],
+    "to": [
+     -4.4,
+     32.4,
+     0.2
+    ],
+    "parent": "head"
+   }
+  ]
+ ],
+ "thicken": "tally|cockade|piping|knot|seam|tally_end",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 82,
+  "materials": [
+   {
+    "match": "cockade",
+    "material": "metal",
+    "color": "#c9a24a"
+   },
+   {
+    "match": "tally|ribbon",
+    "material": "matte",
+    "color": "#0f0f12"
+   },
+   {
+    "match": "piping|seam",
+    "material": "matte",
+    "color": "#2a3044"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#1f2433",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#181c28",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ }
+}

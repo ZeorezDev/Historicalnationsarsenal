@@ -1,0 +1,674 @@
+{
+  "items": [
+    {
+      "id": "de_civ_overcoat",
+      "category": "civilian_clothing",
+      "historical_name": "Herrenmantel",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Ordinary men's overcoat in use throughout the period; catalogued example dated before 1945."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 1,
+        "durability": 140,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Herrenmantel",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/NLRYUBRBIK4KTJYFJVMO4UZVDDSGBI4A",
+          "note": "Inv. KTe 75/199, before 1945; grey wool"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_civ_overcoat.geo.json",
+        "texture": "textures/models/armor/de_civ_overcoat.png",
+        "blockbench": "art/blockbench/clothing/de_civ_overcoat.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_civ_felt_hat",
+      "category": "hat",
+      "historical_name": "Herrenhut",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Men's felt hat worn throughout the period; catalogued example dated c. 1950."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 80,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Herrenhut",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/E7VMUTH6YT3F54VQYPMLPGQUS3ZNOMTS",
+          "note": "Inv. KTe 89/129, c. 1950; grey felt"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_civ_felt_hat.geo.json",
+        "texture": "textures/models/armor/de_civ_felt_hat.png",
+        "blockbench": "art/blockbench/clothing/de_civ_felt_hat.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_police_tunic",
+      "category": "civilian_clothing",
+      "historical_name": "Uniformrock der Schutzpolizei",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Schutzpolizei tunic; catalogued example of the late 1920s–early 1930s (Prussia). Police green with brown collar."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 160,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Uniformrock für Wachtmeister, Staatliche Schutzpolizei",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/QPD7GBIX4RKT5T3IDNGATWFOW4Q32BS4",
+          "note": "Inv. U 61/112, c. 1928–33"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_police_tunic.geo.json",
+        "texture": "textures/models/armor/de_police_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_police_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_police_shako",
+      "category": "hat",
+      "historical_name": "Tschako der Schutzpolizei",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Police shako; catalogued example dated 1920–36."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 120,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Tschako für Schutzleute der Schutzpolizei",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/X5A3C7SGOSUN446E3YQCWKIMUKGAUBXQ",
+          "note": "Inv. U 87/13, 1920–36; leather, aluminium fittings"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_police_shako.geo.json",
+        "texture": "textures/models/armor/de_police_shako.png",
+        "blockbench": "art/blockbench/clothing/de_police_shako.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_post_tunic",
+      "category": "civilian_clothing",
+      "historical_name": "Dienstrock der Deutschen Reichspost",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Reichspost official's tunic; catalogued example of the 1920s, pattern still in use in the 1930s."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 150,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Dienstrock (Uniform eines Beamten der Deutschen Reichspost)",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/WFFACFSPAVSC3JKN5FZP7RYZKNDPWMRO",
+          "note": "Inv. 1988/1083.1, 1920–29; dark blue, red collar and piping, copper buttons"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_post_tunic.geo.json",
+        "texture": "textures/models/armor/de_post_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_post_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_railway_tunic",
+      "category": "civilian_clothing",
+      "historical_name": "Dienstrock der Deutschen Reichsbahn",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Reichsbahn official's uniform; catalogued example dated 1940. The Reichsbahn name continued in both zones after 1945."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 150,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Reichsbahn uniform, museum record",
+          "institution": "Museum Wolmirstedt",
+          "url": "https://nat.museum-digital.de/object/68829",
+          "note": "Inv. KG_6258, 1940; dark blue double-breasted with gilt buttons"
+        },
+        {
+          "title": "Schaftstiefel – Uniform eines Reichsbahnbeamten der Mittleren Laufbahn, Dienstanzug",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/3TRSEKMCU7MM5EOCKY62AIMG4SHQG5ZB",
+          "note": "Inv. U 93/89.a-b, 1940–45"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_railway_tunic.geo.json",
+        "texture": "textures/models/armor/de_railway_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_railway_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_nurse_dress",
+      "category": "civilian_clothing",
+      "historical_name": "Helferinnen-Kleid (DRK)",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "wartime"
+        ],
+        "note": "German Red Cross helper's dress, catalogued 1939–45."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 1,
+        "durability": 120,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Helferinnen-Kleid (Deutsches Rotes Kreuz)",
+          "institution": "Museum Europäischer Kulturen, Staatliche Museen zu Berlin",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/OJB7ZCIQTEWEFGM3LQODGU4WCEWI5OCM",
+          "note": "Inv. N (26 H) 2/2010a-c, 1939–45; blue-white striped, white collar and cuffs"
+        },
+        {
+          "title": "Schwesternschürze – Diensttracht einer Krankenschwester",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/5M2O2BX5BEVYOUXTJL7P5QZQWRF4YLZD",
+          "note": "Inv. U 93/291, 1939–45; white apron"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_nurse_dress.geo.json",
+        "texture": "textures/models/armor/de_nurse_dress.png",
+        "blockbench": "art/blockbench/clothing/de_nurse_dress.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_nurse_cap",
+      "category": "hat",
+      "historical_name": "Schwesternhaube (DRK)",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "wartime"
+        ],
+        "note": "White cap with red cross belonging to the catalogued 1939–45 Red Cross helper's uniform."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 60,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Helferinnen-Kleid (Deutsches Rotes Kreuz)",
+          "institution": "Museum Europäischer Kulturen, Staatliche Museen zu Berlin",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/OJB7ZCIQTEWEFGM3LQODGU4WCEWI5OCM",
+          "note": "Inv. N (26 H) 2/2010a-c; includes white cap with red cross"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_nurse_cap.geo.json",
+        "texture": "textures/models/armor/de_nurse_cap.png",
+        "blockbench": "art/blockbench/clothing/de_nurse_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_civ_suit_jacket",
+      "category": "civilian_clothing",
+      "historical_name": "Herrenanzug, Sakko",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Men's double-breasted suit of the early 1930s; a comparable suit is catalogued for 1948."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 1,
+        "durability": 120,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Dunkelbrauner Herrenanzug mit Nadelstreifen, 1930er Jahre",
+          "institution": "Schloß Wernigerode GmbH",
+          "url": "https://global.museum-digital.org/object/3205465",
+          "note": "Inv. Tx 000485 a, b, 1930–35; dark brown, double-breasted, wide lapels"
+        },
+        {
+          "title": "Anzug",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/HH33EUBIEGLHSIK6IH35O3J3JEFM75ZD",
+          "note": "Inv. KTe 71/220.a-b, 1948"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_civ_suit_jacket.geo.json",
+        "texture": "textures/models/armor/de_civ_suit_jacket.png",
+        "blockbench": "art/blockbench/clothing/de_civ_suit_jacket.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_civ_suit_trousers",
+      "category": "civilian_clothing",
+      "historical_name": "Herrenanzug, Hose",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Trousers of the catalogued 1930–35 suit: turn-ups and buttoned-in braces."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 110,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Dunkelbrauner Herrenanzug mit Nadelstreifen, 1930er Jahre",
+          "institution": "Schloß Wernigerode GmbH",
+          "url": "https://global.museum-digital.org/object/3205465",
+          "note": "Inv. Tx 000485 a, b; trousers with turn-ups and brace buttons"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_civ_suit_trousers.geo.json",
+        "texture": "textures/models/armor/de_civ_suit_trousers.png",
+        "blockbench": "art/blockbench/clothing/de_civ_suit_trousers.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_civ_shoes",
+      "category": "civilian_clothing",
+      "historical_name": "Herrenschuhe",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Men's brown leather lace-up shoes catalogued 1930–40."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 0,
+        "durability": 100,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Paar Herrenschuhe aus braunem Leder, 1930er Jahre",
+          "institution": "Schloß Wernigerode GmbH",
+          "url": "https://global.museum-digital.org/object/2726513",
+          "note": "Inv. Tx 000259 a+b, 1930–40; brown leather, nailed sole, rubber heel"
+        },
+        {
+          "title": "Herrenschuhe (1 Paar)",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/NQSLCEPQWF2GRLNKZ4NB4Q6QU6VQ3ZV5",
+          "note": "1930–49"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_civ_shoes.geo.json",
+        "texture": "textures/models/armor/de_civ_shoes.png",
+        "blockbench": "art/blockbench/clothing/de_civ_shoes.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_flat_cap",
+      "category": "hat",
+      "historical_name": "Schiebermütze",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Men's flat cap catalogued 1930/1940."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 70,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "slider cap [Schiebermütze]",
+          "institution": "Stadtgeschichtliches Museum Leipzig",
+          "url": "https://www.europeana.eu/item/08547/Museu_ProvidedCHO_Stadtgeschichtliches_Museum_Leipzig_V0003624",
+          "note": "Inv. V0003624, 1930/1940"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_flat_cap.geo.json",
+        "texture": "textures/models/armor/de_flat_cap.png",
+        "blockbench": "art/blockbench/clothing/de_flat_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_gov_frock_coat",
+      "category": "civilian_clothing",
+      "historical_name": "Gehrock",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Black frock coat of about 1930, the formal day dress of officials and dignitaries."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 1,
+        "durability": 130,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Gehrock",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/6CMIAFDQXMQVRQPL2NQB2MWYTGK7X537",
+          "note": "Inv. KT 2012/266, c. 1930; black wool"
+        },
+        {
+          "title": "Gehrock; Oberbekleidung; Mantelbekleidung",
+          "institution": "Stadtmuseum Halle",
+          "url": "https://global.museum-digital.org/object/4186085",
+          "note": "Inv. 19/25/T 1/2, 1930; covered buttons"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_gov_frock_coat.geo.json",
+        "texture": "textures/models/armor/de_gov_frock_coat.png",
+        "blockbench": "art/blockbench/clothing/de_gov_frock_coat.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_straw_hat",
+      "category": "hat",
+      "historical_name": "Strohhut",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Men's straw hat catalogued 1930–60."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 50,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:wheat"
+      },
+      "references": [
+        {
+          "title": "Strohhut [Hut]",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/GJS6IA7MOROU6JUVF3TQIWKTQMS5FUG6",
+          "note": "Inv. 1990/66.5474, 1930–60; plaited straw, black and white band"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_straw_hat.geo.json",
+        "texture": "textures/models/armor/de_straw_hat.png",
+        "blockbench": "art/blockbench/clothing/de_straw_hat.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_post_cap",
+      "category": "hat",
+      "historical_name": "Dienstmütze der Deutschen Reichspost",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Reichspost service cap; catalogued example of the 1920s, matching the tunic of the same uniform."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 80,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Schirmmütze (Uniform eines Beamten der Deutschen Reichspost)",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/DID6DTNH7QUEHH5CG323OO6WNVOLJDSP",
+          "note": "Inv. 1988/1083.2, 1920–29; dark blue, red band and piping"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_post_cap.geo.json",
+        "texture": "textures/models/armor/de_post_cap.png",
+        "blockbench": "art/blockbench/clothing/de_post_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_railway_cap",
+      "category": "hat",
+      "historical_name": "Dienstmütze der Deutschen Reichsbahn",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Reichsbahn service cap; catalogued example 1918–33, worn with the 1940 uniform pattern."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 80,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Schirmmütze der Deutschen Reichsbahn",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/WCXZ632PAUADK7SKNVP4AGR7ZVUT4CM7",
+          "note": "Inv. U 62/93, 1918–33; blue with red, black band, gold cord"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_railway_cap.geo.json",
+        "texture": "textures/models/armor/de_railway_cap.png",
+        "blockbench": "art/blockbench/clothing/de_railway_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    }
+  ]
+}

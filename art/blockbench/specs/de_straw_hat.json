@@ -1,0 +1,267 @@
+{
+ "id": "de_straw_hat",
+ "subject": "German men's natural plaited straw summer hat (boater type) with a flat top, flat brim and black and white ribbon band",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#c9b27a",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "crown",
+   "from": [
+    -3.8,
+    31.0,
+    -3.8
+   ],
+   "to": [
+    3.8,
+    33.4,
+    3.8
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "top",
+   "from": [
+    -3.9,
+    33.4,
+    -3.9
+   ],
+   "to": [
+    3.9,
+    33.7,
+    3.9
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "brim",
+   "from": [
+    -5.8,
+    30.6,
+    -5.8
+   ],
+   "to": [
+    5.8,
+    31.1,
+    5.8
+   ],
+   "parent": "head"
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "band",
+    "from": [
+     -3.8,
+     31.1,
+     -3.8
+    ],
+    "to": [
+     3.8,
+     32.0,
+     3.8
+    ],
+    "parent": "head",
+    "inflate": 0.32
+   },
+   {
+    "name": "band_stripe",
+    "from": [
+     -3.8,
+     31.4,
+     -3.8
+    ],
+    "to": [
+     3.8,
+     31.7,
+     3.8
+    ],
+    "parent": "head",
+    "inflate": 0.36
+   },
+   {
+    "name": "bow",
+    "from": [
+     3.95,
+     31.1,
+     -0.4
+    ],
+    "to": [
+     4.4,
+     32.1,
+     1.2
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_edge",
+    "from": [
+     -5.85,
+     30.55,
+     -5.85
+    ],
+    "to": [
+     5.85,
+     30.75,
+     5.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "sweatband",
+    "from": [
+     -3.85,
+     30.8,
+     -3.85
+    ],
+    "to": [
+     3.85,
+     31.05,
+     3.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "crown_weave_right",
+    "from": [
+     3.95,
+     32.2,
+     -3.0
+    ],
+    "to": [
+     4.05,
+     33.2,
+     3.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "crown_weave_left",
+    "from": [
+     -4.05,
+     32.2,
+     -3.0
+    ],
+    "to": [
+     -3.95,
+     33.2,
+     3.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_weave_right",
+    "from": [
+     4.3,
+     31.1,
+     -5.0
+    ],
+    "to": [
+     5.3,
+     31.2,
+     5.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_weave_left",
+    "from": [
+     -5.3,
+     31.1,
+     -5.0
+    ],
+    "to": [
+     -4.3,
+     31.2,
+     5.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "top_weave",
+    "from": [
+     -3.0,
+     33.7,
+     -3.0
+    ],
+    "to": [
+     3.0,
+     33.8,
+     3.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_weave_front",
+    "from": [
+     -5.0,
+     31.1,
+     -5.3
+    ],
+    "to": [
+     5.0,
+     31.2,
+     -4.3
+    ],
+    "parent": "head"
+   }
+  ]
+ ],
+ "thicken": "bow|brim_edge|sweatband|weave|top_weave|brim_weave_front",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 106,
+  "materials": [
+   {
+    "match": "band_stripe",
+    "material": "matte",
+    "color": "#e8e6dc"
+   },
+   {
+    "match": "band|bow",
+    "material": "matte",
+    "color": "#151517"
+   },
+   {
+    "match": "sweatband",
+    "material": "leather",
+    "color": "#5a3b24"
+   },
+   {
+    "match": "weave|edge",
+    "material": "matte",
+    "color": "#b39b63"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#c9b27a",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#b39b63",
+      "density": 0.2
+     }
+    ]
+   }
+  ]
+ }
+}

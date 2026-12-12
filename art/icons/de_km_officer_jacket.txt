@@ -1,0 +1,25 @@
+#! Kriegsmarine officer jacket
+o=#0c0e15
+w=#1f2433
+l=#262c3d
+s=#181c28
+c=#1f2433
+b=#1f2433
+k=#c9a24a
+f=#e8e6dc
+................
+....oooccooo....
+..oowwcffcwwoo..
+.owwwfffffwwwwo.
+.owwkwffwkwwwwo.
+owwwwwwwwwwwwwwo
+owwkwwwwwwkwwwwo
+owwwowbkbbowwwwo
+owwwowwwwwowwwwo
+owwwowkwwkowwwwo
+..oowwwwwwwwoo..
+...owwwwswwwo...
+...owkwwswkwo...
+...owwwwswwwo...
+...oooooooooo...
+................

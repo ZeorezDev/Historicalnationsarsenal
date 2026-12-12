@@ -1,0 +1,38 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.de_weapon_toolkit",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "toolkit",
+					"pivot": [0, 8, 0],
+					"cubes": [
+						{"origin": [-3, 4, -1.8], "size": [6, 1.2, 3.6], "uv": [0, 0]},
+						{"origin": [-3.1, 5.2, -1.9], "size": [6.2, 0.6, 3.8], "uv": [20, 0]},
+						{"origin": [-3.05, 5, -1.85], "size": [6.1, 0.3, 3.7], "uv": [42, 0]},
+						{"origin": [-2.6, 5, 1.8], "size": [5.2, 0.6, 0.3], "inflate": 0.05, "uv": [38, 6]},
+						{"origin": [-0.5, 4.6, -2.1], "size": [1, 1.1, 0.3], "uv": [18, 6]},
+						{"origin": [-4.8, 4, -0.8], "size": [1.4, 3, 1.6], "uv": [0, 6]},
+						{"origin": [-4.6, 7, -0.5], "size": [1, 0.8, 1], "uv": [52, 6]},
+						{"origin": [4, 4, 0.2], "size": [0.6, 0.5, 3.2], "uv": [8, 6]},
+						{"origin": [3.8, 3.9, 3.4], "size": [1, 0.9, 1.2], "uv": [22, 6]},
+						{"origin": [-0.6, 5.8, -0.8], "size": [3, 0.8, 1.2], "uv": [28, 6]},
+						{"origin": [3, 4, -3.4], "size": [0.8, 0.4, 0.8], "uv": [56, 6]},
+						{"origin": [1.9, 4, -3.2], "size": [0.8, 0.4, 0.8], "uv": [60, 6]},
+						{"origin": [0.8, 4, -3.4], "size": [0.8, 0.4, 0.8], "uv": [0, 11]},
+						{"origin": [-0.3, 4, -3.2], "size": [0.8, 0.4, 0.8], "uv": [4, 11]},
+						{"origin": [-1.4, 4, -3.4], "size": [0.8, 0.4, 0.8], "uv": [8, 11]}
+					]
+				}
+			]
+		}
+	]
+}

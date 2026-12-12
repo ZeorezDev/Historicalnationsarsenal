@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 42,
+ "materials": [
+  {
+   "match": "cockade",
+   "material": "metal",
+   "color": "#a3a39a"
+  },
+  {
+   "match": "vent",
+   "material": "metal",
+   "color": "#5c5a50"
+  },
+  {
+   "match": "peak|band",
+   "material": "matte",
+   "color": "#6c6644"
+  },
+  {
+   "match": "seam",
+   "material": "matte",
+   "color": "#625e3c"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#7d7650",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#6a6444",
+     "density": 0.08
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 101,
+ "materials": [
+  {
+   "match": "tie",
+   "material": "matte",
+   "color": "#6b2a2a"
+  },
+  {
+   "match": "shirt|pocket_square",
+   "material": "matte",
+   "color": "#e4e2d8"
+  },
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#2a211b"
+  },
+  {
+   "match": "lapel|flap|welt",
+   "material": "matte",
+   "color": "#463930"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#3e3229",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#352a22",
+     "density": 0.06
+    }
+   ]
+  }
+ ]
+}

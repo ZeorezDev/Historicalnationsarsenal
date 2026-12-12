@@ -1,0 +1,49 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.de_miner_trousers",
+				"texture_width": 64,
+				"texture_height": 32,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 11.2, -2], "size": [8, 1.4, 4], "inflate": 0.33, "uv": [32, 0]},
+						{"origin": [-4, 11, -2], "size": [8, 1, 4], "inflate": 0.4, "uv": [0, 20]},
+						{"origin": [-0.8, 10.9, -2.7], "size": [1.6, 1.2, 1], "uv": [24, 20]},
+						{"origin": [-3.6, 10.6, -2.55], "size": [0.6, 1.6, 1], "inflate": 0.05, "uv": [30, 20]},
+						{"origin": [3, 10.6, -2.55], "size": [0.6, 1.6, 1], "inflate": 0.1, "uv": [34, 20]},
+						{"origin": [-3, 9.4, 1.5], "size": [2.4, 1.4, 1], "uv": [38, 20]}
+					]
+				},
+				{
+					"name": "right_leg",
+					"pivot": [-1.9, 12, 0],
+					"cubes": [
+						{"origin": [-3.9, 1.4, -2], "size": [4, 10.6, 4], "inflate": 0.3, "uv": [0, 0]},
+						{"origin": [-3.6, 4.8, -2.5], "size": [3.4, 3.2, 1], "uv": [0, 15]},
+						{"origin": [-4.2, 8.6, -1.6], "size": [1, 2.8, 1.2], "inflate": 0.05, "uv": [10, 15]},
+						{"origin": [-3.9, 1.4, -2], "size": [4, 1, 4], "inflate": 0.4, "uv": [16, 15]}
+					]
+				},
+				{
+					"name": "left_leg",
+					"pivot": [1.9, 12, 0],
+					"cubes": [
+						{"origin": [-0.1, 1.4, -2], "size": [4, 10.6, 4], "inflate": 0.25, "uv": [16, 0]},
+						{"origin": [0.2, 4.8, -2.5], "size": [3.4, 3.2, 1], "uv": [32, 15]},
+						{"origin": [3.2, 8.6, -1.6], "size": [1, 2.8, 1.2], "uv": [42, 15]},
+						{"origin": [-0.1, 1.4, -2], "size": [4, 1, 4], "inflate": 0.35, "uv": [48, 15]}
+					]
+				}
+			]
+		}
+	]
+}

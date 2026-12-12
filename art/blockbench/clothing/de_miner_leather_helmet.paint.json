@@ -1,0 +1,29 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 0.8,
+ "vary": 0.015,
+ "seed": 117,
+ "materials": [
+  {
+   "match": "vent",
+   "material": "matte",
+   "color": "#1a120c"
+  },
+  {
+   "match": "lamp|rivet",
+   "material": "metal",
+   "color": "#6e6e68"
+  },
+  {
+   "match": "ridge",
+   "material": "leather",
+   "color": "#4a2e1a"
+  },
+  {
+   "match": ".*",
+   "material": "leather",
+   "color": "#5c3a22"
+  }
+ ]
+}

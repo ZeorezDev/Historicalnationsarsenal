@@ -1,0 +1,30 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 122,
+ "materials": [
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#e2ded2"
+  },
+  {
+   "match": "flap|pocket|hem|loop",
+   "material": "matte",
+   "color": "#262628"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#1c1c1e",
+   "pattern": [
+    {
+     "type": "stripes",
+     "color": "#141416"
+    }
+   ]
+  }
+ ]
+}

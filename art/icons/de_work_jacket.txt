@@ -1,0 +1,24 @@
+#! Work jacket
+o=#2c2b28
+w=#6b6a64
+l=#76756e
+s=#5d5c57
+c=#76756e
+b=#6b6a64
+k=#4e4e4a
+................
+....oooccooo....
+..oowwccccwwoo..
+.owwwwwccwwwwwo.
+.owllwwkwwllwwo.
+owwllwwswwllwwwo
+owwkwwwkwwwkwwwo
+owswowwswwoswswo
+owswowwkwwoswswo
+owwwowllllowwwwo
+owwwowllllowwwwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

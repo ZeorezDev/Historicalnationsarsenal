@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 118,
+ "materials": [
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#b8bab4"
+  },
+  {
+   "match": "gather|seam",
+   "material": "matte",
+   "color": "#30507e"
+  },
+  {
+   "match": "collar|placket|cuff",
+   "material": "matte",
+   "color": "#42649a"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#3a5a8a",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#324f7a",
+     "density": 0.06
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "file": "uniforms.json",
+ "items": [
+  {
+   "id": "de_officer_field_tunic",
+   "category": "uniform",
+   "historical_name": "Feldbluse für Offiziere",
+   "availability": {
+    "introduced": "1937-11",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Earliest catalogued example dated November 1937."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 180,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Feldbluse für Offiziere (Major) der Artillerie, Wehrmacht",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/WJMKQGTHBCKJ232DA7ZD7V26TAZZ34PI",
+     "note": "Inv. U 2023/38, 11.1937"
+    },
+    {
+     "title": "Feldbluse für Offiziere des Heeres",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/NHNOW5ZTBJ5F4W52ID7B65BO5RVTWKCT",
+     "note": "Inv. U 61/61, around 1940"
+    }
+   ],
+   "en": [
+    "Officer's Field Tunic",
+    "Finer field-grey officer's tunic with a dark green collar, silver-grey collar patches, turned-back cuffs and a brown leather belt with cross strap."
+   ],
+   "tr": [
+    "Subay Sahra Ceketi",
+    "Koyu yeşil yakalı, gümüş grisi yaka işaretli, kıvrık kollu, kahverengi deri kemerli ve çapraz kayışlı ince tarla grisi subay ceketi."
+   ]
+  },
+  {
+   "id": "de_officer_breeches",
+   "category": "uniform",
+   "historical_name": "Stiefelhose für Offiziere",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Catalogued as Wehrmacht officer's breeches, 1933–45."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 2,
+    "durability": 160,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Stiefelhose für Offiziere der Wehrmacht",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/LRKJ4K3WNMT4YGYOX2MXTLK4HDW3K74B",
+     "note": "Inv. U 74/12, 1933–45"
+    },
+    {
+     "title": "Stiefelhose für Offiziere der Wehrmacht",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/7GBSTH5E5FD7JFE4KTPFO6U3X7COLETR",
+     "note": "Inv. U 74/13, 1933–45"
+    }
+   ],
+   "en": [
+    "Officer's Riding Breeches",
+    "Grey riding breeches flared at the thigh and tight below the knee, worn with riding boots."
+   ],
+   "tr": [
+    "Subay Binici Pantolonu",
+    "Uyluktan genişleyen, dizin altında daralan, binici çizmeleriyle giyilen gri pantolon."
+   ]
+  },
+  {
+   "id": "de_riding_boots",
+   "category": "uniform",
+   "historical_name": "Reitstiefel",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Officer's tall riding boots; catalogued examples undated (WWII association). Adoption date not sourced."
+   },
+   "gameplay": {
+    "slot": "feet",
+    "protection": 1,
+    "durability": 200,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Boots, Reitstiefel: Officer's (modified)",
+     "institution": "Imperial War Museums",
+     "url": "https://www.iwm.org.uk/collections/item/object/30101028",
+     "note": "UNI 12902; taller and better made than the marching boot"
+    },
+    {
+     "title": "Schwarze Herren-Reitstiefel",
+     "institution": "Deutsches Schuhmuseum Hauenstein",
+     "url": "https://nat.museum-digital.de/object/1614352",
+     "note": "Inv. 11580-2018; 46 cm, officer stamp \"W\" on the sole"
+    }
+   ],
+   "en": [
+    "Riding Boots",
+    "Tall polished black officer's riding boots reaching the knee."
+   ],
+   "tr": [
+    "Binici Çizmeleri",
+    "Dize kadar uzanan, cilalı siyah subay binici çizmeleri."
+   ]
+  },
+  {
+   "id": "de_general_greatcoat",
+   "category": "uniform",
+   "historical_name": "Mantel für Generale",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Officer's greatcoat records dated 1935 and 1940; the general's red lapel facings are not yet backed by a catalogue record."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 220,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Mantel für Offiziere der Wehrmacht",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/M6GMQGZAIV4RTBWWPWVPXR6GGGNTFFNF",
+     "note": "Inv. U 2018/61, 1935; field grey with green collar"
+    },
+    {
+     "title": "Mantel für Offiziere und Portepeeunteroffiziere der Wehrmacht, Eigenanfertigung",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/IFACT6UL7TUCFA7KG4IBHNM46AIBMMTN",
+     "note": "Inv. U 63/15, 1940"
+    }
+   ],
+   "en": [
+    "General's Greatcoat",
+    "Long double-breasted field-grey greatcoat with a dark green collar, red lapel facings, gilt buttons and plaited shoulder boards."
+   ],
+   "tr": [
+    "General Paltosu",
+    "Koyu yeşil yakalı, kırmızı yaka astarlı, yaldızlı düğmeli ve örgü apoletli uzun kruvaze tarla grisi palto."
+   ]
+  },
+  {
+   "id": "de_panzer_trousers",
+   "category": "uniform",
+   "historical_name": "Panzerhose M1934",
+   "availability": {
+    "introduced": "1934",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Part of the 1934 armoured troops' special uniform (IWM)."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 2,
+    "durability": 150,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Trousers, M1934 Panzerhose: O/Rs, Panzertruppe, German Army",
+     "institution": "Imperial War Museums",
+     "url": "https://www.iwm.org.uk/collections/item/object/30100797",
+     "note": "UNI 12870; black wool, tapered ankles with ties"
+    }
+   ],
+   "en": [
+    "Panzer Trousers",
+    "Black wool trousers of the armoured troops, tapered and tied at the ankle."
+   ],
+   "tr": [
+    "Zırhlı Birlik Pantolonu",
+    "Zırhlı birliklerin bilekte daralıp bağlanan siyah yün pantolonu."
+   ]
+  },
+  {
+   "id": "de_lw_service_tunic",
+   "category": "uniform",
+   "historical_name": "Tuchrock der Luftwaffe",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Luftwaffe cloth tunic; catalogued example dated before 1945. Adoption date not sourced."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 170,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Uniformjacke (Oberleutnant der Luftwaffe), Deutsches Reich, vor 1945",
+     "institution": "Museum Berlin-Karlshorst",
+     "url": "https://global.museum-digital.org/object/1692838",
+     "note": "Inv. 212357; blue-grey wool, four patch pockets, four front buttons"
+    }
+   ],
+   "en": [
+    "Luftwaffe Service Tunic",
+    "Blue-grey open-collar cloth tunic worn with a white shirt and black tie; yellow collar patches of the flying troops."
+   ],
+   "tr": [
+    "Hava Kuvvetleri Hizmet Ceketi",
+    "Beyaz gömlek ve siyah kravatla giyilen açık yakalı mavi-gri ceket; uçucu birliklerin sarı yaka işaretleri."
+   ]
+  },
+  {
+   "id": "de_lw_trousers",
+   "category": "uniform",
+   "historical_name": "Tuchhose der Luftwaffe",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Straight blue-grey trousers of the Luftwaffe uniform. No separate catalogue record found yet."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 2,
+    "durability": 150,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "PENDING: Luftwaffe cloth trousers catalogue record",
+     "institution": "",
+     "url": "",
+     "note": "Matches the blue-grey tunic, Museum Berlin-Karlshorst inv. 212357"
+    }
+   ],
+   "en": [
+    "Luftwaffe Trousers",
+    "Straight blue-grey long trousers with a front crease, worn over shoes."
+   ],
+   "tr": [
+    "Hava Kuvvetleri Pantolonu",
+    "Önü ütü çizgili, ayakkabının üzerine düşen düz mavi-gri uzun pantolon."
+   ]
+  },
+  {
+   "id": "de_lw_flight_jacket",
+   "category": "uniform",
+   "historical_name": "Fliegerjacke",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime"
+    ],
+    "note": "NASM: standard flying jacket from 1943."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 160,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Jacket, Flying, Luftwaffe",
+     "institution": "Smithsonian National Air and Space Museum",
+     "url": "https://airandspace.si.edu/collection-objects/jacket-flying-luftwaffe/nasm_A19760916000",
+     "note": "A19760916000"
+    }
+   ],
+   "en": [
+    "Luftwaffe Flight Jacket",
+    "Dark blue waist-length zipped flying jacket with knitted cuffs and waistband and slanted zip chest pockets."
+   ],
+   "tr": [
+    "Hava Kuvvetleri Uçuş Ceketi",
+    "Örgü manşetli ve belli, eğik fermuarlı göğüs cepli, bel boyu fermuarlı koyu mavi uçuş ceketi."
+   ]
+  },
+  {
+   "id": "de_lw_flying_boots",
+   "category": "uniform",
+   "historical_name": "Fliegerstiefel",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Sheepskin-lined flying boots. Catalogue record and adoption date not found yet."
+   },
+   "gameplay": {
+    "slot": "feet",
+    "protection": 1,
+    "durability": 140,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "PENDING: Luftwaffe flying boots catalogue record",
+     "institution": "",
+     "url": "",
+     "note": "Visual reference still needed"
+    }
+   ],
+   "en": [
+    "Flying Boots",
+    "Black suede flying boots lined with sheepskin, with a fleece top, side zip and ankle strap."
+   ],
+   "tr": [
+    "Uçuş Çizmeleri",
+    "Koyun postu astarlı, yün ağızlı, yan fermuarlı ve bilek kayışlı siyah süet uçuş çizmeleri."
+   ]
+  },
+  {
+   "id": "de_km_sailor_jumper",
+   "category": "uniform",
+   "historical_name": "Matrosenhemd",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Kriegsmarine sailor's shirt, catalogued 1933–45."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 150,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Kriegsmarine sailor's shirt, museum record",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/GQQUOHC5ISMSOQZ554QNUJXYOBRR4VWW",
+     "note": "Inv. 1989/939.3, 1933–45"
+    }
+   ],
+   "en": [
+    "Sailor's Jumper",
+    "Navy blue jumper with a wide square collar bordered in white, striped undershirt and a black scarf knot."
+   ],
+   "tr": [
+    "Denizci Bluzu",
+    "Beyaz kenarlı geniş kare yakalı, çizgili iç gömlekli ve siyah fular düğümlü lacivert denizci bluzu."
+   ]
+  },
+  {
+   "id": "de_km_sailor_trousers",
+   "category": "uniform",
+   "historical_name": "Matrosenhose",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Bell-bottom sailor's trousers with a buttoned front flap. No separate catalogue record found yet."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 2,
+    "durability": 140,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "PENDING: Kriegsmarine sailor's trousers catalogue record",
+     "institution": "",
+     "url": "",
+     "note": "Worn with the sailor's shirt, DHM 1989/939.3"
+    }
+   ],
+   "en": [
+    "Sailor's Bell-Bottoms",
+    "Navy blue bell-bottom trousers with a buttoned front flap."
+   ],
+   "tr": [
+    "Denizci Pantolonu",
+    "Önü düğmeli kapaklı lacivert İspanyol paça denizci pantolonu."
+   ]
+  },
+  {
+   "id": "de_km_officer_jacket",
+   "category": "uniform",
+   "historical_name": "Jackett für Offiziere der Kriegsmarine",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Double-breasted reefer jacket. Only the mess jacket and raincoat were found in catalogues so far."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 170,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "PENDING: Kriegsmarine officer's reefer jacket catalogue record",
+     "institution": "",
+     "url": "",
+     "note": "Related: Messejacke für Offiziere der Kriegsmarine, DHM U 2017/9 (brass buttons, gold braid)"
+    }
+   ],
+   "en": [
+    "Naval Officer's Jacket",
+    "Navy double-breasted reefer jacket with two rows of gilt buttons, white shirt and black tie, and gold sleeve rings."
+   ],
+   "tr": [
+    "Deniz Subayı Ceketi",
+    "İki sıra yaldızlı düğmeli, beyaz gömlek ve siyah kravatla giyilen, kolları altın şeritli lacivert kruvaze ceket."
+   ]
+  },
+  {
+   "id": "de_m44_field_tunic",
+   "category": "uniform",
+   "historical_name": "Feldbluse M1944",
+   "availability": {
+    "introduced": "1944",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Short late-war field blouse."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 140,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Dienstanzug eines Unteroffiziers der Feldgendarmerie, Bahnhofswache – Feldbluse M 44",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/IGC33QZIOJUX6DNSQGPIWHYBQM4DU5C6",
+     "note": "Inv. U 93/246, 1944–45; waist length"
+    }
+   ],
+   "en": [
+    "Field Blouse M1944",
+    "Short late-war field blouse in brownish field-grey, with a buttoned waistband, two breast pockets and six buttons."
+   ],
+   "tr": [
+    "Sahra Bluzu M1944",
+    "Düğmeli bel bantlı, iki göğüs cepli ve altı düğmeli, kahverengimsi tarla grisi kısa savaş sonu bluzu."
+   ]
+  },
+  {
+   "id": "de_ankle_boots_gaiters",
+   "category": "uniform",
+   "historical_name": "Schnürschuhe mit Gamaschen",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Ankle boots were older; the canvas gaiters (Gamaschen 43) were worn from 1943."
+   },
+   "gameplay": {
+    "slot": "feet",
+    "protection": 1,
+    "durability": 160,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Schnürschuhe (ein Paar), Wehrmacht ?",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/TXDDV3IA6W6DJOQCYZVDF2WSFMZLAUKW",
+     "note": "Inv. U 74/8, c. 1930"
+    },
+    {
+     "title": "Gamaschen, militärisch, aus Segeltuch (Gamaschen 43)",
+     "institution": "Heimathaus Borghorst",
+     "url": "https://global.museum-digital.org/object/4269178",
+     "note": "Inv. 2026-0579; canvas, two leather straps"
+    }
+   ],
+   "en": [
+    "Ankle Boots and Gaiters",
+    "Black leather ankle boots with short field-grey canvas gaiters, the late-war replacement for marching boots."
+   ],
+   "tr": [
+    "Bilek Botu ve Getr",
+    "Kısa tarla grisi kanvas getrli siyah deri bilek botları; yürüyüş çizmelerinin savaş sonu yerine geçeni."
+   ]
+  },
+  {
+   "id": "de_mountain_boots",
+   "category": "uniform",
+   "historical_name": "Bergschuhe",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Catalogued example dated to the 1940s."
+   },
+   "gameplay": {
+    "slot": "feet",
+    "protection": 1,
+    "durability": 200,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Dunkelbrauner Stiefel der Gebirgstruppe, Zweiter Weltkrieg",
+     "institution": "Deutsches Schuhmuseum Hauenstein",
+     "url": "https://global.museum-digital.org/object/1809495",
+     "note": "Inv. 5916-2018; lace-up, hobnailed sole"
+    }
+   ],
+   "en": [
+    "Mountain Boots",
+    "Dark brown lace-up mountain boots with heavy hobnailed soles, worn with grey wool socks rolled over the top."
+   ],
+   "tr": [
+    "Dağ Botları",
+    "Ağır çivili tabanlı, üstüne gri yün çorap kıvrılarak giyilen koyu kahve bağcıklı dağ botları."
+   ]
+  },
+  {
+   "id": "de_winter_parka",
+   "category": "uniform",
+   "historical_name": "Winteranzug, Jacke",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Padded reversible winter suit of 1942–45; modelled white side out."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 4,
+    "durability": 180,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Kopfhaube zum Winteranzug, Wehrmacht",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/6O5GDW3DYXPKOPQCFZNJZI2HM6NTBKS2",
+     "note": "Inv. U 94/95, 1942–45"
+    },
+    {
+     "title": "Handschuhe zum Winteranzug, Wehrmacht",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/6DZ6OBL7MH5KTZHVKRUVUGK7FCPWRANR",
+     "note": "Inv. U 94/98.a-b, 1944"
+    }
+   ],
+   "en": [
+    "Winter Suit Jacket",
+    "Padded reversible hip-length winter jacket, worn white side out, with drawstring waist and tie cuffs."
+   ],
+   "tr": [
+    "Kışlık Takım Ceketi",
+    "Beyaz yüzü dışta giyilen, belden büzgülü ve bağcıklı manşetli, kalçaya kadar dolgulu çift yüzlü kış ceketi."
+   ]
+  },
+  {
+   "id": "de_winter_trousers",
+   "category": "uniform",
+   "historical_name": "Winteranzug, Hose",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Trousers of the 1942–45 padded reversible winter suit; modelled white side out."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 3,
+    "durability": 160,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Kopfhaube zum Winteranzug, Wehrmacht",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/6O5GDW3DYXPKOPQCFZNJZI2HM6NTBKS2",
+     "note": "Inv. U 94/95; same suit"
+    }
+   ],
+   "en": [
+    "Winter Suit Trousers",
+    "Padded reversible winter trousers, worn white side out and tied at the ankles."
+   ],
+   "tr": [
+    "Kışlık Takım Pantolonu",
+    "Beyaz yüzü dışta giyilen, bilekten bağlanan dolgulu çift yüzlü kış pantolonu."
+   ]
+  },
+  {
+   "id": "de_dak_tropical_tunic",
+   "category": "uniform",
+   "historical_name": "Tropenrock",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Afrikakorps tropical tunic of 1941."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 150,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Afrikakorps tropical tunic, museum record",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/C962638",
+     "note": "REL28965"
+    },
+    {
+     "title": "Afrikakorps tropical tunic, museum record",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/EJJSB2HQOWDESGQJN3LWBGL3BOCUIEVY",
+     "note": "Inv. U 2003/16"
+    }
+   ],
+   "en": [
+    "Afrikakorps Tropical Tunic",
+    "Olive cotton open-collar tunic with four pleated pockets, worn in North Africa."
+   ],
+   "tr": [
+    "Afrika Kolordusu Tropik Ceketi",
+    "Kuzey Afrika'da giyilen, dört körüklü cepli, açık yakalı zeytin rengi pamuklu ceket."
+   ]
+  },
+  {
+   "id": "de_dak_trousers",
+   "category": "uniform",
+   "historical_name": "Tropenhose",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Afrikakorps other ranks' trousers of 1941."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 2,
+    "durability": 140,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Hose für Mannschaften vom Afrikakorps, Deutsches Reich",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/PKFBNPQWAZTB6Z4PJQ6NA7UVPXOLGUPE",
+     "note": "Inv. U 62/201, 1941"
+    }
+   ],
+   "en": [
+    "Afrikakorps Trousers",
+    "Olive cotton long trousers with a thigh pocket and ankle tie tapes."
+   ],
+   "tr": [
+    "Afrika Kolordusu Pantolonu",
+    "Uyluk cepli ve bilek bağcıklı zeytin rengi pamuklu uzun pantolon."
+   ]
+  },
+  {
+   "id": "de_medic_tunic",
+   "category": "uniform",
+   "historical_name": "Feldbluse mit Rot-Kreuz-Armbinde",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Field tunic worn by medical personnel with the Red Cross armband."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 160,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Rot-Kreuz-Armbinde",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/TNUAZBUPBXNFXXA3N3BBYKPLEW2IZILS",
+     "note": "Inv. 1988/929.3.56, c. 1940; white with red cross"
+    },
+    {
+     "title": "Feldbluse eines Oberfeldwebels der Artillerie der Wehrmacht",
+     "institution": "Museum Berlin-Karlshorst",
+     "url": "https://nat.museum-digital.de/object/941583",
+     "note": "Inv. 207418; the tunic pattern"
+    }
+   ],
+   "en": [
+    "Medical Orderly's Tunic",
+    "Field tunic with a Red Cross armband on the left arm and two leather medical pouches on the belt."
+   ],
+   "tr": [
+    "Sıhhiye Eri Ceketi",
+    "Sol kolunda Kızılhaç pazubendi ve kemerinde iki deri sıhhiye çantası bulunan sahra ceketi."
+   ]
+  }
+ ]
+}

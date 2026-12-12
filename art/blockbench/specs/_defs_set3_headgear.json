@@ -1,0 +1,183 @@
+{
+ "file": "headgear.json",
+ "items": [
+  {
+   "id": "de_lw_flight_helmet",
+   "category": "hat",
+   "historical_name": "Fliegerhaube LKp W101",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Leather flying helmet; adoption date not sourced."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 1,
+    "durability": 120,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Helmet, Flying, Type LKpW101, Luftwaffe",
+     "institution": "Smithsonian National Air and Space Museum",
+     "url": "https://airandspace.si.edu/collection-objects/helmet-flying-type-lkpw101-luftwaffe/nasm_A19760918000",
+     "note": "A19760918000"
+    }
+   ],
+   "en": [
+    "Leather Flight Helmet",
+    "Brown leather flying helmet with round ear cups, chin strap and goggles resting on the forehead."
+   ],
+   "tr": [
+    "Deri Uçuş Başlığı",
+    "Yuvarlak kulaklıklı, çene kayışlı ve alnında gözlük duran kahverengi deri uçuş başlığı."
+   ]
+  },
+  {
+   "id": "de_km_sailor_cap",
+   "category": "hat",
+   "historical_name": "Matrosenmütze",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Kriegsmarine sailor's cap, catalogued 1933–45."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 0,
+    "durability": 80,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Kriegsmarine sailor's cap, museum record",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/QESKT2EAODCADOOZ56XBS5MZC4VYBGRK",
+     "note": "Inv. 1989/939.5, 1933–45"
+    }
+   ],
+   "en": [
+    "Sailor's Cap",
+    "Round navy blue sailor's cap with a black tally band and two long ribbons at the back."
+   ],
+   "tr": [
+    "Denizci Şapkası",
+    "Siyah bantlı, arkasında iki uzun kurdele sarkan yuvarlak lacivert denizci şapkası."
+   ]
+  },
+  {
+   "id": "de_km_officer_cap",
+   "category": "hat",
+   "historical_name": "Schirmmütze für Offiziere der Kriegsmarine",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Naval officer's peaked cap. No officer's example found in catalogues yet (only an NCO cap)."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 0,
+    "durability": 100,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "PENDING: Kriegsmarine officer's peaked cap catalogue record",
+     "institution": "",
+     "url": "",
+     "note": ""
+    }
+   ],
+   "en": [
+    "Naval Officer's Peaked Cap",
+    "Navy peaked cap with a black band, gold chin cord, gold-edged peak and a cockade in a wreath."
+   ],
+   "tr": [
+    "Deniz Subayı Siperlikli Şapkası",
+    "Siyah bantlı, altın çene kordonlu, altın kenarlı siperlikli ve çelenk içinde kokartlı lacivert şapka."
+   ]
+  },
+  {
+   "id": "de_winter_hood",
+   "category": "hat",
+   "historical_name": "Kopfhaube zum Winteranzug",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Hood of the 1942–45 winter suit; modelled white side out."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 1,
+    "durability": 100,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Kopfhaube zum Winteranzug, Wehrmacht",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/6O5GDW3DYXPKOPQCFZNJZI2HM6NTBKS2",
+     "note": "Inv. U 94/95, 1942–45"
+    }
+   ],
+   "en": [
+    "Winter Suit Hood",
+    "Padded winter hood framing the face and tied under the chin, worn white side out."
+   ],
+   "tr": [
+    "Kışlık Takım Başlığı",
+    "Yüzü çevreleyen, çenenin altından bağlanan, beyaz yüzü dışta giyilen dolgulu kış başlığı."
+   ]
+  },
+  {
+   "id": "de_dak_field_cap",
+   "category": "hat",
+   "historical_name": "Feldmütze für Tropen",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Afrikakorps tropical field cap of 1941."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 0,
+    "durability": 90,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Afrikakorps tropical field cap, museum record",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/C392769",
+     "note": "REL28078"
+    }
+   ],
+   "en": [
+    "Afrikakorps Field Cap",
+    "Long-peaked olive cotton field cap with vent eyelets on the sides."
+   ],
+   "tr": [
+    "Afrika Kolordusu Sahra Kepi",
+    "Yanlarında havalandırma delikleri olan uzun siperlikli zeytin rengi pamuklu kep."
+   ]
+  }
+ ]
+}

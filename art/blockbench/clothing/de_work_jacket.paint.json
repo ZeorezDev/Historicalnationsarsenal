@@ -1,0 +1,30 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 111,
+ "materials": [
+  {
+   "match": "button",
+   "material": "matte",
+   "color": "#4e4e4a"
+  },
+  {
+   "match": "collar|placket|pocket|tab",
+   "material": "matte",
+   "color": "#76756e"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#6b6a64",
+   "pattern": [
+    {
+     "type": "stripes",
+     "color": "#5d5c57"
+    }
+   ]
+  }
+ ]
+}

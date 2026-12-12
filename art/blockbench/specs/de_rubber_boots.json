@@ -1,0 +1,351 @@
+{
+ "id": "de_rubber_boots",
+ "subject": "German black rubber safety boots of the late 1940s with protective toe caps, deep tread soles and a turned top edge",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#1c1c1e",
+ "bones": [
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "shaft_right",
+   "from": [
+    -0.1,
+    1.2,
+    -2
+   ],
+   "to": [
+    3.9,
+    9.6,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.55
+  },
+  {
+   "name": "foot_right",
+   "from": [
+    -0.1,
+    0,
+    -2
+   ],
+   "to": [
+    3.9,
+    1.3,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.6000000000000001
+  },
+  {
+   "name": "sole_right",
+   "from": [
+    -0.65,
+    -0.25,
+    -3.35
+   ],
+   "to": [
+    4.45,
+    0.15,
+    2.6
+   ],
+   "parent": "right_leg"
+  },
+  {
+   "name": "heel_right",
+   "from": [
+    -0.6,
+    -0.3,
+    1.0
+   ],
+   "to": [
+    4.4,
+    0.3,
+    2.6
+   ],
+   "parent": "right_leg"
+  },
+  {
+   "name": "toe_cap_right",
+   "from": [
+    0.19999999999999998,
+    0.05,
+    -3.25
+   ],
+   "to": [
+    3.6,
+    1.1,
+    -2.4
+   ],
+   "parent": "right_leg"
+  },
+  {
+   "name": "top_roll_right",
+   "from": [
+    -0.1,
+    8.8,
+    -2
+   ],
+   "to": [
+    3.9,
+    9.8,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.75
+  },
+  {
+   "name": "tread_right",
+   "from": [
+    -0.6,
+    -0.5,
+    -2.8
+   ],
+   "to": [
+    4.4,
+    -0.2,
+    0.6
+   ],
+   "parent": "right_leg"
+  },
+  {
+   "name": "ankle_ridge_right",
+   "from": [
+    -0.1,
+    2.6,
+    -2
+   ],
+   "to": [
+    3.9,
+    3.4,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.62
+  },
+  {
+   "name": "shaft_left",
+   "from": [
+    -3.9,
+    1.2,
+    -2
+   ],
+   "to": [
+    0.1,
+    9.6,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.55
+  },
+  {
+   "name": "foot_left",
+   "from": [
+    -3.9,
+    0,
+    -2
+   ],
+   "to": [
+    0.1,
+    1.3,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.6000000000000001
+  },
+  {
+   "name": "sole_left",
+   "from": [
+    -4.45,
+    -0.25,
+    -3.35
+   ],
+   "to": [
+    0.65,
+    0.15,
+    2.6
+   ],
+   "parent": "left_leg"
+  },
+  {
+   "name": "heel_left",
+   "from": [
+    -4.4,
+    -0.3,
+    1.0
+   ],
+   "to": [
+    0.6,
+    0.3,
+    2.6
+   ],
+   "parent": "left_leg"
+  },
+  {
+   "name": "toe_cap_left",
+   "from": [
+    -3.6,
+    0.05,
+    -3.25
+   ],
+   "to": [
+    -0.19999999999999998,
+    1.1,
+    -2.4
+   ],
+   "parent": "left_leg"
+  },
+  {
+   "name": "top_roll_left",
+   "from": [
+    -3.9,
+    8.8,
+    -2
+   ],
+   "to": [
+    0.1,
+    9.8,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.75
+  },
+  {
+   "name": "tread_left",
+   "from": [
+    -4.4,
+    -0.5,
+    -2.8
+   ],
+   "to": [
+    0.6,
+    -0.2,
+    0.6
+   ],
+   "parent": "left_leg"
+  },
+  {
+   "name": "ankle_ridge_left",
+   "from": [
+    -3.9,
+    2.6,
+    -2
+   ],
+   "to": [
+    0.1,
+    3.4,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.62
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "pull_tab_right",
+    "from": [
+     1.4,
+     9.8,
+     2.4
+    ],
+    "to": [
+     2.4,
+     10.8,
+     2.8
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "side_seam_right",
+    "from": [
+     4.4,
+     1.4,
+     -0.3
+    ],
+    "to": [
+     4.55,
+     8.8,
+     0.3
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "pull_tab_left",
+    "from": [
+     -2.4,
+     9.8,
+     2.4
+    ],
+    "to": [
+     -1.4,
+     10.8,
+     2.8
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "side_seam_left",
+    "from": [
+     -4.55,
+     1.4,
+     -0.3
+    ],
+    "to": [
+     -4.4,
+     8.8,
+     0.3
+    ],
+    "parent": "left_leg"
+   }
+  ]
+ ],
+ "thicken": "pull_tab|side_seam",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 0.7,
+  "vary": 0.015,
+  "seed": 119,
+  "materials": [
+   {
+    "match": "toe_cap",
+    "material": "matte",
+    "color": "#2a2a2c"
+   },
+   {
+    "match": "tread|sole|heel",
+    "material": "matte",
+    "color": "#121213"
+   },
+   {
+    "match": "roll|ridge|tab|seam",
+    "material": "matte",
+    "color": "#262628"
+   },
+   {
+    "match": ".*",
+    "material": "leather",
+    "color": "#1c1c1e"
+   }
+  ]
+ }
+}

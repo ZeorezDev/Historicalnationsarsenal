@@ -1,0 +1,23 @@
+#! Stahlhelm M1940, side view facing left; stamped vent
+o=#22261e
+d=#3b3f35
+m=#545a4b
+l=#6e7563
+h=#8a9180
+v=#2a2d26
+................
+................
+................
+......oooooo....
+....oohhhllmoo..
+...ohhllllmmmdo.
+..ohlllmmmmmmddo
+..olmmmmmvmmmddo
+..ommmmmmmmmmmdo
+.oommmmmmmmmmmdo
+oddooommmmmmmmdo
+oooo.ommmmmmmddo
+.....ommmmmmmddo
+....oddddddddddo
+....oooooooooooo
+................

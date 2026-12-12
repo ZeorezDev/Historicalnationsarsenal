@@ -1,0 +1,26 @@
+#! Luftwaffe Tuchrock
+o=#262b33
+w=#5a6474
+l=#64707f
+s=#4a5361
+c=#5a6474
+f=#64707f
+t=#141416
+b=#1e1c1a
+k=#a9aba3
+................
+....oooccooo....
+..oowfcttcfwoo..
+.owwwwfttfwwwwo.
+.owllwfttfllwwo.
+owwllwwftwllwwwo
+owwkwwwkwwwkwwwo
+owswowwswwoswswo
+owswowwkwwoswswo
+owwwowllllowwwwo
+owwwowllllowwwwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

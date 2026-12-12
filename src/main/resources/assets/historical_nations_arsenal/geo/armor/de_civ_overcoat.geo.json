@@ -1,0 +1,50 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.de_civ_overcoat",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 12.5, -2], "size": [8, 11.5, 4], "inflate": 0.42, "uv": [0, 0]},
+						{"origin": [-4, 5, -2], "size": [8, 7.6, 4], "inflate": 0.66, "uv": [0, 16]},
+						{"origin": [-3.9, 18.4, -2.75], "size": [3.5, 5.2, 1], "inflate": 0.05, "pivot": [-2.1, 21, -2.6], "rotation": [0, 0, -12], "uv": [24, 16]},
+						{"origin": [0.4, 18.4, -2.75], "size": [3.5, 5.2, 1], "pivot": [2.1, 21, -2.6], "rotation": [0, 0, 12], "uv": [34, 16]},
+						{"origin": [-3.4, 23, 0.8], "size": [6.8, 1.8, 1.8], "inflate": 0.38, "uv": [28, 28]},
+						{"origin": [-0.6, 5.2, -2.95], "size": [1.2, 13.4, 1], "uv": [56, 0]},
+						{"origin": [-1.4, 20, -2.85], "size": [2.8, 4, 1], "uv": [20, 28]},
+						{"origin": [-0.3, 5.2, 1.85], "size": [0.6, 4.8, 1], "uv": [16, 28]},
+						{"origin": [-3.9, 11, -3], "size": [2.5, 1, 1], "uv": [46, 28]},
+						{"origin": [1.4, 11, -3], "size": [2.5, 1, 1], "uv": [54, 28]},
+						{"origin": [1.4, 19.4, -2.9], "size": [2, 0.5, 1], "uv": [0, 34]}
+					]
+				},
+				{
+					"name": "right_arm",
+					"pivot": [-5, 22, 0],
+					"cubes": [
+						{"origin": [-8, 12.6, -2], "size": [4, 11.4, 4], "inflate": 0.45, "uv": [24, 0]},
+						{"origin": [-8, 11.6, -2], "size": [4, 1.2, 4], "inflate": 0.55, "uv": [44, 16]}
+					]
+				},
+				{
+					"name": "left_arm",
+					"pivot": [5, 22, 0],
+					"cubes": [
+						{"origin": [4, 12.6, -2], "size": [4, 11.4, 4], "inflate": 0.45, "uv": [40, 0]},
+						{"origin": [4, 11.6, -2], "size": [4, 1.2, 4], "inflate": 0.55, "uv": [0, 28]}
+					]
+				}
+			]
+		}
+	]
+}

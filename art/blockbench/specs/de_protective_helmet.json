@@ -1,0 +1,273 @@
+{
+ "id": "de_protective_helmet",
+ "subject": "German early grey plastic protective helmet of the late 1940s (Grubenhelm type): rounded shell with three moulded ridges, short peak, narrow brim and a lamp bracket",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#6c6e6c",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "shell",
+   "from": [
+    -4.3,
+    30.2,
+    -4.3
+   ],
+   "to": [
+    4.3,
+    34.0,
+    4.3
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "dome",
+   "from": [
+    -3.6,
+    34.0,
+    -3.6
+   ],
+   "to": [
+    3.6,
+    35.0,
+    3.6
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "brim",
+   "from": [
+    -4.9,
+    29.8,
+    -4.9
+   ],
+   "to": [
+    4.9,
+    30.4,
+    4.9
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "peak",
+   "from": [
+    -3.6,
+    29.9,
+    -6.6
+   ],
+   "to": [
+    3.6,
+    30.4,
+    -4.8
+   ],
+   "parent": "head",
+   "rotation": [
+    -10,
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    30.1,
+    -4.8
+   ]
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "ridge_centre",
+    "from": [
+     -0.6,
+     34.8,
+     -4.0
+    ],
+    "to": [
+     0.6,
+     35.6,
+     4.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "ridge_front",
+    "from": [
+     -0.6,
+     30.4,
+     -4.85
+    ],
+    "to": [
+     0.6,
+     34.6,
+     -4.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "lamp_bracket",
+    "from": [
+     -1.0,
+     31.2,
+     -5.0
+    ],
+    "to": [
+     1.0,
+     32.8,
+     -4.55
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "cord_clip",
+    "from": [
+     -0.5,
+     30.4,
+     4.5
+    ],
+    "to": [
+     0.5,
+     31.6,
+     4.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "harness_band",
+    "from": [
+     -4.25,
+     29.6,
+     -4.25
+    ],
+    "to": [
+     4.25,
+     30.0,
+     4.25
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "ridge_side_right",
+    "from": [
+     2.2,
+     34.4,
+     -3.8
+    ],
+    "to": [
+     3.0,
+     35.2,
+     3.8
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "ridge_side_left",
+    "from": [
+     -3.0,
+     34.4,
+     -3.8
+    ],
+    "to": [
+     -2.2,
+     35.2,
+     3.8
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "rivet_right",
+    "from": [
+     4.45,
+     31.0,
+     -0.5
+    ],
+    "to": [
+     4.75,
+     31.8,
+     0.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "rivet_left",
+    "from": [
+     -4.75,
+     31.0,
+     -0.5
+    ],
+    "to": [
+     -4.45,
+     31.8,
+     0.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "peak_edge",
+    "from": [
+     -3.65,
+     29.8,
+     -6.7
+    ],
+    "to": [
+     3.65,
+     30.0,
+     -6.5
+    ],
+    "parent": "head",
+    "rotation": [
+     -10,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     30.1,
+     -4.8
+    ]
+   }
+  ]
+ ],
+ "thicken": "ridge|lamp|cord_clip|rivet",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 0.8,
+  "vary": 0.015,
+  "seed": 121,
+  "materials": [
+   {
+    "match": "lamp|rivet|clip",
+    "material": "metal",
+    "color": "#2a2a2a"
+   },
+   {
+    "match": "harness",
+    "material": "leather",
+    "color": "#3a2a1a"
+   },
+   {
+    "match": "ridge",
+    "material": "matte",
+    "color": "#787a78"
+   },
+   {
+    "match": ".*",
+    "material": "plastic",
+    "color": "#6c6e6c"
+   }
+  ]
+ }
+}

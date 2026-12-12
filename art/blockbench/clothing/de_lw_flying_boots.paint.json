@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.35,
+ "bevel": 0.6,
+ "vary": 0.015,
+ "seed": 55,
+ "materials": [
+  {
+   "match": "fleece",
+   "material": "matte",
+   "color": "#d8cdb4"
+  },
+  {
+   "match": "zip|buckle",
+   "material": "metal",
+   "color": "#8a8a82"
+  },
+  {
+   "match": "strap",
+   "material": "leather",
+   "color": "#1a1918"
+  },
+  {
+   "match": "sole|heel",
+   "material": "matte",
+   "color": "#1c1714"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#2b2a28",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#353330",
+     "density": 0.1
+    }
+   ]
+  }
+ ]
+}

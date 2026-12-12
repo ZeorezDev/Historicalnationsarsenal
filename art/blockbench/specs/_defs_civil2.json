@@ -1,0 +1,323 @@
+{
+ "file": "civil_service.json",
+ "items": [
+  {
+   "id": "de_civ_suit_jacket",
+   "category": "civilian_clothing",
+   "historical_name": "Herrenanzug, Sakko",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Men's double-breasted suit of the early 1930s; a comparable suit is catalogued for 1948."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 1,
+    "durability": 120,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Dunkelbrauner Herrenanzug mit Nadelstreifen, 1930er Jahre",
+     "institution": "Schloß Wernigerode GmbH",
+     "url": "https://global.museum-digital.org/object/3205465",
+     "note": "Inv. Tx 000485 a, b, 1930–35; dark brown, double-breasted, wide lapels"
+    },
+    {
+     "title": "Anzug",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/HH33EUBIEGLHSIK6IH35O3J3JEFM75ZD",
+     "note": "Inv. KTe 71/220.a-b, 1948"
+    }
+   ],
+   "en": [
+    "Suit Jacket",
+    "Dark brown double-breasted suit jacket with wide peak lapels, worn with shirt and tie."
+   ],
+   "tr": [
+    "Takım Elbise Ceketi",
+    "Gömlek ve kravatla giyilen, geniş sivri yakalı koyu kahverengi kruvaze takım ceketi."
+   ]
+  },
+  {
+   "id": "de_civ_suit_trousers",
+   "category": "civilian_clothing",
+   "historical_name": "Herrenanzug, Hose",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Trousers of the catalogued 1930–35 suit: turn-ups and buttoned-in braces."
+   },
+   "gameplay": {
+    "slot": "legs",
+    "protection": 1,
+    "durability": 110,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Dunkelbrauner Herrenanzug mit Nadelstreifen, 1930er Jahre",
+     "institution": "Schloß Wernigerode GmbH",
+     "url": "https://global.museum-digital.org/object/3205465",
+     "note": "Inv. Tx 000485 a, b; trousers with turn-ups and brace buttons"
+    }
+   ],
+   "en": [
+    "Suit Trousers",
+    "Dark brown suit trousers with pressed creases, turn-ups and brace buttons."
+   ],
+   "tr": [
+    "Takım Elbise Pantolonu",
+    "Ütü çizgili, duble paçalı ve askı düğmeli koyu kahverengi takım pantolonu."
+   ]
+  },
+  {
+   "id": "de_civ_shoes",
+   "category": "civilian_clothing",
+   "historical_name": "Herrenschuhe",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Men's brown leather lace-up shoes catalogued 1930–40."
+   },
+   "gameplay": {
+    "slot": "feet",
+    "protection": 0,
+    "durability": 100,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Paar Herrenschuhe aus braunem Leder, 1930er Jahre",
+     "institution": "Schloß Wernigerode GmbH",
+     "url": "https://global.museum-digital.org/object/2726513",
+     "note": "Inv. Tx 000259 a+b, 1930–40; brown leather, nailed sole, rubber heel"
+    },
+    {
+     "title": "Herrenschuhe (1 Paar)",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/NQSLCEPQWF2GRLNKZ4NB4Q6QU6VQ3ZV5",
+     "note": "1930–49"
+    }
+   ],
+   "en": [
+    "Leather Shoes",
+    "Brown leather lace-up low shoes with round toes, nailed soles and rubber heels."
+   ],
+   "tr": [
+    "Deri Ayakkabı",
+    "Yuvarlak burunlu, çivili tabanlı ve kauçuk topuklu, bağcıklı kahverengi deri ayakkabı."
+   ]
+  },
+  {
+   "id": "de_flat_cap",
+   "category": "hat",
+   "historical_name": "Schiebermütze",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Men's flat cap catalogued 1930/1940."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 0,
+    "durability": 70,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "slider cap [Schiebermütze]",
+     "institution": "Stadtgeschichtliches Museum Leipzig",
+     "url": "https://www.europeana.eu/item/08547/Museu_ProvidedCHO_Stadtgeschichtliches_Museum_Leipzig_V0003624",
+     "note": "Inv. V0003624, 1930/1940"
+    }
+   ],
+   "en": [
+    "Flat Cap",
+    "Grey tweed flat cap with the crown drawn forward over a short peak."
+   ],
+   "tr": [
+    "Kasket",
+    "Tepesi kısa siperliğin üzerine öne doğru çekilmiş gri tüvit kasket."
+   ]
+  },
+  {
+   "id": "de_gov_frock_coat",
+   "category": "civilian_clothing",
+   "historical_name": "Gehrock",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Black frock coat of about 1930, the formal day dress of officials and dignitaries."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 1,
+    "durability": 130,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Gehrock",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/6CMIAFDQXMQVRQPL2NQB2MWYTGK7X537",
+     "note": "Inv. KT 2012/266, c. 1930; black wool"
+    },
+    {
+     "title": "Gehrock; Oberbekleidung; Mantelbekleidung",
+     "institution": "Stadtmuseum Halle",
+     "url": "https://global.museum-digital.org/object/4186085",
+     "note": "Inv. 19/25/T 1/2, 1930; covered buttons"
+    }
+   ],
+   "en": [
+    "Formal Frock Coat",
+    "Black knee-length frock coat with silk-faced lapels and covered buttons, worn with wing collar and dark tie."
+   ],
+   "tr": [
+    "Resmî Redingot",
+    "İpek kaplı yakalı ve kumaş kaplı düğmeli, kolalı yaka ve koyu kravatla giyilen siyah diz boyu redingot."
+   ]
+  },
+  {
+   "id": "de_straw_hat",
+   "category": "hat",
+   "historical_name": "Strohhut",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Men's straw hat catalogued 1930–60."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 0,
+    "durability": 50,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:wheat"
+   },
+   "references": [
+    {
+     "title": "Strohhut [Hut]",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/GJS6IA7MOROU6JUVF3TQIWKTQMS5FUG6",
+     "note": "Inv. 1990/66.5474, 1930–60; plaited straw, black and white band"
+    }
+   ],
+   "en": [
+    "Straw Hat",
+    "Natural plaited straw summer hat with a flat brim and black and white ribbon."
+   ],
+   "tr": [
+    "Hasır Şapka",
+    "Düz kenarlı, siyah-beyaz kurdeleli doğal örgü hasır yazlık şapka."
+   ]
+  },
+  {
+   "id": "de_post_cap",
+   "category": "hat",
+   "historical_name": "Dienstmütze der Deutschen Reichspost",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Reichspost service cap; catalogued example of the 1920s, matching the tunic of the same uniform."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 0,
+    "durability": 80,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Schirmmütze (Uniform eines Beamten der Deutschen Reichspost)",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/DID6DTNH7QUEHH5CG323OO6WNVOLJDSP",
+     "note": "Inv. 1988/1083.2, 1920–29; dark blue, red band and piping"
+    }
+   ],
+   "en": [
+    "Postal Official's Cap",
+    "Dark blue Reichspost service cap with red band and piping and a black peak."
+   ],
+   "tr": [
+    "Posta Memuru Kasketi",
+    "Kırmızı bantlı ve biyeli, siyah siperlikli koyu mavi Reichspost hizmet kasketi."
+   ]
+  },
+  {
+   "id": "de_railway_cap",
+   "category": "hat",
+   "historical_name": "Dienstmütze der Deutschen Reichsbahn",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Reichsbahn service cap; catalogued example 1918–33, worn with the 1940 uniform pattern."
+   },
+   "gameplay": {
+    "slot": "head",
+    "protection": 0,
+    "durability": 80,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:white_wool"
+   },
+   "references": [
+    {
+     "title": "Schirmmütze der Deutschen Reichsbahn",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/WCXZ632PAUADK7SKNVP4AGR7ZVUT4CM7",
+     "note": "Inv. U 62/93, 1918–33; blue with red, black band, gold cord"
+    }
+   ],
+   "en": [
+    "Railway Official's Cap",
+    "Dark blue Reichsbahn service cap with black band, red piping and a small gilt winged-wheel badge."
+   ],
+   "tr": [
+    "Demiryolu Memuru Kasketi",
+    "Siyah bantlı, kırmızı biyeli ve küçük yaldızlı kanatlı tekerlek rozetli koyu mavi Reichsbahn kasketi."
+   ]
+  }
+ ]
+}

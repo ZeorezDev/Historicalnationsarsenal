@@ -1,0 +1,829 @@
+{
+  "items": [
+    {
+      "id": "de_rifleman_1936",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Schütze (Heer), 1936",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "de_m35_steel_helmet",
+        "chest": "de_m36_field_tunic",
+        "legs": "de_m36_field_trousers",
+        "feet": "de_marching_boots",
+        "mainhand": "de_kar98k",
+        "supplies": [
+          {
+            "id": "de_rifle_ammo",
+            "count": 40
+          },
+          {
+            "id": "de_cartridge_pouches",
+            "count": 1
+          },
+          {
+            "id": "de_bread_bag",
+            "count": 1
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          },
+          {
+            "id": "de_field_spade",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Feldbluse eines Oberfeldwebels der Artillerie der Wehrmacht, Deutsches Reich, 1940er Jahre",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://nat.museum-digital.de/object/941583",
+          "note": "Component (Feldbluse M1936). Inv. 207418; dark green collar, four pleated pockets, five buttons"
+        },
+        {
+          "title": "Karabiner 98k rifle",
+          "institution": "Imperial War Museums",
+          "url": "https://www.iwm.org.uk/collections/item/object/30035946",
+          "note": "Component (Karabiner 98k). Waffenfabrik Mauser, Oberndorf, 1939"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_machine_gunner_1936",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "MG-Schütze (MG 34)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "machine_gunner",
+        "head": "de_m35_steel_helmet",
+        "chest": "de_m36_field_tunic",
+        "legs": "de_m36_field_trousers",
+        "feet": "de_marching_boots",
+        "mainhand": "de_mg34",
+        "supplies": [
+          {
+            "id": "de_rifle_ammo",
+            "count": 150
+          },
+          {
+            "id": "de_luger_p08",
+            "count": 1
+          },
+          {
+            "id": "de_pistol_ammo",
+            "count": 16
+          },
+          {
+            "id": "de_weapon_toolkit",
+            "count": 1
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Feldbluse eines Oberfeldwebels der Artillerie der Wehrmacht, Deutsches Reich, 1940er Jahre",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://nat.museum-digital.de/object/941583",
+          "note": "Component (Feldbluse M1936). Inv. 207418; dark green collar, four pleated pockets, five buttons"
+        },
+        {
+          "title": "MG34 machine gun captured at Tobruk",
+          "institution": "Australian War Memorial",
+          "url": "https://www.awm.gov.au/collection/C375022",
+          "note": "Component (Maschinengewehr 34). Captured in Libya, 14 April 1941"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_officer_1937",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Offizier (Feldanzug)",
+      "availability": {
+        "introduced": "1937-11",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "officer",
+        "head": "de_officer_visor_cap",
+        "chest": "de_officer_field_tunic",
+        "legs": "de_officer_breeches",
+        "feet": "de_riding_boots",
+        "mainhand": "de_luger_p08",
+        "supplies": [
+          {
+            "id": "de_pistol_ammo",
+            "count": 24
+          },
+          {
+            "id": "de_binoculars",
+            "count": 1
+          },
+          {
+            "id": "de_pistol_holster",
+            "count": 1
+          },
+          {
+            "id": "de_field_telephone",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Feldbluse für Offiziere (Major) der Artillerie, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/WJMKQGTHBCKJ232DA7ZD7V26TAZZ34PI",
+          "note": "Component (Feldbluse für Offiziere). Inv. U 2023/38, 11.1937"
+        },
+        {
+          "title": "Luger P08 Pistol",
+          "institution": "Australian War Memorial",
+          "url": "https://www.awm.gov.au/collection/C1006959",
+          "note": "Component (Pistole 08)."
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_medic_1936",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Sanitäter",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "medic",
+        "head": "de_m35_steel_helmet",
+        "chest": "de_medic_tunic",
+        "legs": "de_m36_field_trousers",
+        "feet": "de_marching_boots",
+        "supplies": [
+          {
+            "id": "de_medical_bag",
+            "count": 3
+          },
+          {
+            "id": "de_canteen",
+            "count": 2
+          },
+          {
+            "id": "de_bread_bag",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Rot-Kreuz-Armbinde",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/TNUAZBUPBXNFXXA3N3BBYKPLEW2IZILS",
+          "note": "Component (Feldbluse mit Rot-Kreuz-Armbinde). Inv. 1988/929.3.56, c. 1940; white with red cross"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_panzer_crew_1936",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Panzerbesatzung",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "de_m34_side_cap",
+        "chest": "de_panzer_wrap_jacket",
+        "legs": "de_panzer_trousers",
+        "feet": "de_marching_boots",
+        "mainhand": "de_luger_p08",
+        "supplies": [
+          {
+            "id": "de_pistol_ammo",
+            "count": 24
+          },
+          {
+            "id": "de_weapon_toolkit",
+            "count": 1
+          },
+          {
+            "id": "de_pistol_holster",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Wehrmacht armored forces jacket",
+          "institution": "National Museum of the History of Ukraine in the Second World War",
+          "url": "https://mail.warmuseum.kyiv.ua/en/collection/show/wehrmacht-armored-forces-jacket",
+          "note": "Component (Feldjacke der Panzertruppe M1934). КН-10821; 1939 example; black wool, short double-breasted, wide lapels, no outside pockets"
+        },
+        {
+          "title": "Luger P08 Pistol",
+          "institution": "Australian War Memorial",
+          "url": "https://www.awm.gov.au/collection/C1006959",
+          "note": "Component (Pistole 08)."
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_luftwaffe_ground_1936",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Luftwaffe-Bodenpersonal",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "de_m35_steel_helmet",
+        "chest": "de_lw_service_tunic",
+        "legs": "de_lw_trousers",
+        "feet": "de_marching_boots",
+        "mainhand": "de_kar98k",
+        "supplies": [
+          {
+            "id": "de_rifle_ammo",
+            "count": 30
+          },
+          {
+            "id": "de_cartridge_pouches",
+            "count": 1
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Uniformjacke (Oberleutnant der Luftwaffe), Deutsches Reich, vor 1945",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://global.museum-digital.org/object/1692838",
+          "note": "Component (Tuchrock der Luftwaffe). Inv. 212357; blue-grey wool, four patch pockets, four front buttons"
+        },
+        {
+          "title": "Karabiner 98k rifle",
+          "institution": "Imperial War Museums",
+          "url": "https://www.iwm.org.uk/collections/item/object/30035946",
+          "note": "Component (Karabiner 98k). Waffenfabrik Mauser, Oberndorf, 1939"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_sailor_1936",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Matrose (Landdienst)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "de_km_sailor_cap",
+        "chest": "de_km_sailor_jumper",
+        "legs": "de_km_sailor_trousers",
+        "mainhand": "de_kar98k",
+        "supplies": [
+          {
+            "id": "de_rifle_ammo",
+            "count": 30
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Kriegsmarine sailor's shirt, museum record",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/GQQUOHC5ISMSOQZ554QNUJXYOBRR4VWW",
+          "note": "Component (Matrosenhemd). Inv. 1989/939.3, 1933–45"
+        },
+        {
+          "title": "Karabiner 98k rifle",
+          "institution": "Imperial War Museums",
+          "url": "https://www.iwm.org.uk/collections/item/object/30035946",
+          "note": "Component (Karabiner 98k). Waffenfabrik Mauser, Oberndorf, 1939"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_squad_leader_1940",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Gruppenführer",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "squad_leader",
+        "head": "de_m40_steel_helmet",
+        "chest": "de_m36_field_tunic",
+        "legs": "de_m36_field_trousers",
+        "feet": "de_marching_boots",
+        "mainhand": "de_mp40",
+        "supplies": [
+          {
+            "id": "de_pistol_ammo",
+            "count": 96
+          },
+          {
+            "id": "de_binoculars",
+            "count": 1
+          },
+          {
+            "id": "de_bread_bag",
+            "count": 1
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Feldbluse eines Oberfeldwebels der Artillerie der Wehrmacht, Deutsches Reich, 1940er Jahre",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://nat.museum-digital.de/object/941583",
+          "note": "Component (Feldbluse M1936). Inv. 207418; dark green collar, four pleated pockets, five buttons"
+        },
+        {
+          "title": "Magazin für Maschinenpistolen MP 38 und MP 40",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/V6RFYLHSDEY6HP3OXQ6I6FEI3FYTHU4W",
+          "note": "Component (Maschinenpistole 40). Inv. W 93/23, probably 1943"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_mountain_rifleman_1940",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Gebirgsjäger",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "de_mountain_cap",
+        "chest": "de_m36_field_tunic",
+        "legs": "de_m36_field_trousers",
+        "feet": "de_mountain_boots",
+        "mainhand": "de_kar98k",
+        "supplies": [
+          {
+            "id": "de_rifle_ammo",
+            "count": 40
+          },
+          {
+            "id": "de_tornister",
+            "count": 1
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Feldbluse eines Oberfeldwebels der Artillerie der Wehrmacht, Deutsches Reich, 1940er Jahre",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://nat.museum-digital.de/object/941583",
+          "note": "Component (Feldbluse M1936). Inv. 207418; dark green collar, four pleated pockets, five buttons"
+        },
+        {
+          "title": "Karabiner 98k rifle",
+          "institution": "Imperial War Museums",
+          "url": "https://www.iwm.org.uk/collections/item/object/30035946",
+          "note": "Component (Karabiner 98k). Waffenfabrik Mauser, Oberndorf, 1939"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_afrika_rifleman_1941",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Schütze (Tropenanzug)",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "de_dak_field_cap",
+        "chest": "de_dak_tropical_tunic",
+        "legs": "de_dak_trousers",
+        "feet": "de_marching_boots",
+        "mainhand": "de_kar98k",
+        "supplies": [
+          {
+            "id": "de_rifle_ammo",
+            "count": 40
+          },
+          {
+            "id": "de_canteen",
+            "count": 2
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Afrikakorps tropical tunic, museum record",
+          "institution": "Australian War Memorial",
+          "url": "https://www.awm.gov.au/collection/C962638",
+          "note": "Component (Tropenrock). REL28965"
+        },
+        {
+          "title": "Karabiner 98k rifle",
+          "institution": "Imperial War Museums",
+          "url": "https://www.iwm.org.uk/collections/item/object/30035946",
+          "note": "Component (Karabiner 98k). Waffenfabrik Mauser, Oberndorf, 1939"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_machine_gunner_1942",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "MG-Schütze (MG 42)",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "machine_gunner",
+        "head": "de_m42_steel_helmet",
+        "chest": "de_m36_field_tunic",
+        "legs": "de_m36_field_trousers",
+        "feet": "de_marching_boots",
+        "mainhand": "de_mg42",
+        "supplies": [
+          {
+            "id": "de_rifle_ammo",
+            "count": 200
+          },
+          {
+            "id": "de_weapon_toolkit",
+            "count": 1
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Feldbluse eines Oberfeldwebels der Artillerie der Wehrmacht, Deutsches Reich, 1940er Jahre",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://nat.museum-digital.de/object/941583",
+          "note": "Component (Feldbluse M1936). Inv. 207418; dark green collar, four pleated pockets, five buttons"
+        },
+        {
+          "title": "MG42 machine gun",
+          "institution": "Royal Armouries",
+          "url": "https://royalarmouries.org/objects-and-stories/up-close-online-exhibition/mg42-machine-gun",
+          "note": "Component (Maschinengewehr 42)."
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_winter_rifleman_1942",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Schütze (Winteranzug)",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "de_winter_hood",
+        "chest": "de_winter_parka",
+        "legs": "de_winter_trousers",
+        "feet": "de_marching_boots",
+        "mainhand": "de_kar98k",
+        "supplies": [
+          {
+            "id": "de_rifle_ammo",
+            "count": 40
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          },
+          {
+            "id": "de_bread_bag",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Kopfhaube zum Winteranzug, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/6O5GDW3DYXPKOPQCFZNJZI2HM6NTBKS2",
+          "note": "Component (Winteranzug, Jacke). Inv. U 94/95, 1942–45"
+        },
+        {
+          "title": "Karabiner 98k rifle",
+          "institution": "Imperial War Museums",
+          "url": "https://www.iwm.org.uk/collections/item/object/30035946",
+          "note": "Component (Karabiner 98k). Waffenfabrik Mauser, Oberndorf, 1939"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_rifleman_1943",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Schütze (Selbstladegewehr)",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "de_m42_steel_helmet",
+        "chest": "de_m43_field_tunic",
+        "legs": "de_m36_field_trousers",
+        "feet": "de_ankle_boots_gaiters",
+        "mainhand": "de_gewehr43",
+        "supplies": [
+          {
+            "id": "de_rifle_ammo",
+            "count": 50
+          },
+          {
+            "id": "de_cartridge_pouches",
+            "count": 1
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Feldbluse M 43, museum record",
+          "institution": "Gedenkstätte Seelower Höhen",
+          "url": "https://brandenburg.museum-digital.de/object/1439",
+          "note": "Component (Feldbluse M1943). Inv. I/27"
+        },
+        {
+          "title": "Gewehr 43 rifle with ZF 4 sight",
+          "institution": "Australian War Memorial",
+          "url": "https://www.awm.gov.au/collection/C236768",
+          "note": "Component (Gewehr 43). REL/05157, made 1945"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_anti_tank_1943",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Panzernahbekämpfung",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "anti_tank",
+        "head": "de_m42_steel_helmet",
+        "chest": "de_m43_field_tunic",
+        "legs": "de_m36_field_trousers",
+        "feet": "de_ankle_boots_gaiters",
+        "mainhand": "de_panzerfaust",
+        "supplies": [
+          {
+            "id": "de_kar98k",
+            "count": 1
+          },
+          {
+            "id": "de_rifle_ammo",
+            "count": 30
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Feldbluse M 43, museum record",
+          "institution": "Gedenkstätte Seelower Höhen",
+          "url": "https://brandenburg.museum-digital.de/object/1439",
+          "note": "Component (Feldbluse M1943). Inv. I/27"
+        },
+        {
+          "title": "Reaktive Panzerabwehrwaffe Panzerfaust 30 m (klein)",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/KSHW3PY35LSFHDBLIYEDZ2VV7OTS6MWW",
+          "note": "Component (Panzerfaust 30). Inv. 1989/1505.1"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    },
+    {
+      "id": "de_assault_rifleman_1944",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Sturmgewehrschütze",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Combination of catalog items; dated by its latest item."
+      },
+      "gameplay": {
+        "role": "assault",
+        "head": "de_m42_steel_helmet",
+        "chest": "de_m44_field_tunic",
+        "legs": "de_m36_field_trousers",
+        "feet": "de_ankle_boots_gaiters",
+        "mainhand": "de_stg44",
+        "supplies": [
+          {
+            "id": "de_short_rifle_ammo",
+            "count": 90
+          },
+          {
+            "id": "de_stick_grenade",
+            "count": 2
+          },
+          {
+            "id": "de_canteen",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Dienstanzug eines Unteroffiziers der Feldgendarmerie, Bahnhofswache – Feldbluse M 44",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/IGC33QZIOJUX6DNSQGPIWHYBQM4DU5C6",
+          "note": "Component (Feldbluse M1944). Inv. U 93/246, 1944–45; waist length"
+        },
+        {
+          "title": "Sturmgewehr 44",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/3EI4QNHKJ7YIOOXMCWVKC4LD4G4B6OTT",
+          "note": "Component (Sturmgewehr 44). Inv. W 72/16"
+        }
+      ],
+      "integrations": [
+        "recruits",
+        "hnc_calendar"
+      ],
+      "country": "germany"
+    }
+  ]
+}

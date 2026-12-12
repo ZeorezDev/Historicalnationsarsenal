@@ -1,0 +1,321 @@
+{
+ "subject": "German Army officer's riding breeches (Stiefelhose), field grey, flared thighs, tight below the knee",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#5b5d56",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "waistband",
+   "from": [
+    -4,
+    11.2,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.28
+  },
+  {
+   "name": "thigh_right",
+   "from": [
+    -0.1,
+    7.5,
+    -2
+   ],
+   "to": [
+    3.9,
+    12,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "flare_right",
+   "from": [
+    3.9,
+    7.2,
+    -1.9
+   ],
+   "to": [
+    5.0,
+    11.0,
+    1.9
+   ],
+   "parent": "right_leg"
+  },
+  {
+   "name": "shin_right",
+   "from": [
+    -0.1,
+    4.5,
+    -2
+   ],
+   "to": [
+    3.9,
+    7.6,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.22
+  },
+  {
+   "name": "thigh_left",
+   "from": [
+    -3.9,
+    7.5,
+    -2
+   ],
+   "to": [
+    0.1,
+    12,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "flare_left",
+   "from": [
+    -5.0,
+    7.2,
+    -1.9
+   ],
+   "to": [
+    -3.9,
+    11.0,
+    1.9
+   ],
+   "parent": "left_leg"
+  },
+  {
+   "name": "shin_left",
+   "from": [
+    -3.9,
+    4.5,
+    -2
+   ],
+   "to": [
+    0.1,
+    7.6,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.22
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "knee_patch_right",
+    "from": [
+     0.4,
+     6.6,
+     -2.45
+    ],
+    "to": [
+     3.4,
+     8.6,
+     -2.25
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "seat_patch_right",
+    "from": [
+     0.30000000000000004,
+     8.0,
+     2.25
+    ],
+    "to": [
+     3.5,
+     11.6,
+     2.45
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "seam_right",
+    "from": [
+     5.0,
+     7.4,
+     -0.2
+    ],
+    "to": [
+     5.15,
+     10.8,
+     0.2
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "pocket_slit_right",
+    "from": [
+     3.9,
+     9.6,
+     -1.6
+    ],
+    "to": [
+     4.2,
+     11.5,
+     -1.2
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "knee_patch_left",
+    "from": [
+     -3.4,
+     6.6,
+     -2.45
+    ],
+    "to": [
+     -0.4,
+     8.6,
+     -2.25
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "seat_patch_left",
+    "from": [
+     -3.5,
+     8.0,
+     2.25
+    ],
+    "to": [
+     -0.30000000000000004,
+     11.6,
+     2.45
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "seam_left",
+    "from": [
+     -5.15,
+     7.4,
+     -0.2
+    ],
+    "to": [
+     -5.0,
+     10.8,
+     0.2
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "pocket_slit_left",
+    "from": [
+     -4.2,
+     9.6,
+     -1.6
+    ],
+    "to": [
+     -3.9,
+     11.5,
+     -1.2
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "fly_button",
+    "from": [
+     -0.5,
+     11.45,
+     -2.6
+    ],
+    "to": [
+     0.5,
+     12.45,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt_loop",
+    "from": [
+     -2.6,
+     11.2,
+     -2.5
+    ],
+    "to": [
+     -2.0,
+     12.6,
+     -2.3
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "knee_patch|seat_patch|seam|slit|fly_button|belt_loop",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.012,
+  "seed": 61,
+  "materials": [
+   {
+    "match": "button",
+    "material": "metal",
+    "color": "#8a8c84"
+   },
+   {
+    "match": "seam|slit",
+    "material": "matte",
+    "color": "#9c3a3a"
+   },
+   {
+    "match": "patch",
+    "material": "leather",
+    "color": "#4f514a"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#5b5d56",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#4a4c45",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ },
+ "id": "de_officer_breeches"
+}

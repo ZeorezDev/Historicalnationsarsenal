@@ -1,0 +1,12 @@
+build/
+.gradle/
+run/
+run-server/
+*.log
+# third-party and dependency jars are never committed; see libs/README.md
+libs/*.jar
+# machine-specific tool config
+.mcp.json
+.idea/
+*.iml
+out/

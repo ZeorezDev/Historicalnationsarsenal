@@ -1,0 +1,53 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.de_panzer_wrap_jacket",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 12, -2], "size": [8, 12, 4], "inflate": 0.32, "uv": [0, 0]},
+						{"origin": [-4, 11.2, -2], "size": [8, 1.2, 4], "inflate": 0.42, "uv": [38, 16]},
+						{"origin": [-4.1, 12, -2.75], "size": [5.5, 10.4, 1], "uv": [0, 16]},
+						{"origin": [-3.9, 18.6, -3.05], "size": [3.3, 4.8, 1], "pivot": [-2.2, 21, -2.9], "rotation": [0, 0, -14], "uv": [32, 28]},
+						{"origin": [0.6, 18.6, -3.05], "size": [3.3, 4.8, 1], "pivot": [2.2, 21, -2.9], "rotation": [0, 0, 14], "uv": [42, 28]},
+						{"origin": [-3.4, 23, -2.25], "size": [6.8, 1.6, 4.55], "inflate": 0.38, "uv": [14, 16]},
+						{"origin": [-2.7, 22.2, -3.25], "size": [1.6, 1.2, 1], "uv": [28, 34]},
+						{"origin": [1.1, 22.2, -3.25], "size": [1.6, 1.2, 1], "uv": [34, 34]},
+						{"origin": [-3.75, 16.85, -3], "size": [1, 1, 1], "uv": [60, 34]},
+						{"origin": [-3.75, 14.25, -3], "size": [1, 1, 1], "uv": [0, 38]}
+					]
+				},
+				{
+					"name": "right_arm",
+					"pivot": [-5, 22, 0],
+					"cubes": [
+						{"origin": [-8, 12.6, -2], "size": [4, 11.4, 4], "inflate": 0.35, "uv": [24, 0]},
+						{"origin": [-8, 11.8, -2], "size": [4, 1.2, 4], "inflate": 0.45, "uv": [0, 28]},
+						{"origin": [-7.4, 23.65, -0.9], "size": [2.8, 1, 1.8], "uv": [40, 34]},
+						{"origin": [-7.6, 23.5, -1.05], "size": [3.2, 1, 2.1], "uv": [0, 34]}
+					]
+				},
+				{
+					"name": "left_arm",
+					"pivot": [5, 22, 0],
+					"cubes": [
+						{"origin": [4, 12.6, -2], "size": [4, 11.4, 4], "inflate": 0.35, "uv": [40, 0]},
+						{"origin": [4, 11.8, -2], "size": [4, 1.2, 4], "inflate": 0.45, "uv": [16, 28]},
+						{"origin": [4.6, 23.65, -0.9], "size": [2.8, 1, 1.8], "uv": [50, 34]},
+						{"origin": [4.4, 23.5, -1.05], "size": [3.2, 1, 2.1], "uv": [14, 34]}
+					]
+				}
+			]
+		}
+	]
+}

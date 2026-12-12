@@ -1,0 +1,301 @@
+{
+ "id": "de_work_jacket",
+ "subject": "German grey cotton corduroy work jacket of the late 1940s: single-breasted with grey buttons, turn-down collar, two patch hip pockets and a breast pocket",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#6b6a64",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    12.5,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.3
+  },
+  {
+   "name": "hem",
+   "from": [
+    -4,
+    10.8,
+    -2
+   ],
+   "to": [
+    4,
+    12.5,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.42
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.2,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.35
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.2,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.35
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "collar",
+    "from": [
+     -3.4,
+     23.0,
+     -2.4
+    ],
+    "to": [
+     3.4,
+     24.6,
+     2.4
+    ],
+    "parent": "body",
+    "inflate": 0.36
+   },
+   {
+    "name": "placket",
+    "from": [
+     -0.5,
+     11.0,
+     -2.55
+    ],
+    "to": [
+     0.5,
+     23.0,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "breast_pocket",
+    "from": [
+     -3.4,
+     18.6,
+     -2.65
+    ],
+    "to": [
+     -1.2,
+     21.0,
+     -2.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_1",
+    "from": [
+     -0.5,
+     12.4,
+     -2.95
+    ],
+    "to": [
+     0.5,
+     13.4,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_2",
+    "from": [
+     -0.5,
+     14.8,
+     -2.95
+    ],
+    "to": [
+     0.5,
+     15.8,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_3",
+    "from": [
+     -0.5,
+     17.2,
+     -2.95
+    ],
+    "to": [
+     0.5,
+     18.2,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_4",
+    "from": [
+     -0.5,
+     19.6,
+     -2.95
+    ],
+    "to": [
+     0.5,
+     20.6,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_5",
+    "from": [
+     -0.5,
+     22.0,
+     -2.95
+    ],
+    "to": [
+     0.5,
+     23.0,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_pocket_right",
+    "from": [
+     1.0,
+     11.0,
+     -2.75
+    ],
+    "to": [
+     3.8,
+     13.8,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_pocket_left",
+    "from": [
+     -3.8,
+     11.0,
+     -2.75
+    ],
+    "to": [
+     -1.0,
+     13.8,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cuff_tab_right",
+    "from": [
+     6.0,
+     12.6,
+     -2.55
+    ],
+    "to": [
+     8.0,
+     13.6,
+     -2.3
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "cuff_tab_left",
+    "from": [
+     -8.0,
+     12.6,
+     -2.55
+    ],
+    "to": [
+     -6.0,
+     13.6,
+     -2.3
+    ],
+    "parent": "left_arm"
+   }
+  ]
+ ],
+ "thicken": "placket|breast_pocket|button|hip_pocket|cuff_tab",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 111,
+  "materials": [
+   {
+    "match": "button",
+    "material": "matte",
+    "color": "#4e4e4a"
+   },
+   {
+    "match": "collar|placket|pocket|tab",
+    "material": "matte",
+    "color": "#76756e"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#6b6a64",
+    "pattern": [
+     {
+      "type": "stripes",
+      "color": "#5d5c57"
+     }
+    ]
+   }
+  ]
+ }
+}

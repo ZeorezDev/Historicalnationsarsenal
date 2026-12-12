@@ -1,0 +1,24 @@
+#! Reichspost tunic
+o=#0d0f17
+w=#23283a
+l=#2a3044
+s=#1c2030
+c=#a32a2a
+b=#23283a
+k=#b56f3e
+................
+....oooccooo....
+..oowwccccwwoo..
+.owwwwwccwwwwwo.
+.owllwwkwwllwwo.
+owwllwwswwllwwwo
+owwkwwwkwwwkwwwo
+owswowwswwoswswo
+owswowwkwwoswswo
+owwwowllllowwwwo
+owwwowllllowwwwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

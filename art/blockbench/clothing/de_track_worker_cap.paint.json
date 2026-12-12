@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 124,
+ "materials": [
+  {
+   "match": "reflect",
+   "material": "matte",
+   "color": "#a9aba6"
+  },
+  {
+   "match": "band_button",
+   "material": "matte",
+   "color": "#2a2a2a"
+  },
+  {
+   "match": "peak",
+   "material": "leather",
+   "color": "#121214"
+  },
+  {
+   "match": "seam|edge|hole|fold",
+   "material": "matte",
+   "color": "#181e2e"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#1f2638",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#252c40",
+     "density": 0.05
+    }
+   ]
+  }
+ ]
+}

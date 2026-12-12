@@ -1,0 +1,23 @@
+#! Feldbluse M1944
+o=#25241e
+w=#5d5a4c
+l=#67645a
+s=#4e4c40
+c=#545144
+k=#3f3d35
+................
+....oooccooo....
+..oowwccccwwoo..
+.owwwwwkwwwwwwo.
+.owwwwwkwwwwwwo.
+owwwklwkwlkwwwwo
+owwwwwwkwwwwwwwo
+owwwowwkwwowwwwo
+owwwowwkwwowwwwo
+owwwowwkwwowwwwo
+owwwowwkwwowwwwo
+.oooossssssooo..
+....oooooooo....
+................
+................
+................

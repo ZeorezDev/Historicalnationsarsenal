@@ -1,0 +1,295 @@
+{
+ "id": "de_police_shako",
+ "subject": "German Schutzpolizei shako: tall body with leather top and band, black leather peak, chin strap and aluminium fittings with a cockade",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#1e2320",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "body",
+   "from": [
+    -3.9,
+    30.0,
+    -3.9
+   ],
+   "to": [
+    3.9,
+    35.6,
+    3.9
+   ],
+   "parent": "head",
+   "inflate": 0.3
+  },
+  {
+   "name": "top",
+   "from": [
+    -4.0,
+    35.6,
+    -4.0
+   ],
+   "to": [
+    4.0,
+    36.2,
+    4.0
+   ],
+   "parent": "head",
+   "inflate": 0.35
+  },
+  {
+   "name": "band",
+   "from": [
+    -3.9,
+    30.0,
+    -3.9
+   ],
+   "to": [
+    3.9,
+    31.0,
+    3.9
+   ],
+   "parent": "head",
+   "inflate": 0.42
+  },
+  {
+   "name": "peak",
+   "from": [
+    -3.8,
+    29.6,
+    -6.6
+   ],
+   "to": [
+    3.8,
+    30.2,
+    -4.2
+   ],
+   "parent": "head",
+   "rotation": [
+    -18,
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    30,
+    -4.2
+   ]
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "badge_star",
+    "from": [
+     -1.2,
+     32.2,
+     -4.55
+    ],
+    "to": [
+     1.2,
+     34.6,
+     -4.25
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "cockade",
+    "from": [
+     -0.5,
+     34.8,
+     -4.6
+    ],
+    "to": [
+     0.5,
+     35.8,
+     -4.3
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "chin_strap",
+    "from": [
+     -3.9,
+     30.2,
+     -4.6
+    ],
+    "to": [
+     3.9,
+     30.8,
+     -4.3
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "top_rim",
+    "from": [
+     -4.05,
+     35.5,
+     -4.05
+    ],
+    "to": [
+     4.05,
+     35.7,
+     4.05
+    ],
+    "parent": "head",
+    "inflate": 0.38
+   },
+   {
+    "name": "back_peak",
+    "from": [
+     -3.2,
+     29.9,
+     4.25
+    ],
+    "to": [
+     3.2,
+     30.5,
+     5.2
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "strap_boss_right",
+    "from": [
+     3.9,
+     30.0,
+     -1.0
+    ],
+    "to": [
+     4.5,
+     31.0,
+     0.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "strap_boss_left",
+    "from": [
+     -4.5,
+     30.0,
+     -1.0
+    ],
+    "to": [
+     -3.9,
+     31.0,
+     0.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "vent_right",
+    "from": [
+     4.25,
+     34.2,
+     -0.5
+    ],
+    "to": [
+     4.4,
+     35.0,
+     0.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "vent_left",
+    "from": [
+     -4.4,
+     34.2,
+     -0.5
+    ],
+    "to": [
+     -4.25,
+     35.0,
+     0.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "chin_strap_side_right",
+    "from": [
+     3.95,
+     30.2,
+     -4.3
+    ],
+    "to": [
+     4.35,
+     30.8,
+     -1.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "chin_strap_side_left",
+    "from": [
+     -4.35,
+     30.2,
+     -4.3
+    ],
+    "to": [
+     -3.95,
+     30.8,
+     -1.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "top_button",
+    "from": [
+     -0.5,
+     36.5,
+     -0.5
+    ],
+    "to": [
+     0.5,
+     36.8,
+     0.5
+    ],
+    "parent": "head"
+   }
+  ]
+ ],
+ "thicken": "badge_star|cockade|chin_strap|top_rim|vent|chin_strap_side",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 94,
+  "materials": [
+   {
+    "match": "badge|cockade|strap_boss|vent",
+    "material": "metal",
+    "color": "#b4b6b0"
+   },
+   {
+    "match": "chin_strap|peak|top|band|back_peak",
+    "material": "leather",
+    "color": "#121212"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#1e2320",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#272c29",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ }
+}

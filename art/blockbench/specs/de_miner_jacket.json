@@ -1,0 +1,354 @@
+{
+ "id": "de_miner_jacket",
+ "subject": "German coal miner's sand-coloured cotton work jacket: turn-down collar, double row of five plastic buttons, two lower patch pockets, worn with a neckerchief",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#a99a76",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    12.5,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.3
+  },
+  {
+   "name": "hem",
+   "from": [
+    -4,
+    10.8,
+    -2
+   ],
+   "to": [
+    4,
+    12.5,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.42
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.2,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.35
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.2,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.35
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "collar",
+    "from": [
+     -3.4,
+     23.0,
+     -2.4
+    ],
+    "to": [
+     3.4,
+     24.6,
+     2.4
+    ],
+    "parent": "body",
+    "inflate": 0.36
+   },
+   {
+    "name": "neckerchief",
+    "from": [
+     -1.2,
+     21.2,
+     -2.75
+    ],
+    "to": [
+     1.2,
+     23.6,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "wrap_edge",
+    "from": [
+     -1.4,
+     11.0,
+     -2.65
+    ],
+    "to": [
+     -0.6,
+     23.0,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_12_right",
+    "from": [
+     1.4,
+     12.2,
+     -2.8
+    ],
+    "to": [
+     2.4,
+     13.2,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_12_left",
+    "from": [
+     -2.4,
+     12.2,
+     -2.8
+    ],
+    "to": [
+     -1.4,
+     13.2,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_14_right",
+    "from": [
+     1.4,
+     14.6,
+     -2.8
+    ],
+    "to": [
+     2.4,
+     15.6,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_14_left",
+    "from": [
+     -2.4,
+     14.6,
+     -2.8
+    ],
+    "to": [
+     -1.4,
+     15.6,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_17_right",
+    "from": [
+     1.4,
+     17.0,
+     -2.8
+    ],
+    "to": [
+     2.4,
+     18.0,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_17_left",
+    "from": [
+     -2.4,
+     17.0,
+     -2.8
+    ],
+    "to": [
+     -1.4,
+     18.0,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_19_right",
+    "from": [
+     1.4,
+     19.4,
+     -2.8
+    ],
+    "to": [
+     2.4,
+     20.4,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_19_left",
+    "from": [
+     -2.4,
+     19.4,
+     -2.8
+    ],
+    "to": [
+     -1.4,
+     20.4,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_pocket_right",
+    "from": [
+     0.6,
+     11.0,
+     -2.85
+    ],
+    "to": [
+     3.8,
+     13.8,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_pocket_left",
+    "from": [
+     -3.8,
+     11.0,
+     -2.85
+    ],
+    "to": [
+     -0.6,
+     13.8,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "elbow_patch_right",
+    "from": [
+     7.95,
+     15.6,
+     -1.4
+    ],
+    "to": [
+     8.4,
+     18.4,
+     1.4
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "elbow_patch_left",
+    "from": [
+     -8.4,
+     15.6,
+     -1.4
+    ],
+    "to": [
+     -7.95,
+     18.4,
+     1.4
+    ],
+    "parent": "left_arm"
+   }
+  ]
+ ],
+ "thicken": "neckerchief|wrap_edge|button|hip_pocket|elbow_patch",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 115,
+  "materials": [
+   {
+    "match": "button",
+    "material": "matte",
+    "color": "#3a3a36"
+   },
+   {
+    "match": "neckerchief",
+    "material": "matte",
+    "color": "#3c4f78"
+   },
+   {
+    "match": "elbow",
+    "material": "matte",
+    "color": "#8e8062"
+   },
+   {
+    "match": "collar|wrap|pocket",
+    "material": "matte",
+    "color": "#b4a682"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#a99a76",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#9a8b68",
+      "density": 0.1
+     }
+    ]
+   }
+  ]
+ }
+}

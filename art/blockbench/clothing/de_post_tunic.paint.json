@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 95,
+ "materials": [
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#b56f3e"
+  },
+  {
+   "match": "collar|piping|shoulder_strap",
+   "material": "matte",
+   "color": "#a32a2a"
+  },
+  {
+   "match": "flap",
+   "material": "matte",
+   "color": "#2a3044"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#23283a",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#1c2030",
+     "density": 0.05
+    }
+   ]
+  }
+ ]
+}

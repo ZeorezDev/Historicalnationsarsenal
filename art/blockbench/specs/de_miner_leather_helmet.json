@@ -1,0 +1,278 @@
+{
+ "id": "de_miner_leather_helmet",
+ "subject": "German coal miner's brown leather helmet of 1926-39: two quarter-shell crown with a reinforced centre ridge, narrow peak, two oval vents per side and a lamp bracket",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#5c3a22",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "shell",
+   "from": [
+    -4.3,
+    30.0,
+    -4.3
+   ],
+   "to": [
+    4.3,
+    33.6,
+    4.3
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "dome",
+   "from": [
+    -3.8,
+    33.6,
+    -3.8
+   ],
+   "to": [
+    3.8,
+    34.6,
+    3.8
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "rim",
+   "from": [
+    -4.4,
+    29.6,
+    -4.4
+   ],
+   "to": [
+    4.4,
+    30.4,
+    4.4
+   ],
+   "parent": "head",
+   "inflate": 0.3
+  },
+  {
+   "name": "peak",
+   "from": [
+    -3.4,
+    29.8,
+    -6.2
+   ],
+   "to": [
+    3.4,
+    30.3,
+    -4.3
+   ],
+   "parent": "head",
+   "rotation": [
+    -12,
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    30,
+    -4.3
+   ]
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "ridge",
+    "from": [
+     -0.6,
+     34.4,
+     -4.4
+    ],
+    "to": [
+     0.6,
+     35.2,
+     4.4
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "ridge_front",
+    "from": [
+     -0.6,
+     30.4,
+     -4.85
+    ],
+    "to": [
+     0.6,
+     34.4,
+     -4.5
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "ridge_back",
+    "from": [
+     -0.6,
+     30.4,
+     4.5
+    ],
+    "to": [
+     0.6,
+     34.4,
+     4.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "lamp_bracket",
+    "from": [
+     -1.0,
+     31.0,
+     -5.0
+    ],
+    "to": [
+     1.0,
+     32.6,
+     -4.55
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "lamp_hook",
+    "from": [
+     -0.5,
+     32.6,
+     -5.1
+    ],
+    "to": [
+     0.5,
+     33.4,
+     -4.7
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "vent_front_right",
+    "from": [
+     4.45,
+     32.0,
+     -1.8
+    ],
+    "to": [
+     4.6,
+     33.0,
+     -0.8
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "vent_front_left",
+    "from": [
+     -4.6,
+     32.0,
+     -1.8
+    ],
+    "to": [
+     -4.45,
+     33.0,
+     -0.8
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "vent_back_right",
+    "from": [
+     4.45,
+     32.0,
+     0.8
+    ],
+    "to": [
+     4.6,
+     33.0,
+     1.8
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "vent_back_left",
+    "from": [
+     -4.6,
+     32.0,
+     0.8
+    ],
+    "to": [
+     -4.45,
+     33.0,
+     1.8
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "rivet_right",
+    "from": [
+     4.45,
+     30.6,
+     -3.2
+    ],
+    "to": [
+     4.75,
+     31.4,
+     -2.4
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "rivet_left",
+    "from": [
+     -4.75,
+     30.6,
+     -3.2
+    ],
+    "to": [
+     -4.45,
+     31.4,
+     -2.4
+    ],
+    "parent": "head"
+   }
+  ]
+ ],
+ "thicken": "ridge|lamp|vent|rivet",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 0.8,
+  "vary": 0.015,
+  "seed": 117,
+  "materials": [
+   {
+    "match": "vent",
+    "material": "matte",
+    "color": "#1a120c"
+   },
+   {
+    "match": "lamp|rivet",
+    "material": "metal",
+    "color": "#6e6e68"
+   },
+   {
+    "match": "ridge",
+    "material": "leather",
+    "color": "#4a2e1a"
+   },
+   {
+    "match": ".*",
+    "material": "leather",
+    "color": "#5c3a22"
+   }
+  ]
+ }
+}

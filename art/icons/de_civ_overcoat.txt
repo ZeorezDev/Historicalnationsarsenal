@@ -1,0 +1,25 @@
+#! Civilian overcoat
+o=#2e2e2c
+w=#6a6a66
+l=#74746f
+s=#5a5a56
+c=#74746f
+b=#6a6a66
+k=#5a5a56
+f=#7c2e2a
+................
+....oooccooo....
+..oowwcffcwwoo..
+.owwwfffffwwwwo.
+.owwkwffwkwwwwo.
+owwwwwwwwwwwwwwo
+owwkwwwwwwkwwwwo
+owwwowbkbbowwwwo
+owwwowwwwwowwwwo
+owwwowkwwkowwwwo
+..oowwwwwwwwoo..
+...owwwwswwwo...
+...owkwwswkwo...
+...owwwwswwwo...
+...oooooooooo...
+................

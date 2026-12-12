@@ -1,0 +1,39 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 53,
+ "materials": [
+  {
+   "match": "lens",
+   "material": "glass",
+   "color": "#7d9aa6"
+  },
+  {
+   "match": "goggle_strap|goggle_bridge",
+   "material": "leather",
+   "color": "#2a2a2a"
+  },
+  {
+   "match": "ear_cup",
+   "material": "leather",
+   "color": "#4a2f1c"
+  },
+  {
+   "match": "chin_strap",
+   "material": "leather",
+   "color": "#3a2618"
+  },
+  {
+   "match": "seam",
+   "material": "matte",
+   "color": "#3f2919"
+  },
+  {
+   "match": ".*",
+   "material": "leather",
+   "color": "#5a3b24"
+  }
+ ]
+}

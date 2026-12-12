@@ -1,0 +1,24 @@
+#! Medical orderly tunic
+o=#2a2d24
+w=#5f6650
+l=#737a62
+s=#4b5140
+c=#2f3d33
+b=#4a3222
+k=#e8e6dc
+................
+....oooccooo....
+..oowwccccwwoo..
+.owwwwwccwwwwwo.
+.owllwwkwwllwwo.
+owwllwwswwllwwwo
+owwkwwwkwwwkwwwo
+owswowwswwoswswo
+owswowwkwwoswswo
+owwwowllllowwwwo
+owwwowllllowwwwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

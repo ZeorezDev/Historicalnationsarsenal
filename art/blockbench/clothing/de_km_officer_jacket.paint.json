@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 84,
+ "materials": [
+  {
+   "match": "button|sleeve_ring",
+   "material": "metal",
+   "color": "#c9a24a"
+  },
+  {
+   "match": "tie",
+   "material": "matte",
+   "color": "#0f0f12"
+  },
+  {
+   "match": "shirt",
+   "material": "matte",
+   "color": "#e8e6dc"
+  },
+  {
+   "match": "lapel|flap",
+   "material": "matte",
+   "color": "#232839"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#1f2433",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#181c28",
+     "density": 0.04
+    }
+   ]
+  }
+ ]
+}

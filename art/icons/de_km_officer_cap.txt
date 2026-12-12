@@ -1,0 +1,24 @@
+#! Kriegsmarine officer cap
+o=#08090d
+w=#1f2433
+l=#2a3044
+g=#101014
+p=#2a3044
+k=#0d0d0f
+c=#c9a24a
+................
+................
+................
+.....ooooooooo..
+..oolllllllwwwo.
+.olwwwwwwwwwwwwo
+.oppppppppppppo.
+..owwwwwwwwwwo..
+..opppppppppppo.
+..ogggggggggggo.
+..occccccccgggo.
+..oppppppppppo..
+okkkkkoooooooo..
+okkkko..........
+ooooo...........
+................

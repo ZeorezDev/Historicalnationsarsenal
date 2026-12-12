@@ -1,0 +1,21 @@
+{"file": "uniforms.json", "items": [
+ {"id": "de_m36_field_tunic", "category": "uniform", "historical_name": "Feldbluse M1936",
+  "availability": {"introduced": "1936", "periods": ["prewar", "wartime"], "note": "1936 pattern designation; a catalogue page stating the adoption date has not been found yet."},
+  "gameplay": {"slot": "chest", "protection": 3, "durability": 160, "equip_sound": "leather", "repair_item": "minecraft:leather"},
+  "references": [{"title": "Feldbluse eines Oberfeldwebels der Artillerie der Wehrmacht, Deutsches Reich, 1940er Jahre", "institution": "Museum Berlin-Karlshorst", "url": "https://nat.museum-digital.de/object/941583", "note": "Inv. 207418; dark green collar, four pleated pockets, five buttons"}],
+  "en": ["Field Tunic M1936", "Field-grey wool tunic with a dark green collar, four pleated patch pockets and five front buttons."],
+  "tr": ["Sahra Ceketi M1936", "Koyu yeşil yakalı, dört körüklü cepli ve önü beş düğmeli tarla grisi yün ceket."]},
+ {"id": "de_m36_field_trousers", "category": "uniform", "historical_name": "Feldhose M1936",
+  "availability": {"introduced": "1936", "periods": ["prewar", "wartime"], "note": "Worn with the 1936 pattern tunic; a catalogue page stating the adoption date has not been found yet."},
+  "gameplay": {"slot": "legs", "protection": 2, "durability": 150, "equip_sound": "leather", "repair_item": "minecraft:leather"},
+  "references": [{"title": "Hose mit Paspel zur Uniform der Gebirgsjäger, Wehrmacht", "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)", "url": "https://www.deutsche-digitale-bibliothek.de/item/VIDIIQIUFST4SZ6QA3W3LB5MUWCTXFRC", "note": "Inv. U 2018/60, 1935–42; closest catalogued army trousers of the period"}],
+  "en": ["Field Trousers M1936", "Straight grey wool field trousers, worn tucked into marching boots."],
+  "tr": ["Sahra Pantolonu M1936", "Yürüyüş çizmelerinin içine sokularak giyilen düz kesim gri yün sahra pantolonu."]},
+ {"id": "de_marching_boots", "category": "uniform", "historical_name": "Marschstiefel",
+  "availability": {"introduced": "1935", "periods": ["prewar", "wartime"], "note": "In army service before 1936; shortened shafts from 1939 and ankle boots from 1941 are separate later variants. Adoption date not sourced."},
+  "gameplay": {"slot": "feet", "protection": 1, "durability": 180, "equip_sound": "leather", "repair_item": "minecraft:leather"},
+  "references": [{"title": "Schwarze Wehrmacht-Stiefel der Artillerie, 2. Weltkrieg", "institution": "Deutsches Schuhmuseum Hauenstein", "url": "https://rlp.museum-digital.de/object/63421", "note": "Inv. 4466-2018; black leather, about 42 cm shaft, nailed heel"},
+                 {"title": "\"Wehrmacht\"-Stiefel aus Leder", "institution": "Deutsches Schuhmuseum Hauenstein", "url": "https://rlp.museum-digital.de/object/18885", "note": "Inv. 184-2018"}],
+  "en": ["Marching Boots", "Black leather calf-high boots with nailed soles, the standard footwear of the army infantry."],
+  "tr": ["Yürüyüş Çizmeleri", "Çivili tabanlı, baldır boyu siyah deri çizmeler; piyadenin standart ayakkabısı."]}
+]}

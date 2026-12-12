@@ -1,0 +1,278 @@
+{
+ "id": "de_work_trousers",
+ "subject": "German grey cotton corduroy work trousers of the late 1940s with straight legs, side pockets and a button fly",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#6b6a64",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "waistband",
+   "from": [
+    -4,
+    11.2,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.28
+  },
+  {
+   "name": "leg_right",
+   "from": [
+    -0.1,
+    0.8,
+    -2
+   ],
+   "to": [
+    3.9,
+    12,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "leg_left",
+   "from": [
+    -3.9,
+    0.8,
+    -2
+   ],
+   "to": [
+    0.1,
+    12,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.25
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "knee_right",
+    "from": [
+     0.30000000000000004,
+     5.2,
+     -2.45
+    ],
+    "to": [
+     3.5,
+     7.6,
+     -2.2
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "pocket_right",
+    "from": [
+     3.9,
+     8.8,
+     -1.6
+    ],
+    "to": [
+     4.2,
+     11.6,
+     -0.4
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "hem_right",
+    "from": [
+     -0.1,
+     0.8,
+     -2
+    ],
+    "to": [
+     3.9,
+     1.6,
+     2
+    ],
+    "parent": "right_leg",
+    "inflate": 0.32
+   },
+   {
+    "name": "knee_left",
+    "from": [
+     -3.5,
+     5.2,
+     -2.45
+    ],
+    "to": [
+     -0.30000000000000004,
+     7.6,
+     -2.2
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "pocket_left",
+    "from": [
+     -4.2,
+     8.8,
+     -1.6
+    ],
+    "to": [
+     -3.9,
+     11.6,
+     -0.4
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "hem_left",
+    "from": [
+     -3.9,
+     0.8,
+     -2
+    ],
+    "to": [
+     0.1,
+     1.6,
+     2
+    ],
+    "parent": "left_leg",
+    "inflate": 0.32
+   },
+   {
+    "name": "button_1",
+    "from": [
+     -0.5,
+     9.4,
+     -2.75
+    ],
+    "to": [
+     0.5,
+     10.4,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_2",
+    "from": [
+     -0.5,
+     10.8,
+     -2.75
+    ],
+    "to": [
+     0.5,
+     11.8,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt_loop_right",
+    "from": [
+     3.0,
+     11.0,
+     -2.55
+    ],
+    "to": [
+     3.6,
+     12.4,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt_loop_left",
+    "from": [
+     -3.6,
+     11.0,
+     -2.55
+    ],
+    "to": [
+     -3.0,
+     12.4,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "back_pocket",
+    "from": [
+     0.6,
+     9.6,
+     2.25
+    ],
+    "to": [
+     3.0,
+     11.0,
+     2.5
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "knee|pocket|button|belt_loop|back_pocket",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 112,
+  "materials": [
+   {
+    "match": "button",
+    "material": "matte",
+    "color": "#4e4e4a"
+   },
+   {
+    "match": "knee",
+    "material": "matte",
+    "color": "#605f59"
+   },
+   {
+    "match": "pocket|hem|loop",
+    "material": "matte",
+    "color": "#76756e"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#6b6a64",
+    "pattern": [
+     {
+      "type": "stripes",
+      "color": "#5d5c57"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "id": "de_mining_pick",
+ "kind": "equipment",
+ "subject": "Doppelkeilhaue miner's double pick",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#4a4c4e",
+ "bones": [
+  {
+   "name": "pick",
+   "origin": [
+    0,
+    8,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "handle",
+   "from": [
+    -0.6,
+    0,
+    -0.6
+   ],
+   "to": [
+    0.6,
+    12.4,
+    0.6
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "handle_end",
+   "from": [
+    -0.7,
+    -0.3,
+    -0.7
+   ],
+   "to": [
+    0.7,
+    0.3,
+    0.7
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "handle_band_upper",
+   "from": [
+    -0.65,
+    10.0,
+    -0.65
+   ],
+   "to": [
+    0.65,
+    10.4,
+    0.65
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "handle_band_lower",
+   "from": [
+    -0.65,
+    2.4,
+    -0.65
+   ],
+   "to": [
+    0.65,
+    2.8,
+    0.65
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "eye",
+   "from": [
+    -1.1,
+    11.6,
+    -0.9
+   ],
+   "to": [
+    1.1,
+    14.0,
+    0.9
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "wedge",
+   "from": [
+    -0.3,
+    13.9,
+    -0.4
+   ],
+   "to": [
+    0.3,
+    14.3,
+    0.4
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "arm_inner_right",
+   "from": [
+    1.1,
+    12.0,
+    -0.7
+   ],
+   "to": [
+    3.4,
+    13.6,
+    0.7
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "arm_inner_left",
+   "from": [
+    -3.4,
+    12.0,
+    -0.7
+   ],
+   "to": [
+    -1.1,
+    13.6,
+    0.7
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "arm_outer_right",
+   "from": [
+    3.4,
+    11.6,
+    -0.55
+   ],
+   "to": [
+    5.4,
+    13.0,
+    0.55
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "arm_outer_left",
+   "from": [
+    -5.4,
+    11.6,
+    -0.55
+   ],
+   "to": [
+    -3.4,
+    13.0,
+    0.55
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "point_right",
+   "from": [
+    5.4,
+    11.0,
+    -0.4
+   ],
+   "to": [
+    6.6,
+    12.2,
+    0.4
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "point_left",
+   "from": [
+    -6.6,
+    11.0,
+    -0.4
+   ],
+   "to": [
+    -5.4,
+    12.2,
+    0.4
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "arm_bevel_right",
+   "from": [
+    1.1,
+    13.6,
+    -0.5
+   ],
+   "to": [
+    3.0,
+    13.9,
+    0.5
+   ],
+   "parent": "pick"
+  },
+  {
+   "name": "arm_bevel_left",
+   "from": [
+    -3.0,
+    13.6,
+    -0.5
+   ],
+   "to": [
+    -1.1,
+    13.9,
+    0.5
+   ],
+   "parent": "pick"
+  }
+ ],
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.5,
+  "bevel": 0.8,
+  "vary": 0.03,
+  "seed": 41,
+  "materials": [
+   {
+    "match": "^handle$|handle_band",
+    "material": "wood",
+    "color": "#9a7448"
+   },
+   {
+    "match": "point",
+    "material": "metal",
+    "color": "#7a7c7e"
+   },
+   {
+    "match": ".",
+    "material": "metal",
+    "color": "#4a4c4e"
+   }
+  ]
+ },
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    55
+   ],
+   "translation": [
+    0,
+    2,
+    0.5
+   ],
+   "scale": [
+    0.85,
+    0.85,
+    0.85
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    -90,
+    55
+   ],
+   "translation": [
+    0,
+    2,
+    0.5
+   ],
+   "scale": [
+    0.85,
+    0.85,
+    0.85
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    1.13,
+    2,
+    1.13
+   ],
+   "scale": [
+    0.48,
+    0.48,
+    0.48
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    1.13,
+    2,
+    1.13
+   ],
+   "scale": [
+    0.48,
+    0.48,
+    0.48
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "gui": {
+   "rotation": [
+    0,
+    90,
+    -45
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.85,
+    0.85,
+    0.85
+   ]
+  }
+ }
+}

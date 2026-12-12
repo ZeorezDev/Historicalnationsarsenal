@@ -1,0 +1,507 @@
+{
+ "id": "de_police_tunic",
+ "subject": "German Schutzpolizei tunic of the 1930s: police green cloth, brown collar and cuffs, single-breasted with eight white-metal buttons, four flapped pockets, black belt",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#55654a",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    12.5,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.3
+  },
+  {
+   "name": "hem",
+   "from": [
+    -4,
+    10.6,
+    -2
+   ],
+   "to": [
+    4,
+    12.5,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.42
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.2,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.35
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.2,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.35
+  },
+  {
+   "name": "cuff_right",
+   "from": [
+    4,
+    12.0,
+    -2
+   ],
+   "to": [
+    8,
+    13.4,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.47
+  },
+  {
+   "name": "cuff_left",
+   "from": [
+    -8,
+    12.0,
+    -2
+   ],
+   "to": [
+    -4,
+    13.4,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.47
+  },
+  {
+   "name": "belt",
+   "from": [
+    -4,
+    11.9,
+    -2
+   ],
+   "to": [
+    4,
+    13.1,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.5
+  },
+  {
+   "name": "belt_buckle",
+   "from": [
+    -0.9,
+    11.700000000000001,
+    -2.9
+   ],
+   "to": [
+    0.9,
+    13.3,
+    -1.9
+   ],
+   "parent": "body"
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "collar",
+    "from": [
+     -3.0,
+     23.3,
+     -2.15
+    ],
+    "to": [
+     3.0,
+     24.5,
+     2.15
+    ],
+    "parent": "body",
+    "inflate": 0.38
+   },
+   {
+    "name": "placket",
+    "from": [
+     -0.5,
+     12.2,
+     -2.5
+    ],
+    "to": [
+     0.5,
+     23.2,
+     -1.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_1",
+    "from": [
+     -0.5,
+     12.8,
+     -2.8
+    ],
+    "to": [
+     0.5,
+     13.8,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_2",
+    "from": [
+     -0.5,
+     14.4,
+     -2.8
+    ],
+    "to": [
+     0.5,
+     15.4,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_3",
+    "from": [
+     -0.5,
+     16.0,
+     -2.8
+    ],
+    "to": [
+     0.5,
+     17.0,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_4",
+    "from": [
+     -0.5,
+     17.6,
+     -2.8
+    ],
+    "to": [
+     0.5,
+     18.6,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_5",
+    "from": [
+     -0.5,
+     19.2,
+     -2.8
+    ],
+    "to": [
+     0.5,
+     20.2,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_6",
+    "from": [
+     -0.5,
+     20.8,
+     -2.8
+    ],
+    "to": [
+     0.5,
+     21.8,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_7",
+    "from": [
+     -0.5,
+     22.2,
+     -2.8
+    ],
+    "to": [
+     0.5,
+     23.2,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pocket_breast_right",
+    "from": [
+     0.9,
+     18.6,
+     -2.6
+    ],
+    "to": [
+     3.5,
+     21.4,
+     -2.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pocket_breast_left",
+    "from": [
+     -3.5,
+     18.6,
+     -2.6
+    ],
+    "to": [
+     -0.9,
+     21.4,
+     -2.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pocket_flap_breast_right",
+    "from": [
+     0.8,
+     20.5,
+     -2.8000000000000003
+    ],
+    "to": [
+     3.6,
+     21.5,
+     -2.5500000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pocket_flap_breast_left",
+    "from": [
+     -3.6,
+     20.5,
+     -2.8000000000000003
+    ],
+    "to": [
+     -0.8,
+     21.5,
+     -2.5500000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pocket_hip_right",
+    "from": [
+     0.9,
+     13.8,
+     -2.6
+    ],
+    "to": [
+     3.5,
+     17.2,
+     -2.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pocket_hip_left",
+    "from": [
+     -3.5,
+     13.8,
+     -2.6
+    ],
+    "to": [
+     -0.9,
+     17.2,
+     -2.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pocket_flap_hip_right",
+    "from": [
+     0.8,
+     16.3,
+     -2.8000000000000003
+    ],
+    "to": [
+     3.6,
+     17.3,
+     -2.5500000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pocket_flap_hip_left",
+    "from": [
+     -3.6,
+     16.3,
+     -2.8000000000000003
+    ],
+    "to": [
+     -0.8,
+     17.3,
+     -2.5500000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_patch_right",
+    "from": [
+     1.0,
+     23.1,
+     -2.95
+    ],
+    "to": [
+     2.6,
+     24.2,
+     -2.75
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_patch_left",
+    "from": [
+     -2.6,
+     23.1,
+     -2.95
+    ],
+    "to": [
+     -1.0,
+     24.2,
+     -2.75
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "shoulder_strap_right",
+    "from": [
+     4.6,
+     23.65,
+     -0.9
+    ],
+    "to": [
+     7.4,
+     24.65,
+     0.9
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "shoulder_strap_left",
+    "from": [
+     -7.4,
+     23.65,
+     -0.9
+    ],
+    "to": [
+     -4.6,
+     24.65,
+     0.9
+    ],
+    "parent": "left_arm"
+   }
+  ]
+ ],
+ "thicken": "placket|button|pocket|flap|collar_patch|shoulder_strap|buckle",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 93,
+  "materials": [
+   {
+    "match": "button|buckle",
+    "material": "metal",
+    "color": "#b4b6b0"
+   },
+   {
+    "match": "collar_patch",
+    "material": "matte",
+    "color": "#c4c6c0"
+   },
+   {
+    "match": "collar|cuff",
+    "material": "matte",
+    "color": "#5e4330"
+   },
+   {
+    "match": "^belt",
+    "material": "leather",
+    "color": "#151515"
+   },
+   {
+    "match": "placket",
+    "material": "matte",
+    "color": "#4a5841"
+   },
+   {
+    "match": "flap",
+    "material": "matte",
+    "color": "#61724f"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#55654a",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#4a5841",
+      "density": 0.07
+     }
+    ]
+   }
+  ]
+ }
+}

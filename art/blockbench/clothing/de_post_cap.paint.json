@@ -1,0 +1,46 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 107,
+ "materials": [
+  {
+   "match": "badge|strap_button",
+   "material": "metal",
+   "color": "#c9a24a"
+  },
+  {
+   "match": "cockade",
+   "material": "metal",
+   "color": "#b4a46a"
+  },
+  {
+   "match": "piping",
+   "material": "matte",
+   "color": "#a32a2a"
+  },
+  {
+   "match": "chin_strap|peak",
+   "material": "leather",
+   "color": "#111111"
+  },
+  {
+   "match": "^band",
+   "material": "matte",
+   "color": "#a32a2a"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#23283a",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#23283a",
+     "density": 0.0
+    }
+   ]
+  }
+ ]
+}

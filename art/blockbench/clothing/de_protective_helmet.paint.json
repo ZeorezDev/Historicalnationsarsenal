@@ -1,0 +1,29 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 0.8,
+ "vary": 0.015,
+ "seed": 121,
+ "materials": [
+  {
+   "match": "lamp|rivet|clip",
+   "material": "metal",
+   "color": "#2a2a2a"
+  },
+  {
+   "match": "harness",
+   "material": "leather",
+   "color": "#3a2a1a"
+  },
+  {
+   "match": "ridge",
+   "material": "matte",
+   "color": "#787a78"
+  },
+  {
+   "match": ".*",
+   "material": "plastic",
+   "color": "#6c6e6c"
+  }
+ ]
+}

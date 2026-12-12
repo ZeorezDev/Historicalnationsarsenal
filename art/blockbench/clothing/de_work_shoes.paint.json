@@ -1,0 +1,29 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 0.7,
+ "vary": 0.015,
+ "seed": 120,
+ "materials": [
+  {
+   "match": "buckle|nails",
+   "material": "metal",
+   "color": "#7a7a74"
+  },
+  {
+   "match": "sole|heel",
+   "material": "matte",
+   "color": "#2e241a"
+  },
+  {
+   "match": "strap|seam",
+   "material": "leather",
+   "color": "#2a2420"
+  },
+  {
+   "match": ".*",
+   "material": "leather",
+   "color": "#1e1a17"
+  }
+ ]
+}

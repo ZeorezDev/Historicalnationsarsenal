@@ -1,0 +1,310 @@
+{
+ "id": "de_winter_parka",
+ "subject": "German Army padded reversible winter jacket (Winteranzug), worn white side out: hip length, drawstring waist, covered button flap, flapped hip pockets, tie cuffs",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#e3e2da",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    10.6,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.6
+  },
+  {
+   "name": "skirt",
+   "from": [
+    -4,
+    9.4,
+    -2
+   ],
+   "to": [
+    4,
+    10.8,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.7
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.0,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.58
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.0,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.58
+  },
+  {
+   "name": "cuff_right",
+   "from": [
+    4,
+    12.0,
+    -2
+   ],
+   "to": [
+    8,
+    13.4,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.66
+  },
+  {
+   "name": "cuff_left",
+   "from": [
+    -8,
+    12.0,
+    -2
+   ],
+   "to": [
+    -4,
+    13.4,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.66
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "collar",
+    "from": [
+     -3.8,
+     23.0,
+     -2.7
+    ],
+    "to": [
+     3.8,
+     25.0,
+     2.7
+    ],
+    "parent": "body",
+    "inflate": 0.4
+   },
+   {
+    "name": "front_flap",
+    "from": [
+     -0.8,
+     9.6,
+     -2.95
+    ],
+    "to": [
+     1.2,
+     23.4,
+     -2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "drawstring",
+    "from": [
+     -4,
+     13.4,
+     -2
+    ],
+    "to": [
+     4,
+     14.0,
+     2
+    ],
+    "parent": "body",
+    "inflate": 0.66
+   },
+   {
+    "name": "draw_cord",
+    "from": [
+     -1.6,
+     12.0,
+     -3.0
+    ],
+    "to": [
+     -1.0,
+     13.8,
+     -2.75
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_pocket_flap_right",
+    "from": [
+     1.4,
+     11.8,
+     -2.95
+    ],
+    "to": [
+     3.9,
+     12.8,
+     -2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_pocket_flap_left",
+    "from": [
+     -3.9,
+     11.8,
+     -2.95
+    ],
+    "to": [
+     -1.4,
+     12.8,
+     -2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cuff_tie_right",
+    "from": [
+     5.4,
+     12.2,
+     -2.95
+    ],
+    "to": [
+     6.6,
+     13.2,
+     -2.65
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "cuff_tie_left",
+    "from": [
+     -6.6,
+     12.2,
+     -2.95
+    ],
+    "to": [
+     -5.4,
+     13.2,
+     -2.65
+    ],
+    "parent": "left_arm"
+   },
+   {
+    "name": "quilting_right",
+    "from": [
+     3.5,
+     14.5,
+     -2.75
+    ],
+    "to": [
+     3.7,
+     22.5,
+     -2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "quilting_left",
+    "from": [
+     -3.7,
+     14.5,
+     -2.75
+    ],
+    "to": [
+     -3.5,
+     22.5,
+     -2.6
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "front_flap|draw_cord|pocket_flap|cuff_tie|quilting",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.5,
+  "bevel": 1.0,
+  "vary": 0.01,
+  "seed": 47,
+  "materials": [
+   {
+    "match": "draw_cord|cuff_tie",
+    "material": "matte",
+    "color": "#9a9890"
+   },
+   {
+    "match": "drawstring",
+    "material": "matte",
+    "color": "#d4d3ca"
+   },
+   {
+    "match": "quilting|flap",
+    "material": "matte",
+    "color": "#d2d1c8"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#e3e2da",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#c9c8bf",
+      "density": 0.06
+     }
+    ]
+   }
+  ]
+ }
+}

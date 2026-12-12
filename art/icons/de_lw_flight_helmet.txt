@@ -1,0 +1,24 @@
+#! Leather flight helmet
+o=#24170e
+w=#5a3b24
+l=#6e4a2e
+s=#3f2919
+g=#2a2a2a
+k=#7d9aa6
+b=#4a2f1c
+................
+................
+....oooooooo....
+...ollllllwwo...
+..olwwwwwwwwwo..
+..owggoowwwwwo..
+..ogkkgowwwwwo..
+..owggoowwwwwo..
+..owwo..owwwwo..
+..owwo..owwwwo..
+..owwo..obbwwo..
+..owwo..obbwwo..
+..owso..owwwso..
+...oo...osssso..
+.........oooo...
+................

@@ -1,0 +1,368 @@
+{
+ "id": "de_medical_bag",
+ "kind": "equipment",
+ "subject": "Sanit\u00e4tstasche medical orderly's pouch",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#5a3b24",
+ "bones": [
+  {
+   "name": "medical_bag",
+   "origin": [
+    0,
+    8,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "bag_body",
+   "from": [
+    -3.2,
+    4,
+    -1.3
+   ],
+   "to": [
+    3.2,
+    9,
+    1.3
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "bag_flap",
+   "from": [
+    -3.3,
+    6.6,
+    -1.6
+   ],
+   "to": [
+    3.3,
+    9.3,
+    1.3
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "flap_edge",
+   "from": [
+    -3.35,
+    6.3,
+    -1.65
+   ],
+   "to": [
+    3.35,
+    6.7,
+    -1.25
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "flap_strap",
+   "from": [
+    -0.5,
+    5.0,
+    -1.9
+   ],
+   "to": [
+    0.5,
+    9.0,
+    -1.6
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "flap_buckle",
+   "from": [
+    -0.7,
+    5.2,
+    -2.1
+   ],
+   "to": [
+    0.7,
+    5.9,
+    -1.8
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "bottom_seam",
+   "from": [
+    -3.3,
+    3.8,
+    -1.4
+   ],
+   "to": [
+    3.3,
+    4.2,
+    1.4
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "bandage_roll",
+   "from": [
+    -1.8,
+    9.0,
+    -0.6
+   ],
+   "to": [
+    1.8,
+    9.9,
+    0.6
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "flap_stitching",
+   "from": [
+    -3.35,
+    9.0,
+    -1.65
+   ],
+   "to": [
+    3.35,
+    9.35,
+    1.35
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "belt_loop_right",
+   "from": [
+    1.2,
+    6.8,
+    1.3
+   ],
+   "to": [
+    2.4,
+    8.8,
+    1.7
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "belt_loop_left",
+   "from": [
+    -2.4,
+    6.8,
+    1.3
+   ],
+   "to": [
+    -1.2,
+    8.8,
+    1.7
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "d_ring_right",
+   "from": [
+    3.2,
+    8.2,
+    -0.3
+   ],
+   "to": [
+    3.7,
+    9.1,
+    0.3
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "d_ring_left",
+   "from": [
+    -3.7,
+    8.2,
+    -0.3
+   ],
+   "to": [
+    -3.2,
+    9.1,
+    0.3
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "bag_corner_right",
+   "from": [
+    2.9,
+    4.0,
+    -1.4
+   ],
+   "to": [
+    3.3,
+    4.4,
+    1.4
+   ],
+   "parent": "medical_bag"
+  },
+  {
+   "name": "bag_corner_left",
+   "from": [
+    -3.3,
+    4.0,
+    -1.4
+   ],
+   "to": [
+    -2.9,
+    4.4,
+    1.4
+   ],
+   "parent": "medical_bag"
+  }
+ ],
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.5,
+  "bevel": 0.8,
+  "vary": 0.03,
+  "seed": 39,
+  "materials": [
+   {
+    "match": "bandage",
+    "material": "cloth",
+    "color": "#e8e2d0"
+   },
+   {
+    "match": "buckle|d_ring",
+    "material": "metal",
+    "color": "#6b6e70"
+   },
+   {
+    "match": "strap|loop|edge",
+    "material": "leather",
+    "color": "#3e2818"
+   },
+   {
+    "match": ".",
+    "material": "leather",
+    "color": "#5a3b24"
+   }
+  ]
+ },
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    1,
+    2
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    1,
+    2
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -25,
+    0
+   ],
+   "translation": [
+    1.5,
+    2,
+    0
+   ],
+   "scale": [
+    0.35,
+    0.35,
+    0.35
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -25,
+    0
+   ],
+   "translation": [
+    1.5,
+    2,
+    0
+   ],
+   "scale": [
+    0.35,
+    0.35,
+    0.35
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "gui": {
+   "rotation": [
+    20,
+    -30,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.85,
+    0.85,
+    0.85
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  }
+ }
+}

@@ -1,0 +1,410 @@
+{
+ "id": "de_binoculars",
+ "kind": "equipment",
+ "subject": "Dienstglas 6x30 service binoculars",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#2b2b2a",
+ "bones": [
+  {
+   "name": "binoculars",
+   "origin": [
+    0,
+    8,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "prism_housing_right",
+   "from": [
+    0.6,
+    6,
+    -1.6
+   ],
+   "to": [
+    3.4,
+    9.4,
+    1.6
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "prism_housing_left",
+   "from": [
+    -3.4,
+    6,
+    -1.6
+   ],
+   "to": [
+    -0.6,
+    9.4,
+    1.6
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "objective_right",
+   "from": [
+    1.0,
+    6.5,
+    -4.2
+   ],
+   "to": [
+    3.0,
+    8.5,
+    -1.6
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "objective_left",
+   "from": [
+    -3.0,
+    6.5,
+    -4.2
+   ],
+   "to": [
+    -1.0,
+    8.5,
+    -1.6
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "objective_rim_right",
+   "from": [
+    0.9,
+    6.4,
+    -4.5
+   ],
+   "to": [
+    3.1,
+    8.6,
+    -4.2
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "objective_rim_left",
+   "from": [
+    -3.1,
+    6.4,
+    -4.5
+   ],
+   "to": [
+    -0.9,
+    8.6,
+    -4.2
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "lens_right",
+   "from": [
+    1.3,
+    6.8,
+    -4.6
+   ],
+   "to": [
+    2.7,
+    8.2,
+    -4.5
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "lens_left",
+   "from": [
+    -2.7,
+    6.8,
+    -4.6
+   ],
+   "to": [
+    -1.3,
+    8.2,
+    -4.5
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "eyepiece_right",
+   "from": [
+    1.2,
+    7.0,
+    1.6
+   ],
+   "to": [
+    2.8,
+    8.6,
+    3.0
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "eyepiece_left",
+   "from": [
+    -2.8,
+    7.0,
+    1.6
+   ],
+   "to": [
+    -1.2,
+    8.6,
+    3.0
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "eyecup_right",
+   "from": [
+    1.1,
+    6.9,
+    3.0
+   ],
+   "to": [
+    2.9,
+    8.7,
+    3.6
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "eyecup_left",
+   "from": [
+    -2.9,
+    6.9,
+    3.0
+   ],
+   "to": [
+    -1.1,
+    8.7,
+    3.6
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "strap_lug_right",
+   "from": [
+    3.4,
+    8.6,
+    -0.4
+   ],
+   "to": [
+    3.8,
+    9.2,
+    0.4
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "strap_lug_left",
+   "from": [
+    -3.8,
+    8.6,
+    -0.4
+   ],
+   "to": [
+    -3.4,
+    9.2,
+    0.4
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "hinge_bridge",
+   "from": [
+    -0.6,
+    8.6,
+    -1.0
+   ],
+   "to": [
+    0.6,
+    9.4,
+    1.0
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "hinge_axle",
+   "from": [
+    -0.5,
+    6.4,
+    -1.4
+   ],
+   "to": [
+    0.5,
+    9.6,
+    1.4
+   ],
+   "parent": "binoculars"
+  },
+  {
+   "name": "focus_ring",
+   "from": [
+    -0.7,
+    8.9,
+    1.0
+   ],
+   "to": [
+    0.7,
+    9.7,
+    1.8
+   ],
+   "parent": "binoculars"
+  }
+ ],
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.5,
+  "bevel": 0.8,
+  "vary": 0.03,
+  "seed": 30,
+  "materials": [
+   {
+    "match": "lens",
+    "material": "metal",
+    "color": "#5f8496"
+   },
+   {
+    "match": "eyecup",
+    "material": "leather",
+    "color": "#1e1d1c"
+   },
+   {
+    "match": "rim|ring|lug|axle",
+    "material": "metal",
+    "color": "#45464a"
+   },
+   {
+    "match": ".",
+    "material": "metal",
+    "color": "#2b2b2a"
+   }
+  ]
+ },
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.55,
+    0.55,
+    0.55
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.55,
+    0.55,
+    0.55
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -20,
+    0
+   ],
+   "translation": [
+    1,
+    3,
+    1
+   ],
+   "scale": [
+    0.42,
+    0.42,
+    0.42
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -20,
+    0
+   ],
+   "translation": [
+    1,
+    3,
+    1
+   ],
+   "scale": [
+    0.42,
+    0.42,
+    0.42
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "gui": {
+   "rotation": [
+    25,
+    -30,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  }
+ }
+}

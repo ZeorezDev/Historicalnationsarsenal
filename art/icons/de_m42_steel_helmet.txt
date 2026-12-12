@@ -1,0 +1,23 @@
+#! Stahlhelm M1942, side view facing left; unrolled flared rim
+o=#22261e
+d=#3f4239
+m=#585c4f
+l=#70745f
+h=#8b8f7d
+v=#2a2d26
+................
+................
+................
+......oooooo....
+....oohhhllmoo..
+...ohhllllmmmdo.
+..ohlllmmmmmmddo
+..olmmmmmvmmmddo
+..ommmmmmmmmmmdo
+.oommmmmmmmmmmdo
+oddooommmmmmmmdo
+ooo.ommmmmmmmmdo
+...ommmmmmmmmmdo
+..oddddddddddddo
+..oooooooooooooo
+................

@@ -1,0 +1,413 @@
+{
+ "id": "de_railway_tunic",
+ "subject": "Deutsche Reichsbahn official's dark blue double-breasted service tunic with two rows of gilt buttons, turn-down collar with small winged-wheel badges",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#1e2433",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    12.5,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.3
+  },
+  {
+   "name": "hem",
+   "from": [
+    -4,
+    10.2,
+    -2
+   ],
+   "to": [
+    4,
+    12.5,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.42
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.2,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.35
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.2,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.35
+  },
+  {
+   "name": "cuff_right",
+   "from": [
+    4,
+    12.0,
+    -2
+   ],
+   "to": [
+    8,
+    13.4,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.47
+  },
+  {
+   "name": "cuff_left",
+   "from": [
+    -8,
+    12.0,
+    -2
+   ],
+   "to": [
+    -4,
+    13.4,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.47
+  },
+  {
+   "name": "belt",
+   "from": [
+    -4,
+    11.9,
+    -2
+   ],
+   "to": [
+    4,
+    13.1,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.5
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "collar",
+    "from": [
+     -3.4,
+     23.0,
+     -2.4
+    ],
+    "to": [
+     3.4,
+     24.6,
+     2.4
+    ],
+    "parent": "body",
+    "inflate": 0.38
+   },
+   {
+    "name": "wrap_edge",
+    "from": [
+     -1.6,
+     11.0,
+     -2.65
+    ],
+    "to": [
+     -0.8,
+     23.0,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_13_right",
+    "from": [
+     1.6,
+     13.0,
+     -2.8
+    ],
+    "to": [
+     2.6,
+     14.0,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_13_left",
+    "from": [
+     -2.6,
+     13.0,
+     -2.8
+    ],
+    "to": [
+     -1.6,
+     14.0,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_15_right",
+    "from": [
+     1.6,
+     15.6,
+     -2.8
+    ],
+    "to": [
+     2.6,
+     16.6,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_15_left",
+    "from": [
+     -2.6,
+     15.6,
+     -2.8
+    ],
+    "to": [
+     -1.6,
+     16.6,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_18_right",
+    "from": [
+     1.6,
+     18.2,
+     -2.8
+    ],
+    "to": [
+     2.6,
+     19.2,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_18_left",
+    "from": [
+     -2.6,
+     18.2,
+     -2.8
+    ],
+    "to": [
+     -1.6,
+     19.2,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_20_right",
+    "from": [
+     1.6,
+     20.8,
+     -2.8
+    ],
+    "to": [
+     2.6,
+     21.8,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_20_left",
+    "from": [
+     -2.6,
+     20.8,
+     -2.8
+    ],
+    "to": [
+     -1.6,
+     21.8,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_badge_right",
+    "from": [
+     1.4,
+     22.8,
+     -3.05
+    ],
+    "to": [
+     2.6,
+     23.8,
+     -2.8
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_badge_left",
+    "from": [
+     -2.6,
+     22.8,
+     -3.05
+    ],
+    "to": [
+     -1.4,
+     23.8,
+     -2.8
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_flap_right",
+    "from": [
+     1.2,
+     11.4,
+     -2.85
+    ],
+    "to": [
+     3.9,
+     12.4,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_flap_left",
+    "from": [
+     -3.9,
+     11.4,
+     -2.85
+    ],
+    "to": [
+     -1.2,
+     12.4,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "shoulder_strap_right",
+    "from": [
+     4.6,
+     23.65,
+     -0.9
+    ],
+    "to": [
+     7.4,
+     24.65,
+     0.9
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "shoulder_strap_left",
+    "from": [
+     -7.4,
+     23.65,
+     -0.9
+    ],
+    "to": [
+     -4.6,
+     24.65,
+     0.9
+    ],
+    "parent": "left_arm"
+   }
+  ]
+ ],
+ "thicken": "wrap_edge|button|collar_badge|hip_flap|shoulder_strap",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 96,
+  "materials": [
+   {
+    "match": "button|collar_badge",
+    "material": "metal",
+    "color": "#c9a24a"
+   },
+   {
+    "match": "^belt",
+    "material": "leather",
+    "color": "#151515"
+   },
+   {
+    "match": "collar",
+    "material": "matte",
+    "color": "#1a1f2c"
+   },
+   {
+    "match": "wrap|flap",
+    "material": "matte",
+    "color": "#252b3c"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#1e2433",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#181d2a",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ }
+}

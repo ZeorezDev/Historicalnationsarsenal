@@ -1,0 +1,24 @@
+#! Miner's jacket
+o=#4a412e
+w=#a99a76
+l=#b4a682
+s=#9a8b68
+c=#3c4f78
+b=#a99a76
+k=#3a3a36
+................
+....oooccooo....
+..oowwckkcwwoo..
+.owwwwbccwwwwwo.
+.owllwwbwwllwwo.
+owwllwwsbwllwwwo
+owwkwwwkwbwkwwwo
+owswowwswwbswswo
+owswowwkwwobswso
+owwwowllllowbwwo
+owwwowllllowwbwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

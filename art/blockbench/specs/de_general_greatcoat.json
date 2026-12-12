@@ -1,0 +1,470 @@
+{
+ "subject": "German Army general's field-grey greatcoat: long, double-breasted, dark green collar, red lapel facings, gold buttons, plaited shoulder boards",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#5c6450",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    12.5,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.42
+  },
+  {
+   "name": "skirt",
+   "from": [
+    -4,
+    5.0,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.7
+  },
+  {
+   "name": "collar",
+   "from": [
+    -3.6,
+    23.0,
+    -2.3
+   ],
+   "to": [
+    3.6,
+    24.8,
+    2.3
+   ],
+   "parent": "body",
+   "inflate": 0.4
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.45
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.45
+  },
+  {
+   "name": "cuff_right",
+   "from": [
+    4,
+    11.8,
+    -2
+   ],
+   "to": [
+    8,
+    13.6,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.58
+  },
+  {
+   "name": "cuff_left",
+   "from": [
+    -8,
+    11.8,
+    -2
+   ],
+   "to": [
+    -4,
+    13.6,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.58
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "lapel_facing_right",
+    "from": [
+     0.6,
+     19.0,
+     -3.0
+    ],
+    "to": [
+     3.6,
+     23.6,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "lapel_facing_left",
+    "from": [
+     -3.6,
+     19.0,
+     -3.0
+    ],
+    "to": [
+     -0.6,
+     23.6,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt",
+    "from": [
+     -4,
+     11.8,
+     -2
+    ],
+    "to": [
+     4,
+     13.0,
+     2
+    ],
+    "parent": "body",
+    "inflate": 0.55
+   },
+   {
+    "name": "belt_buckle",
+    "from": [
+     -0.9,
+     11.6,
+     -3.2
+    ],
+    "to": [
+     0.9,
+     13.2,
+     -2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "shoulder_board_right",
+    "from": [
+     4.6,
+     24.2,
+     -1.0
+    ],
+    "to": [
+     7.4,
+     24.8,
+     1.0
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "shoulder_board_left",
+    "from": [
+     -7.4,
+     24.2,
+     -1.0
+    ],
+    "to": [
+     -4.6,
+     24.8,
+     1.0
+    ],
+    "parent": "left_arm"
+   },
+   {
+    "name": "vent",
+    "from": [
+     -0.3,
+     5.2,
+     2.6
+    ],
+    "to": [
+     0.3,
+     11.6,
+     2.8
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_patch_right",
+    "from": [
+     1.0,
+     23.2,
+     -2.85
+    ],
+    "to": [
+     2.6,
+     24.3,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_patch_left",
+    "from": [
+     -2.6,
+     23.2,
+     -2.85
+    ],
+    "to": [
+     -1.0,
+     24.3,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_1_right",
+    "from": [
+     1.75,
+     17.35,
+     -3.0
+    ],
+    "to": [
+     2.75,
+     18.35,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_1_left",
+    "from": [
+     -2.75,
+     17.35,
+     -3.0
+    ],
+    "to": [
+     -1.75,
+     18.35,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_2_right",
+    "from": [
+     1.75,
+     15.35,
+     -3.0
+    ],
+    "to": [
+     2.75,
+     16.35,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_2_left",
+    "from": [
+     -2.75,
+     15.35,
+     -3.0
+    ],
+    "to": [
+     -1.75,
+     16.35,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_3_right",
+    "from": [
+     1.75,
+     13.45,
+     -3.0
+    ],
+    "to": [
+     2.75,
+     14.45,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_3_left",
+    "from": [
+     -2.75,
+     13.45,
+     -3.0
+    ],
+    "to": [
+     -1.75,
+     14.45,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_4_right",
+    "from": [
+     1.75,
+     9.35,
+     -3.0
+    ],
+    "to": [
+     2.75,
+     10.35,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_4_left",
+    "from": [
+     -2.75,
+     9.35,
+     -3.0
+    ],
+    "to": [
+     -1.75,
+     10.35,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_5_right",
+    "from": [
+     1.75,
+     7.35,
+     -3.0
+    ],
+    "to": [
+     2.75,
+     8.35,
+     -2.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_5_left",
+    "from": [
+     -2.75,
+     7.35,
+     -3.0
+    ],
+    "to": [
+     -1.75,
+     8.35,
+     -2.7
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "lapel|buckle|shoulder_board|vent|collar_patch|button",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.012,
+  "seed": 71,
+  "materials": [
+   {
+    "match": "button|belt_buckle",
+    "material": "metal",
+    "color": "#b8963e"
+   },
+   {
+    "match": "shoulder_board",
+    "material": "metal",
+    "color": "#b8963e"
+   },
+   {
+    "match": "collar_patch",
+    "material": "matte",
+    "color": "#a8302e"
+   },
+   {
+    "match": "lapel_facing",
+    "material": "matte",
+    "color": "#a8302e"
+   },
+   {
+    "match": "^belt",
+    "material": "leather",
+    "color": "#4a3020"
+   },
+   {
+    "match": "collar",
+    "material": "matte",
+    "color": "#2f3d33"
+   },
+   {
+    "match": "vent",
+    "material": "matte",
+    "color": "#4a5141"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#5c6450",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#4f5645",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ },
+ "id": "de_general_greatcoat"
+}

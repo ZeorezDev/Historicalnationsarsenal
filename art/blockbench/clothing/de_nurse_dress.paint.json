@@ -1,0 +1,42 @@
+{
+ "finish": "pixel",
+ "ao": 0.4,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 97,
+ "materials": [
+  {
+   "match": "^bodice$|^skirt$|^sleeve",
+   "material": "matte",
+   "color": "#e6e6e0",
+   "pattern": [
+    {
+     "type": "stripes",
+     "color": "#5f78a0"
+    }
+   ]
+  },
+  {
+   "match": "apron|collar|cuff|waist_band|armband|pocket",
+   "material": "matte",
+   "color": "#eeeee8"
+  },
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#d8d8d0"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#e6e6e0",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#d8d8d0",
+     "density": 0.03
+    }
+   ]
+  }
+ ]
+}

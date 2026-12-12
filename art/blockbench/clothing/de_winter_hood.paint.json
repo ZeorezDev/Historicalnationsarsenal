@@ -1,0 +1,31 @@
+{
+ "finish": "pixel",
+ "ao": 0.5,
+ "bevel": 1.0,
+ "vary": 0.01,
+ "seed": 49,
+ "materials": [
+  {
+   "match": "chin_tie",
+   "material": "matte",
+   "color": "#9a9890"
+  },
+  {
+   "match": "rim|seam",
+   "material": "matte",
+   "color": "#d2d1c8"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#e3e2da",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#c9c8bf",
+     "density": 0.06
+    }
+   ]
+  }
+ ]
+}

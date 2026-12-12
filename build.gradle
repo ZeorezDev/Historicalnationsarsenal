@@ -1,0 +1,69 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+group = 'dev.zeorez.historicalnationsarsenal'
+version = project.mod_version
+base { archivesName = 'historical_nations_arsenal' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            mods { historical_nations_arsenal { source sourceSets.main } }
+            // Remap third-party mixin refmaps (Recruits) in the development runtime.
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+        }
+        client {
+            if (project.hasProperty('hnaRenderTest')) {
+                jvmArgs '-Dhna.autoshot=160'
+                if (project.hasProperty('hnaDevFire')) jvmArgs "-Dhna.devfire=${project.property('hnaDevFire')}"
+                if (project.hasProperty('hnaAnimPreview')) jvmArgs "-Dhna.animpreview=${project.property('hnaAnimPreview')}"
+                args '--quickPlaySingleplayer', 'hna_render_test', '--width', '1280', '--height', '720', '--username', 'HnaTester'
+            }
+        }
+        server { args '--nogui' }
+    }
+}
+
+repositories {
+    // Historical Nations Core is consumed as a compile-only API from its release JAR in libs/.
+    flatDir { dirs 'libs' }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
+    // HNC stays authoritative; it is an optional runtime dependency and is never bundled.
+    compileOnly fg.deobf("blank:historical_nations:${project.hnc_version}")
+    // Villager Recruits (compile against it for 0.4.0; present in the dev runtime for render tests).
+    compileOnly fg.deobf("blank:recruits:1.15.2")
+    if (project.hasProperty('hnaRecruits')) runtimeOnly fg.deobf("blank:recruits:1.15.2")
+    if (project.hasProperty('hnaWorkers')) runtimeOnly fg.deobf("blank:workers:1.7.9.1")
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/mods.toml') { expand version: project.version }
+}
+
+jar {
+    manifest.attributes(
+        'Specification-Title': 'historical_nations_arsenal',
+        'Implementation-Title': 'Historical Nations Arsenal',
+        'Implementation-Version': project.version)
+    finalizedBy 'reobfJar'
+}
+
+// Offline validation of every bundled content definition, country profile and the stable-ID ledger.
+tasks.register('validateContent', JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'dev.zeorez.historicalnationsarsenal.content.ContentValidationMain'
+}
+tasks.named('check') { dependsOn 'validateContent' }

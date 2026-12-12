@@ -1,0 +1,39 @@
+{
+ "finish": "pixel",
+ "ao": 0.35,
+ "bevel": 0.6,
+ "vary": 0.015,
+ "seed": 103,
+ "materials": [
+  {
+   "match": "laces",
+   "material": "matte",
+   "color": "#4a2e1a"
+  },
+  {
+   "match": "sole",
+   "material": "matte",
+   "color": "#3a2616"
+  },
+  {
+   "match": "heel",
+   "material": "matte",
+   "color": "#1c1c1c"
+  },
+  {
+   "match": "sock",
+   "material": "matte",
+   "color": "#3a3a3e"
+  },
+  {
+   "match": "seam|tongue",
+   "material": "leather",
+   "color": "#5a381f"
+  },
+  {
+   "match": ".*",
+   "material": "leather",
+   "color": "#6b4428"
+  }
+ ]
+}

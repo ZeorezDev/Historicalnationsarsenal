@@ -1,0 +1,41 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 106,
+ "materials": [
+  {
+   "match": "band_stripe",
+   "material": "matte",
+   "color": "#e8e6dc"
+  },
+  {
+   "match": "band|bow",
+   "material": "matte",
+   "color": "#151517"
+  },
+  {
+   "match": "sweatband",
+   "material": "leather",
+   "color": "#5a3b24"
+  },
+  {
+   "match": "weave|edge",
+   "material": "matte",
+   "color": "#b39b63"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#c9b27a",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#b39b63",
+     "density": 0.2
+    }
+   ]
+  }
+ ]
+}

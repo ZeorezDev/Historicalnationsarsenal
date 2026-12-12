@@ -1,0 +1,291 @@
+{
+ "id": "de_work_shoes",
+ "subject": "German black leather work shoes of about 1945 with a side strap and buckle closure and a thick nailed sole",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#1e1a17",
+ "bones": [
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "upper_right",
+   "from": [
+    -0.1,
+    0,
+    -2
+   ],
+   "to": [
+    3.9,
+    3.0,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.5
+  },
+  {
+   "name": "toe_right",
+   "from": [
+    0.1,
+    0.0,
+    -3.3
+   ],
+   "to": [
+    3.6999999999999997,
+    1.6,
+    -2.2
+   ],
+   "parent": "right_leg"
+  },
+  {
+   "name": "sole_right",
+   "from": [
+    -0.65,
+    -0.5,
+    -3.5
+   ],
+   "to": [
+    4.45,
+    0.1,
+    2.6
+   ],
+   "parent": "right_leg"
+  },
+  {
+   "name": "heel_right",
+   "from": [
+    -0.6,
+    -0.6,
+    1.0
+   ],
+   "to": [
+    4.4,
+    0.2,
+    2.6
+   ],
+   "parent": "right_leg"
+  },
+  {
+   "name": "upper_left",
+   "from": [
+    -3.9,
+    0,
+    -2
+   ],
+   "to": [
+    0.1,
+    3.0,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.5
+  },
+  {
+   "name": "toe_left",
+   "from": [
+    -3.6999999999999997,
+    0.0,
+    -3.3
+   ],
+   "to": [
+    -0.1,
+    1.6,
+    -2.2
+   ],
+   "parent": "left_leg"
+  },
+  {
+   "name": "sole_left",
+   "from": [
+    -4.45,
+    -0.5,
+    -3.5
+   ],
+   "to": [
+    0.65,
+    0.1,
+    2.6
+   ],
+   "parent": "left_leg"
+  },
+  {
+   "name": "heel_left",
+   "from": [
+    -4.4,
+    -0.6,
+    1.0
+   ],
+   "to": [
+    0.6,
+    0.2,
+    2.6
+   ],
+   "parent": "left_leg"
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "strap_right",
+    "from": [
+     -0.2,
+     2.0,
+     -2.75
+    ],
+    "to": [
+     4.0,
+     3.0,
+     0.4
+    ],
+    "parent": "right_leg",
+    "inflate": 0.5
+   },
+   {
+    "name": "buckle_right",
+    "from": [
+     4.4,
+     1.9,
+     -1.2
+    ],
+    "to": [
+     4.9,
+     3.1,
+     0.0
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "nails_right",
+    "from": [
+     -0.4,
+     -0.65,
+     -3.2
+    ],
+    "to": [
+     4.2,
+     -0.45,
+     2.3
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "toe_seam_right",
+    "from": [
+     0.1,
+     1.5,
+     -3.2
+    ],
+    "to": [
+     3.6999999999999997,
+     1.7,
+     -2.3
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "strap_left",
+    "from": [
+     -4.0,
+     2.0,
+     -2.75
+    ],
+    "to": [
+     0.2,
+     3.0,
+     0.4
+    ],
+    "parent": "left_leg",
+    "inflate": 0.5
+   },
+   {
+    "name": "buckle_left",
+    "from": [
+     -4.9,
+     1.9,
+     -1.2
+    ],
+    "to": [
+     -4.4,
+     3.1,
+     0.0
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "nails_left",
+    "from": [
+     -4.2,
+     -0.65,
+     -3.2
+    ],
+    "to": [
+     0.4,
+     -0.45,
+     2.3
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "toe_seam_left",
+    "from": [
+     -3.6999999999999997,
+     1.5,
+     -3.2
+    ],
+    "to": [
+     -0.1,
+     1.7,
+     -2.3
+    ],
+    "parent": "left_leg"
+   }
+  ]
+ ],
+ "thicken": "strap|buckle|nails|toe_seam",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 0.7,
+  "vary": 0.015,
+  "seed": 120,
+  "materials": [
+   {
+    "match": "buckle|nails",
+    "material": "metal",
+    "color": "#7a7a74"
+   },
+   {
+    "match": "sole|heel",
+    "material": "matte",
+    "color": "#2e241a"
+   },
+   {
+    "match": "strap|seam",
+    "material": "leather",
+    "color": "#2a2420"
+   },
+   {
+    "match": ".*",
+    "material": "leather",
+    "color": "#1e1a17"
+   }
+  ]
+ }
+}

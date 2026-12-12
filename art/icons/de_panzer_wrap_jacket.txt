@@ -1,0 +1,24 @@
+#! Panzer wrap jacket
+o=#0c0c0e
+w=#1f2023
+l=#2b2c30
+s=#151618
+c=#c98a9c
+f=#25262a
+k=#3a3b3e
+................
+....oooccooo....
+..oowwcffcwwoo..
+.owwwwfllfwwwwo.
+.owwwfllllfwwwo.
+owwwwfllllfwwwwo
+owwwwwfllfkwwwwo
+owwwowwflwowwwwo
+owwwowwwlkowwwwo
+owwwowwwlwowwwwo
+owwwowwwlwowwwwo
+.ooossssssssooo.
+................
+................
+................
+................

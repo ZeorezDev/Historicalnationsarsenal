@@ -1,0 +1,24 @@
+#! Workshop coat
+o=#33332f
+w=#7a7a74
+s=#6c6c66
+c=#85857e
+b=#7a7a74
+k=#2f4a32
+f=#85857e
+................
+....oooccooo....
+..oowwcffcwwoo..
+.owwwfffffwwwwo.
+.owwkwffwkwwwwo.
+owwwwwwwwwwwwwwo
+owwkwwwwwwkwwwwo
+owwwowbkbbowwwwo
+owwwowwwwwowwwwo
+owwwowkwwkowwwwo
+..oowwwwwwwwoo..
+...owwwwswwwo...
+...owkwwswkwo...
+...owwwwswwwo...
+...oooooooooo...
+................

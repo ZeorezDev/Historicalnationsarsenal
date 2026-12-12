@@ -1,0 +1,368 @@
+{
+ "id": "de_tornister",
+ "kind": "equipment",
+ "subject": "Tornister 34 backpack with cowhide flap",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#6d6b4f",
+ "bones": [
+  {
+   "name": "tornister",
+   "origin": [
+    0,
+    8,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "pack_body",
+   "from": [
+    -4,
+    3,
+    -1.6
+   ],
+   "to": [
+    4,
+    12,
+    1.8
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "back_panel",
+   "from": [
+    -4.1,
+    3,
+    1.8
+   ],
+   "to": [
+    4.1,
+    12,
+    2.2
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "cowhide_flap",
+   "from": [
+    -4.2,
+    6,
+    -2.0
+   ],
+   "to": [
+    4.2,
+    12.4,
+    -1.6
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "flap_top",
+   "from": [
+    -4.2,
+    12.0,
+    -2.0
+   ],
+   "to": [
+    4.2,
+    12.4,
+    1.8
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "flap_edge",
+   "from": [
+    -4.25,
+    5.6,
+    -2.05
+   ],
+   "to": [
+    4.25,
+    6.1,
+    -1.55
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "top_handle",
+   "from": [
+    -1.2,
+    12.4,
+    -0.4
+   ],
+   "to": [
+    1.2,
+    13.0,
+    0.4
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "strap_right",
+   "from": [
+    2.0,
+    4.0,
+    -2.2
+   ],
+   "to": [
+    3.0,
+    12.6,
+    -1.9
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "strap_left",
+   "from": [
+    -3.0,
+    4.0,
+    -2.2
+   ],
+   "to": [
+    -2.0,
+    12.6,
+    -1.9
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "strap_buckle_right",
+   "from": [
+    1.9,
+    4.6,
+    -2.4
+   ],
+   "to": [
+    3.1,
+    5.4,
+    -2.1
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "strap_buckle_left",
+   "from": [
+    -3.1,
+    4.6,
+    -2.4
+   ],
+   "to": [
+    -1.9,
+    5.4,
+    -2.1
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "d_ring_right",
+   "from": [
+    4.0,
+    10.6,
+    -0.4
+   ],
+   "to": [
+    4.5,
+    11.6,
+    0.4
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "d_ring_left",
+   "from": [
+    -4.5,
+    10.6,
+    -0.4
+   ],
+   "to": [
+    -4.0,
+    11.6,
+    0.4
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "shoulder_strap_right",
+   "from": [
+    1.6,
+    3.4,
+    2.2
+   ],
+   "to": [
+    3.0,
+    12.0,
+    2.5
+   ],
+   "parent": "tornister"
+  },
+  {
+   "name": "shoulder_strap_left",
+   "from": [
+    -3.0,
+    3.4,
+    2.2
+   ],
+   "to": [
+    -1.6,
+    12.0,
+    2.5
+   ],
+   "parent": "tornister"
+  }
+ ],
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.5,
+  "bevel": 0.8,
+  "vary": 0.03,
+  "seed": 34,
+  "materials": [
+   {
+    "match": "cowhide|flap_top",
+    "material": "fur",
+    "color": "#8a6644"
+   },
+   {
+    "match": "strap|edge|handle|shoulder",
+    "material": "leather",
+    "color": "#3a2a1d"
+   },
+   {
+    "match": "buckle|d_ring",
+    "material": "metal",
+    "color": "#6b6e70"
+   },
+   {
+    "match": ".",
+    "material": "cloth",
+    "color": "#6d6b4f"
+   }
+  ]
+ },
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    1,
+    2
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    1,
+    2
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -25,
+    0
+   ],
+   "translation": [
+    1.5,
+    2,
+    0
+   ],
+   "scale": [
+    0.35,
+    0.35,
+    0.35
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -25,
+    0
+   ],
+   "translation": [
+    1.5,
+    2,
+    0
+   ],
+   "scale": [
+    0.35,
+    0.35,
+    0.35
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "gui": {
+   "rotation": [
+    20,
+    -30,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.85,
+    0.85,
+    0.85
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  }
+ }
+}

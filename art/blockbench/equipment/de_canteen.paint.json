@@ -1,0 +1,29 @@
+{
+ "finish": "pixel",
+ "ao": 0.5,
+ "bevel": 0.8,
+ "vary": 0.03,
+ "seed": 31,
+ "materials": [
+  {
+   "match": "cup",
+   "material": "metal",
+   "color": "#2b2b2a"
+  },
+  {
+   "match": "strap",
+   "material": "leather",
+   "color": "#2c2520"
+  },
+  {
+   "match": "buckle|cap|neck|buttons",
+   "material": "metal",
+   "color": "#6b6e70"
+  },
+  {
+   "match": ".",
+   "material": "cloth",
+   "color": "#8a6a4a"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+#! Winter jacket
+o=#7a7972
+w=#e3e2da
+l=#efeee8
+s=#c9c8bf
+c=#d4d3ca
+................
+....oooccooo....
+..oowwccccwwoo..
+.owwwwwlswwwwwo.
+.owwwwwlswwwwwo.
+owwwwwwlswwwwwwo
+owwwwwwlswwwwwwo
+owwwowwlswowwwwo
+owsssssssssssswo
+owwwowwlswowwwwo
+owwwowwlswowwwwo
+..owllwlswllwo..
+..owwwwlswwwwo..
+..osssssssssso..
+..oooooooooooo..
+................

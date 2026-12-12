@@ -1,0 +1,29 @@
+{
+ "finish": "pixel",
+ "ao": 0.5,
+ "bevel": 0.8,
+ "vary": 0.03,
+ "seed": 1939,
+ "materials": [
+  {
+   "match": "^bolt_knob|^bolt_arm",
+   "material": "metal",
+   "color": "#55595c"
+  },
+  {
+   "match": "band|cap|plate|disc|bar|slot|guard|trigger|safety",
+   "material": "metal",
+   "color": "#2a2d30"
+  },
+  {
+   "match": "^walnut",
+   "material": "wood",
+   "color": "#7a4a26"
+  },
+  {
+   "match": ".",
+   "material": "metal",
+   "color": "#3a3e42"
+  }
+ ]
+}

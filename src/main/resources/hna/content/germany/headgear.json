@@ -1,0 +1,518 @@
+{
+  "items": [
+    {
+      "id": "de_m35_steel_helmet",
+      "country": "germany",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "Stahlhelm M1935",
+      "availability": {
+        "introduced": "1935-07",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "DHM LeMO: introduced July 1935; M1940/M1942 variants followed from 1940."
+      },
+      "model": {
+        "model": "geo/armor/de_m35_steel_helmet.geo.json",
+        "texture": "textures/models/armor/de_m35_steel_helmet.png",
+        "blockbench": "art/blockbench/clothing/de_m35_steel_helmet.bbmodel"
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "toughness": 0.5,
+        "durability": 220,
+        "equip_sound": "iron",
+        "repair_item": "minecraft:iron_ingot"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ],
+      "references": [
+        {
+          "title": "Stahlhelm 1935",
+          "institution": "Deutsches Historisches Museum (LeMO)",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/stahlhelm-1935.html",
+          "note": "Introduction July 1935; object MI013949_02"
+        },
+        {
+          "title": "Stahlhelm M 35",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/X5G5SPQ4XHW7NXQVNKOAHXYKTKV4UMTR",
+          "note": "Inv. U 62/129"
+        },
+        {
+          "title": "Stahlhelm: Deutsche Wehrmacht Modell M 35",
+          "institution": "Stadtmuseum Lippstadt",
+          "url": "https://westfalen.museum-digital.de/object/25857",
+          "note": "Inv. 10692"
+        }
+      ]
+    },
+    {
+      "id": "de_m40_steel_helmet",
+      "category": "helmet",
+      "historical_name": "Stahlhelm M1940",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime"
+        ],
+        "note": "DHM LeMO: the M1935 was simplified in 1940 (vents stamped into the shell instead of riveted inserts)."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "toughness": 0.5,
+        "durability": 220,
+        "equip_sound": "iron",
+        "repair_item": "minecraft:iron_ingot"
+      },
+      "references": [
+        {
+          "title": "Stahlhelm 1935 (changes of 1940 and 1942)",
+          "institution": "Deutsches Historisches Museum (LeMO)",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/stahlhelm-1935.html",
+          "note": "Dates of the 1940 and 1942 simplifications"
+        },
+        {
+          "title": "Steel helmet M1940, museum record",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/MIP4LI6ASBQEIRZYR2UBBASJ6GQPM3LS",
+          "note": "Inv. U 62/35"
+        },
+        {
+          "title": "Steel helmet M1940, museum record",
+          "institution": "Museum Wolmirstedt",
+          "url": "https://st.museum-digital.de/object/41332",
+          "note": "Inv. KG_6294"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_m40_steel_helmet.geo.json",
+        "texture": "textures/models/armor/de_m40_steel_helmet.png",
+        "blockbench": "art/blockbench/clothing/de_m40_steel_helmet.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_m42_steel_helmet",
+      "category": "helmet",
+      "historical_name": "Stahlhelm M1942",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ],
+        "note": "DHM LeMO: further simplified in 1942; the rim is no longer rolled."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "toughness": 0.5,
+        "durability": 210,
+        "equip_sound": "iron",
+        "repair_item": "minecraft:iron_ingot"
+      },
+      "references": [
+        {
+          "title": "Stahlhelm 1935 (changes of 1940 and 1942)",
+          "institution": "Deutsches Historisches Museum (LeMO)",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/stahlhelm-1935.html",
+          "note": "Dates of the 1940 and 1942 simplifications"
+        },
+        {
+          "title": "Steel helmet M1942, museum record",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/CY6Q46AYS5NUE7MEBPFJ7WNW2BOAPA3U",
+          "note": "Inv. U 80/20"
+        },
+        {
+          "title": "Steel helmet M1942, museum record",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://berlin.museum-digital.de/object/81100",
+          "note": "Inv. 207991"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_m42_steel_helmet.geo.json",
+        "texture": "textures/models/armor/de_m42_steel_helmet.png",
+        "blockbench": "art/blockbench/clothing/de_m42_steel_helmet.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_m34_side_cap",
+      "category": "hat",
+      "historical_name": "Feldmütze",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Boat-shaped field cap of the Wehrmacht era; catalogued example dated 1943–45. Adoption date not yet sourced."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 80,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Feldmütze, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/GZU5IFI6HOSJMUABSCUXS5MHEEWWT3PO",
+          "note": "Inv. 1990/836.3; probably 1943–45"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_m34_side_cap.geo.json",
+        "texture": "textures/models/armor/de_m34_side_cap.png",
+        "blockbench": "art/blockbench/clothing/de_m34_side_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_m43_field_cap",
+      "category": "hat",
+      "historical_name": "Einheitsfeldmütze M1943",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Standard field cap of 1943, derived from the mountain cap."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 90,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Einheitsfeldmütze, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/Q7SQANIFBRPZQGRJ57L225BFH3TB6TW5",
+          "note": "Inv. U 94/108, 1943–45; record is tagged Schutzpolizei/Feldgendarmerie"
+        },
+        {
+          "title": "Bergmütze für Gebirgsjäger, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/H37UROOFAX5VT4GSRRLUQHPZFX7PIAYD",
+          "note": "Inv. U 2018/44; the pattern the M1943 cap followed"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_m43_field_cap.geo.json",
+        "texture": "textures/models/armor/de_m43_field_cap.png",
+        "blockbench": "art/blockbench/clothing/de_m43_field_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_mountain_cap",
+      "category": "hat",
+      "historical_name": "Bergmütze",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Earliest catalogued example dated 1935–38."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 90,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Bergmütze für Gebirgsjäger, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/H37UROOFAX5VT4GSRRLUQHPZFX7PIAYD",
+          "note": "Inv. U 2018/44, 1935–38, maker August Müller, Munich"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_mountain_cap.geo.json",
+        "texture": "textures/models/armor/de_mountain_cap.png",
+        "blockbench": "art/blockbench/clothing/de_mountain_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_officer_visor_cap",
+      "category": "hat",
+      "historical_name": "Schirmmütze für Offiziere",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Officer's peaked cap of the Wehrmacht era; catalogued example around 1940."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 100,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Schirmmütze für Offiziere (Hauptmann) der Wehrmacht, Heer, Infanterie",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/QS5ICSS6U52422Y2PBYB6LY2EXH2RQ4Q",
+          "note": "Inv. U 2023/4, around 1940, maker Clemens Wagner, Braunschweig"
+        },
+        {
+          "title": "Officer's peaked cap, museum record",
+          "institution": "Museum Wolmirstedt",
+          "url": "https://st.museum-digital.de/object/66540",
+          "note": "Inv. KG_6565"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_officer_visor_cap.geo.json",
+        "texture": "textures/models/armor/de_officer_visor_cap.png",
+        "blockbench": "art/blockbench/clothing/de_officer_visor_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_lw_flight_helmet",
+      "category": "hat",
+      "historical_name": "Fliegerhaube LKp W101",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Leather flying helmet; adoption date not sourced."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 120,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Helmet, Flying, Type LKpW101, Luftwaffe",
+          "institution": "Smithsonian National Air and Space Museum",
+          "url": "https://airandspace.si.edu/collection-objects/helmet-flying-type-lkpw101-luftwaffe/nasm_A19760918000",
+          "note": "A19760918000"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_lw_flight_helmet.geo.json",
+        "texture": "textures/models/armor/de_lw_flight_helmet.png",
+        "blockbench": "art/blockbench/clothing/de_lw_flight_helmet.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_km_sailor_cap",
+      "category": "hat",
+      "historical_name": "Matrosenmütze",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Kriegsmarine sailor's cap, catalogued 1933–45."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 80,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Kriegsmarine sailor's cap, museum record",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/QESKT2EAODCADOOZ56XBS5MZC4VYBGRK",
+          "note": "Inv. 1989/939.5, 1933–45"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_km_sailor_cap.geo.json",
+        "texture": "textures/models/armor/de_km_sailor_cap.png",
+        "blockbench": "art/blockbench/clothing/de_km_sailor_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_km_officer_cap",
+      "category": "hat",
+      "historical_name": "Schirmmütze für Offiziere der Kriegsmarine",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Naval officer's peaked cap. No officer's example found in catalogues yet (only an NCO cap)."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 100,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "PENDING: Kriegsmarine officer's peaked cap catalogue record",
+          "institution": "",
+          "url": "",
+          "note": ""
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_km_officer_cap.geo.json",
+        "texture": "textures/models/armor/de_km_officer_cap.png",
+        "blockbench": "art/blockbench/clothing/de_km_officer_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_winter_hood",
+      "category": "hat",
+      "historical_name": "Kopfhaube zum Winteranzug",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Hood of the 1942–45 winter suit; modelled white side out."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 100,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Kopfhaube zum Winteranzug, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/6O5GDW3DYXPKOPQCFZNJZI2HM6NTBKS2",
+          "note": "Inv. U 94/95, 1942–45"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_winter_hood.geo.json",
+        "texture": "textures/models/armor/de_winter_hood.png",
+        "blockbench": "art/blockbench/clothing/de_winter_hood.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_dak_field_cap",
+      "category": "hat",
+      "historical_name": "Feldmütze für Tropen",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Afrikakorps tropical field cap of 1941."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 90,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:white_wool"
+      },
+      "references": [
+        {
+          "title": "Afrikakorps tropical field cap, museum record",
+          "institution": "Australian War Memorial",
+          "url": "https://www.awm.gov.au/collection/C392769",
+          "note": "REL28078"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_dak_field_cap.geo.json",
+        "texture": "textures/models/armor/de_dak_field_cap.png",
+        "blockbench": "art/blockbench/clothing/de_dak_field_cap.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    }
+  ]
+}

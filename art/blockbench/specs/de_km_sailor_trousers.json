@@ -1,0 +1,279 @@
+{
+ "id": "de_km_sailor_trousers",
+ "subject": "Kriegsmarine sailor's navy blue bell-bottom trousers with a buttoned front flap",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#1f2433",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "waistband",
+   "from": [
+    -4,
+    11.2,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.28
+  },
+  {
+   "name": "leg_right",
+   "from": [
+    -0.1,
+    4.0,
+    -2
+   ],
+   "to": [
+    3.9,
+    12,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "leg_left",
+   "from": [
+    -3.9,
+    4.0,
+    -2
+   ],
+   "to": [
+    0.1,
+    12,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "flare_right",
+   "from": [
+    -0.1,
+    0.4,
+    -2
+   ],
+   "to": [
+    3.9,
+    4.2,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.5
+  },
+  {
+   "name": "flare_left",
+   "from": [
+    -3.9,
+    0.4,
+    -2
+   ],
+   "to": [
+    0.1,
+    4.2,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.5
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "front_flap",
+    "from": [
+     -3.7,
+     8.6,
+     -2.55
+    ],
+    "to": [
+     3.7,
+     11.9,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "flap_button_top_right",
+    "from": [
+     2.65,
+     10.85,
+     -2.8
+    ],
+    "to": [
+     3.65,
+     11.85,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "flap_button_top_left",
+    "from": [
+     -3.65,
+     10.85,
+     -2.8
+    ],
+    "to": [
+     -2.65,
+     11.85,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "flap_button_low_right",
+    "from": [
+     2.65,
+     8.75,
+     -2.8
+    ],
+    "to": [
+     3.65,
+     9.75,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "flap_button_low_left",
+    "from": [
+     -3.65,
+     8.75,
+     -2.8
+    ],
+    "to": [
+     -2.65,
+     9.75,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "seam_right",
+    "from": [
+     4.08,
+     0.6,
+     -0.2
+    ],
+    "to": [
+     4.2,
+     12,
+     0.2
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "seam_left",
+    "from": [
+     -4.2,
+     0.6,
+     -0.2
+    ],
+    "to": [
+     -4.08,
+     12,
+     0.2
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "crease_right",
+    "from": [
+     1.7,
+     4.4,
+     -2.45
+    ],
+    "to": [
+     2.1,
+     8.4,
+     -2.25
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "crease_left",
+    "from": [
+     -2.1,
+     4.4,
+     -2.45
+    ],
+    "to": [
+     -1.7,
+     8.4,
+     -2.25
+    ],
+    "parent": "left_leg"
+   }
+  ]
+ ],
+ "thicken": "front_flap|button|seam|crease",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 83,
+  "materials": [
+   {
+    "match": "button",
+    "material": "metal",
+    "color": "#2a2a2e"
+   },
+   {
+    "match": "seam|crease",
+    "material": "matte",
+    "color": "#151925"
+   },
+   {
+    "match": "flap",
+    "material": "matte",
+    "color": "#1b2030"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#1f2433",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#181c28",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ }
+}

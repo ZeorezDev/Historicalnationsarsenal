@@ -1,0 +1,24 @@
+#! Officer's field tunic
+o=#262a20
+w=#5c6450
+l=#6b735c
+s=#4a5141
+c=#2f3d33
+b=#5a3b24
+k=#a9aba3
+................
+....oooccooo....
+..oowwckkcwwoo..
+.owwwwbccwwwwwo.
+.owllwwbwwllwwo.
+owwllwwsbwllwwwo
+owwkwwwkwbwkwwwo
+owswowwswwbswswo
+owswowwkwwobswso
+owwwowllllowbwwo
+owwwowllllowwbwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

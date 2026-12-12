@@ -1,0 +1,24 @@
+#! Farm smock
+o=#16243a
+w=#3a5a8a
+l=#42649a
+s=#324f7a
+c=#42649a
+b=#3a5a8a
+k=#b8bab4
+................
+....oooccooo....
+..oowwccccwwoo..
+.owwwwwccwwwwwo.
+.owllwwkwwllwwo.
+owwllwwswwllwwwo
+owwkwwwkwwwkwwwo
+owswowwswwoswswo
+owswowwkwwoswswo
+owwwowllllowwwwo
+owwwowllllowwwwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

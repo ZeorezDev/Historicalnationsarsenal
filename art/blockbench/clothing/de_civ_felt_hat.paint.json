@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 92,
+ "materials": [
+  {
+   "match": "band|bow",
+   "material": "matte",
+   "color": "#1c1c1e"
+  },
+  {
+   "match": "sweatband",
+   "material": "leather",
+   "color": "#5a3b24"
+  },
+  {
+   "match": "edge|dent|pinch",
+   "material": "matte",
+   "color": "#5e5d58"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#6d6c66",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#62615c",
+     "density": 0.05
+    }
+   ]
+  }
+ ]
+}

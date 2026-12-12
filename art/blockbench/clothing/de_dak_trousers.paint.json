@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 43,
+ "materials": [
+  {
+   "match": "button",
+   "material": "metal",
+   "color": "#8a8a7c"
+  },
+  {
+   "match": "tie|seam",
+   "material": "matte",
+   "color": "#625e3c"
+  },
+  {
+   "match": "pocket",
+   "material": "matte",
+   "color": "#85805a"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#757049",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#625e3c",
+     "density": 0.07
+    }
+   ]
+  }
+ ]
+}

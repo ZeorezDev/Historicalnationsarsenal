@@ -1,0 +1,23 @@
+#! Luftwaffe flight jacket
+o=#12161d
+w=#2c3442
+l=#3a4354
+s=#232a36
+c=#262d39
+k=#9a9a92
+................
+....oooccooo....
+..oowwccccwwoo..
+.owwwwwkwwwwwwo.
+.owwwwwkwwwwwwo.
+owwwklwkwlkwwwwo
+owwwwwwkwwwwwwwo
+owwwowwkwwowwwwo
+owwwowwkwwowwwwo
+owwwowwkwwowwwwo
+owwwowwkwwowwwwo
+.oooossssssooo..
+....oooooooo....
+................
+................
+................

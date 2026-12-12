@@ -1,0 +1,110 @@
+package dev.zeorez.historicalnationsarsenal.content;
+
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+
+import java.util.Set;
+
+/**
+ * Checks the abstract gameplay block of firearm and equipment definitions. All values are fictional
+ * Minecraft balance numbers; the rules only keep them inside sane game ranges. Free of Minecraft classes
+ * so the offline validator can run them.
+ */
+public final class GameplayRules {
+    private GameplayRules() {}
+
+    public static final Set<String> FIREARM_TYPES = Set.of("rifle", "pistol", "smg", "mg", "assault", "launcher", "grenade");
+    public static final Set<String> EQUIPMENT_FUNCTIONS = Set.of("binoculars", "canteen", "medical_kit", "storage",
+            "field_telephone", "toolkit", "shovel", "pickaxe", "axe", "ammunition", "passive");
+    public static final Set<String> SOUND_KEYS = Set.of("shot.rifle", "shot.pistol", "shot.smg", "shot.mg", "shot.assault",
+            "shot.launcher", "reload.bolt", "reload.magazine", "reload.belt", "reload.pistol", "empty", "grenade.throw",
+            "equipment.binoculars", "equipment.bandage", "equipment.telephone", "equipment.toolkit", "equipment.pack");
+
+    public static void check(String behavior, JsonObject g, String where, ValidationReport r) {
+        if (BehaviorIds.FIREARM.equals(behavior)) firearm(g, where, r);
+        else if (BehaviorIds.EQUIPMENT.equals(behavior)) equipment(g, where, r);
+        else if (BehaviorIds.LOADOUT.equals(behavior)) loadout(g, where, r);
+    }
+
+    /** Slots a loadout may fill; ids are cross-checked against the catalog in {@link ContentCatalog}. */
+    public static final java.util.List<String> LOADOUT_SLOTS = java.util.List.of("head", "chest", "legs", "feet", "mainhand", "offhand");
+
+    private static void loadout(JsonObject g, String where, ValidationReport r) {
+        if (str(g, "role") == null) r.error(where, "gameplay.role is required for a loadout");
+        boolean any = false;
+        for (String slot : LOADOUT_SLOTS) {
+            if (!g.has(slot)) continue;
+            any = true;
+            if (str(g, slot) == null) r.error(where, "gameplay." + slot + " must be a content id");
+        }
+        if (g.has("supplies")) {
+            if (!g.get("supplies").isJsonArray()) { r.error(where, "gameplay.supplies must be an array"); return; }
+            for (var e : g.getAsJsonArray("supplies")) {
+                if (!e.isJsonObject() || str(e.getAsJsonObject(), "id") == null) { r.error(where, "gameplay.supplies entries need an id"); continue; }
+                range(e.getAsJsonObject(), "count", 1, 256, where, r);
+                any = true;
+            }
+        }
+        if (!any) r.error(where, "a loadout must fill at least one slot or supply");
+        for (String k : g.keySet())
+            if (!LOADOUT_SLOTS.contains(k) && !k.equals("role") && !k.equals("supplies"))
+                r.error(where, "unknown loadout key gameplay." + k);
+    }
+
+    private static void firearm(JsonObject g, String where, ValidationReport r) {
+        String type = str(g, "type");
+        if (type == null || !FIREARM_TYPES.contains(type)) { r.error(where, "gameplay.type must be one of " + FIREARM_TYPES); return; }
+        boolean thrown = type.equals("grenade");
+        boolean single = bool(g, "single_use");
+        if (!thrown && !single && (str(g, "ammo") == null)) r.error(where, "gameplay.ammo (an ammunition content id) is required");
+        range(g, "damage", 0, 40, where, r);
+        range(g, "range", 1, 160, where, r);
+        range(g, "interval", 1, 200, where, r);
+        range(g, "magazine", 1, 250, where, r);
+        range(g, "reload_ticks", 1, 400, where, r);
+        range(g, "spread", 0, 30, where, r);
+        range(g, "aim_spread", 0, 30, where, r);
+        range(g, "recoil", 0, 20, where, r);
+        range(g, "power", 0, 4, where, r);
+        range(g, "fuse", 1, 200, where, r);
+        range(g, "durability", 1, 10000, where, r);
+        range(g, "pellets", 1, 12, where, r);
+        sound(g, "sound", where, r);
+        sound(g, "reload_sound", where, r);
+    }
+
+    private static void equipment(JsonObject g, String where, ValidationReport r) {
+        String fn = str(g, "function");
+        if (fn == null || !EQUIPMENT_FUNCTIONS.contains(fn)) { r.error(where, "gameplay.function must be one of " + EQUIPMENT_FUNCTIONS); return; }
+        range(g, "rows", 1, 6, where, r);
+        range(g, "heal", 0, 20, where, r);
+        range(g, "zoom", 0.05, 1, where, r);
+        range(g, "uses", 1, 1000, where, r);
+        range(g, "durability", 1, 10000, where, r);
+        range(g, "stack", 1, 64, where, r);
+        sound(g, "sound", where, r);
+    }
+
+    private static void sound(JsonObject g, String key, String where, ValidationReport r) {
+        String s = str(g, key);
+        if (s != null && !SOUND_KEYS.contains(s)) r.error(where, "gameplay." + key + " '" + s + "' is not a known sound");
+    }
+
+    private static void range(JsonObject g, String key, double lo, double hi, String where, ValidationReport r) {
+        JsonElement e = g.get(key);
+        if (e == null) return;
+        if (!e.isJsonPrimitive() || !e.getAsJsonPrimitive().isNumber()) { r.error(where, "gameplay." + key + " must be a number"); return; }
+        double v = e.getAsDouble();
+        if (v < lo || v > hi) r.error(where, "gameplay." + key + " = " + v + " is outside " + lo + "–" + hi);
+    }
+
+    private static String str(JsonObject g, String k) {
+        JsonElement e = g.get(k);
+        return e != null && e.isJsonPrimitive() ? e.getAsString() : null;
+    }
+
+    private static boolean bool(JsonObject g, String k) {
+        JsonElement e = g.get(k);
+        return e != null && e.isJsonPrimitive() && e.getAsBoolean();
+    }
+}

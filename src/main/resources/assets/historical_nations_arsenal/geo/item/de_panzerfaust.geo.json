@@ -1,0 +1,114 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.de_panzerfaust",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "panzerfaust",
+					"pivot": [-6, 9.25, 0],
+					"cubes": [
+						{"origin": [-7.72, 8.662, -0.6], "size": [17.12, 0.736, 1.2], "uv": [62, 0]},
+						{"origin": [-7.72, 8.455, -0.432], "size": [17.12, 0.207, 0.864], "uv": [62, 6]},
+						{"origin": [-7.72, 9.398, -0.432], "size": [17.12, 0.207, 0.864], "uv": [0, 9]},
+						{"origin": [8.84, 8.6012, -0.7], "size": [0.44, 0.8576, 1.4], "uv": [102, 0]},
+						{"origin": [8.84, 8.36, -0.504], "size": [0.44, 0.2412, 1.008], "uv": [108, 0]},
+						{"origin": [8.84, 9.4588, -0.504], "size": [0.44, 0.2412, 1.008], "uv": [114, 0]},
+						{"origin": [-8.75, 8.5532, -0.775], "size": [1.2, 0.9536, 1.55], "uv": [120, 0]},
+						{"origin": [-8.75, 8.285, -0.558], "size": [1.2, 0.2682, 1.116], "uv": [0, 6]},
+						{"origin": [-8.75, 9.5068, -0.558], "size": [1.2, 0.2682, 1.116], "uv": [8, 6]},
+						{"origin": [-9.46, 8.2652, -1.25], "size": [0.71, 1.5296, 2.5], "uv": [14, 0]},
+						{"origin": [-9.46, 7.835, -0.9], "size": [0.71, 0.4302, 1.8], "uv": [16, 6]},
+						{"origin": [-9.46, 9.7948, -0.9], "size": [0.71, 0.4302, 1.8], "uv": [22, 6]},
+						{"origin": [-11.54, 8.0476, -1.6], "size": [2.08, 1.9648, 3.2], "uv": [0, 0]},
+						{"origin": [-11.54, 7.495, -1.152], "size": [2.08, 0.5526, 2.304], "uv": [32, 0]},
+						{"origin": [-11.54, 10.0124, -1.152], "size": [2.08, 0.5526, 2.304], "uv": [44, 0]},
+						{"origin": [-12.67, 8.2588, -1.25], "size": [1.13, 1.5424, 2.5], "uv": [22, 0]},
+						{"origin": [-12.67, 7.825, -0.9], "size": [1.13, 0.4338, 1.8], "uv": [28, 6]},
+						{"origin": [-12.67, 9.8012, -0.9], "size": [1.13, 0.4338, 1.8], "uv": [36, 6]},
+						{"origin": [-13.64, 8.5596, -0.775], "size": [0.97, 0.9408, 1.55], "uv": [44, 6]},
+						{"origin": [-13.64, 8.295, -0.558], "size": [0.97, 0.2646, 1.116], "uv": [50, 6]},
+						{"origin": [-13.64, 9.5004, -0.558], "size": [0.97, 0.2646, 1.116], "uv": [56, 6]},
+						{"origin": [-13.95, 8.52, -0.51], "size": [0.37, 1.02, 1.02], "uv": [56, 0]}
+					]
+				},
+				{
+					"name": "sight",
+					"parent": "panzerfaust",
+					"pivot": [-2.25, 11.25, 0],
+					"cubes": [
+						{"origin": [-3.1257, 10.525, -0.335], "size": [2.1314, 0.37, 0.67], "pivot": [-2.06, 10.71, 0], "rotation": [0, 0, 71.395], "uv": [52, 9]},
+						{"origin": [-2.565, 11.345, -0.48], "size": [0.33, 0.75, 0.96], "uv": [60, 9]}
+					]
+				},
+				{
+					"name": "lever",
+					"parent": "panzerfaust",
+					"pivot": [-1.5, 9.75, 0],
+					"cubes": [
+						{"origin": [-4.23, 9.615, -0.255], "size": [5.3, 0.29, 0.51], "uv": [38, 9]}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [0, 90, 0],
+					"translation": [0, 2, 1],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [0, -90, 0],
+					"translation": [0, 2, 1],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, 76, -4],
+					"translation": [-2, 1.8, -0.9],
+					"scale": [1.02, 1.02, 1.02],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [0, -76, 4],
+					"translation": [-2, 1.8, -0.9],
+					"scale": [1.02, 1.02, 1.02],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [-1.26, 2, 0],
+					"scale": [0.56, 0.56, 0.56],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [14, -16, 10],
+					"translation": [-1.383, 0, 0],
+					"scale": [0.6609, 0.6609, 0.6609],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0],
+					"fit_to_frame": false
+				},
+				"fixed": {
+					"rotation": [0, -180, 0],
+					"translation": [1.4871, 0, 0],
+					"scale": [0.6609, 0.6609, 0.6609],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
+}

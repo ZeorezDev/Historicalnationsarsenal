@@ -1,0 +1,259 @@
+{
+ "id": "de_winter_hood",
+ "subject": "German Army padded winter suit hood (Kopfhaube zum Winteranzug), white side out, framing the face and tied under the chin",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#e3e2da",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "crown",
+   "from": [
+    -4,
+    30.6,
+    -4
+   ],
+   "to": [
+    4,
+    32,
+    4
+   ],
+   "parent": "head",
+   "inflate": 0.6
+  },
+  {
+   "name": "back",
+   "from": [
+    -4,
+    24.4,
+    1.0
+   ],
+   "to": [
+    4,
+    30.6,
+    4
+   ],
+   "parent": "head",
+   "inflate": 0.6
+  },
+  {
+   "name": "brow",
+   "from": [
+    -4,
+    30.0,
+    -4
+   ],
+   "to": [
+    4,
+    30.8,
+    -3.2
+   ],
+   "parent": "head",
+   "inflate": 0.62
+  },
+  {
+   "name": "cheek_right",
+   "from": [
+    3.0,
+    24.2,
+    -3.4
+   ],
+   "to": [
+    4,
+    30.6,
+    1.0
+   ],
+   "parent": "head",
+   "inflate": 0.6
+  },
+  {
+   "name": "cheek_left",
+   "from": [
+    -4,
+    24.2,
+    -3.4
+   ],
+   "to": [
+    -3.0,
+    30.6,
+    1.0
+   ],
+   "parent": "head",
+   "inflate": 0.6
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "face_rim_top",
+    "from": [
+     -3.2,
+     30.0,
+     -4.75
+    ],
+    "to": [
+     3.2,
+     30.8,
+     -4.45
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "neck_skirt",
+    "from": [
+     -4,
+     23.2,
+     -1.0
+    ],
+    "to": [
+     4,
+     24.6,
+     4
+    ],
+    "parent": "head",
+    "inflate": 0.66
+   },
+   {
+    "name": "crown_seam",
+    "from": [
+     -0.25,
+     32.55,
+     -4.3
+    ],
+    "to": [
+     0.25,
+     32.7,
+     4.3
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "face_rim_side_right",
+    "from": [
+     2.8,
+     24.6,
+     -4.75
+    ],
+    "to": [
+     3.6,
+     30.4,
+     -4.45
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "face_rim_side_left",
+    "from": [
+     -3.6,
+     24.6,
+     -4.75
+    ],
+    "to": [
+     -2.8,
+     30.4,
+     -4.45
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "chin_tie_right",
+    "from": [
+     2.4,
+     23.6,
+     -3.9
+    ],
+    "to": [
+     3.4,
+     24.6,
+     -3.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "chin_tie_left",
+    "from": [
+     -3.4,
+     23.6,
+     -3.9
+    ],
+    "to": [
+     -2.4,
+     24.6,
+     -3.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "side_seam_right",
+    "from": [
+     4.55,
+     25.0,
+     -0.2
+    ],
+    "to": [
+     4.7,
+     30.4,
+     0.2
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "side_seam_left",
+    "from": [
+     -4.7,
+     25.0,
+     -0.2
+    ],
+    "to": [
+     -4.55,
+     30.4,
+     0.2
+    ],
+    "parent": "head"
+   }
+  ]
+ ],
+ "thicken": "face_rim|chin_tie|seam",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.5,
+  "bevel": 1.0,
+  "vary": 0.01,
+  "seed": 49,
+  "materials": [
+   {
+    "match": "chin_tie",
+    "material": "matte",
+    "color": "#9a9890"
+   },
+   {
+    "match": "rim|seam",
+    "material": "matte",
+    "color": "#d2d1c8"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#e3e2da",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#c9c8bf",
+      "density": 0.06
+     }
+    ]
+   }
+  ]
+ }
+}

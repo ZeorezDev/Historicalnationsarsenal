@@ -1,0 +1,31 @@
+{
+ "finish": "pixel",
+ "ao": 0.4,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 98,
+ "materials": [
+  {
+   "match": "red_cross",
+   "material": "matte",
+   "color": "#b3262a"
+  },
+  {
+   "match": "seam|hem|pleat|band",
+   "material": "matte",
+   "color": "#dcdcd5"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#efefe9",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#e2e2db",
+     "density": 0.03
+    }
+   ]
+  }
+ ]
+}

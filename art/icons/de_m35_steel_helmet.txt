@@ -1,0 +1,22 @@
+#! Stahlhelm M1935, side view facing left
+o=#23271f
+d=#3e4239
+m=#5d6355
+l=#7c8473
+h=#9ba391
+................
+................
+................
+......oooooo....
+....oohhhllmoo..
+...ohhllllmmmdo.
+..ohlllmmmmmmddo
+..olmmmmmmmmmddo
+..ommmmmmmmmmmdo
+.oommmmmmmmmmmdo
+oddooommmmmmmmdo
+oooo.ommmmmmmddo
+.....ommmmmmmddo
+....oddddddddddo
+....oooooooooooo
+................

@@ -1,0 +1,305 @@
+{
+ "id": "de_bib_overalls",
+ "subject": "German blue cotton work bib overalls (Latzhose) for factory workers and mechanics: bib with chest pocket, crossed braces with metal buckles, tool pocket on the leg",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#2f4a78",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "waistband",
+   "from": [
+    -4,
+    11.2,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.28
+  },
+  {
+   "name": "leg_right",
+   "from": [
+    -0.1,
+    0.6,
+    -2
+   ],
+   "to": [
+    3.9,
+    12,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.3
+  },
+  {
+   "name": "leg_left",
+   "from": [
+    -3.9,
+    0.6,
+    -2
+   ],
+   "to": [
+    0.1,
+    12,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.3
+  },
+  {
+   "name": "bib",
+   "from": [
+    -3.4,
+    12.0,
+    -2.6
+   ],
+   "to": [
+    3.4,
+    19.6,
+    -2.3
+   ],
+   "parent": "body"
+  },
+  {
+   "name": "back_bib",
+   "from": [
+    -3.0,
+    12.0,
+    2.3
+   ],
+   "to": [
+    3.0,
+    17.0,
+    2.6
+   ],
+   "parent": "body"
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "bib_pocket",
+    "from": [
+     -2.0,
+     15.6,
+     -2.85
+    ],
+    "to": [
+     2.0,
+     18.4,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pencil_slot",
+    "from": [
+     0.6,
+     18.4,
+     -2.85
+    ],
+    "to": [
+     1.4,
+     19.4,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "brace_right",
+    "from": [
+     1.6,
+     19.6,
+     -2.6
+    ],
+    "to": [
+     2.8,
+     24.2,
+     2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "brace_left",
+    "from": [
+     -2.8,
+     19.6,
+     -2.6
+    ],
+    "to": [
+     -1.6,
+     24.2,
+     2.6
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "buckle_right",
+    "from": [
+     1.6,
+     18.6,
+     -2.85
+    ],
+    "to": [
+     2.8,
+     19.8,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "buckle_left",
+    "from": [
+     -2.8,
+     18.6,
+     -2.85
+    ],
+    "to": [
+     -1.6,
+     19.8,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "side_button_right",
+    "from": [
+     3.85,
+     11.4,
+     -0.5
+    ],
+    "to": [
+     4.35,
+     12.4,
+     0.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "side_button_left",
+    "from": [
+     -4.35,
+     11.4,
+     -0.5
+    ],
+    "to": [
+     -3.85,
+     12.4,
+     0.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "tool_pocket",
+    "from": [
+     -3.9,
+     3.6,
+     -1.2
+    ],
+    "to": [
+     -3.5,
+     8.6,
+     1.2
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "hammer_loop",
+    "from": [
+     -4.0,
+     5.4,
+     1.0
+    ],
+    "to": [
+     -3.6,
+     6.4,
+     1.8
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "knee_patch",
+    "from": [
+     0.4,
+     5.0,
+     -2.45
+    ],
+    "to": [
+     3.4,
+     7.6,
+     -2.2
+    ],
+    "parent": "right_leg"
+   }
+  ]
+ ],
+ "thicken": "bib_pocket|pencil_slot|buckle|side_button|tool_pocket|hammer_loop|knee_patch|brace",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 113,
+  "materials": [
+   {
+    "match": "buckle|button",
+    "material": "metal",
+    "color": "#a8aaa6"
+   },
+   {
+    "match": "pocket|slot|loop|patch",
+    "material": "matte",
+    "color": "#36548a"
+   },
+   {
+    "match": "brace",
+    "material": "matte",
+    "color": "#2a4370"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#2f4a78",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#274066",
+      "density": 0.08
+     }
+    ]
+   }
+  ]
+ }
+}

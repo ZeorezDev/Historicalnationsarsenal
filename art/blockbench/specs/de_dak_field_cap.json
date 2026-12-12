@@ -1,0 +1,310 @@
+{
+ "id": "de_dak_field_cap",
+ "subject": "Afrikakorps olive cotton tropical field cap with long peak, two side vent eyelets each side and a small cockade",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#7d7650",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "crown",
+   "from": [
+    -4.0,
+    30.0,
+    -4.0
+   ],
+   "to": [
+    4.0,
+    34.2,
+    4.0
+   ],
+   "parent": "head",
+   "inflate": 0.35
+  },
+  {
+   "name": "crown_top",
+   "from": [
+    -3.8,
+    34.2,
+    -3.9
+   ],
+   "to": [
+    3.8,
+    34.7,
+    3.9
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "peak",
+   "from": [
+    -3.6,
+    29.7,
+    -7.800000000000001
+   ],
+   "to": [
+    3.6,
+    30.2,
+    -4.2
+   ],
+   "parent": "head",
+   "rotation": [
+    -10,
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    30,
+    -4.2
+   ]
+  },
+  {
+   "name": "band",
+   "from": [
+    -4.2,
+    30.0,
+    -4.2
+   ],
+   "to": [
+    4.2,
+    31.4,
+    4.2
+   ],
+   "parent": "head",
+   "inflate": 0.4
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "cockade",
+    "from": [
+     -0.5,
+     32.4,
+     -4.75
+    ],
+    "to": [
+     0.5,
+     33.4,
+     -4.4
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "seam",
+    "from": [
+     -0.2,
+     34.6,
+     -3.9
+    ],
+    "to": [
+     0.2,
+     34.8,
+     3.9
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "peak_under",
+    "from": [
+     -3.4,
+     29.55,
+     -7.6
+    ],
+    "to": [
+     3.4,
+     29.7,
+     -4.2
+    ],
+    "parent": "head",
+    "rotation": [
+     -10,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     30,
+     -4.2
+    ]
+   },
+   {
+    "name": "vent_front_right",
+    "from": [
+     4.3,
+     32.0,
+     -1.6
+    ],
+    "to": [
+     4.55,
+     33.0,
+     -0.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "vent_front_left",
+    "from": [
+     -4.55,
+     32.0,
+     -1.6
+    ],
+    "to": [
+     -4.3,
+     33.0,
+     -0.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "vent_back_right",
+    "from": [
+     4.3,
+     32.0,
+     0.6
+    ],
+    "to": [
+     4.55,
+     33.0,
+     1.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "vent_back_left",
+    "from": [
+     -4.55,
+     32.0,
+     0.6
+    ],
+    "to": [
+     -4.3,
+     33.0,
+     1.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "side_seam_right",
+    "from": [
+     4.3,
+     31.4,
+     -0.2
+    ],
+    "to": [
+     4.45,
+     34.2,
+     0.2
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "side_seam_left",
+    "from": [
+     -4.45,
+     31.4,
+     -0.2
+    ],
+    "to": [
+     -4.3,
+     34.2,
+     0.2
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "peak_edge",
+    "from": [
+     -3.65,
+     29.6,
+     -7.9
+    ],
+    "to": [
+     3.65,
+     29.75,
+     -7.7
+    ],
+    "parent": "head",
+    "rotation": [
+     -10,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     30,
+     -4.2
+    ]
+   },
+   {
+    "name": "button_crown",
+    "from": [
+     -0.5,
+     34.6,
+     -0.5
+    ],
+    "to": [
+     0.5,
+     34.9,
+     0.5
+    ],
+    "parent": "head"
+   }
+  ]
+ ],
+ "thicken": "cockade|vent|seam|peak_edge",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 42,
+  "materials": [
+   {
+    "match": "cockade",
+    "material": "metal",
+    "color": "#a3a39a"
+   },
+   {
+    "match": "vent",
+    "material": "metal",
+    "color": "#5c5a50"
+   },
+   {
+    "match": "peak|band",
+    "material": "matte",
+    "color": "#6c6644"
+   },
+   {
+    "match": "seam",
+    "material": "matte",
+    "color": "#625e3c"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#7d7650",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#6a6444",
+      "density": 0.08
+     }
+    ]
+   }
+  ]
+ }
+}

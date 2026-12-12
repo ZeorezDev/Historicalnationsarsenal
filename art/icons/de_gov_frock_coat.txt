@@ -1,0 +1,24 @@
+#! Frock coat
+o=#050506
+w=#141416
+s=#0e0e10
+c=#202024
+b=#1c1c20
+k=#1c1c20
+f=#ecebe4
+................
+....oooccooo....
+..oowwcffcwwoo..
+.owwwfffffwwwwo.
+.owwkwffwkwwwwo.
+owwwwwwwwwwwwwwo
+owwkwwwwwwkwwwwo
+owwwowbkbbowwwwo
+owwwowwwwwowwwwo
+owwwowkwwkowwwwo
+..oowwwwwwwwoo..
+...owwwwswwwo...
+...owkwwswkwo...
+...owwwwswwwo...
+...oooooooooo...
+................

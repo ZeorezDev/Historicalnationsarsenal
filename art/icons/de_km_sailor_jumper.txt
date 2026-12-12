@@ -1,0 +1,26 @@
+#! Kriegsmarine sailor jumper
+o=#0c0e15
+w=#1f2433
+l=#262c3d
+s=#181c28
+c=#e8e6dc
+f=#1b2030
+t=#e8e6dc
+b=#1b2030
+k=#1f2433
+................
+....oooccooo....
+..oowfcttcfwoo..
+.owwwwfttfwwwwo.
+.owllwfttfllwwo.
+owwllwwftwllwwwo
+owwkwwwkwwwkwwwo
+owswowwswwoswswo
+owswowwkwwoswswo
+owwwowllllowwwwo
+owwwowllllowwwwo
+.ooobbbkkbbbooo.
+....owwswwwo....
+....owwwwwwo....
+....oooooooo....
+................

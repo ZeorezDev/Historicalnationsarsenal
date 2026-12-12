@@ -1,0 +1,51 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 93,
+ "materials": [
+  {
+   "match": "button|buckle",
+   "material": "metal",
+   "color": "#b4b6b0"
+  },
+  {
+   "match": "collar_patch",
+   "material": "matte",
+   "color": "#c4c6c0"
+  },
+  {
+   "match": "collar|cuff",
+   "material": "matte",
+   "color": "#5e4330"
+  },
+  {
+   "match": "^belt",
+   "material": "leather",
+   "color": "#151515"
+  },
+  {
+   "match": "placket",
+   "material": "matte",
+   "color": "#4a5841"
+  },
+  {
+   "match": "flap",
+   "material": "matte",
+   "color": "#61724f"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#55654a",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#4a5841",
+     "density": 0.07
+    }
+   ]
+  }
+ ]
+}

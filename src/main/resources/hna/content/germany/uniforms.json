@@ -1,0 +1,1036 @@
+{
+  "items": [
+    {
+      "id": "de_m36_field_tunic",
+      "category": "uniform",
+      "historical_name": "Feldbluse M1936",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "1936 pattern designation; a catalogue page stating the adoption date has not been found yet."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 160,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Feldbluse eines Oberfeldwebels der Artillerie der Wehrmacht, Deutsches Reich, 1940er Jahre",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://nat.museum-digital.de/object/941583",
+          "note": "Inv. 207418; dark green collar, four pleated pockets, five buttons"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_m36_field_tunic.geo.json",
+        "texture": "textures/models/armor/de_m36_field_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_m36_field_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_m36_field_trousers",
+      "category": "uniform",
+      "historical_name": "Feldhose M1936",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Worn with the 1936 pattern tunic; a catalogue page stating the adoption date has not been found yet."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 2,
+        "durability": 150,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Hose mit Paspel zur Uniform der Gebirgsjäger, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/VIDIIQIUFST4SZ6QA3W3LB5MUWCTXFRC",
+          "note": "Inv. U 2018/60, 1935–42; closest catalogued army trousers of the period"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_m36_field_trousers.geo.json",
+        "texture": "textures/models/armor/de_m36_field_trousers.png",
+        "blockbench": "art/blockbench/clothing/de_m36_field_trousers.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_marching_boots",
+      "category": "uniform",
+      "historical_name": "Marschstiefel",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "In army service before 1936; shortened shafts from 1939 and ankle boots from 1941 are separate later variants. Adoption date not sourced."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 180,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Schwarze Wehrmacht-Stiefel der Artillerie, 2. Weltkrieg",
+          "institution": "Deutsches Schuhmuseum Hauenstein",
+          "url": "https://rlp.museum-digital.de/object/63421",
+          "note": "Inv. 4466-2018; black leather, about 42 cm shaft, nailed heel"
+        },
+        {
+          "title": "\"Wehrmacht\"-Stiefel aus Leder",
+          "institution": "Deutsches Schuhmuseum Hauenstein",
+          "url": "https://rlp.museum-digital.de/object/18885",
+          "note": "Inv. 184-2018"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_marching_boots.geo.json",
+        "texture": "textures/models/armor/de_marching_boots.png",
+        "blockbench": "art/blockbench/clothing/de_marching_boots.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_m43_field_tunic",
+      "category": "uniform",
+      "historical_name": "Feldbluse M1943",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Wartime simplification: collar in the body colour, pockets without pleats."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 150,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Feldbluse M 43, museum record",
+          "institution": "Gedenkstätte Seelower Höhen",
+          "url": "https://brandenburg.museum-digital.de/object/1439",
+          "note": "Inv. I/27"
+        },
+        {
+          "title": "German Army M43 tunic, museum record",
+          "institution": "Australian War Memorial",
+          "url": "https://www.awm.gov.au/collection/C104954",
+          "note": "REL/02702A"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_m43_field_tunic.geo.json",
+        "texture": "textures/models/armor/de_m43_field_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_m43_field_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_panzer_wrap_jacket",
+      "category": "uniform",
+      "historical_name": "Feldjacke der Panzertruppe M1934",
+      "availability": {
+        "introduced": "1934",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Part of the 1934 armoured troops' special uniform (IWM label for UNI 12870)."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 160,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Wehrmacht armored forces jacket",
+          "institution": "National Museum of the History of Ukraine in the Second World War",
+          "url": "https://mail.warmuseum.kyiv.ua/en/collection/show/wehrmacht-armored-forces-jacket",
+          "note": "КН-10821; 1939 example; black wool, short double-breasted, wide lapels, no outside pockets"
+        },
+        {
+          "title": "Schwarze Feldjacke für einen Soldaten der Panzertruppe der Wehrmacht, Deutsches Reich",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/WMD2CCYA55W2AVC3XME5QX5WPAEREPCL",
+          "note": "Inv. U 62/84, 1939–45"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_panzer_wrap_jacket.geo.json",
+        "texture": "textures/models/armor/de_panzer_wrap_jacket.png",
+        "blockbench": "art/blockbench/clothing/de_panzer_wrap_jacket.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_officer_field_tunic",
+      "category": "uniform",
+      "historical_name": "Feldbluse für Offiziere",
+      "availability": {
+        "introduced": "1937-11",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Earliest catalogued example dated November 1937."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 180,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Feldbluse für Offiziere (Major) der Artillerie, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/WJMKQGTHBCKJ232DA7ZD7V26TAZZ34PI",
+          "note": "Inv. U 2023/38, 11.1937"
+        },
+        {
+          "title": "Feldbluse für Offiziere des Heeres",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/NHNOW5ZTBJ5F4W52ID7B65BO5RVTWKCT",
+          "note": "Inv. U 61/61, around 1940"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_officer_field_tunic.geo.json",
+        "texture": "textures/models/armor/de_officer_field_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_officer_field_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_officer_breeches",
+      "category": "uniform",
+      "historical_name": "Stiefelhose für Offiziere",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Catalogued as Wehrmacht officer's breeches, 1933–45."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 2,
+        "durability": 160,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Stiefelhose für Offiziere der Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/LRKJ4K3WNMT4YGYOX2MXTLK4HDW3K74B",
+          "note": "Inv. U 74/12, 1933–45"
+        },
+        {
+          "title": "Stiefelhose für Offiziere der Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/7GBSTH5E5FD7JFE4KTPFO6U3X7COLETR",
+          "note": "Inv. U 74/13, 1933–45"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_officer_breeches.geo.json",
+        "texture": "textures/models/armor/de_officer_breeches.png",
+        "blockbench": "art/blockbench/clothing/de_officer_breeches.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_riding_boots",
+      "category": "uniform",
+      "historical_name": "Reitstiefel",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Officer's tall riding boots; catalogued examples undated (WWII association). Adoption date not sourced."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Boots, Reitstiefel: Officer's (modified)",
+          "institution": "Imperial War Museums",
+          "url": "https://www.iwm.org.uk/collections/item/object/30101028",
+          "note": "UNI 12902; taller and better made than the marching boot"
+        },
+        {
+          "title": "Schwarze Herren-Reitstiefel",
+          "institution": "Deutsches Schuhmuseum Hauenstein",
+          "url": "https://nat.museum-digital.de/object/1614352",
+          "note": "Inv. 11580-2018; 46 cm, officer stamp \"W\" on the sole"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_riding_boots.geo.json",
+        "texture": "textures/models/armor/de_riding_boots.png",
+        "blockbench": "art/blockbench/clothing/de_riding_boots.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_general_greatcoat",
+      "category": "uniform",
+      "historical_name": "Mantel für Generale",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Officer's greatcoat records dated 1935 and 1940; the general's red lapel facings are not yet backed by a catalogue record."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 220,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Mantel für Offiziere der Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/M6GMQGZAIV4RTBWWPWVPXR6GGGNTFFNF",
+          "note": "Inv. U 2018/61, 1935; field grey with green collar"
+        },
+        {
+          "title": "Mantel für Offiziere und Portepeeunteroffiziere der Wehrmacht, Eigenanfertigung",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/IFACT6UL7TUCFA7KG4IBHNM46AIBMMTN",
+          "note": "Inv. U 63/15, 1940"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_general_greatcoat.geo.json",
+        "texture": "textures/models/armor/de_general_greatcoat.png",
+        "blockbench": "art/blockbench/clothing/de_general_greatcoat.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_panzer_trousers",
+      "category": "uniform",
+      "historical_name": "Panzerhose M1934",
+      "availability": {
+        "introduced": "1934",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Part of the 1934 armoured troops' special uniform (IWM)."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 2,
+        "durability": 150,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Trousers, M1934 Panzerhose: O/Rs, Panzertruppe, German Army",
+          "institution": "Imperial War Museums",
+          "url": "https://www.iwm.org.uk/collections/item/object/30100797",
+          "note": "UNI 12870; black wool, tapered ankles with ties"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_panzer_trousers.geo.json",
+        "texture": "textures/models/armor/de_panzer_trousers.png",
+        "blockbench": "art/blockbench/clothing/de_panzer_trousers.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_lw_service_tunic",
+      "category": "uniform",
+      "historical_name": "Tuchrock der Luftwaffe",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Luftwaffe cloth tunic; catalogued example dated before 1945. Adoption date not sourced."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 170,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Uniformjacke (Oberleutnant der Luftwaffe), Deutsches Reich, vor 1945",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://global.museum-digital.org/object/1692838",
+          "note": "Inv. 212357; blue-grey wool, four patch pockets, four front buttons"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_lw_service_tunic.geo.json",
+        "texture": "textures/models/armor/de_lw_service_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_lw_service_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_lw_trousers",
+      "category": "uniform",
+      "historical_name": "Tuchhose der Luftwaffe",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Straight blue-grey trousers of the Luftwaffe uniform. No separate catalogue record found yet."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 2,
+        "durability": 150,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "PENDING: Luftwaffe cloth trousers catalogue record",
+          "institution": "",
+          "url": "",
+          "note": "Matches the blue-grey tunic, Museum Berlin-Karlshorst inv. 212357"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_lw_trousers.geo.json",
+        "texture": "textures/models/armor/de_lw_trousers.png",
+        "blockbench": "art/blockbench/clothing/de_lw_trousers.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_lw_flight_jacket",
+      "category": "uniform",
+      "historical_name": "Fliegerjacke",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime"
+        ],
+        "note": "NASM: standard flying jacket from 1943."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 160,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Jacket, Flying, Luftwaffe",
+          "institution": "Smithsonian National Air and Space Museum",
+          "url": "https://airandspace.si.edu/collection-objects/jacket-flying-luftwaffe/nasm_A19760916000",
+          "note": "A19760916000"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_lw_flight_jacket.geo.json",
+        "texture": "textures/models/armor/de_lw_flight_jacket.png",
+        "blockbench": "art/blockbench/clothing/de_lw_flight_jacket.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_lw_flying_boots",
+      "category": "uniform",
+      "historical_name": "Fliegerstiefel",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Sheepskin-lined flying boots. Catalogue record and adoption date not found yet."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 140,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "PENDING: Luftwaffe flying boots catalogue record",
+          "institution": "",
+          "url": "",
+          "note": "Visual reference still needed"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_lw_flying_boots.geo.json",
+        "texture": "textures/models/armor/de_lw_flying_boots.png",
+        "blockbench": "art/blockbench/clothing/de_lw_flying_boots.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_km_sailor_jumper",
+      "category": "uniform",
+      "historical_name": "Matrosenhemd",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Kriegsmarine sailor's shirt, catalogued 1933–45."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 150,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Kriegsmarine sailor's shirt, museum record",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/GQQUOHC5ISMSOQZ554QNUJXYOBRR4VWW",
+          "note": "Inv. 1989/939.3, 1933–45"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_km_sailor_jumper.geo.json",
+        "texture": "textures/models/armor/de_km_sailor_jumper.png",
+        "blockbench": "art/blockbench/clothing/de_km_sailor_jumper.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_km_sailor_trousers",
+      "category": "uniform",
+      "historical_name": "Matrosenhose",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Bell-bottom sailor's trousers with a buttoned front flap. No separate catalogue record found yet."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 2,
+        "durability": 140,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "PENDING: Kriegsmarine sailor's trousers catalogue record",
+          "institution": "",
+          "url": "",
+          "note": "Worn with the sailor's shirt, DHM 1989/939.3"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_km_sailor_trousers.geo.json",
+        "texture": "textures/models/armor/de_km_sailor_trousers.png",
+        "blockbench": "art/blockbench/clothing/de_km_sailor_trousers.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_km_officer_jacket",
+      "category": "uniform",
+      "historical_name": "Jackett für Offiziere der Kriegsmarine",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Double-breasted reefer jacket. Only the mess jacket and raincoat were found in catalogues so far."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 170,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "PENDING: Kriegsmarine officer's reefer jacket catalogue record",
+          "institution": "",
+          "url": "",
+          "note": "Related: Messejacke für Offiziere der Kriegsmarine, DHM U 2017/9 (brass buttons, gold braid)"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_km_officer_jacket.geo.json",
+        "texture": "textures/models/armor/de_km_officer_jacket.png",
+        "blockbench": "art/blockbench/clothing/de_km_officer_jacket.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_m44_field_tunic",
+      "category": "uniform",
+      "historical_name": "Feldbluse M1944",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Short late-war field blouse."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 140,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Dienstanzug eines Unteroffiziers der Feldgendarmerie, Bahnhofswache – Feldbluse M 44",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/IGC33QZIOJUX6DNSQGPIWHYBQM4DU5C6",
+          "note": "Inv. U 93/246, 1944–45; waist length"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_m44_field_tunic.geo.json",
+        "texture": "textures/models/armor/de_m44_field_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_m44_field_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_ankle_boots_gaiters",
+      "category": "uniform",
+      "historical_name": "Schnürschuhe mit Gamaschen",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Ankle boots were older; the canvas gaiters (Gamaschen 43) were worn from 1943."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 160,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Schnürschuhe (ein Paar), Wehrmacht ?",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/TXDDV3IA6W6DJOQCYZVDF2WSFMZLAUKW",
+          "note": "Inv. U 74/8, c. 1930"
+        },
+        {
+          "title": "Gamaschen, militärisch, aus Segeltuch (Gamaschen 43)",
+          "institution": "Heimathaus Borghorst",
+          "url": "https://global.museum-digital.org/object/4269178",
+          "note": "Inv. 2026-0579; canvas, two leather straps"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_ankle_boots_gaiters.geo.json",
+        "texture": "textures/models/armor/de_ankle_boots_gaiters.png",
+        "blockbench": "art/blockbench/clothing/de_ankle_boots_gaiters.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_mountain_boots",
+      "category": "uniform",
+      "historical_name": "Bergschuhe",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Catalogued example dated to the 1940s."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Dunkelbrauner Stiefel der Gebirgstruppe, Zweiter Weltkrieg",
+          "institution": "Deutsches Schuhmuseum Hauenstein",
+          "url": "https://global.museum-digital.org/object/1809495",
+          "note": "Inv. 5916-2018; lace-up, hobnailed sole"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_mountain_boots.geo.json",
+        "texture": "textures/models/armor/de_mountain_boots.png",
+        "blockbench": "art/blockbench/clothing/de_mountain_boots.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_winter_parka",
+      "category": "uniform",
+      "historical_name": "Winteranzug, Jacke",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Padded reversible winter suit of 1942–45; modelled white side out."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 4,
+        "durability": 180,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Kopfhaube zum Winteranzug, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/6O5GDW3DYXPKOPQCFZNJZI2HM6NTBKS2",
+          "note": "Inv. U 94/95, 1942–45"
+        },
+        {
+          "title": "Handschuhe zum Winteranzug, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/6DZ6OBL7MH5KTZHVKRUVUGK7FCPWRANR",
+          "note": "Inv. U 94/98.a-b, 1944"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_winter_parka.geo.json",
+        "texture": "textures/models/armor/de_winter_parka.png",
+        "blockbench": "art/blockbench/clothing/de_winter_parka.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_winter_trousers",
+      "category": "uniform",
+      "historical_name": "Winteranzug, Hose",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Trousers of the 1942–45 padded reversible winter suit; modelled white side out."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 3,
+        "durability": 160,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Kopfhaube zum Winteranzug, Wehrmacht",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/6O5GDW3DYXPKOPQCFZNJZI2HM6NTBKS2",
+          "note": "Inv. U 94/95; same suit"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_winter_trousers.geo.json",
+        "texture": "textures/models/armor/de_winter_trousers.png",
+        "blockbench": "art/blockbench/clothing/de_winter_trousers.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_dak_tropical_tunic",
+      "category": "uniform",
+      "historical_name": "Tropenrock",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Afrikakorps tropical tunic of 1941."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 150,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Afrikakorps tropical tunic, museum record",
+          "institution": "Australian War Memorial",
+          "url": "https://www.awm.gov.au/collection/C962638",
+          "note": "REL28965"
+        },
+        {
+          "title": "Afrikakorps tropical tunic, museum record",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/EJJSB2HQOWDESGQJN3LWBGL3BOCUIEVY",
+          "note": "Inv. U 2003/16"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_dak_tropical_tunic.geo.json",
+        "texture": "textures/models/armor/de_dak_tropical_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_dak_tropical_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_dak_trousers",
+      "category": "uniform",
+      "historical_name": "Tropenhose",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Afrikakorps other ranks' trousers of 1941."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 2,
+        "durability": 140,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Hose für Mannschaften vom Afrikakorps, Deutsches Reich",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/PKFBNPQWAZTB6Z4PJQ6NA7UVPXOLGUPE",
+          "note": "Inv. U 62/201, 1941"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_dak_trousers.geo.json",
+        "texture": "textures/models/armor/de_dak_trousers.png",
+        "blockbench": "art/blockbench/clothing/de_dak_trousers.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    },
+    {
+      "id": "de_medic_tunic",
+      "category": "uniform",
+      "historical_name": "Feldbluse mit Rot-Kreuz-Armbinde",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Field tunic worn by medical personnel with the Red Cross armband."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 3,
+        "durability": 160,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Rot-Kreuz-Armbinde",
+          "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+          "url": "https://www.deutsche-digitale-bibliothek.de/item/TNUAZBUPBXNFXXA3N3BBYKPLEW2IZILS",
+          "note": "Inv. 1988/929.3.56, c. 1940; white with red cross"
+        },
+        {
+          "title": "Feldbluse eines Oberfeldwebels der Artillerie der Wehrmacht",
+          "institution": "Museum Berlin-Karlshorst",
+          "url": "https://nat.museum-digital.de/object/941583",
+          "note": "Inv. 207418; the tunic pattern"
+        }
+      ],
+      "country": "germany",
+      "behavior": "clothing",
+      "model": {
+        "model": "geo/armor/de_medic_tunic.geo.json",
+        "texture": "textures/models/armor/de_medic_tunic.png",
+        "blockbench": "art/blockbench/clothing/de_medic_tunic.bbmodel"
+      },
+      "integrations": [
+        "recruits",
+        "workers"
+      ]
+    }
+  ]
+}

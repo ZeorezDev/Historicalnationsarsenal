@@ -1,0 +1,24 @@
+{
+ "finish": "pixel",
+ "ao": 0.3,
+ "bevel": 0.6,
+ "vary": 0.01,
+ "seed": 62,
+ "materials": [
+  {
+   "match": "sole|heel",
+   "material": "matte",
+   "color": "#2a221c"
+  },
+  {
+   "match": "spur_strap",
+   "material": "leather",
+   "color": "#1a1a1a"
+  },
+  {
+   "match": ".*",
+   "material": "leather",
+   "color": "#121212"
+  }
+ ]
+}

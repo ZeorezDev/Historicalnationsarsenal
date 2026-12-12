@@ -1,0 +1,296 @@
+{
+ "subject": "German Army officer's peaked cap (Schirmmuetze): field-grey saddle crown, dark green band, piping, black peak, silver chin cords",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#5f6650",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "band",
+   "from": [
+    -4.2,
+    30.0,
+    -4.2
+   ],
+   "to": [
+    4.2,
+    31.7,
+    4.2
+   ],
+   "parent": "head",
+   "inflate": 0.1
+  },
+  {
+   "name": "crown_body",
+   "from": [
+    -4.4,
+    31.7,
+    -4.4
+   ],
+   "to": [
+    4.4,
+    32.6,
+    4.4
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "crown_top",
+   "from": [
+    -5.1,
+    32.6,
+    -5.3
+   ],
+   "to": [
+    5.1,
+    33.4,
+    4.8
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "crown_saddle",
+   "from": [
+    -4.7,
+    33.4,
+    -5.5
+   ],
+   "to": [
+    4.7,
+    34.7,
+    -3.9
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "peak",
+   "from": [
+    -3.9,
+    29.5,
+    -7.1
+   ],
+   "to": [
+    3.9,
+    30.1,
+    -4.2
+   ],
+   "parent": "head",
+   "rotation": [
+    -22,
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    30,
+    -4.2
+   ]
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "piping_crown",
+    "from": [
+     -5.15,
+     32.55,
+     -5.35
+    ],
+    "to": [
+     5.15,
+     32.75,
+     4.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "piping_band",
+    "from": [
+     -4.35,
+     31.6,
+     -4.35
+    ],
+    "to": [
+     4.35,
+     31.8,
+     4.35
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "piping_band_low",
+    "from": [
+     -4.35,
+     29.95,
+     -4.35
+    ],
+    "to": [
+     4.35,
+     30.15,
+     4.35
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "chin_cord",
+    "from": [
+     -3.9,
+     30.25,
+     -4.65
+    ],
+    "to": [
+     3.9,
+     30.65,
+     -4.35
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "cord_button",
+    "from": [
+     3.45,
+     29.95,
+     -4.7
+    ],
+    "to": [
+     4.45,
+     30.95,
+     -4.3
+    ],
+    "parent": "head",
+    "mirror": true
+   },
+   {
+    "name": "cockade",
+    "from": [
+     -0.6,
+     30.4,
+     -4.7
+    ],
+    "to": [
+     0.6,
+     31.5,
+     -4.3
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "wreath",
+    "from": [
+     -1.2,
+     30.3,
+     -4.6
+    ],
+    "to": [
+     1.2,
+     31.6,
+     -4.35
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "crown_seam",
+    "from": [
+     4.4,
+     31.7,
+     -0.2
+    ],
+    "to": [
+     4.55,
+     32.6,
+     0.2
+    ],
+    "parent": "head",
+    "mirror": true
+   },
+   {
+    "name": "peak_under",
+    "from": [
+     -3.7,
+     29.35,
+     -6.9
+    ],
+    "to": [
+     3.7,
+     29.5,
+     -4.3
+    ],
+    "parent": "head",
+    "rotation": [
+     -22,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     30,
+     -4.2
+    ]
+   }
+  ]
+ ],
+ "thicken": "piping|chin_cord|cord_button|cockade|wreath|crown_seam",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 21,
+  "materials": [
+   {
+    "match": "chin_cord|cord_button",
+    "material": "metal",
+    "color": "#b9bcb8"
+   },
+   {
+    "match": "cockade",
+    "material": "metal",
+    "color": "#a8a8a0"
+   },
+   {
+    "match": "wreath",
+    "material": "metal",
+    "color": "#8c8e86"
+   },
+   {
+    "match": "piping",
+    "material": "matte",
+    "color": "#e6e4d8"
+   },
+   {
+    "match": "peak",
+    "material": "leather",
+    "color": "#141414"
+   },
+   {
+    "match": "band",
+    "material": "matte",
+    "color": "#2f3d33"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#5f6650",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#4b5140",
+      "density": 0.07
+     }
+    ]
+   }
+  ]
+ },
+ "id": "de_officer_visor_cap"
+}

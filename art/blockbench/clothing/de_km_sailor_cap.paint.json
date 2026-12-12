@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 82,
+ "materials": [
+  {
+   "match": "cockade",
+   "material": "metal",
+   "color": "#c9a24a"
+  },
+  {
+   "match": "tally|ribbon",
+   "material": "matte",
+   "color": "#0f0f12"
+  },
+  {
+   "match": "piping|seam",
+   "material": "matte",
+   "color": "#2a3044"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#1f2433",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#181c28",
+     "density": 0.05
+    }
+   ]
+  }
+ ]
+}

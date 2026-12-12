@@ -1,0 +1,88 @@
+{
+ "file": "uniforms.json",
+ "items": [
+  {
+   "id": "de_m43_field_tunic",
+   "category": "uniform",
+   "historical_name": "Feldbluse M1943",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Wartime simplification: collar in the body colour, pockets without pleats."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 150,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Feldbluse M 43, museum record",
+     "institution": "Gedenkstätte Seelower Höhen",
+     "url": "https://brandenburg.museum-digital.de/object/1439",
+     "note": "Inv. I/27"
+    },
+    {
+     "title": "German Army M43 tunic, museum record",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/collection/C104954",
+     "note": "REL/02702A"
+    }
+   ],
+   "en": [
+    "Field Tunic M1943",
+    "Wartime field tunic in a greyer cloth, with the collar in the body colour and plain patch pockets."
+   ],
+   "tr": [
+    "Sahra Ceketi M1943",
+    "Daha gri kumaştan, yakası gövdeyle aynı renkte ve düz cepli savaş dönemi sahra ceketi."
+   ]
+  },
+  {
+   "id": "de_panzer_wrap_jacket",
+   "category": "uniform",
+   "historical_name": "Feldjacke der Panzertruppe M1934",
+   "availability": {
+    "introduced": "1934",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Part of the 1934 armoured troops' special uniform (IWM label for UNI 12870)."
+   },
+   "gameplay": {
+    "slot": "chest",
+    "protection": 3,
+    "durability": 160,
+    "equip_sound": "leather",
+    "repair_item": "minecraft:leather"
+   },
+   "references": [
+    {
+     "title": "Wehrmacht armored forces jacket",
+     "institution": "National Museum of the History of Ukraine in the Second World War",
+     "url": "https://mail.warmuseum.kyiv.ua/en/collection/show/wehrmacht-armored-forces-jacket",
+     "note": "КН-10821; 1939 example; black wool, short double-breasted, wide lapels, no outside pockets"
+    },
+    {
+     "title": "Schwarze Feldjacke für einen Soldaten der Panzertruppe der Wehrmacht, Deutsches Reich",
+     "institution": "Deutsches Historisches Museum (via Deutsche Digitale Bibliothek)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/WMD2CCYA55W2AVC3XME5QX5WPAEREPCL",
+     "note": "Inv. U 62/84, 1939–45"
+    }
+   ],
+   "en": [
+    "Panzer Wrap Jacket",
+    "Short black double-breasted jacket of the armoured troops, cut without outside pockets to avoid snagging inside vehicles."
+   ],
+   "tr": [
+    "Zırhlı Birlik Ceketi",
+    "Araç içinde takılmaması için dış cepsiz dikilmiş, zırhlı birliklerin kısa, siyah, kruvaze ceketi."
+   ]
+  }
+ ]
+}

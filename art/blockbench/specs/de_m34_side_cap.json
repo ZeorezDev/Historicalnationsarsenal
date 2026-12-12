@@ -1,0 +1,207 @@
+{
+ "subject": "German Army field-grey side cap (Feldmuetze), boat shaped, worn on a Minecraft head",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#5f6650",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "cap_body",
+   "from": [
+    -4.1,
+    30.4,
+    -4.5
+   ],
+   "to": [
+    4.1,
+    32.4,
+    4.5
+   ],
+   "parent": "head",
+   "inflate": 0.2
+  },
+  {
+   "name": "crown_ridge",
+   "from": [
+    -2.4,
+    32.4,
+    -4.3
+   ],
+   "to": [
+    2.4,
+    33.6,
+    4.3
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "crown_shoulder",
+   "from": [
+    2.4,
+    32.4,
+    -4.2
+   ],
+   "to": [
+    3.6,
+    33.0,
+    4.2
+   ],
+   "parent": "head",
+   "mirror": true
+  },
+  {
+   "name": "curtain",
+   "from": [
+    4.3,
+    30.3,
+    -4.5
+   ],
+   "to": [
+    4.9,
+    32.0,
+    4.5
+   ],
+   "parent": "head",
+   "mirror": true
+  },
+  {
+   "name": "curtain_back",
+   "from": [
+    -4.3,
+    30.3,
+    4.6
+   ],
+   "to": [
+    4.3,
+    31.8,
+    5.1
+   ],
+   "parent": "head"
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "curtain_front",
+    "from": [
+     0.9,
+     30.3,
+     -5.1
+    ],
+    "to": [
+     4.3,
+     31.6,
+     -4.6
+    ],
+    "parent": "head",
+    "mirror": true
+   },
+   {
+    "name": "notch_shadow",
+    "from": [
+     -0.9,
+     30.6,
+     -4.9
+    ],
+    "to": [
+     0.9,
+     31.0,
+     -4.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "cockade",
+    "from": [
+     -0.6,
+     31.1,
+     -5.0
+    ],
+    "to": [
+     0.6,
+     32.3,
+     -4.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "seam_top",
+    "from": [
+     -0.3,
+     33.6,
+     -4.3
+    ],
+    "to": [
+     0.3,
+     33.8,
+     4.3
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "stitch",
+    "from": [
+     4.9,
+     31.1,
+     -3.8
+    ],
+    "to": [
+     5.0,
+     31.3,
+     3.8
+    ],
+    "parent": "head",
+    "mirror": true
+   }
+  ]
+ ],
+ "thicken": "curtain|cockade|notch|seam|stitch",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 34,
+  "materials": [
+   {
+    "match": "cockade",
+    "material": "metal",
+    "color": "#9a9a92"
+   },
+   {
+    "match": "notch|stitch",
+    "material": "matte",
+    "color": "#4b5140"
+   },
+   {
+    "match": "curtain",
+    "material": "matte",
+    "color": "#5a614b"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#5f6650",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#4b5140",
+      "density": 0.08
+     }
+    ]
+   }
+  ]
+ },
+ "id": "de_m34_side_cap"
+}

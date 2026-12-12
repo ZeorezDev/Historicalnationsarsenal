@@ -1,0 +1,29 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 0.7,
+ "vary": 0.015,
+ "seed": 119,
+ "materials": [
+  {
+   "match": "toe_cap",
+   "material": "matte",
+   "color": "#2a2a2c"
+  },
+  {
+   "match": "tread|sole|heel",
+   "material": "matte",
+   "color": "#121213"
+  },
+  {
+   "match": "roll|ridge|tab|seam",
+   "material": "matte",
+   "color": "#262628"
+  },
+  {
+   "match": ".*",
+   "material": "leather",
+   "color": "#1c1c1e"
+  }
+ ]
+}

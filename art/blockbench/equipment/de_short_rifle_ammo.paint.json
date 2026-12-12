@@ -1,0 +1,29 @@
+{
+ "finish": "pixel",
+ "ao": 0.5,
+ "bevel": 0.8,
+ "vary": 0.03,
+ "seed": 44,
+ "materials": [
+  {
+   "match": "label",
+   "material": "cloth",
+   "color": "#cfc7a8"
+  },
+  {
+   "match": "bullet",
+   "material": "metal",
+   "color": "#5a5c5e"
+  },
+  {
+   "match": "case|neck",
+   "material": "metal",
+   "color": "#6f6a52"
+  },
+  {
+   "match": ".",
+   "material": "cloth",
+   "color": "#5e6450"
+  }
+ ]
+}

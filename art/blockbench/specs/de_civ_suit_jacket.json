@@ -1,0 +1,374 @@
+{
+ "id": "de_civ_suit_jacket",
+ "subject": "German men's 1930s double-breasted suit jacket in dark brown wool with wide peak lapels, two rows of buttons, breast welt pocket and flapped hip pockets, worn with shirt and tie",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#3e3229",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    12.5,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.3
+  },
+  {
+   "name": "hem",
+   "from": [
+    -4,
+    10.6,
+    -2
+   ],
+   "to": [
+    4,
+    12.5,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.42
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.2,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.35
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.2,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.35
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "lapel_right",
+    "from": [
+     0.4,
+     18.4,
+     -2.75
+    ],
+    "to": [
+     3.9,
+     23.6,
+     -2.45
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -16
+    ],
+    "origin": [
+     2.1,
+     21,
+     -2.6
+    ]
+   },
+   {
+    "name": "lapel_left",
+    "from": [
+     -3.9,
+     18.4,
+     -2.75
+    ],
+    "to": [
+     -0.4,
+     23.6,
+     -2.45
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     16
+    ],
+    "origin": [
+     -2.1,
+     21,
+     -2.6
+    ]
+   },
+   {
+    "name": "shirt_vee",
+    "from": [
+     -1.2,
+     19.0,
+     -2.55
+    ],
+    "to": [
+     1.2,
+     24.0,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "tie",
+    "from": [
+     -0.5,
+     17.6,
+     -2.8
+    ],
+    "to": [
+     0.5,
+     23.6,
+     -2.55
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar",
+    "from": [
+     -3.2,
+     23.2,
+     1.0
+    ],
+    "to": [
+     3.2,
+     24.5,
+     2.4
+    ],
+    "parent": "body",
+    "inflate": 0.3
+   },
+   {
+    "name": "breast_welt",
+    "from": [
+     -3.4,
+     19.6,
+     -2.75
+    ],
+    "to": [
+     -1.4,
+     20.1,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pocket_square",
+    "from": [
+     -3.1,
+     20.1,
+     -2.7
+    ],
+    "to": [
+     -2.1,
+     20.7,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_12_right",
+    "from": [
+     1.4,
+     12.4,
+     -2.75
+    ],
+    "to": [
+     2.4,
+     13.4,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_12_left",
+    "from": [
+     -2.4,
+     12.4,
+     -2.75
+    ],
+    "to": [
+     -1.4,
+     13.4,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_14_right",
+    "from": [
+     1.4,
+     14.8,
+     -2.75
+    ],
+    "to": [
+     2.4,
+     15.8,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_14_left",
+    "from": [
+     -2.4,
+     14.8,
+     -2.75
+    ],
+    "to": [
+     -1.4,
+     15.8,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_flap_right",
+    "from": [
+     1.2,
+     11.2,
+     -2.8
+    ],
+    "to": [
+     3.9,
+     12.0,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hip_flap_left",
+    "from": [
+     -3.9,
+     11.2,
+     -2.8
+    ],
+    "to": [
+     -1.2,
+     12.0,
+     -2.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sleeve_button_right",
+    "from": [
+     6.6,
+     12.4,
+     -2.6
+    ],
+    "to": [
+     7.6,
+     13.4,
+     -2.3
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "sleeve_button_left",
+    "from": [
+     -7.6,
+     12.4,
+     -2.6
+    ],
+    "to": [
+     -6.6,
+     13.4,
+     -2.3
+    ],
+    "parent": "left_arm"
+   }
+  ]
+ ],
+ "thicken": "lapel|shirt|tie|welt|pocket_square|button|flap",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 101,
+  "materials": [
+   {
+    "match": "tie",
+    "material": "matte",
+    "color": "#6b2a2a"
+   },
+   {
+    "match": "shirt|pocket_square",
+    "material": "matte",
+    "color": "#e4e2d8"
+   },
+   {
+    "match": "button",
+    "material": "metal",
+    "color": "#2a211b"
+   },
+   {
+    "match": "lapel|flap|welt",
+    "material": "matte",
+    "color": "#463930"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#3e3229",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#352a22",
+      "density": 0.06
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "id": "de_carpenter_trousers",
+ "subject": "German carpenter's black corduroy bell-bottom work trousers (Zunfthose) with a front flap closure of pearl buttons and wide flared legs",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#1c1c1e",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "waistband",
+   "from": [
+    -4,
+    11.2,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.28
+  },
+  {
+   "name": "leg_right",
+   "from": [
+    -0.1,
+    4.0,
+    -2
+   ],
+   "to": [
+    3.9,
+    12,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "leg_left",
+   "from": [
+    -3.9,
+    4.0,
+    -2
+   ],
+   "to": [
+    0.1,
+    12,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.25
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "bell_right",
+    "from": [
+     -0.1,
+     0.2,
+     -2
+    ],
+    "to": [
+     3.9,
+     4.2,
+     2
+    ],
+    "parent": "right_leg",
+    "inflate": 0.75
+   },
+   {
+    "name": "hem_right",
+    "from": [
+     -0.1,
+     0.2,
+     -2
+    ],
+    "to": [
+     3.9,
+     0.8,
+     2
+    ],
+    "parent": "right_leg",
+    "inflate": 0.85
+   },
+   {
+    "name": "ruler_pocket_right",
+    "from": [
+     3.9,
+     5.0,
+     -0.8
+    ],
+    "to": [
+     4.3,
+     10.0,
+     0.8
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "bell_left",
+    "from": [
+     -3.9,
+     0.2,
+     -2
+    ],
+    "to": [
+     0.1,
+     4.2,
+     2
+    ],
+    "parent": "left_leg",
+    "inflate": 0.75
+   },
+   {
+    "name": "hem_left",
+    "from": [
+     -3.9,
+     0.2,
+     -2
+    ],
+    "to": [
+     0.1,
+     0.8,
+     2
+    ],
+    "parent": "left_leg",
+    "inflate": 0.85
+   },
+   {
+    "name": "ruler_pocket_left",
+    "from": [
+     -4.3,
+     5.0,
+     -0.8
+    ],
+    "to": [
+     -3.9,
+     10.0,
+     0.8
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "front_flap",
+    "from": [
+     -2.8,
+     8.4,
+     -2.6
+    ],
+    "to": [
+     2.8,
+     11.8,
+     -2.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_1",
+    "from": [
+     -2.7,
+     9.0,
+     -2.9
+    ],
+    "to": [
+     -1.7000000000000002,
+     10.0,
+     -2.65
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_2",
+    "from": [
+     -2.7,
+     10.6,
+     -2.9
+    ],
+    "to": [
+     -1.7000000000000002,
+     11.6,
+     -2.65
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_1",
+    "from": [
+     1.7000000000000002,
+     9.0,
+     -2.9
+    ],
+    "to": [
+     2.7,
+     10.0,
+     -2.65
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "button_2",
+    "from": [
+     1.7000000000000002,
+     10.6,
+     -2.9
+    ],
+    "to": [
+     2.7,
+     11.6,
+     -2.65
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt_loop_right",
+    "from": [
+     3.0,
+     11.0,
+     -2.55
+    ],
+    "to": [
+     3.6,
+     12.4,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt_loop_left",
+    "from": [
+     -3.6,
+     11.0,
+     -2.55
+    ],
+    "to": [
+     -3.0,
+     12.4,
+     -2.3
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "front_flap|button|ruler_pocket|belt_loop",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 122,
+  "materials": [
+   {
+    "match": "button",
+    "material": "metal",
+    "color": "#e2ded2"
+   },
+   {
+    "match": "flap|pocket|hem|loop",
+    "material": "matte",
+    "color": "#262628"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#1c1c1e",
+    "pattern": [
+     {
+      "type": "stripes",
+      "color": "#141416"
+     }
+    ]
+   }
+  ]
+ }
+}

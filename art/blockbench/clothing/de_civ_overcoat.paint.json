@@ -1,0 +1,36 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 91,
+ "materials": [
+  {
+   "match": "scarf",
+   "material": "matte",
+   "color": "#7c2e2a"
+  },
+  {
+   "match": "lapel|collar|flap|welt|fly",
+   "material": "matte",
+   "color": "#74746f"
+  },
+  {
+   "match": "vent",
+   "material": "matte",
+   "color": "#585854"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#6a6a66",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#5a5a56",
+     "density": 0.07
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "id": "de_km_sailor_jumper",
+ "subject": "Kriegsmarine sailor's navy blue jumper: wide square collar with white border stripes lying across the back, V neck with striped undershirt, black scarf knot",
+ "texture": [
+  64,
+  64
+ ],
+ "fill": "#1f2433",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_arm",
+   "origin": [
+    5,
+    22,
+    0
+   ]
+  },
+  {
+   "name": "left_arm",
+   "origin": [
+    -5,
+    22,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "torso",
+   "from": [
+    -4,
+    11.4,
+    -2
+   ],
+   "to": [
+    4,
+    24,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.35
+  },
+  {
+   "name": "waist_band",
+   "from": [
+    -4,
+    10.6,
+    -2
+   ],
+   "to": [
+    4,
+    11.8,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.45
+  },
+  {
+   "name": "sleeve_right",
+   "from": [
+    4,
+    13.0,
+    -2
+   ],
+   "to": [
+    8,
+    24,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.38
+  },
+  {
+   "name": "sleeve_left",
+   "from": [
+    -8,
+    13.0,
+    -2
+   ],
+   "to": [
+    -4,
+    24,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.38
+  },
+  {
+   "name": "cuff_right",
+   "from": [
+    4,
+    12.0,
+    -2
+   ],
+   "to": [
+    8,
+    13.4,
+    2
+   ],
+   "parent": "right_arm",
+   "inflate": 0.48
+  },
+  {
+   "name": "cuff_left",
+   "from": [
+    -8,
+    12.0,
+    -2
+   ],
+   "to": [
+    -4,
+    13.4,
+    2
+   ],
+   "parent": "left_arm",
+   "inflate": 0.48
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "square_collar_back",
+    "from": [
+     -3.7,
+     17.6,
+     2.35
+    ],
+    "to": [
+     3.7,
+     24.3,
+     2.65
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "vee_insert",
+    "from": [
+     -1.5,
+     19.4,
+     -2.55
+    ],
+    "to": [
+     1.5,
+     24.0,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "scarf_knot",
+    "from": [
+     -0.7,
+     18.4,
+     -2.85
+    ],
+    "to": [
+     0.7,
+     19.6,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_side_right",
+    "from": [
+     1.2,
+     18.8,
+     -2.75
+    ],
+    "to": [
+     3.9,
+     24.3,
+     -2.45
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -16
+    ],
+    "origin": [
+     2.5,
+     21.5,
+     -2.6
+    ]
+   },
+   {
+    "name": "collar_side_left",
+    "from": [
+     -3.9,
+     18.8,
+     -2.75
+    ],
+    "to": [
+     -1.2,
+     24.3,
+     -2.45
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     16
+    ],
+    "origin": [
+     -2.5,
+     21.5,
+     -2.6
+    ]
+   },
+   {
+    "name": "collar_shoulder_right",
+    "from": [
+     2.6,
+     24.0,
+     -2.4
+    ],
+    "to": [
+     3.9,
+     24.5,
+     2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_shoulder_left",
+    "from": [
+     -3.9,
+     24.0,
+     -2.4
+    ],
+    "to": [
+     -2.6,
+     24.5,
+     2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "scarf_tail_right",
+    "from": [
+     0.15,
+     15.8,
+     -2.75
+    ],
+    "to": [
+     0.85,
+     18.5,
+     -2.5
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     8
+    ],
+    "origin": [
+     0.5,
+     17,
+     -2.6
+    ]
+   },
+   {
+    "name": "scarf_tail_left",
+    "from": [
+     -0.85,
+     15.8,
+     -2.75
+    ],
+    "to": [
+     -0.15,
+     18.5,
+     -2.5
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -8
+    ],
+    "origin": [
+     -0.5,
+     17,
+     -2.6
+    ]
+   },
+   {
+    "name": "cuff_button_right",
+    "from": [
+     6.45,
+     12.45,
+     -2.6
+    ],
+    "to": [
+     7.45,
+     13.45,
+     -2.35
+    ],
+    "parent": "right_arm"
+   },
+   {
+    "name": "cuff_button_left",
+    "from": [
+     -7.45,
+     12.45,
+     -2.6
+    ],
+    "to": [
+     -6.45,
+     13.45,
+     -2.35
+    ],
+    "parent": "left_arm"
+   },
+   {
+    "name": "collar_trim_back",
+    "from": [
+     -3.7,
+     17.6,
+     2.66
+    ],
+    "to": [
+     3.7,
+     18.4,
+     2.8
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_trim_back_upper",
+    "from": [
+     -3.7,
+     18.9,
+     2.66
+    ],
+    "to": [
+     3.7,
+     19.3,
+     2.8
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "vee_stripe_upper",
+    "from": [
+     -1.5,
+     22.4,
+     -2.62
+    ],
+    "to": [
+     1.5,
+     22.9,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "vee_stripe_lower",
+    "from": [
+     -1.5,
+     20.8,
+     -2.62
+    ],
+    "to": [
+     1.5,
+     21.3,
+     -2.5
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_trim_side_right",
+    "from": [
+     3.25,
+     18.4,
+     2.66
+    ],
+    "to": [
+     3.7,
+     24.3,
+     2.8
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "collar_trim_side_left",
+    "from": [
+     -3.7,
+     18.4,
+     2.66
+    ],
+    "to": [
+     -3.25,
+     24.3,
+     2.8
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "square_collar|vee_insert|scarf|collar_side|collar_shoulder|cuff_button|collar_trim|vee_stripe",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 81,
+  "materials": [
+   {
+    "match": "vee_stripe",
+    "material": "matte",
+    "color": "#1f2433"
+   },
+   {
+    "match": "collar_trim",
+    "material": "matte",
+    "color": "#e8e6dc"
+   },
+   {
+    "match": "square_collar|collar_side|collar_shoulder",
+    "material": "matte",
+    "color": "#1b2030"
+   },
+   {
+    "match": "vee_insert",
+    "material": "matte",
+    "color": "#e8e6dc"
+   },
+   {
+    "match": "scarf",
+    "material": "matte",
+    "color": "#0f0f12"
+   },
+   {
+    "match": "cuff_button",
+    "material": "metal",
+    "color": "#c9a24a"
+   },
+   {
+    "match": "waist_band|cuff",
+    "material": "matte",
+    "color": "#1b2030"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#1f2433",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#181c28",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ }
+}

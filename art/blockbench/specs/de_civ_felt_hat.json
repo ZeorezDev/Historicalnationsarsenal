@@ -1,0 +1,284 @@
+{
+ "id": "de_civ_felt_hat",
+ "subject": "German men's grey felt hat (fedora type) with a centre-dent crown, black ribbon band and a wide brim",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#6d6c66",
+ "bones": [
+  {
+   "name": "head",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "crown",
+   "from": [
+    -3.7,
+    31.2,
+    -3.7
+   ],
+   "to": [
+    3.7,
+    34.2,
+    3.7
+   ],
+   "parent": "head",
+   "inflate": 0.25
+  },
+  {
+   "name": "brim",
+   "from": [
+    -6.0,
+    30.6,
+    -6.2
+   ],
+   "to": [
+    6.0,
+    31.2,
+    5.8
+   ],
+   "parent": "head"
+  },
+  {
+   "name": "band",
+   "from": [
+    -3.7,
+    31.2,
+    -3.7
+   ],
+   "to": [
+    3.7,
+    32.2,
+    3.7
+   ],
+   "parent": "head",
+   "inflate": 0.38
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "crown_top_right",
+    "from": [
+     0.4,
+     34.2,
+     -3.3
+    ],
+    "to": [
+     3.5,
+     34.8,
+     3.3
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "crown_top_left",
+    "from": [
+     -3.5,
+     34.2,
+     -3.3
+    ],
+    "to": [
+     -0.4,
+     34.8,
+     3.3
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "dent",
+    "from": [
+     -0.4,
+     34.0,
+     -3.0
+    ],
+    "to": [
+     0.4,
+     34.3,
+     3.0
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "bow",
+    "from": [
+     3.9,
+     31.3,
+     -0.4
+    ],
+    "to": [
+     4.3,
+     32.1,
+     1.2
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_edge",
+    "from": [
+     -6.05,
+     30.55,
+     -6.25
+    ],
+    "to": [
+     6.05,
+     30.75,
+     5.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "pinch",
+    "from": [
+     -1.6,
+     33.2,
+     -4.05
+    ],
+    "to": [
+     1.6,
+     34.0,
+     -3.85
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_curl_right",
+    "from": [
+     5.2,
+     31.2,
+     -5.0
+    ],
+    "to": [
+     6.0,
+     31.6,
+     4.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_curl_left",
+    "from": [
+     -6.0,
+     31.2,
+     -5.0
+    ],
+    "to": [
+     -5.2,
+     31.6,
+     4.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "sweatband",
+    "from": [
+     -3.75,
+     30.9,
+     -3.75
+    ],
+    "to": [
+     3.75,
+     31.2,
+     3.75
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "brim_snap_front",
+    "from": [
+     -4.6,
+     30.3,
+     -6.4
+    ],
+    "to": [
+     4.6,
+     30.8,
+     -5.0
+    ],
+    "parent": "head",
+    "rotation": [
+     -10,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     30.6,
+     -5.0
+    ]
+   },
+   {
+    "name": "side_dent_right",
+    "from": [
+     3.85,
+     32.8,
+     -1.6
+    ],
+    "to": [
+     4.0,
+     33.8,
+     1.6
+    ],
+    "parent": "head"
+   },
+   {
+    "name": "side_dent_left",
+    "from": [
+     -4.0,
+     32.8,
+     -1.6
+    ],
+    "to": [
+     -3.85,
+     33.8,
+     1.6
+    ],
+    "parent": "head"
+   }
+  ]
+ ],
+ "thicken": "bow|brim_edge|dent|pinch|sweatband|side_dent",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 92,
+  "materials": [
+   {
+    "match": "band|bow",
+    "material": "matte",
+    "color": "#1c1c1e"
+   },
+   {
+    "match": "sweatband",
+    "material": "leather",
+    "color": "#5a3b24"
+   },
+   {
+    "match": "edge|dent|pinch",
+    "material": "matte",
+    "color": "#5e5d58"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#6d6c66",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#62615c",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ }
+}

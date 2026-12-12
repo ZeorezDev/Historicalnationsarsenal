@@ -1,0 +1,51 @@
+{
+ "finish": "pixel",
+ "ao": 0.45,
+ "bevel": 1.0,
+ "vary": 0.015,
+ "seed": 21,
+ "materials": [
+  {
+   "match": "chin_cord|cord_button",
+   "material": "metal",
+   "color": "#b9bcb8"
+  },
+  {
+   "match": "cockade",
+   "material": "metal",
+   "color": "#a8a8a0"
+  },
+  {
+   "match": "wreath",
+   "material": "metal",
+   "color": "#8c8e86"
+  },
+  {
+   "match": "piping",
+   "material": "matte",
+   "color": "#e6e4d8"
+  },
+  {
+   "match": "peak",
+   "material": "leather",
+   "color": "#141414"
+  },
+  {
+   "match": "band",
+   "material": "matte",
+   "color": "#2f3d33"
+  },
+  {
+   "match": ".*",
+   "material": "matte",
+   "color": "#5f6650",
+   "pattern": [
+    {
+     "type": "speckle",
+     "color": "#4b5140",
+     "density": 0.07
+    }
+   ]
+  }
+ ]
+}

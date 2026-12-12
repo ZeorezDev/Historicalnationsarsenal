@@ -1,0 +1,29 @@
+{
+ "finish": "pixel",
+ "ao": 0.5,
+ "bevel": 0.8,
+ "vary": 0.03,
+ "seed": 30,
+ "materials": [
+  {
+   "match": "lens",
+   "material": "metal",
+   "color": "#5f8496"
+  },
+  {
+   "match": "eyecup",
+   "material": "leather",
+   "color": "#1e1d1c"
+  },
+  {
+   "match": "rim|ring|lug|axle",
+   "material": "metal",
+   "color": "#45464a"
+  },
+  {
+   "match": ".",
+   "material": "metal",
+   "color": "#2b2b2a"
+  }
+ ]
+}

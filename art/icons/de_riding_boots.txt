@@ -1,0 +1,21 @@
+#! Riding boots
+o=#050505
+b=#121212
+l=#2c2c2c
+s=#2a221c
+................
+..oooo....oooo..
+..ollo....ollo..
+..obbo....obbo..
+..obbo....obbo..
+..oblo....oblo..
+..obbo....obbo..
+..obbo....obbo..
+..obbo....obbo..
+..oblo....oblo..
+.obbbo...obbbo..
+obbbbo..obbbbo..
+obbbbboobbbbbo..
+osssssoosssso...
+oooooo.ooooooo..
+................

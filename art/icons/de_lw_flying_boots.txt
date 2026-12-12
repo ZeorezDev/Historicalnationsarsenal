@@ -1,0 +1,21 @@
+#! Flying boots
+o=#0e0d0c
+b=#2b2a28
+l=#d8cdb4
+s=#1c1714
+................
+..oooo....oooo..
+..ollo....ollo..
+..obbo....obbo..
+..obbo....obbo..
+..oblo....oblo..
+..obbo....obbo..
+..obbo....obbo..
+..obbo....obbo..
+..oblo....oblo..
+.obbbo...obbbo..
+obbbbo..obbbbo..
+obbbbboobbbbbo..
+osssssoosssso...
+oooooo.ooooooo..
+................

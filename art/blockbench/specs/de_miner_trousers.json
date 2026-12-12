@@ -1,0 +1,285 @@
+{
+ "id": "de_miner_trousers",
+ "subject": "German coal miner's sand-coloured cotton work trousers with reinforced knees and a belt",
+ "texture": [
+  64,
+  32
+ ],
+ "fill": "#a99a76",
+ "bones": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "name": "right_leg",
+   "origin": [
+    1.9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "left_leg",
+   "origin": [
+    -1.9,
+    12,
+    0
+   ]
+  }
+ ],
+ "cubes": [
+  {
+   "name": "waistband",
+   "from": [
+    -4,
+    11.2,
+    -2
+   ],
+   "to": [
+    4,
+    12.6,
+    2
+   ],
+   "parent": "body",
+   "inflate": 0.28
+  },
+  {
+   "name": "leg_right",
+   "from": [
+    -0.1,
+    1.4,
+    -2
+   ],
+   "to": [
+    3.9,
+    12,
+    2
+   ],
+   "parent": "right_leg",
+   "inflate": 0.25
+  },
+  {
+   "name": "leg_left",
+   "from": [
+    -3.9,
+    1.4,
+    -2
+   ],
+   "to": [
+    0.1,
+    12,
+    2
+   ],
+   "parent": "left_leg",
+   "inflate": 0.25
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "knee_pad_right",
+    "from": [
+     0.19999999999999998,
+     4.8,
+     -2.5
+    ],
+    "to": [
+     3.6,
+     8.0,
+     -2.2
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "pocket_right",
+    "from": [
+     3.9,
+     8.6,
+     -1.6
+    ],
+    "to": [
+     4.2,
+     11.4,
+     -0.4
+    ],
+    "parent": "right_leg"
+   },
+   {
+    "name": "tie_right",
+    "from": [
+     -0.1,
+     1.4,
+     -2
+    ],
+    "to": [
+     3.9,
+     2.4,
+     2
+    ],
+    "parent": "right_leg",
+    "inflate": 0.35
+   },
+   {
+    "name": "knee_pad_left",
+    "from": [
+     -3.6,
+     4.8,
+     -2.5
+    ],
+    "to": [
+     -0.19999999999999998,
+     8.0,
+     -2.2
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "pocket_left",
+    "from": [
+     -4.2,
+     8.6,
+     -1.6
+    ],
+    "to": [
+     -3.9,
+     11.4,
+     -0.4
+    ],
+    "parent": "left_leg"
+   },
+   {
+    "name": "tie_left",
+    "from": [
+     -3.9,
+     1.4,
+     -2
+    ],
+    "to": [
+     0.1,
+     2.4,
+     2
+    ],
+    "parent": "left_leg",
+    "inflate": 0.35
+   },
+   {
+    "name": "belt",
+    "from": [
+     -4,
+     11.0,
+     -2
+    ],
+    "to": [
+     4,
+     12.0,
+     2
+    ],
+    "parent": "body",
+    "inflate": 0.4
+   },
+   {
+    "name": "buckle",
+    "from": [
+     -0.8,
+     10.9,
+     -2.7
+    ],
+    "to": [
+     0.8,
+     12.1,
+     -2.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt_loop_right",
+    "from": [
+     3.0,
+     10.6,
+     -2.55
+    ],
+    "to": [
+     3.6,
+     12.2,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "belt_loop_left",
+    "from": [
+     -3.6,
+     10.6,
+     -2.55
+    ],
+    "to": [
+     -3.0,
+     12.2,
+     -2.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "back_pocket",
+    "from": [
+     0.6,
+     9.4,
+     2.25
+    ],
+    "to": [
+     3.0,
+     10.8,
+     2.5
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "thicken": "knee_pad|pocket|buckle|belt_loop|back_pocket",
+ "paint": {
+  "finish": "pixel",
+  "ao": 0.45,
+  "bevel": 1.0,
+  "vary": 0.015,
+  "seed": 116,
+  "materials": [
+   {
+    "match": "buckle",
+    "material": "metal",
+    "color": "#8a8a84"
+   },
+   {
+    "match": "^belt",
+    "material": "leather",
+    "color": "#3a2a1a"
+   },
+   {
+    "match": "knee",
+    "material": "matte",
+    "color": "#8e8062"
+   },
+   {
+    "match": "pocket|tie",
+    "material": "matte",
+    "color": "#b4a682"
+   },
+   {
+    "match": ".*",
+    "material": "matte",
+    "color": "#a99a76",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#9a8b68",
+      "density": 0.1
+     }
+    ]
+   }
+  ]
+ }
+}
