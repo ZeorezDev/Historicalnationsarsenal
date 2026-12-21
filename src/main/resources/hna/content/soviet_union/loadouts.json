@@ -1,0 +1,1081 @@
+{
+  "items": [
+    {
+      "id": "su_line35",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Red Army rifleman",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including M1935 infantry gymnastyorka."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_ssh36",
+        "chest": "su_gym35",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_mosin30",
+        "supplies": [
+          {
+            "id": "su_flask",
+            "count": 1
+          },
+          {
+            "id": "su_pouches",
+            "count": 1
+          },
+          {
+            "id": "su_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_summer",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Summer infantry",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including M1935 summer tunic."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_pilotka",
+        "chest": "su_summer35",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_mosin38",
+        "supplies": [
+          {
+            "id": "su_spade",
+            "count": 1
+          },
+          {
+            "id": "su_rifle_ammo",
+            "count": 12
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_line43",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "M1943 infantry",
+      "availability": {
+        "introduced": "1943-01-15",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including M1943 standing-collar gymnastyorka."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_ssh40",
+        "chest": "su_gym43",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_svt40",
+        "supplies": [
+          {
+            "id": "su_meshok",
+            "count": 1
+          },
+          {
+            "id": "su_pouches",
+            "count": 1
+          },
+          {
+            "id": "su_rifle_ammo",
+            "count": 22
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_section",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Squad gunner",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including M1935 infantry gymnastyorka."
+      },
+      "gameplay": {
+        "role": "machine_gunner",
+        "head": "su_ssh39",
+        "chest": "su_gym35",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_dp27",
+        "supplies": [
+          {
+            "id": "su_tools",
+            "count": 1
+          },
+          {
+            "id": "su_rifle_ammo",
+            "count": 64
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_leader",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Platoon leader",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including M1935 officer tunic."
+      },
+      "gameplay": {
+        "role": "officer",
+        "head": "su_visor",
+        "chest": "su_officer35",
+        "legs": "su_officer_legs",
+        "feet": "su_boots",
+        "mainhand": "su_tt33",
+        "supplies": [
+          {
+            "id": "su_binoculars",
+            "count": 1
+          },
+          {
+            "id": "su_field_bag",
+            "count": 1
+          },
+          {
+            "id": "su_pistol_ammo",
+            "count": 18
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_captain",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Company captain",
+      "availability": {
+        "introduced": "1943-01-15",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including M1943 captain’s tunic."
+      },
+      "gameplay": {
+        "role": "officer",
+        "head": "su_visor",
+        "chest": "su_officer43",
+        "legs": "su_officer_legs",
+        "feet": "su_boots",
+        "mainhand": "su_tt33",
+        "supplies": [
+          {
+            "id": "su_radio",
+            "count": 1
+          },
+          {
+            "id": "su_binoculars",
+            "count": 1
+          },
+          {
+            "id": "su_pistol_ammo",
+            "count": 18
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_general",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Senior command",
+      "availability": {
+        "introduced": "1940-07",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including General’s service tunic."
+      },
+      "gameplay": {
+        "role": "officer",
+        "head": "su_general_cap",
+        "chest": "su_general40",
+        "legs": "su_officer_legs",
+        "feet": "su_boots",
+        "mainhand": "su_nagant",
+        "supplies": [
+          {
+            "id": "su_field_bag",
+            "count": 1
+          },
+          {
+            "id": "su_pistol_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_tank_crew",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Armoured crew dress",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Tank crew coverall."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "su_tank_helmet",
+        "chest": "su_tank_suit",
+        "legs": "su_crew_legs",
+        "feet": "su_boots",
+        "supplies": []
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_air_crew",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Flight crew dress",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Fur-collared flight jacket."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "su_flight_helmet",
+        "chest": "su_flight",
+        "legs": "su_crew_legs",
+        "feet": "su_boots",
+        "supplies": []
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_sea_crew",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Ship crew dress",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Sailor’s jumper and telnyashka."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "su_navy_cap",
+        "chest": "su_sailor",
+        "legs": "su_navy_legs",
+        "feet": "su_boots",
+        "supplies": []
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_marines",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Naval infantry",
+      "availability": {
+        "introduced": "1943-05-20",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Naval infantry reefer."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_ssh40",
+        "chest": "su_marine",
+        "legs": "su_navy_legs",
+        "feet": "su_boots",
+        "mainhand": "su_pps43",
+        "supplies": [
+          {
+            "id": "su_pouches",
+            "count": 1
+          },
+          {
+            "id": "su_pistol_ammo",
+            "count": 50
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_gunner",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Artillery crew",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Artillery gymnastyorka."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "su_ssh36",
+        "chest": "su_artillery",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_nagant",
+        "supplies": [
+          {
+            "id": "su_binoculars",
+            "count": 1
+          },
+          {
+            "id": "su_pistol_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_sapper",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Field engineer",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Engineer field tunic."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_ssh39",
+        "chest": "su_engineer",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_mosin38",
+        "supplies": [
+          {
+            "id": "su_spade",
+            "count": 1
+          },
+          {
+            "id": "su_tools",
+            "count": 1
+          },
+          {
+            "id": "su_rifle_ammo",
+            "count": 12
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_assault",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Assault engineer",
+      "availability": {
+        "introduced": "1943-05-20",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including SN-42 steel breastplate."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_ssh40",
+        "chest": "su_sn42",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_pps43",
+        "supplies": [
+          {
+            "id": "su_spade",
+            "count": 1
+          },
+          {
+            "id": "su_pistol_ammo",
+            "count": 50
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_orderly",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Medical orderly",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Field orderly tunic."
+      },
+      "gameplay": {
+        "role": "medic",
+        "head": "su_pilotka",
+        "chest": "su_medic",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "supplies": [
+          {
+            "id": "su_medical",
+            "count": 1
+          },
+          {
+            "id": "su_flask",
+            "count": 1
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_winter",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Winter rifleman",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Telogreika padded jacket."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_ushanka",
+        "chest": "su_padded",
+        "legs": "su_winter_legs",
+        "feet": "su_valenki",
+        "mainhand": "su_ppsh41",
+        "supplies": [
+          {
+            "id": "su_meshok",
+            "count": 1
+          },
+          {
+            "id": "su_pistol_ammo",
+            "count": 52
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_patrol",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Scout patrol",
+      "availability": {
+        "introduced": "1940-02",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Scout camouflage smock."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_pilotka",
+        "chest": "su_scout",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_ppd40",
+        "supplies": [
+          {
+            "id": "su_binoculars",
+            "count": 1
+          },
+          {
+            "id": "su_pistol_ammo",
+            "count": 50
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_frontier",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Border guard",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Border guard tunic."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_border_cap",
+        "chest": "su_border",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_mosin30",
+        "supplies": [
+          {
+            "id": "su_flask",
+            "count": 1
+          },
+          {
+            "id": "su_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_guard",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Postwar guard",
+      "availability": {
+        "introduced": "1946-02-25",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Soviet Army service tunic."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_ssh40",
+        "chest": "su_army46",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_mosin44",
+        "supplies": [
+          {
+            "id": "su_pouches",
+            "count": 1
+          },
+          {
+            "id": "su_rifle_ammo",
+            "count": 14
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_line49",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "1949 carbine section",
+      "availability": {
+        "introduced": "1949-06-18",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Soviet Army service tunic."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_ssh40",
+        "chest": "su_army46",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_sks",
+        "supplies": [
+          {
+            "id": "su_pouches",
+            "count": 1
+          },
+          {
+            "id": "su_service_ammo",
+            "count": 24
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_automatic49",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "1949 automatic rifleman",
+      "availability": {
+        "introduced": "1949-06-18",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Soviet Army service tunic."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "su_pilotka",
+        "chest": "su_army46",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_ak47",
+        "supplies": [
+          {
+            "id": "su_pouches",
+            "count": 1
+          },
+          {
+            "id": "su_service_ammo",
+            "count": 40
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "su_support49",
+      "country": "soviet_union",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "1949 squad support",
+      "availability": {
+        "introduced": "1949-06-18",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Issued from inventory, including Soviet Army service tunic."
+      },
+      "gameplay": {
+        "role": "machine_gunner",
+        "head": "su_ssh40",
+        "chest": "su_army46",
+        "legs": "su_breeches",
+        "feet": "su_boots",
+        "mainhand": "su_rpd",
+        "supplies": [
+          {
+            "id": "su_tools",
+            "count": 1
+          },
+          {
+            "id": "su_service_ammo",
+            "count": 64
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    }
+  ]
+}

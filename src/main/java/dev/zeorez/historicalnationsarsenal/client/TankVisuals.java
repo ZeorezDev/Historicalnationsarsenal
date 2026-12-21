@@ -21,6 +21,13 @@ public final class TankVisuals {
         int remaining,total,mg;
         double left,right;
     }
+    /** Soviet crawler tractors of the hna_su pack: sprocket radius, track link pitch and half track gauge, metres. */
+    private static final Map<String,double[]> CRAWLERS=Map.of(
+            "su_kommunar",new double[]{.15,.17,.80}, "su_stz_3",new double[]{.21,.17,.7175},
+            "su_s_60",new double[]{.20,.17,.94}, "su_s_65",new double[]{.20,.17,.94}, "su_dt_54",new double[]{.21,.17,.7175});
+    private static double[] crawler(EntityVehicleF_Physics v) {
+        return "hna_su".equals(v.definition.packID)?CRAWLERS.get(v.definition.systemName):null;
+    }
     private static void set(EntityVehicleF_Physics v,String key,double n) {
         v.getOrCreateVariable("hna_"+key).setTo(n,false);
     }
@@ -50,25 +57,31 @@ public final class TankVisuals {
         }
         for (var v:WrapperWorld.getWrapperFor(mc.level).getEntitiesOfType(EntityVehicleF_Physics.class)) {
             boolean half="hna_de".equals(v.definition.packID) && "de_251_8".equals(v.definition.systemName);
-            if (!v.isValid || (!half && !TankMount.supports(v))) continue;
+            double[] crawler=crawler(v);
+            if (!v.isValid) continue;
+            if (crawler!=null) {track(v,states.computeIfAbsent(v,k->new Visual()),crawler[0],crawler[1],crawler[2]); continue;}
+            if (!half && !TankMount.supports(v)) continue;
             var s=states.computeIfAbsent(v,k->new Visual());
             set(v,"kick",TankMount.recoil(s.remaining,s.total));
             set(v,"reload",s.remaining>0?Math.sin(Math.PI*s.remaining/s.total):0);
             set(v,"mg",s.mg/4.0);
             if (s.mg>0) s.mg--;
             if (s.remaining>0) s.remaining--;
-            double yaw=Math.toRadians(v.orientation.angles.y);
-            double travel=(v.position.z-v.prevPosition.z)*Math.cos(yaw)+(v.position.x-v.prevPosition.x)*Math.sin(yaw);
-            var spec=TankMount.spec(v);
-            double radius=half?.314:spec.trackRadius(), step=half?.127:spec.trackStep();
-            double arc=(half?.899:spec.trackHalf())*Math.toRadians(Mth.wrapDegrees(v.orientation.angles.y-v.prevOrientation.angles.y));
-            s.left+=travel-arc;
-            s.right+=travel+arc;
-            set(v,"spinl",Math.toDegrees(s.left/radius)%360);
-            set(v,"spinr",Math.toDegrees(s.right/radius)%360);
-            set(v,"phasel",Math.IEEEremainder(s.left/step,1));
-            set(v,"phaser",Math.IEEEremainder(s.right/step,1));
+            if (half) track(v,s,.314,.127,.899);
+            else {var spec=TankMount.spec(v); track(v,s,spec.trackRadius(),spec.trackStep(),spec.trackHalf());}
         }
+    }
+    /** Each track moves by the hull's travel plus or minus its share of the turn; wheels and links follow it. */
+    private static void track(EntityVehicleF_Physics v,Visual s,double radius,double step,double halfGauge) {
+        double yaw=Math.toRadians(v.orientation.angles.y);
+        double travel=(v.position.z-v.prevPosition.z)*Math.cos(yaw)+(v.position.x-v.prevPosition.x)*Math.sin(yaw);
+        double arc=halfGauge*Math.toRadians(Mth.wrapDegrees(v.orientation.angles.y-v.prevOrientation.angles.y));
+        s.left+=travel-arc;
+        s.right+=travel+arc;
+        set(v,"spinl",Math.toDegrees(s.left/radius)%360);
+        set(v,"spinr",Math.toDegrees(s.right/radius)%360);
+        set(v,"phasel",Math.IEEEremainder(s.left/step,1));
+        set(v,"phaser",Math.IEEEremainder(s.right/step,1));
     }
     public static void shake(ViewportEvent.ComputeCameraAngles event) {
         var mc=Minecraft.getInstance();

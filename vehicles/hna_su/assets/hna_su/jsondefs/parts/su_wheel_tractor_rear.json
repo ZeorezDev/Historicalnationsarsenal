@@ -1,0 +1,52 @@
+{
+ "general": {
+  "name": "Agricultural tractor rear drive wheel",
+  "description": "Large high-lug rear drive wheel for STZ-1 and Universal-2 tractors.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:4",
+    "create:iron_sheet:0:4"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.29,
+  "height": 1.28,
+  "flatHeight": 1.16,
+  "climbHeight": 0.85,
+  "motiveFriction": 1.22,
+  "lateralFriction": 0.96,
+  "frictionModifiers": {
+   "dirt": 1.15,
+   "dirt_wet": 1.08,
+   "grass": 1.12,
+   "gravel": 1.05,
+   "sand": 1.0,
+   "sand_wet": 0.98,
+   "snow": 1.02,
+   "ice": 0.56,
+   "clay": 1.1
+  }
+ }
+}

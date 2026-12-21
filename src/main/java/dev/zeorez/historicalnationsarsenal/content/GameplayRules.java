@@ -17,7 +17,7 @@ public final class GameplayRules {
     public static final Set<String> EQUIPMENT_FUNCTIONS = Set.of("binoculars", "canteen", "medical_kit", "storage",
             "field_telephone", "toolkit", "shovel", "pickaxe", "axe", "ammunition", "passive");
     public static final Set<String> SOUND_KEYS = Set.of("shot.rifle", "shot.pistol", "shot.smg", "shot.mg", "shot.assault",
-            "shot.launcher", "reload.bolt", "reload.magazine", "reload.belt", "reload.pistol", "empty", "grenade.throw",
+            "shot.launcher", "shot.su_rifle", "shot.su_pistol", "shot.su_smg", "shot.su_mg", "shot.su_assault", "reload.bolt", "reload.magazine", "reload.belt", "reload.pistol", "empty", "grenade.throw",
             "equipment.binoculars", "equipment.bandage", "equipment.telephone", "equipment.toolkit", "equipment.pack");
 
     public static void check(String behavior, JsonObject g, String where, ValidationReport r) {
@@ -28,6 +28,8 @@ public final class GameplayRules {
     }
 
     public static final Set<String> VEHICLE_SECTORS = Set.of("TRANSPORT", "MILITARY");
+    /** Soviet vehicle creative tabs (0.12.0): civilian, military transport, industrial and agricultural. */
+    public static final Set<String> VEHICLE_SUBTABS = Set.of("civilian", "military", "industrial");
 
     /** An assembly kit names the Immersive Vehicles item it builds and the HNC factory sector that makes it. */
     private static void vehicle(JsonObject g, String where, ValidationReport r) {
@@ -40,8 +42,13 @@ public final class GameplayRules {
             double v = g.get(k).getAsDouble();
             if (v < 0.5 || v > 15) r.error(where, "gameplay." + k + " = " + v + " is not a plausible real vehicle size");
         }
+        String subtab = str(g, "subtab");
+        if (g.has("subtab") && !VEHICLE_SUBTABS.contains(subtab)) r.error(where, "gameplay.subtab must be one of " + VEHICLE_SUBTABS);
+        if (g.has("imported") && str(g, "origin_country") == null)
+            r.error(where, "an imported vehicle needs gameplay.origin_country");
         for (String k : g.keySet())
-            if (!Set.of("mts_item", "sector", "length_m", "width_m", "height_m", "seats").contains(k))
+            if (!Set.of("mts_item", "sector", "length_m", "width_m", "height_m", "seats", "subtab", "role", "imported",
+                    "origin_country").contains(k))
                 r.error(where, "unknown vehicle key gameplay." + k);
     }
 

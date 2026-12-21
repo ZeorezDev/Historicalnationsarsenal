@@ -1,0 +1,2046 @@
+{
+ "items": [
+  {
+   "id": "su_dt_54",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "DT-54",
+   "availability": {
+    "introduced": "1949",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Built from 1949."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_dt_54",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "length_m": 3.66,
+    "width_m": 1.865,
+    "height_m": 2.3,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "ДТ-54",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%A2-54",
+     "note": "3.66 x 1.865 x 2.30 m, D-54 diesel 54 hp, about 5.4 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_dt_54.json",
+    "texture": "textures/item/su_dt_54.png",
+    "blockbench": "art/blockbench/vehicles/su_dt_54.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_03_30",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-03-30",
+   "availability": {
+    "introduced": "1933",
+    "periods": [
+     "prewar",
+     "wartime",
+     "postwar"
+    ],
+    "note": "Built 1933-1950."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_03_30",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 5.3,
+    "width_m": 2.1,
+    "height_m": 2.53,
+    "seats": 20,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "ГАЗ-03-30",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%90%D0%97-03-30",
+     "note": "17 seats, GAZ-AA chassis, built 1933-1950 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_03_30.json",
+    "texture": "textures/item/su_gaz_03_30.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_03_30.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_11_73",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-11-73",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Built 1940-1948 in small numbers."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_11_73",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 4.625,
+    "width_m": 1.77,
+    "height_m": 1.775,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "GAZ-M1",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-M1",
+     "note": "GAZ-11-73: six-cylinder 76 hp version, 1940-1948 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_11_73.json",
+    "texture": "textures/item/su_gaz_11_73.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_11_73.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_51",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-51",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Series production from 1946; built until 1975."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_51",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "length_m": 5.715,
+    "width_m": 2.28,
+    "height_m": 2.13,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "GAZ-51",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-51",
+     "note": "5.715 x 2.28 x 2.13 m, wheelbase 3.30 m, 3.48 l 70 hp, payload 2.5 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_51.json",
+    "texture": "textures/item/su_gaz_51.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_51.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_55",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-55",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "postwar"
+    ],
+    "note": "Built 1938-1950 as the standard Red Army ambulance."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_55",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 5.4,
+    "width_m": 2.04,
+    "height_m": 2.27,
+    "seats": 5,
+    "role": "ambulance"
+   },
+   "references": [
+    {
+     "title": "GAZ-55",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-55",
+     "note": "ambulance on GAZ-AA, 4 stretchers or 10 seated, built 1938-1950 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_55.json",
+    "texture": "textures/item/su_gaz_55.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_55.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_61",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-61-73",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Fewer than 200 built 1941-1945; prized for its ability off the road."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_61",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 4.68,
+    "width_m": 1.77,
+    "height_m": 1.9,
+    "seats": 4,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "GAZ-61",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-61",
+     "note": "4x4 saloon, 3.48 l 76 hp, about 1,580 kg, ground clearance 0.235 m, 1941-1945 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_61.json",
+    "texture": "textures/item/su_gaz_61.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_61.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_63",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-63",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Built from 1948."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_63",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 5.525,
+    "width_m": 2.2,
+    "height_m": 2.245,
+    "seats": 6,
+    "role": "troops"
+   },
+   "references": [
+    {
+     "title": "GAZ-63",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-63",
+     "note": "4x4, 5.525 x 2.20 x 2.245 m, wheelbase 3.30 m, 70 hp, payload 2 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_63.json",
+    "texture": "textures/item/su_gaz_63.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_63.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_64",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-64",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime"
+    ],
+    "note": "About 670 built 1941-1943."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_64",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 3.36,
+    "width_m": 1.53,
+    "height_m": 1.69,
+    "seats": 4,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "GAZ-64",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-64",
+     "note": "3.36 x 1.53 x 1.69 m, wheelbase 2.10 m, track 1.25 m, 50 hp, 1941-1943 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_64.json",
+    "texture": "textures/item/su_gaz_64.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_64.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_67",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-67",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Built 1943-1944."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_67",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 3.35,
+    "width_m": 1.69,
+    "height_m": 1.7,
+    "seats": 4,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "GAZ-67",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-67",
+     "note": "3.35 x 1.685 x 1.70 m, track 1.446 m, 54 hp (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_67.json",
+    "texture": "textures/item/su_gaz_67.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_67.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_67b",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-67B",
+   "availability": {
+    "introduced": "1944",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "About 92,800 GAZ-67 and 67B built 1943-1953."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_67b",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 3.345,
+    "width_m": 1.685,
+    "height_m": 1.7,
+    "seats": 4,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "GAZ-67",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-67",
+     "note": "GAZ-67B from 1944, 3.345 x 1.685 x 1.70 m, about 1,320 kg (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_67b.json",
+    "texture": "textures/item/su_gaz_67b.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_67b.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_a",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-A",
+   "availability": {
+    "introduced": "1932",
+    "periods": [
+     "prewar"
+    ],
+    "note": "Built 1932-1936; many stayed in service with offices and the army into the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_a",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 4.25,
+    "width_m": 1.71,
+    "height_m": 1.78,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "GAZ-A",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-A",
+     "note": "Ford Model A licence, 3.28 l 40 hp, 4-seat phaeton, about 1,080 kg, built 1932-1936 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_a.json",
+    "texture": "textures/item/su_gaz_a.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_a.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_aa",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-AA 'Polutorka'",
+   "availability": {
+    "introduced": "1932",
+    "periods": [
+     "prewar",
+     "wartime",
+     "postwar"
+    ],
+    "note": "Built 1932-1950; about 985,000 GAZ-AA and GAZ-MM made."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_aa",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 5.335,
+    "width_m": 2.03,
+    "height_m": 1.97,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "GAZ-AA",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-AA",
+     "note": "5.335 x 2.03 x 1.97 m, wheelbase 3.44 m, 40-50 hp, payload 1.5 t, 1932-1950 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_aa.json",
+    "texture": "textures/item/su_gaz_aa.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_aa.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_aaa",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-AAA",
+   "availability": {
+    "introduced": "1934",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Built 1934-1943, about 37,000 made."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_aaa",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 5.4,
+    "width_m": 2.04,
+    "height_m": 2.85,
+    "seats": 8,
+    "role": "troops"
+   },
+   "references": [
+    {
+     "title": "GAZ-AAA",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-AAA",
+     "note": "6x4, 5.335 m, payload 2 t off road, built 1934-1943 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_aaa.json",
+    "texture": "textures/item/su_gaz_aaa.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_aaa.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_aaa_prm",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "PRM type A on GAZ-AAA",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Workshop bodies on the GAZ-AAA served tank and motor units."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_aaa_prm",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 5.5,
+    "width_m": 2.1,
+    "height_m": 2.4,
+    "seats": 3,
+    "role": "repair"
+   },
+   "references": [
+    {
+     "title": "GAZ-AAA",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-AAA",
+     "note": "workshop and radio bodies on GAZ-AAA chassis (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_aaa_prm.json",
+    "texture": "textures/item/su_gaz_aaa_prm.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_aaa_prm.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_m1",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-M1",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Built 1936-1942 at Gorky, about 63,000 made."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_m1",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 4.625,
+    "width_m": 1.77,
+    "height_m": 1.78,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "GAZ-M1",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-M1",
+     "note": "4.625 x 1.77 x 1.78 m, wheelbase 2.845 m, 3.28 l 50 hp, about 1,370 kg, built 1936-1942 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_m1.json",
+    "texture": "textures/item/su_gaz_m1.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_m1.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_m1_nkvd",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-M1 (service car)",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "The black M1 became the image of the NKVD car of 1937-1938."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_m1_nkvd",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 4.625,
+    "width_m": 1.77,
+    "height_m": 1.78,
+    "seats": 4,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "GAZ-M1",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-M1",
+     "note": "service and staff use by state bodies (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_m1_nkvd.json",
+    "texture": "textures/item/su_gaz_m1_nkvd.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_m1_nkvd.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_m1_taxi",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-M1 (taxi livery)",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar"
+    ],
+    "note": "City taxi fleets in Moscow and Leningrad ran the M1 before the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_m1_taxi",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 4.625,
+    "width_m": 1.77,
+    "height_m": 1.78,
+    "seats": 4,
+    "role": "taxi"
+   },
+   "references": [
+    {
+     "title": "GAZ-M1",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-M1",
+     "note": "taxi fleets used the M1 from 1936 (secondary source) (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_m1_taxi.json",
+    "texture": "textures/item/su_gaz_m1_taxi.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_m1_taxi.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_m20",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-M20 Pobeda",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Production began in June 1946."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_m20",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 4.665,
+    "width_m": 1.695,
+    "height_m": 1.64,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "GAZ-M20 Pobeda",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-M20_Pobeda",
+     "note": "4.665 x 1.695 x 1.64 m, wheelbase 2.70 m, 2.12 l 50 hp, about 1,460 kg (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_m20.json",
+    "texture": "textures/item/su_gaz_m20.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_m20.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_m20_taxi",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-M20 Pobeda (taxi livery)",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Taxi parks took Pobedas from 1946."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_m20_taxi",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 4.665,
+    "width_m": 1.695,
+    "height_m": 1.64,
+    "seats": 4,
+    "role": "taxi"
+   },
+   "references": [
+    {
+     "title": "GAZ-M20 Pobeda",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-M20_Pobeda",
+     "note": "used as a taxi from 1946 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_m20_taxi.json",
+    "texture": "textures/item/su_gaz_m20_taxi.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_m20_taxi.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_gaz_mm",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "GAZ-MM-V",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Wartime shortages removed the bumper, one headlight and the steel cab."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_gaz_mm",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 5.335,
+    "width_m": 2.03,
+    "height_m": 1.97,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "GAZ-AA",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/GAZ-AA",
+     "note": "GAZ-MM-V simplified wartime version from 1942 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_gaz_mm.json",
+    "texture": "textures/item/su_gaz_mm.png",
+    "blockbench": "art/blockbench/vehicles/su_gaz_mm.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_kim_10",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "KIM-10-50",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "prewar"
+    ],
+    "note": "About 500 built 1940-1941 before the plant turned to war work."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_kim_10",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 3.96,
+    "width_m": 1.43,
+    "height_m": 1.65,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "KIM-10",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/KIM-10",
+     "note": "3.96 x 1.43 x 1.65 m, wheelbase 2.385 m, 1.17 l 30 hp, about 840 kg (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_kim_10.json",
+    "texture": "textures/item/su_kim_10.png",
+    "blockbench": "art/blockbench/vehicles/su_kim_10.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_kommunar",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Kommunar",
+   "availability": {
+    "introduced": "1924",
+    "periods": [
+     "prewar"
+    ],
+    "note": "Built 1924-1931; many towed guns into the late 1930s."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_kommunar",
+    "sector": "MILITARY",
+    "subtab": "industrial",
+    "length_m": 4.6,
+    "width_m": 2.0,
+    "height_m": 2.5,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "Коммунар (трактор)",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B0%D1%80_(%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D1%80)",
+     "note": "Hanomag WD Z25 pattern, 90 hp, about 9.6 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_kommunar.json",
+    "texture": "textures/item/su_kommunar.png",
+    "blockbench": "art/blockbench/vehicles/su_kommunar.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_m72",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "M-72",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "Built from 1941 at Moscow and Irbit."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_m72",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 2.13,
+    "width_m": 0.815,
+    "height_m": 0.98,
+    "seats": 2,
+    "role": "motorcycle"
+   },
+   "references": [
+    {
+     "title": "М-72 (мотоцикл)",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C-72_(%D0%BC%D0%BE%D1%82%D0%BE%D1%86%D0%B8%D0%BA%D0%BB)",
+     "note": "750 cc flat twin 22 hp, shaft drive, BMW R71 pattern (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_m72.json",
+    "texture": "textures/item/su_m72.png",
+    "blockbench": "art/blockbench/vehicles/su_m72.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_m72_sidecar",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "M-72 with sidecar",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "Built from 1941 at Moscow and Irbit. Army machines were fitted with sidecars."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_m72_sidecar",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 2.42,
+    "width_m": 1.615,
+    "height_m": 1.1,
+    "seats": 3,
+    "role": "motorcycle"
+   },
+   "references": [
+    {
+     "title": "М-72 (мотоцикл)",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C-72_(%D0%BC%D0%BE%D1%82%D0%BE%D1%86%D0%B8%D0%BA%D0%BB)",
+     "note": "750 cc flat twin 22 hp, shaft drive, BMW R71 pattern (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_m72_sidecar.json",
+    "texture": "textures/item/su_m72_sidecar.png",
+    "blockbench": "art/blockbench/vehicles/su_m72_sidecar.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_moskvich_400",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Moskvich-400-420",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Production began in December 1946."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_moskvich_400",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 3.855,
+    "width_m": 1.4,
+    "height_m": 1.55,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Moskvitch 400",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Moskvitch_400",
+     "note": "3.855 x 1.40 x 1.55 m, wheelbase 2.34 m, 1.07 l 23 hp, about 855 kg (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_moskvich_400.json",
+    "texture": "textures/item/su_moskvich_400.png",
+    "blockbench": "art/blockbench/vehicles/su_moskvich_400.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_pmz_a750",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "PMZ-A-750",
+   "availability": {
+    "introduced": "1934",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Built 1934-1939 at Podolsk."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_pmz_a750",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 2.18,
+    "width_m": 0.82,
+    "height_m": 1.0,
+    "seats": 2,
+    "role": "motorcycle"
+   },
+   "references": [
+    {
+     "title": "PMZ-A-750",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/PMZ-A-750",
+     "note": "750 cc V-twin 15 hp, girder fork, 1934-1939 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_pmz_a750.json",
+    "texture": "textures/item/su_pmz_a750.png",
+    "blockbench": "art/blockbench/vehicles/su_pmz_a750.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_pmz_a750_sidecar",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "PMZ-A-750 with sidecar",
+   "availability": {
+    "introduced": "1934",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Built 1934-1939 at Podolsk. Army machines were fitted with sidecars."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_pmz_a750_sidecar",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 2.4,
+    "width_m": 1.6,
+    "height_m": 1.0,
+    "seats": 3,
+    "role": "motorcycle"
+   },
+   "references": [
+    {
+     "title": "PMZ-A-750",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/PMZ-A-750",
+     "note": "750 cc V-twin 15 hp, girder fork, 1934-1939 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_pmz_a750_sidecar.json",
+    "texture": "textures/item/su_pmz_a750_sidecar.png",
+    "blockbench": "art/blockbench/vehicles/su_pmz_a750_sidecar.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_s_60",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "S-60 Stalinets",
+   "availability": {
+    "introduced": "1933",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "About 69,000 built 1933-1937."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_s_60",
+    "sector": "MILITARY",
+    "subtab": "industrial",
+    "length_m": 4.07,
+    "width_m": 2.42,
+    "height_m": 2.72,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "S-60 (tractor)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/S-60_(tractor)",
+     "note": "Caterpillar Sixty pattern, 60 hp, about 9.5 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_s_60.json",
+    "texture": "textures/item/su_s_60.png",
+    "blockbench": "art/blockbench/vehicles/su_s_60.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_s_65",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "S-65 Stalinets",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "About 37,600 built 1937-1941."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_s_65",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 4.09,
+    "width_m": 2.42,
+    "height_m": 2.72,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "Сталинец-65",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B5%D1%86-65",
+     "note": "M-17 diesel 65 hp, about 11.2 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_s_65.json",
+    "texture": "textures/item/su_s_65.png",
+    "blockbench": "art/blockbench/vehicles/su_s_65.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_studebaker_us6",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Studebaker US6 U3",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "Over 150,000 delivered to the USSR 1942-1945. Imported: no domestic licence."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_studebaker_us6",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 6.19,
+    "width_m": 2.235,
+    "height_m": 2.21,
+    "seats": 8,
+    "role": "troops",
+    "imported": true,
+    "origin_country": "united_states"
+   },
+   "references": [
+    {
+     "title": "Studebaker US6 2½-ton 6×6 truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Studebaker_US6_2%C2%BD-ton_6%C3%976_truck",
+     "note": "6.19 x 2.235 x 2.21 m, Hercules JXD 87 hp, Lend-Lease to the USSR (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_studebaker_us6.json",
+    "texture": "textures/item/su_studebaker_us6.png",
+    "blockbench": "art/blockbench/vehicles/su_studebaker_us6.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_stz_1",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "STZ-1 (STZ 15/30)",
+   "availability": {
+    "introduced": "1930",
+    "periods": [
+     "prewar"
+    ],
+    "note": "About 390,000 built 1930-1937."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_stz_1",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "length_m": 3.4,
+    "width_m": 1.85,
+    "height_m": 1.75,
+    "seats": 1,
+    "role": "agri"
+   },
+   "references": [
+    {
+     "title": "СХТЗ 15/30",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%A5%D0%A2%D0%97_15%2F30",
+     "note": "International 15-30 pattern, 30 hp, about 3 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_stz_1.json",
+    "texture": "textures/item/su_stz_1.png",
+    "blockbench": "art/blockbench/vehicles/su_stz_1.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_stz_3",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "STZ-3 (STZ-NATI)",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "postwar"
+    ],
+    "note": "Built 1937-1952."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_stz_3",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "length_m": 3.69,
+    "width_m": 1.86,
+    "height_m": 2.21,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "СТЗ-3",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%A2%D0%97-3",
+     "note": "3.69 x 1.86 x 2.21 m, 52 hp, about 5.3 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_stz_3.json",
+    "texture": "textures/item/su_stz_3.png",
+    "blockbench": "art/blockbench/vehicles/su_stz_3.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_tiz_am600",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "TIZ-AM-600",
+   "availability": {
+    "introduced": "1931",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Built 1931-1943 at Taganrog."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_tiz_am600",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 2.23,
+    "width_m": 0.82,
+    "height_m": 1.04,
+    "seats": 2,
+    "role": "motorcycle"
+   },
+   "references": [
+    {
+     "title": "ТИЗ-АМ-600",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%98%D0%97-%D0%90%D0%9C-600",
+     "note": "600 cc single 16 hp, 1931-1943 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_tiz_am600.json",
+    "texture": "textures/item/su_tiz_am600.png",
+    "blockbench": "art/blockbench/vehicles/su_tiz_am600.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_tiz_am600_sidecar",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "TIZ-AM-600 with sidecar",
+   "availability": {
+    "introduced": "1931",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Built 1931-1943 at Taganrog. Army machines were fitted with sidecars."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_tiz_am600_sidecar",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 2.4,
+    "width_m": 1.62,
+    "height_m": 1.04,
+    "seats": 3,
+    "role": "motorcycle"
+   },
+   "references": [
+    {
+     "title": "ТИЗ-АМ-600",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%98%D0%97-%D0%90%D0%9C-600",
+     "note": "600 cc single 16 hp, 1931-1943 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_tiz_am600_sidecar.json",
+    "texture": "textures/item/su_tiz_am600_sidecar.png",
+    "blockbench": "art/blockbench/vehicles/su_tiz_am600_sidecar.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_universal",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Universal U-2",
+   "availability": {
+    "introduced": "1934",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Built 1934-1940 in Leningrad and until 1955 at Vladimir."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_universal",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "length_m": 3.15,
+    "width_m": 1.9,
+    "height_m": 1.86,
+    "seats": 1,
+    "role": "agri"
+   },
+   "references": [
+    {
+     "title": "Универсал (трактор)",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB_(%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D1%80)",
+     "note": "Farmall pattern, 22 hp, row-crop tricycle (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_universal.json",
+    "texture": "textures/item/su_universal.png",
+    "blockbench": "art/blockbench/vehicles/su_universal.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_yag_10",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "YaG-10",
+   "availability": {
+    "introduced": "1932",
+    "periods": [
+     "prewar"
+    ],
+    "note": "About 330 built 1932-1940."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_yag_10",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 7.0,
+    "width_m": 2.47,
+    "height_m": 2.55,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "YaG-10",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/YaG-10",
+     "note": "6x4, payload 8 t on road, Hercules-YXC 93 hp, 1932-1940 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_yag_10.json",
+    "texture": "textures/item/su_yag_10.png",
+    "blockbench": "art/blockbench/vehicles/su_yag_10.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_yag_6",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "YaG-6",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "About 8,000 built 1936-1942."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_yag_6",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "length_m": 6.5,
+    "width_m": 2.47,
+    "height_m": 2.55,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "ЯГ-6",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%93-6",
+     "note": "6.50 x 2.47 x 2.55 m, wheelbase 4.20 m, 73 hp, payload 5 t, 1936-1942 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_yag_6.json",
+    "texture": "textures/item/su_yag_6.png",
+    "blockbench": "art/blockbench/vehicles/su_yag_6.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_101",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-101",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar"
+    ],
+    "note": "About 8,750 built 1936-1941."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_101",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 5.75,
+    "width_m": 1.89,
+    "height_m": 1.87,
+    "seats": 6,
+    "role": "state"
+   },
+   "references": [
+    {
+     "title": "ZIS-101",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/ZIS-101",
+     "note": "5.75 x 1.89 x 1.87 m, wheelbase 3.605 m, 6.06 l 90-110 hp, about 2,550 kg, 1936-1941 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_101.json",
+    "texture": "textures/item/su_zis_101.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_101.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_110",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-110",
+   "availability": {
+    "introduced": "1945",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Production began in 1945."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_110",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 6.0,
+    "width_m": 1.96,
+    "height_m": 1.73,
+    "seats": 6,
+    "role": "state"
+   },
+   "references": [
+    {
+     "title": "ZIS-110",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/ZIS-110",
+     "note": "6.00 x 1.96 x 1.73 m, wheelbase 3.76 m, 6.0 l 140 hp, about 2,575 kg (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_110.json",
+    "texture": "textures/item/su_zis_110.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_110.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_150",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-150",
+   "availability": {
+    "introduced": "1947",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Built from 1947."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_150",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "length_m": 6.72,
+    "width_m": 2.385,
+    "height_m": 2.18,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "ZIS-150",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/ZIS-150",
+     "note": "6.72 x 2.385 x 2.18 m, wheelbase 4.00 m, 5.55 l 90 hp, payload 4 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_150.json",
+    "texture": "textures/item/su_zis_150.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_150.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_151",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-151",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Built from 1948."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_151",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 6.93,
+    "width_m": 2.32,
+    "height_m": 2.74,
+    "seats": 10,
+    "role": "troops"
+   },
+   "references": [
+    {
+     "title": "ZIS-151",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/ZIS-151",
+     "note": "6x6, 6.93 x 2.32 x 2.74 m, 92 hp, payload 4.5 t on road (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_151.json",
+    "texture": "textures/item/su_zis_151.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_151.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_154",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-154",
+   "availability": {
+    "introduced": "1947",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Built 1947-1950."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_154",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 9.5,
+    "width_m": 2.5,
+    "height_m": 2.94,
+    "seats": 32,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "ЗИС-154",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%98%D0%A1-154",
+     "note": "9.50 m, 34 seats, diesel-electric, 1947-1950 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_154.json",
+    "texture": "textures/item/su_zis_154.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_154.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_155",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-155",
+   "availability": {
+    "introduced": "1949",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Built from 1949."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_155",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 8.26,
+    "width_m": 2.5,
+    "height_m": 2.94,
+    "seats": 28,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "ZIS-155",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/ZIS-155",
+     "note": "8.26 m, 28 seats, 95 hp, from 1949 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_155.json",
+    "texture": "textures/item/su_zis_155.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_155.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_16",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-16",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar"
+    ],
+    "note": "Built 1938-1941; many were converted to ambulances in 1941."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_16",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 8.525,
+    "width_m": 2.4,
+    "height_m": 2.8,
+    "seats": 28,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "ЗИС-16",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%98%D0%A1-16",
+     "note": "26 seats, 8.525 m, 1938-1941 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_16.json",
+    "texture": "textures/item/su_zis_16.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_16.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_5",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-5 'Zakhar'",
+   "availability": {
+    "introduced": "1933",
+    "periods": [
+     "prewar",
+     "wartime",
+     "postwar"
+    ],
+    "note": "Built 1933-1948; the ZIS-5V of 1942 had a wooden cab."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_5",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 6.06,
+    "width_m": 2.235,
+    "height_m": 2.16,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "ZIS-5",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/ZIS-5",
+     "note": "6.06 x 2.235 x 2.16 m, wheelbase 3.81 m, 5.55 l 73 hp, payload 3 t (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_5.json",
+    "texture": "textures/item/su_zis_5.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_5.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_5_pmz2",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "PMZ-2 on ZIS-11",
+   "availability": {
+    "introduced": "1934",
+    "periods": [
+     "prewar",
+     "wartime",
+     "postwar"
+    ],
+    "note": "PMZ-2 bodies were mounted on ZIS-11 and ZIS-5 chassis."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_5_pmz2",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "length_m": 6.4,
+    "width_m": 2.25,
+    "height_m": 2.55,
+    "seats": 8,
+    "role": "fire"
+   },
+   "references": [
+    {
+     "title": "ZIS-5",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/ZIS-5",
+     "note": "ZIS-11 fire engine chassis (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_5_pmz2.json",
+    "texture": "textures/item/su_zis_5_pmz2.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_5_pmz2.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_6",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-6",
+   "availability": {
+    "introduced": "1933",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "About 21,000 built 1933-1941."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_6",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 6.6,
+    "width_m": 2.235,
+    "height_m": 2.16,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "ZIS-6",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/ZIS-6",
+     "note": "6x4, 6.60 x 2.235 x 2.16 m, payload 4 t on road, 1933-1941 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_6.json",
+    "texture": "textures/item/su_zis_6.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_6.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_6_bz35",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BZ-35 on ZIS-6",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "BZ-35 cisterns of about 3.5 m3 on ZIS-6 chassis."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_6_bz35",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "length_m": 6.6,
+    "width_m": 2.235,
+    "height_m": 2.3,
+    "seats": 2,
+    "role": "fuel"
+   },
+   "references": [
+    {
+     "title": "ZIS-6",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/ZIS-6",
+     "note": "tanker bodies on ZIS-6 chassis (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_6_bz35.json",
+    "texture": "textures/item/su_zis_6_bz35.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_6_bz35.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  },
+  {
+   "id": "su_zis_8",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ZIS-8",
+   "availability": {
+    "introduced": "1934",
+    "periods": [
+     "prewar"
+    ],
+    "note": "Built 1934-1938."
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_zis_8",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "length_m": 7.37,
+    "width_m": 2.3,
+    "height_m": 2.75,
+    "seats": 24,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "ЗИС-8",
+     "institution": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%98%D0%A1-8",
+     "note": "21 seats, ZIS-5 chassis lengthened, 1934-1938 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_zis_8.json",
+    "texture": "textures/item/su_zis_8.png",
+    "blockbench": "art/blockbench/vehicles/su_zis_8.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "soviet_union"
+  }
+ ]
+}

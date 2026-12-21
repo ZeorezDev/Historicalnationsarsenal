@@ -1,0 +1,38 @@
+{
+ "general": {
+  "name": "GAZ-M20 Pobeda 2.12 l four-cylinder engine (50 hp)",
+  "description": "Modern postwar four-cylinder petrol engine developed for the GAZ-M20 Pobeda.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:9",
+    "create:precision_mechanism:0:1"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 48,
+  "shiftSpeed": 19,
+  "maxRPM": 3600,
+  "idleRPM": 640,
+  "startRPM": 470,
+  "stallRPM": 350,
+  "fuelConsumption": 0.78,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -4.4,
+   0,
+   3.9,
+   2.2,
+   1.0
+  ],
+  "clutchTime": 9
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

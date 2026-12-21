@@ -1,0 +1,21 @@
+#! Soviet drop-side wooden truck cargo bed
+o=#231d14
+w=#58643c
+l=#728050
+i=#3a3e38
+................
+................
+..oooooooooooo..
+..oiiiiiiiiiio..
+..owllwllwllwo..
+..owllwllwllwo..
+..oiiiiiiiiiio..
+..owllwllwllwo..
+..owllwllwllwo..
+..owllwllwllwo..
+..oiiiiiiiiiio..
+..oooooooooooo..
+................
+................
+................
+................

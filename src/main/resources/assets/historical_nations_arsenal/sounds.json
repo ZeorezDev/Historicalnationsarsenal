@@ -260,5 +260,40 @@
       }
     ],
     "subtitle": "subtitles.historical_nations_arsenal.naval.creak"
+  },
+  "shot.su_rifle": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.rifle",
+    "sounds": [
+      "historical_nations_arsenal:shot/su_rifle1",
+      "historical_nations_arsenal:shot/su_rifle2"
+    ]
+  },
+  "shot.su_pistol": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.pistol",
+    "sounds": [
+      "historical_nations_arsenal:shot/su_pistol1",
+      "historical_nations_arsenal:shot/su_pistol2"
+    ]
+  },
+  "shot.su_smg": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.smg",
+    "sounds": [
+      "historical_nations_arsenal:shot/su_smg1",
+      "historical_nations_arsenal:shot/su_smg2"
+    ]
+  },
+  "shot.su_mg": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.mg",
+    "sounds": [
+      "historical_nations_arsenal:shot/su_mg1",
+      "historical_nations_arsenal:shot/su_mg2"
+    ]
+  },
+  "shot.su_assault": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.assault",
+    "sounds": [
+      "historical_nations_arsenal:shot/su_assault1",
+      "historical_nations_arsenal:shot/su_assault2"
+    ]
   }
 }

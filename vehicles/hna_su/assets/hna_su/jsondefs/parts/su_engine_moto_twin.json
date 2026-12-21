@@ -1,0 +1,39 @@
+{
+ "general": {
+  "name": "Soviet 600-750 cm³ air-cooled motorcycle engine (16-22 hp)",
+  "description": "Air-cooled side-valve petrol engine of the PMZ-A-750 V-twin, TIZ-AM-600 single and M-72 flat-twin.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:5",
+    "create:precision_mechanism:0:1"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 35,
+  "shiftSpeed": 16,
+  "maxRPM": 4500,
+  "idleRPM": 800,
+  "startRPM": 520,
+  "stallRPM": 390,
+  "fuelConsumption": 0.45,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -4.0,
+   0,
+   3.7,
+   2.3,
+   1.5,
+   1.05
+  ],
+  "clutchTime": 8
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

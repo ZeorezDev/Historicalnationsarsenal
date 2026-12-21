@@ -1,0 +1,38 @@
+{
+ "general": {
+  "name": "ZIS-101 / ZIS-110 6.0 l straight-eight engine (110-140 hp)",
+  "description": "Whisper-quiet eight-cylinder state limousine petrol engine.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:15",
+    "create:precision_mechanism:0:3"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 65,
+  "shiftSpeed": 18,
+  "maxRPM": 3600,
+  "idleRPM": 580,
+  "startRPM": 430,
+  "stallRPM": 320,
+  "fuelConsumption": 1.38,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -4.2,
+   0,
+   3.8,
+   2.1,
+   1.0
+  ],
+  "clutchTime": 9
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

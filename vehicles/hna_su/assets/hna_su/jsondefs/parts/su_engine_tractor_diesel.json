@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "ChTZ M-17 / D-54 four-cylinder tractor diesel (54-75 hp)",
+  "description": "Heavy compression-ignition crawler diesel engine of the S-65 Stalinets and postwar DT-54.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:14",
+    "create:precision_mechanism:0:2"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 60,
+  "shiftSpeed": 24,
+  "maxRPM": 2200,
+  "idleRPM": 460,
+  "startRPM": 350,
+  "stallRPM": 250,
+  "fuelConsumption": 1.0,
+  "fuelType": "diesel",
+  "gearRatios": [
+   -6.8,
+   0,
+   7.0,
+   4.6,
+   3.0,
+   1.8,
+   1.0
+  ],
+  "clutchTime": 13
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

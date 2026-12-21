@@ -46,6 +46,8 @@ public final class LoadoutService {
         boolean isOwner = actor.getUUID().equals(owner);
         if (HncBridge.available()) {
             Optional<UUID> nation = HncBridge.entityNation(soldier);
+            if (loadout.definition().country().equals("soviet_union") && (nation.isEmpty() || !HistoricalDates.fromHnc(server)))
+                return Optional.of(Outcome.fail("hna.loadout.err.no_profile"));
             if (nation.isPresent()) {
                 UUID actorNation = HncBridge.playerNation(server, actor.getUUID()).map(HncBridge.NationRef::id).orElse(null);
                 if (!admin && !nation.get().equals(actorNation)) return Optional.of(Outcome.fail("hna.loadout.err.foreign"));
@@ -57,7 +59,7 @@ public final class LoadoutService {
                     return Optional.of(Outcome.fail("hna.loadout.err.wrong_profile", Component.translatable("hna.country." + profile)));
             } else if (!admin && !isOwner) return Optional.of(Outcome.fail("hna.loadout.err.no_authority"));
         } else if (!admin && !isOwner) return Optional.of(Outcome.fail("hna.loadout.err.not_owner"));
-        if (HnaConfig.LOADOUT_ENFORCE_DATES.get() && !HistoricalDates.historicallyAvailable(server, loadout.definition()))
+        if ((loadout.definition().country().equals("soviet_union") || HnaConfig.LOADOUT_ENFORCE_DATES.get()) && !HistoricalDates.historicallyAvailable(server, loadout.definition()))
             return Optional.of(Outcome.fail("hna.loadout.err.not_yet", loadout.definition().availability().introduced().toString()));
         return Optional.empty();
     }
@@ -84,7 +86,7 @@ public final class LoadoutService {
         if (denied.isPresent()) return denied.get();
         Map<Item, Integer> need = needs(soldier, loadout);
         if (need.isEmpty()) return new Outcome(true, Component.translatable("hna.loadout.already", Component.translatable(loadout.nameKey())));
-        boolean free = actor.getAbilities().instabuild && HnaConfig.LOADOUT_CREATIVE_FREE.get();
+        boolean free = !loadout.definition().country().equals("soviet_union") && actor.getAbilities().instabuild && HnaConfig.LOADOUT_CREATIVE_FREE.get();
         if (!free) {
             List<Component> missing = new ArrayList<>();
             for (var e : need.entrySet()) {

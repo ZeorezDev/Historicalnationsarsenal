@@ -1,0 +1,52 @@
+{
+ "general": {
+  "name": "5.00-16 compact saloon wheel",
+  "description": "Sixteen-inch compact saloon disc wheel for KIM-10 and Moskvich-400.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:2",
+    "create:iron_sheet:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.13,
+  "height": 0.65,
+  "flatHeight": 0.56,
+  "climbHeight": 0.54,
+  "motiveFriction": 0.88,
+  "lateralFriction": 0.85,
+  "frictionModifiers": {
+   "dirt": 0.9,
+   "dirt_wet": 0.62,
+   "grass": 0.84,
+   "gravel": 0.86,
+   "sand": 0.58,
+   "sand_wet": 0.52,
+   "snow": 0.55,
+   "ice": 0.3,
+   "clay": 0.65
+  }
+ }
+}

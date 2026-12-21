@@ -1,0 +1,52 @@
+{
+ "general": {
+  "name": "3.75-19 Soviet heavy motorcycle wheel",
+  "description": "Wire-spoked nineteen-inch motorcycle wheel with finned brake drum.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:1",
+    "create:iron_sheet:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.105,
+  "height": 0.68,
+  "flatHeight": 0.58,
+  "climbHeight": 0.62,
+  "motiveFriction": 0.9,
+  "lateralFriction": 0.84,
+  "frictionModifiers": {
+   "dirt": 0.96,
+   "dirt_wet": 0.78,
+   "grass": 0.92,
+   "gravel": 0.94,
+   "sand": 0.74,
+   "sand_wet": 0.68,
+   "snow": 0.72,
+   "ice": 0.38,
+   "clay": 0.8
+  }
+ }
+}

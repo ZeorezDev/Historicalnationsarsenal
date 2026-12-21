@@ -120,6 +120,13 @@ public final class FirearmLogic {
         EntityHitResult entityHit = ProjectileUtil.getEntityHitResult(level, shooter, eye, end,
                 new AABB(eye, end).inflate(1.0),
                 e -> e != shooter && !e.isSpectator() && e.isPickable() && !shooter.isPassengerOfSameVehicle(e) && mayHit(shooter, e));
+        if (g.getBoolean("trail", false)) {
+            double length = eye.distanceTo(entityHit == null ? end : entityHit.getLocation());
+            for (double step = 2; step < Math.min(length, 26); step += 4) {
+                Vec3 point = eye.add(dir.scale(step));
+                level.sendParticles(ParticleTypes.END_ROD, point.x, point.y, point.z, 1, 0, 0, 0, 0);
+            }
+        }
         if (entityHit != null) {
             Entity target = entityHit.getEntity();
             double dist = eye.distanceTo(entityHit.getLocation());

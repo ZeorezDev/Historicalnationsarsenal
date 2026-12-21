@@ -282,6 +282,7 @@ public final class Console {
                     if(!(p.level().getEntity(parseId(a.value)) instanceof Mob mob)||mob.distanceTo(p)>20||mob.isPassenger())return "unavailable";
                     var member=Personnel.lookup(v,mob,a.index,actor);
                     if(member==null||!data.assign(t,member))return "denied";
+                    UniformIssue.crew(p,v,mob,a.index);
                 }else for(Member m:List.copyOf(t.crew.values())){
                     if(a.action.equals("release")&&m.seat()!=a.index)continue;
                     if(p.serverLevel().getEntity(m.entity()) instanceof Mob mob)v.leave(mob,m.seat());

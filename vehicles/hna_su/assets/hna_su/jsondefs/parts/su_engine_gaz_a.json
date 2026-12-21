@@ -1,0 +1,39 @@
+{
+ "general": {
+  "name": "GAZ-A / GAZ-AA 3.28 l four-cylinder engine (40 hp)",
+  "description": "Low-compression Gorky L-head four-cylinder petrol engine of the GAZ-A, GAZ-AA and GAZ-03-30.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:8",
+    "create:precision_mechanism:0:1"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 45,
+  "shiftSpeed": 21,
+  "maxRPM": 2600,
+  "idleRPM": 560,
+  "startRPM": 420,
+  "stallRPM": 310,
+  "fuelConsumption": 0.85,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -5.2,
+   0,
+   4.8,
+   2.7,
+   1.6,
+   1.0
+  ],
+  "clutchTime": 11
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

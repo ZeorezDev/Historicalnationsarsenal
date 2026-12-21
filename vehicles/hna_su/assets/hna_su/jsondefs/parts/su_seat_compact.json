@@ -1,0 +1,21 @@
+{
+ "general": {
+  "name": "Built-in Soviet transit bench seat",
+  "description": "Compact passenger seat modelled into Soviet buses.",
+  "type": "seat",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:oak_planks:0:1"
+   ]
+  ]
+ },
+ "rendering": {
+  "modelType": "none"
+ },
+ "generic": {
+  "type": "seat",
+  "width": 0.36,
+  "height": 0.5
+ }
+}

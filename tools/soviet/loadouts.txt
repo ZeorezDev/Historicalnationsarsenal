@@ -1,0 +1,22 @@
+line35 rifleman ssh36 gym35 breeches boots mosin30 flask pouches|Red Army rifleman|Kızıl Ordu tüfekçisi
+summer rifleman pilotka summer35 breeches boots mosin38 spade|Summer infantry|Yazlık piyade
+line43 rifleman ssh40 gym43 breeches boots svt40 meshok pouches|M1943 infantry|M1943 piyadesi
+section machine_gunner ssh39 gym35 breeches boots dp27 tools|Squad gunner|Manga makineli tüfekçisi
+leader officer visor officer35 officer_legs boots tt33 binoculars field_bag|Platoon leader|Takım komutanı
+captain officer visor officer43 officer_legs boots tt33 radio binoculars|Company captain|Bölük yüzbaşısı
+general officer general_cap general40 officer_legs boots nagant field_bag|Senior command|Üst komuta
+tank_crew crew tank_helmet tank_suit crew_legs boots -|Armoured crew dress|Zırhlı araç mürettebatı
+air_crew crew flight_helmet flight crew_legs boots -|Flight crew dress|Uçuş mürettebatı
+sea_crew crew navy_cap sailor navy_legs boots -|Ship crew dress|Gemi mürettebatı
+marines rifleman ssh40 marine navy_legs boots pps43 pouches|Naval infantry|Deniz piyadesi
+gunner crew ssh36 artillery breeches boots nagant binoculars|Artillery crew|Topçu mürettebatı
+sapper rifleman ssh39 engineer breeches boots mosin38 spade tools|Field engineer|İstihkâm eri
+assault rifleman ssh40 sn42 breeches boots pps43 spade|Assault engineer|Hücum istihkâm eri
+orderly medic pilotka medic breeches boots - medical flask|Medical orderly|Sıhhiye eri
+winter rifleman ushanka padded winter_legs valenki ppsh41 meshok|Winter rifleman|Kış piyadesi
+patrol rifleman pilotka scout breeches boots ppd40 binoculars|Scout patrol|Keşif devriyesi
+frontier rifleman border_cap border breeches boots mosin30 flask|Border guard|Sınır muhafızı
+guard rifleman ssh40 army46 breeches boots mosin44 pouches|Postwar guard|Savaş sonrası muhafız
+line49 rifleman ssh40 army46 breeches boots sks pouches|1949 carbine section|1949 karabina mangası
+automatic49 rifleman pilotka army46 breeches boots ak47 pouches|1949 automatic rifleman|1949 otomatik tüfekçisi
+support49 machine_gunner ssh40 army46 breeches boots rpd tools|1949 squad support|1949 manga desteği

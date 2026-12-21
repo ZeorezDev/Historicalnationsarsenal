@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Built-in cargo bed",
+  "description": "Cargo bed of a Soviet truck or trailer. Click the rear of the bed to open.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 1.2,
+  "height": 0.8
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 6
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

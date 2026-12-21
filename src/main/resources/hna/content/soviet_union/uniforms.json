@@ -1,0 +1,1782 @@
+{
+  "items": [
+    {
+      "id": "su_pilotka",
+      "country": "soviet_union",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Pilotka field cap",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_pilotka.geo.json",
+        "texture": "textures/models/armor/su_pilotka.png",
+        "blockbench": "art/blockbench/soviet/su_pilotka.bbmodel"
+      }
+    },
+    {
+      "id": "su_budenovka",
+      "country": "soviet_union",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Winter budenovka",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Cold-weather field dress for winter service."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_budenovka.geo.json",
+        "texture": "textures/models/armor/su_budenovka.png",
+        "blockbench": "art/blockbench/soviet/su_budenovka.bbmodel"
+      }
+    },
+    {
+      "id": "su_border_hood",
+      "country": "soviet_union",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Border guard budenovka",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Cold-weather field dress for winter service."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_border_hood.geo.json",
+        "texture": "textures/models/armor/su_border_hood.png",
+        "blockbench": "art/blockbench/soviet/su_border_hood.bbmodel"
+      }
+    },
+    {
+      "id": "su_visor",
+      "country": "soviet_union",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Officer peaked cap",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_visor.geo.json",
+        "texture": "textures/models/armor/su_visor.png",
+        "blockbench": "art/blockbench/soviet/su_visor.bbmodel"
+      }
+    },
+    {
+      "id": "su_border_cap",
+      "country": "soviet_union",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Border guard peaked cap",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_border_cap.geo.json",
+        "texture": "textures/models/armor/su_border_cap.png",
+        "blockbench": "art/blockbench/soviet/su_border_cap.bbmodel"
+      }
+    },
+    {
+      "id": "su_general_cap",
+      "country": "soviet_union",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "General’s dress cap",
+      "availability": {
+        "introduced": "1940-07",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_general_cap.geo.json",
+        "texture": "textures/models/armor/su_general_cap.png",
+        "blockbench": "art/blockbench/soviet/su_general_cap.bbmodel"
+      }
+    },
+    {
+      "id": "su_ushanka",
+      "country": "soviet_union",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Ushanka",
+      "availability": {
+        "introduced": "1940-07",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Cold-weather field dress for winter service."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_ushanka.geo.json",
+        "texture": "textures/models/armor/su_ushanka.png",
+        "blockbench": "art/blockbench/soviet/su_ushanka.bbmodel"
+      }
+    },
+    {
+      "id": "su_ssh36",
+      "country": "soviet_union",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "SSh-36 steel helmet",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "SSh-36 helmet",
+          "institution": "Culture.ru",
+          "url": "https://ar.culture.ru/en/subject/shlem-stalnoy-ssh-36"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_ssh36.geo.json",
+        "texture": "textures/models/armor/su_ssh36.png",
+        "blockbench": "art/blockbench/soviet/su_ssh36.bbmodel"
+      }
+    },
+    {
+      "id": "su_ssh39",
+      "country": "soviet_union",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "SSh-39 steel helmet",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_ssh39.geo.json",
+        "texture": "textures/models/armor/su_ssh39.png",
+        "blockbench": "art/blockbench/soviet/su_ssh39.bbmodel"
+      }
+    },
+    {
+      "id": "su_ssh40",
+      "country": "soviet_union",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "SSh-40 steel helmet",
+      "availability": {
+        "introduced": "1940-12",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "SSh-40 helmet",
+          "institution": "Culture.ru",
+          "url": "https://ar.culture.ru/en/subject/shlem-stalnoy-ssh-40"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_ssh40.geo.json",
+        "texture": "textures/models/armor/su_ssh40.png",
+        "blockbench": "art/blockbench/soviet/su_ssh40.bbmodel"
+      }
+    },
+    {
+      "id": "su_tank_helmet",
+      "country": "soviet_union",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "Padded tanker helmet",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_tank_helmet.geo.json",
+        "texture": "textures/models/armor/su_tank_helmet.png",
+        "blockbench": "art/blockbench/soviet/su_tank_helmet.bbmodel"
+      }
+    },
+    {
+      "id": "su_flight_helmet",
+      "country": "soviet_union",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "Flying helmet and goggles",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_flight_helmet.geo.json",
+        "texture": "textures/models/armor/su_flight_helmet.png",
+        "blockbench": "art/blockbench/soviet/su_flight_helmet.bbmodel"
+      }
+    },
+    {
+      "id": "su_navy_cap",
+      "country": "soviet_union",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Sailor’s ribbon cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_navy_cap.geo.json",
+        "texture": "textures/models/armor/su_navy_cap.png",
+        "blockbench": "art/blockbench/soviet/su_navy_cap.bbmodel"
+      }
+    },
+    {
+      "id": "su_gas_mask",
+      "country": "soviet_union",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Rubber gas mask",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Gas mask with helmet mask",
+          "institution": "ar.culture.ru",
+          "url": "https://ar.culture.ru/en/subject/protivogaz"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_gas_mask.geo.json",
+        "texture": "textures/models/armor/su_gas_mask.png",
+        "blockbench": "art/blockbench/soviet/su_gas_mask.bbmodel"
+      }
+    },
+    {
+      "id": "su_gym35",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "M1935 infantry gymnastyorka",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Pre-1943 collar patches indicate branch or rank."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_gym35.geo.json",
+        "texture": "textures/models/armor/su_gym35.png",
+        "blockbench": "art/blockbench/soviet/su_gym35.bbmodel"
+      }
+    },
+    {
+      "id": "su_summer35",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "M1935 summer tunic",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Pre-1943 collar patches indicate branch or rank."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_summer35.geo.json",
+        "texture": "textures/models/armor/su_summer35.png",
+        "blockbench": "art/blockbench/soviet/su_summer35.bbmodel"
+      }
+    },
+    {
+      "id": "su_officer35",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "M1935 officer tunic",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Pre-1943 collar patches indicate branch or rank."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_officer35.geo.json",
+        "texture": "textures/models/armor/su_officer35.png",
+        "blockbench": "art/blockbench/soviet/su_officer35.bbmodel"
+      }
+    },
+    {
+      "id": "su_general40",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "General’s service tunic",
+      "availability": {
+        "introduced": "1940-07",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Pre-1943 collar patches indicate branch or rank."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_general40.geo.json",
+        "texture": "textures/models/armor/su_general40.png",
+        "blockbench": "art/blockbench/soviet/su_general40.bbmodel"
+      }
+    },
+    {
+      "id": "su_greatcoat",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Infantry greatcoat",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Cold-weather field dress for winter service."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_greatcoat.geo.json",
+        "texture": "textures/models/armor/su_greatcoat.png",
+        "blockbench": "art/blockbench/soviet/su_greatcoat.bbmodel"
+      }
+    },
+    {
+      "id": "su_tank_suit",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Tank crew coverall",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_tank_suit.geo.json",
+        "texture": "textures/models/armor/su_tank_suit.png",
+        "blockbench": "art/blockbench/soviet/su_tank_suit.bbmodel"
+      }
+    },
+    {
+      "id": "su_flight",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Fur-collared flight jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_flight.geo.json",
+        "texture": "textures/models/armor/su_flight.png",
+        "blockbench": "art/blockbench/soviet/su_flight.bbmodel"
+      }
+    },
+    {
+      "id": "su_sailor",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Sailor’s jumper and telnyashka",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_sailor.geo.json",
+        "texture": "textures/models/armor/su_sailor.png",
+        "blockbench": "art/blockbench/soviet/su_sailor.bbmodel"
+      }
+    },
+    {
+      "id": "su_marine",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Naval infantry reefer",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_marine.geo.json",
+        "texture": "textures/models/armor/su_marine.png",
+        "blockbench": "art/blockbench/soviet/su_marine.bbmodel"
+      }
+    },
+    {
+      "id": "su_artillery",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Artillery gymnastyorka",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Pre-1943 collar patches indicate branch or rank."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_artillery.geo.json",
+        "texture": "textures/models/armor/su_artillery.png",
+        "blockbench": "art/blockbench/soviet/su_artillery.bbmodel"
+      }
+    },
+    {
+      "id": "su_engineer",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Engineer field tunic",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Pre-1943 collar patches indicate branch or rank."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_engineer.geo.json",
+        "texture": "textures/models/armor/su_engineer.png",
+        "blockbench": "art/blockbench/soviet/su_engineer.bbmodel"
+      }
+    },
+    {
+      "id": "su_medic",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Field orderly tunic",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Pre-1943 collar patches indicate branch or rank."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_medic.geo.json",
+        "texture": "textures/models/armor/su_medic.png",
+        "blockbench": "art/blockbench/soviet/su_medic.bbmodel"
+      }
+    },
+    {
+      "id": "su_padded",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Telogreika padded jacket",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Cold-weather field dress for winter service."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_padded.geo.json",
+        "texture": "textures/models/armor/su_padded.png",
+        "blockbench": "art/blockbench/soviet/su_padded.bbmodel"
+      }
+    },
+    {
+      "id": "su_scout",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Scout camouflage smock",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_scout.geo.json",
+        "texture": "textures/models/armor/su_scout.png",
+        "blockbench": "art/blockbench/soviet/su_scout.bbmodel"
+      }
+    },
+    {
+      "id": "su_border",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Border guard tunic",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Pre-1943 collar patches indicate branch or rank."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_border.geo.json",
+        "texture": "textures/models/armor/su_border.png",
+        "blockbench": "art/blockbench/soviet/su_border.bbmodel"
+      }
+    },
+    {
+      "id": "su_gym43",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "M1943 standing-collar gymnastyorka",
+      "availability": {
+        "introduced": "1943-01-15",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Shoulder boards reflect the 1943 uniform reform."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        },
+        {
+          "title": "January 6 1943. In the USSR, shoulder straps were introduced for the personnel of the Soviet Army",
+          "institution": "en.topwar.ru",
+          "url": "https://en.topwar.ru/22743-6-yanvarya-1943-g-v-sssr-byli-vvedeny-pogony-dlya-lichnogo-sostava-sovetskoy-armii.html"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_gym43.geo.json",
+        "texture": "textures/models/armor/su_gym43.png",
+        "blockbench": "art/blockbench/soviet/su_gym43.bbmodel"
+      }
+    },
+    {
+      "id": "su_officer43",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "M1943 captain’s tunic",
+      "availability": {
+        "introduced": "1943-01-15",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Shoulder boards reflect the 1943 uniform reform."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        },
+        {
+          "title": "January 6 1943. In the USSR, shoulder straps were introduced for the personnel of the Soviet Army",
+          "institution": "en.topwar.ru",
+          "url": "https://en.topwar.ru/22743-6-yanvarya-1943-g-v-sssr-byli-vvedeny-pogony-dlya-lichnogo-sostava-sovetskoy-armii.html"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_officer43.geo.json",
+        "texture": "textures/models/armor/su_officer43.png",
+        "blockbench": "art/blockbench/soviet/su_officer43.bbmodel"
+      }
+    },
+    {
+      "id": "su_parade45",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "General’s parade tunic",
+      "availability": {
+        "introduced": "1945-06",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Shoulder boards reflect the 1943 uniform reform."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        },
+        {
+          "title": "January 6 1943. In the USSR, shoulder straps were introduced for the personnel of the Soviet Army",
+          "institution": "en.topwar.ru",
+          "url": "https://en.topwar.ru/22743-6-yanvarya-1943-g-v-sssr-byli-vvedeny-pogony-dlya-lichnogo-sostava-sovetskoy-armii.html"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_parade45.geo.json",
+        "texture": "textures/models/armor/su_parade45.png",
+        "blockbench": "art/blockbench/soviet/su_parade45.bbmodel"
+      }
+    },
+    {
+      "id": "su_army46",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Soviet Army service tunic",
+      "availability": {
+        "introduced": "1946-02-25",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Shoulder boards reflect the 1943 uniform reform."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        },
+        {
+          "title": "January 6 1943. In the USSR, shoulder straps were introduced for the personnel of the Soviet Army",
+          "institution": "en.topwar.ru",
+          "url": "https://en.topwar.ru/22743-6-yanvarya-1943-g-v-sssr-byli-vvedeny-pogony-dlya-lichnogo-sostava-sovetskoy-armii.html"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_army46.geo.json",
+        "texture": "textures/models/armor/su_army46.png",
+        "blockbench": "art/blockbench/soviet/su_army46.bbmodel"
+      }
+    },
+    {
+      "id": "su_sn42",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "SN-42 steel breastplate",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 5,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "SN-42 breastplate",
+          "institution": "Culture.ru",
+          "url": "https://ar.culture.ru/en/subject/sn-42"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_sn42.geo.json",
+        "texture": "textures/models/armor/su_sn42.png",
+        "blockbench": "art/blockbench/soviet/su_sn42.bbmodel"
+      }
+    },
+    {
+      "id": "su_breeches",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Field breeches",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_breeches.geo.json",
+        "texture": "textures/models/armor/su_breeches.png",
+        "blockbench": "art/blockbench/soviet/su_breeches.bbmodel"
+      }
+    },
+    {
+      "id": "su_officer_legs",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Officer riding breeches",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_officer_legs.geo.json",
+        "texture": "textures/models/armor/su_officer_legs.png",
+        "blockbench": "art/blockbench/soviet/su_officer_legs.bbmodel"
+      }
+    },
+    {
+      "id": "su_crew_legs",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Tank crew trousers",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_crew_legs.geo.json",
+        "texture": "textures/models/armor/su_crew_legs.png",
+        "blockbench": "art/blockbench/soviet/su_crew_legs.bbmodel"
+      }
+    },
+    {
+      "id": "su_navy_legs",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Sailor’s trousers",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_navy_legs.geo.json",
+        "texture": "textures/models/armor/su_navy_legs.png",
+        "blockbench": "art/blockbench/soviet/su_navy_legs.bbmodel"
+      }
+    },
+    {
+      "id": "su_winter_legs",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Quilted winter trousers",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Cold-weather field dress for winter service."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_winter_legs.geo.json",
+        "texture": "textures/models/armor/su_winter_legs.png",
+        "blockbench": "art/blockbench/soviet/su_winter_legs.bbmodel"
+      }
+    },
+    {
+      "id": "su_boots",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Service boots",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Soviet service equipment. Gives no rank or authority."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_boots.geo.json",
+        "texture": "textures/models/armor/su_boots.png",
+        "blockbench": "art/blockbench/soviet/su_boots.bbmodel"
+      }
+    },
+    {
+      "id": "su_valenki",
+      "country": "soviet_union",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Valenki felt boots",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Cold-weather field dress for winter service."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "Uniform of Red Army",
+          "institution": "visota76.ru",
+          "url": "https://visota76.ru/books/uniforma_krasnoi_armii_1918-1945.pdf#page=158"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/su_valenki.geo.json",
+        "texture": "textures/models/armor/su_valenki.png",
+        "blockbench": "art/blockbench/soviet/su_valenki.bbmodel"
+      }
+    }
+  ]
+}

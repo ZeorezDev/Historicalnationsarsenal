@@ -220,6 +220,29 @@ tasks.register('buildVehiclePack', Zip) {
 }
 build.dependsOn buildVehiclePack
 
+// Soviet ground vehicle pack (0.12.0), built the same way from vehicles/hna_su and its own empty entry point.
+tasks.register('compileSovietVehiclePackStub', JavaCompile) {
+    source = fileTree('vehicles/stub_su')
+    classpath = configurations.compileClasspath
+    destinationDirectory = layout.buildDirectory.dir('sovietVehiclePackStub')
+    options.release = 17
+}
+tasks.register('buildSovietVehiclePack', Zip) {
+    group = 'build'
+    description = 'Packages the Historical Nations Arsenal Soviet MTS vehicle content pack.'
+    dependsOn 'compileSovietVehiclePackStub'
+    inputs.property 'version', project.version
+    from('vehicles/hna_su') {
+        filesMatching('META-INF/mods.toml') { expand version: project.version }
+    }
+    from(layout.buildDirectory.dir('sovietVehiclePackStub'))
+    archiveFileName = "hna_soviet_vehicles-${project.mod_version}.jar"
+    destinationDirectory = layout.buildDirectory.dir('libs')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+build.dependsOn buildSovietVehiclePack
+
 tasks.register('aviationJar', Jar) {
     from sourceSets.aviation.output
     archiveBaseName = 'hna_aviation'
@@ -235,8 +258,9 @@ tasks.named('aviationJar') { finalizedBy 'reobfAviationJar' }
 build.dependsOn aviationJar
 // Dev runs with -PhnaMts also load the pack (MTS scans <gameDir>/mods for packdefinition.json).
 tasks.register('installVehiclePackDev', Copy) {
-    dependsOn buildVehiclePack
+    dependsOn buildVehiclePack, buildSovietVehiclePack
     from(tasks.named("buildVehiclePack").flatMap { it.archiveFile })
+    from(tasks.named("buildSovietVehiclePack").flatMap { it.archiveFile })
     into(project.hasProperty('hnaArmorTest') ? (project.hasProperty('hnaCorePreview') ? 'build/armor-core/mods' : (project.hasProperty('hnaReachTest') ? 'build/armor-reach/mods' : 'build/armor-test/mods')) : 'run/mods')
 }
 if (project.hasProperty('hnaMts')) {

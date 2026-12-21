@@ -1,0 +1,24 @@
+nagant 1895 pistol more0 Nagant M1895|Service revolver with fluted cylinder|Yivli tamburlu hizmet toplu tabancası
+tt33 1933 pistol wr6 Tokarev TT-33|Prewar service pistol with ribbed grips|Tırtıklı kabzalı savaş öncesi hizmet tabancası
+mosin30 1930 rifle wr9 Mosin-Nagant M1891/30|Long infantry rifle of the interwar modernization|İki savaş arasında yenilenen uzun piyade tüfeği
+mosin38 1938 rifle wr9 Mosin-Nagant M1938|Short carbine without the M1944 folding bayonet|M1944 modelinin katlanır süngüsünü taşımayan karabina
+mosin44 1944-01-17 rifle wr9 Mosin-Nagant M1944|Late carbine with a folded side bayonet|Yana katlanan süngüsüyle geç dönem karabina
+avs36 1936 assault wr8 Simonov AVS-36|Early automatic rifle with a distinctive muzzle and curved magazine|Belirgin namlu ucu ve kavisli şarjörüyle erken otomatik tüfek
+svt38 1939-02-26 rifle wr0 Tokarev SVT-38|First service pattern with a two-piece stock|İki parçalı kundaklı ilk hizmet modeli
+svt40 1940-04-13 rifle wr0 Tokarev SVT-40|Revised self-loading rifle with a shortened wooden fore-end|Kısa ahşap el kundaklı yarı otomatik tüfek
+sks 1949-06-18 rifle mg3 Simonov SKS|Postwar service carbine with folding bayonet|Katlanır süngülü savaş sonrası hizmet karabinası
+ppd34 1935 smg more7 Degtyaryov PPD-34|Early limited-issue pattern with a box magazine|Az sayıda dağıtılan kutu şarjörlü ilk model
+ppd40 1940-02 smg more7 Degtyaryov PPD-40|Interrupted stock around a drum magazine|Tambur şarjörün iki yanında ahşap kundak
+ppsh41 1940-12-21 smg wr3 Shpagin PPSh-41|Wartime drum variant with a sloping barrel jacket|Eğik uçlu namlu kılıfı ve tambur şarjörlü savaş modeli
+pps42 1942-12 smg wr1 Sudayev PPS-42|Leningrad pattern with long folding stock|Uzun katlanır dipçikli Leningrad modeli
+pps43 1943-05-20 smg wr1 Sudayev PPS-43|Shortened wartime folding-stock pattern|Katlanır dipçikli kısaltılmış savaş modeli
+dp27 1927 mg mg4 Degtyaryov DP-27|Infantry light machine gun with a flat pan|Yassı disk şarjörlü hafif piyade makineli tüfeği
+dpm 1944-10-14 mg mg4 Degtyaryov DPM|Revised infantry pattern with separate pistol grip|Ayrı kabzalı yenilenmiş piyade modeli
+dt29 1929 mg dates8 Degtyaryov DT-29|Armoured crew variant with telescoping stock|Uzatılabilir dipçikli zırhlı birlik modeli
+maxim 1910 mg more1 Maxim M1910|Water-jacketed gun on a wheeled carriage, abstracted for hand use|Tekerlekli kundak ve su soğutma kılıfı, oyunda elde taşınır
+ds39 1939-09 mg mg0 Degtyaryov DS-39|Short-lived prewar tripod model with a ribbed barrel|Kısa süre kullanılan kanatçıklı, üç ayaklı model
+sg43 1943-05-15 mg mg2 Goryunov SG-43|Wartime support weapon with carriage and shield|Tekerlekli sehpa ve kalkanlı destek silahı
+dshk 1939-02-26 mg mg6 DShK M1938|Heavy support model with prominent fins and muzzle|Belirgin soğutma kanatçıklı ağır destek modeli
+rp46 1946 mg mg4 RP-46|Postwar company support variant with belt adapter|Şerit adaptörlü savaş sonrası bölük destek modeli
+rpd 1949-06-18 mg mg7 Degtyaryov RPD|Early postwar belt-fed pattern, wider issue followed later|Savaş sonrası ilk şerit beslemeli model, yaygın dağıtım daha sonra başladı
+ak47 1949-06-18 assault more5 Kalashnikov AK (AK-47)|First service pattern with wooden furniture, adopted as AK|AK adıyla hizmete giren ilk ahşap kundaklı model

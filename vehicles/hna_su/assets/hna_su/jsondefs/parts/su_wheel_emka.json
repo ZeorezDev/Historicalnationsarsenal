@@ -1,0 +1,52 @@
+{
+ "general": {
+  "name": "7.00-16 GAZ-M1 / GAZ-11-73 saloon wheel",
+  "description": "Artillery-slotted Gorky pressed-steel wheel with GAZ chrome hub cap.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:2",
+    "create:iron_sheet:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.175,
+  "height": 0.76,
+  "flatHeight": 0.66,
+  "climbHeight": 0.56,
+  "motiveFriction": 0.9,
+  "lateralFriction": 0.86,
+  "frictionModifiers": {
+   "dirt": 0.9,
+   "dirt_wet": 0.62,
+   "grass": 0.84,
+   "gravel": 0.86,
+   "sand": 0.58,
+   "sand_wet": 0.52,
+   "snow": 0.55,
+   "ice": 0.3,
+   "clay": 0.65
+  }
+ }
+}

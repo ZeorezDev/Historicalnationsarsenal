@@ -1,0 +1,22 @@
+#! Soviet ZIS-5 / ZIS-150 heavy 6-cylinder truck engine
+o=#181a18
+g=#384238
+h=#526052
+m=#888e8a
+b=#b4883e
+................
+...o.o.o.o.o.o..
+..ommmmmmmmmmmo.
+..oghghghghghgo.
+.oobggggggggggo.
+.omoghhhhhhhhgo.
+.omoggggggggggo.
+.oobggggggggggo.
+..ogggggggggggo.
+..ogggggggggggo.
+..oooggggggooo..
+....ogo..ogo....
+....ooo..ooo....
+................
+................
+................

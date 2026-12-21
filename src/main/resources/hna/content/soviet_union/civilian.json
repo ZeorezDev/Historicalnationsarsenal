@@ -1,0 +1,823 @@
+{
+  "items": [
+    {
+      "id": "su_worker_cap",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Worker’s flat cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_worker_cap.geo.json",
+        "texture": "textures/models/armor/su_worker_cap.png",
+        "blockbench": "art/blockbench/soviet/su_worker_cap.bbmodel"
+      }
+    },
+    {
+      "id": "su_miner_cap",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Miner’s lamp helmet",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Gorlovka miners, 1930",
+          "institution": "History of Russia in Photographs",
+          "url": "https://russiainphoto.ru/photos/21989/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_miner_cap.geo.json",
+        "texture": "textures/models/armor/su_miner_cap.png",
+        "blockbench": "art/blockbench/soviet/su_miner_cap.bbmodel"
+      }
+    },
+    {
+      "id": "su_rail_cap",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Railway peaked cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Rail transport in the Soviet Union",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Rail_transport_in_the_Soviet_Union"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_rail_cap.geo.json",
+        "texture": "textures/models/armor/su_rail_cap.png",
+        "blockbench": "art/blockbench/soviet/su_rail_cap.bbmodel"
+      }
+    },
+    {
+      "id": "su_nurse_cap",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Nurse’s kerchief",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_nurse_cap.geo.json",
+        "texture": "textures/models/armor/su_nurse_cap.png",
+        "blockbench": "art/blockbench/soviet/su_nurse_cap.bbmodel"
+      }
+    },
+    {
+      "id": "su_civil_hat",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Civilian fur hat",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_civil_hat.geo.json",
+        "texture": "textures/models/armor/su_civil_hat.png",
+        "blockbench": "art/blockbench/soviet/su_civil_hat.bbmodel"
+      }
+    },
+    {
+      "id": "su_factory",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Factory overalls",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_factory.geo.json",
+        "texture": "textures/models/armor/su_factory.png",
+        "blockbench": "art/blockbench/soviet/su_factory.bbmodel"
+      }
+    },
+    {
+      "id": "su_miner",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Miner’s work jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Gorlovka miners, 1930",
+          "institution": "History of Russia in Photographs",
+          "url": "https://russiainphoto.ru/photos/21989/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_miner.geo.json",
+        "texture": "textures/models/armor/su_miner.png",
+        "blockbench": "art/blockbench/soviet/su_miner.bbmodel"
+      }
+    },
+    {
+      "id": "su_farmer",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Farmer’s kosovorotka",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_farmer.geo.json",
+        "texture": "textures/models/armor/su_farmer.png",
+        "blockbench": "art/blockbench/soviet/su_farmer.bbmodel"
+      }
+    },
+    {
+      "id": "su_railway",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Railway service jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Rail transport in the Soviet Union",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Rail_transport_in_the_Soviet_Union"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_railway.geo.json",
+        "texture": "textures/models/armor/su_railway.png",
+        "blockbench": "art/blockbench/soviet/su_railway.bbmodel"
+      }
+    },
+    {
+      "id": "su_builder",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Construction bib overalls",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_builder.geo.json",
+        "texture": "textures/models/armor/su_builder.png",
+        "blockbench": "art/blockbench/soviet/su_builder.bbmodel"
+      }
+    },
+    {
+      "id": "su_fisher",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Fisherman’s oilskin",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_fisher.geo.json",
+        "texture": "textures/models/armor/su_fisher.png",
+        "blockbench": "art/blockbench/soviet/su_fisher.bbmodel"
+      }
+    },
+    {
+      "id": "su_merchant",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Merchant sailor’s jumper",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_merchant.geo.json",
+        "texture": "textures/models/armor/su_merchant.png",
+        "blockbench": "art/blockbench/soviet/su_merchant.bbmodel"
+      }
+    },
+    {
+      "id": "su_official",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Civil official’s jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_official.geo.json",
+        "texture": "textures/models/armor/su_official.png",
+        "blockbench": "art/blockbench/soviet/su_official.bbmodel"
+      }
+    },
+    {
+      "id": "su_doctor",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Physician’s white coat",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_doctor.geo.json",
+        "texture": "textures/models/armor/su_doctor.png",
+        "blockbench": "art/blockbench/soviet/su_doctor.bbmodel"
+      }
+    },
+    {
+      "id": "su_nurse",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Nurse’s apron",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_nurse.geo.json",
+        "texture": "textures/models/armor/su_nurse.png",
+        "blockbench": "art/blockbench/soviet/su_nurse.bbmodel"
+      }
+    },
+    {
+      "id": "su_citizen",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Everyday belted shirt",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_citizen.geo.json",
+        "texture": "textures/models/armor/su_citizen.png",
+        "blockbench": "art/blockbench/soviet/su_citizen.bbmodel"
+      }
+    },
+    {
+      "id": "su_civil_winter",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Padded civilian winter coat",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_civil_winter.geo.json",
+        "texture": "textures/models/armor/su_civil_winter.png",
+        "blockbench": "art/blockbench/soviet/su_civil_winter.bbmodel"
+      }
+    },
+    {
+      "id": "su_work_legs",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Work trousers",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_work_legs.geo.json",
+        "texture": "textures/models/armor/su_work_legs.png",
+        "blockbench": "art/blockbench/soviet/su_work_legs.bbmodel"
+      }
+    },
+    {
+      "id": "su_civil_legs",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Civilian trousers",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_civil_legs.geo.json",
+        "texture": "textures/models/armor/su_civil_legs.png",
+        "blockbench": "art/blockbench/soviet/su_civil_legs.bbmodel"
+      }
+    },
+    {
+      "id": "su_work_boots",
+      "country": "soviet_union",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Worker’s boots",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_work_boots.geo.json",
+        "texture": "textures/models/armor/su_work_boots.png",
+        "blockbench": "art/blockbench/soviet/su_work_boots.bbmodel"
+      }
+    },
+    {
+      "id": "su_shoes",
+      "country": "soviet_union",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Civilian lace-up shoes",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Civilian work and everyday dress. Employment stays unchanged."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 0,
+        "durability": 200,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather"
+      },
+      "references": [
+        {
+          "title": "Moscow factory worker",
+          "institution": "Library of Congress",
+          "url": "https://www.loc.gov/item/2017824538/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/su_shoes.geo.json",
+        "texture": "textures/models/armor/su_shoes.png",
+        "blockbench": "art/blockbench/soviet/su_shoes.bbmodel"
+      }
+    }
+  ]
+}

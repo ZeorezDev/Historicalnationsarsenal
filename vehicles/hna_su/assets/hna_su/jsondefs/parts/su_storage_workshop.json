@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Mobile repair workshop locker",
+  "description": "Stores iron sheets, ingots and field toolkits used to repair nearby vehicles.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 1.0,
+  "height": 0.75
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 3
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

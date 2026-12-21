@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Built-in utility compartment",
+  "description": "Field equipment and supply compartment.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 0.8,
+  "height": 0.55
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 3
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

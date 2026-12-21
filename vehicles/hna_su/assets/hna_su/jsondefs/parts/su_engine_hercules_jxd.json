@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "Hercules JXD 5.24 l six-cylinder engine (87-95 hp)",
+  "description": "American inline-six petrol engine fitted to Lend-Lease Studebaker US6 and heavy YaG-10 trucks.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:14",
+    "create:precision_mechanism:0:2"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 62,
+  "shiftSpeed": 22,
+  "maxRPM": 3000,
+  "idleRPM": 580,
+  "startRPM": 430,
+  "stallRPM": 320,
+  "fuelConsumption": 1.52,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -6.3,
+   0,
+   6.1,
+   3.5,
+   2.0,
+   1.32,
+   1.0
+  ],
+  "clutchTime": 12
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

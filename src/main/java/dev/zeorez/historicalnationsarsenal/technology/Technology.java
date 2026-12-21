@@ -19,6 +19,9 @@ public final class Technology {
     public static Access decide(ContentDefinition d, LocalDate date, boolean enforce, String profile, boolean license) {
         if (d == null || d.retired() || !d.category().itemBacked() || date == null
                 || enforce && !d.availability().availableOn(date)) return Access.LOCKED;
+        // Lend-Lease imports (0.12.0, Studebaker US6) belong to the receiving country's catalogue but were never
+        // built there: no nation is a domestic producer, so they cannot be made or licensed, only granted.
+        if (d.gameplay().getBoolean("imported", false)) return license ? Access.LICENSED : Access.UNLICENSED;
         if (d.country().equals(profile)) return Access.DOMESTIC;
         return license ? Access.LICENSED : Access.UNLICENSED;
     }

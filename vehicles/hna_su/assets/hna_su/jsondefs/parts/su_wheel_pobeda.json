@@ -1,0 +1,52 @@
+{
+ "general": {
+  "name": "6.00-16 GAZ-M20 Pobeda road wheel",
+  "description": "Postwar pressed-steel disc wheel with domed chrome hub cap.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:2",
+    "create:iron_sheet:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.16,
+  "height": 0.71,
+  "flatHeight": 0.61,
+  "climbHeight": 0.55,
+  "motiveFriction": 0.92,
+  "lateralFriction": 0.88,
+  "frictionModifiers": {
+   "dirt": 0.9,
+   "dirt_wet": 0.62,
+   "grass": 0.84,
+   "gravel": 0.86,
+   "sand": 0.58,
+   "sand_wet": 0.52,
+   "snow": 0.55,
+   "ice": 0.3,
+   "clay": 0.65
+  }
+ }
+}

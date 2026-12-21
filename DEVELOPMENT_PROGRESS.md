@@ -1,5 +1,61 @@
 # Historical Nations Arsenal · 21 December 2026
 
+## 0.12.0 — Soviet Union, Phase II: ground vehicles · 21 December 2026 · development build
+
+The release build passed offline with Java 17 (`build/su_release_build.log`): 305 unique production pairs, technology checks for 321 definitions and 1,260 keys per locale. It produced `historical_nations_arsenal-0.12.0.jar` and `hna_soviet_vehicles-0.12.0.jar`. [Catalogue](CONTENT_CATALOG.md) · [Models](MODEL_INVENTORY.md) · [Sources](HISTORICAL_REFERENCES.md) · [Compatibility](COMPATIBILITY.md).
+
+### How it is made
+
+- Specs: `vehicles/specs_su/gen_su_{cars,trucks,buses,jeeps,tractors,motorcycles}.py`. Blockbench runner: `tools/soviet_vehicles/bb_runner.mjs`. Vehicle data and builder: `vehicles/defs_su/fleet_su.py`. Pack generator: `vehicles/gen_pack_su.py`. Sounds: `tools/soviet_vehicles/vehicle_sounds_su.py`.
+- Seats, doors, wheels, lights, crates and hitches are read from the same spec the model was built from, so a part cannot sit where the model has none.
+
+### Local verification
+
+- **Placement and rendering.** All 49 vehicles were placed through their own MTS item in a Forge 47.4.28 client with MTS 23.0.0, in three runs (12 cars, 16 trucks, 21 others). Every placement logged SUCCESS. Contact sheets: [cars](docs/soviet/vehicles_cars.png), [trucks](docs/soviet/vehicles_trucks.png), [buses, 4x4s, tractors and motorcycles](docs/soviet/vehicles_other.png).
+- **Placement limit.** In the third run the two M-72 variants were placed about 200 m out, in chunks that were not loaded, and were not visible there. Both were then placed and driven separately ([drive frames](docs/soviet/vehicles_drive.png)).
+- **First test fixes.** The first run found two pack faults, both fixed and re-tested: MTS reads ground material names in lower case (all wheel parts failed to load), and sound volume animations need a variable.
+- **Driving.** The existing drive script was used: seat the player, auto-start, throttle, steer for 3 s, brake. It drove the GAZ-M1, GAZ-67, ZIS-5, YaG-10, ZIS-154, S-65, STZ-1, M-72 and M-72 with sidecar. Top in-game speeds after MTS's 0.35 `carSpeedFactor`: GAZ-M1 9.0 m/s, M-72 about 8.6, GAZ-67 7.2, ZIS-154 7.0, ZIS-5 6.3, YaG-10 5.0, STZ-1 2.0 m/s. Every vehicle turned and came to a stop.
+- **Crawler gearing.** With the first final drive the S-65 overran its 2,200 rpm limit on the track contact rollers. Crawler ratios were lowered: S-65 2.9 m/s at 2,190 rpm in top gear with ratio 12, now 18.
+- **NPC driver trial.** `python tools/crew_trial.py sutransport su2` passed in `build/trial-su2/test.log` with Workers 2.1.0, Recruits 1.15.2 and HNC 14.2.1. A Workers fisherman was assigned through the panel to a civilian GAZ-51. It boarded, the GAZ-51 drove the loading and drop stops under engine power, and 13 apples moved from barrel to barrel through the truck's cargo crate. No teleporting, no duplicate items.
+- **Military refusal.** An earlier attempt with the military ZIS-5 was correctly refused: civilian worker, military vehicle. It also showed that Soviet cargo crates were not recognised, which was fixed.
+- **Models.** `tools/soviet_vehicles/issues_su.py` reports 0 floating parts and 0 coplanar overlaps for all 49 vehicle bodies.
+
+### Remaining checks
+
+- **Not re-driven after the last change.** The final crawler ratios (18 for S-60, S-65 and Kommunar, 13 for STZ-3 and DT-54) were not driven again, and the low gears of tractors still over-rev briefly while the automatic gearbox shifts up.
+- **Not driven at all.** Buses other than the ZIS-154, the special bodies (fuel, fire, ambulance, workshop) and the 6x6 trucks were placed and rendered but not driven.
+- **Body functions.** The fuel, medical and repair functions use the existing MTS crate and barrel parts. There is no automatic refuelling, healing or repair service yet.
+- **Not checked by eye.** Doors, lights and the siren were not operated by hand. Audio ran to a null device, so the sounds are unheard in game. The stop sound may play once when a vehicle loads.
+- **Panel and tabs.** The NPC trial frames show the crew panel, not the truck. The creative tabs were not opened in this client.
+- **Existing warnings.** The existing MTS warning "Failed to load entity on builder from saved NBT" still appears in the test world. The Lend-Lease Studebaker can only be given by an operator.
+- **Scope.** No Git commit or push, no deployment, and the live server and Earth map were not touched.
+
+## 0.12.0 — Soviet Union, Phase I · 21 December 2026 · development build
+
+The main JAR now includes the Soviet profile and all 98 items. The three 0.12.0 JARs build offline with Java 17. [Catalogue](CONTENT_CATALOG.md) · [Editable models](MODEL_INVENTORY.md) · [Dating and limitations](HISTORICAL_REFERENCES.md) · [Minecraft render sheet](docs/soviet/collection.png).
+
+### Usage
+
+- Select `soviet_union` in `/hna profile` as an authorized nation leader. Equipment choice is independent of government. The German profile and its original recipe pairs remain available.
+- Use `/hna loadout list`, then `/hna loadout info su_line35`. Look at a registered soldier and use `/hna loadout apply su_line35`. Soviet loadouts always require inventory and date checks, including creative mode. An HNC game also requires live affiliation and calendar data.
+- A military crew panel assignment checks for a matching complete spare uniform in the assigning player's main inventory. The air, sea and ground adapters use `su_air_crew`, `su_sea_crew` and `su_tank_crew`. Already dressed personnel keep their clothing. Missing supplies do not cancel boarding.
+- Sneak and interact with an employed Worker while holding a Soviet civilian piece in the main hand. The owner must belong to the same Soviet-profile nation. The old piece returns to inventory or drops by the player when full. No citizen or employment record is replaced.
+- Türkçe kullanım — Yetkili lider `/hna profile` ekranında Sovyetler Birliği’ni seçer. Malzemeler envanterdeyken askere bakıp `/hna loadout apply su_line35` yazın. Çalışana kıyafet vermek için ana elde sivil giysi tutup eğilerek sağ tıklayın. Eski giysi geri verilir. Silahlarda R ile doldurun ve eğilerek nişan alın.
+
+### Local verification
+
+- `build/su-verified.log` passed Gradle build, 257 unique production pairs, date and license checks for 272 items, 309 definitions, 1,159 keys per locale and the existing naval JAR checks. Eight earlier German reference warnings remain. No smoke classes in the release JAR.
+- `tools/soviet/audit.py` checked 98 projects and all 3,192 cubes. Blockbench previews were inspected in batches. The final run used Forge 47.4.28, HNC 14.2.1, Create 6.0.8, Workers 2.1.0, Recruits 1.15.2, MTS, OPaC and Immersive Aircraft in a disposable flat level.
+- `build/su-test-1797865081/logs/latest.log` records all 98 tab entries, both armor head offsets, handheld animation loading, a first-person capture of each of the 36 handheld items, all 24 reloads with shortened test timers, ammo conservation, shots and cooldowns, a Worker clothing exchange and a Recruit uniform and rifle kit. The test directly called the transfer services and checked both NPCs on the client. See the [Worker and Recruit render](docs/soviet/personnel.png). Foreign profile, empty inventory and premature kit checks passed.
+- The crew issue service refused empty inventories, used one full uniform for each of three roles and left a second set untouched when the Recruit was already dressed. This test used the existing Sea adapter on a German hull and test doubles for air and ground roles. It bypassed vehicle boarding and the panel itself.
+- On the same save the fixture registered a real HNC factory, tested all 98 Soviet Deployer pairs against the 1936 date and completed one Pilotka cycle. Suspension retained the inputs. One cap consumed a green carpet and one iron sheet. Factory statistics advanced once.
+- The [QA runner](tools/soviet/trial.py) reuses the existing crew launch descriptor, the v0.6 factory fixture, local D-drive cache and the flat level metadata. Test assets in build are disposable. The Earth map and live server were untouched.
+- The dedicated JAR passed the [two-client test](tools/soviet/multiplayer.py) on localhost without HNC (`build/su-sync-1797864900`). After a Forge login retry, both players observed the other change from a Mosin with 3 rounds and M1935 tunic to a PPSh with 9 rounds and M1943 tunic. The console supplied both test states. This checks replication of equipment and ammunition only. See the [client view](docs/soviet/multiplayer.png).
+
+### Remaining checks
+
+The MTS client reported an entity restore error (missing provider for saved NBT) in the flat test world. Investigate this separately before vehicle acceptance. Inspect the moving first-person aim, reload and hand fit across all models and player skins. Confirm actual crew panel assignments on the three military vehicle adapters and visually check Worker and Recruit renderers in every pose. Audio was routed to a null device during automated QA. Review sound balance by ear and verify full international contract settlement on a populated server. Check the occupational and branch variants against further period photographs before claiming archival accuracy. No Soviet vehicle work, deployment or Git push.
+
 ## 0.11.0 · 21 December 2026 · local QA candidate
 
 The main mod, aviation addon and German road pack build offline. Two registered test Workers ran a physical trawler trip. Separate Workers drove a truck and flew a Fi 156. The full-depot test retained all fish until the storage was cleared. See [the acceptance record and next test](docs/CREW.md). A registered Recruits soldier piloted the S-100, kept the same citizen identity and lost control on discharge. The crew validation rejected missing military class data. A dedicated mid-fishing restart reached two trips and six fish. Remain on 0.11.0 for public-service, multi-nation and crash-recovery QA. No Soviet content or production deployment.

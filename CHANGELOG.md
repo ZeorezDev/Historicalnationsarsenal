@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.12.0 — Soviet Union, Phase II: ground vehicles · 21 December 2026
+
+- Added 49 Soviet and Lend-Lease ground vehicles in a new Immersive Vehicles pack, `hna_soviet_vehicles-0.12.0.jar`. It has 12 cars and staff cars, 16 trucks and special bodies (ambulance, workshop, fuel tanker, fire engine), 5 buses, 3 light 4x4s, 7 tractors and crawlers, and 3 motorcycles, each solo and with a sidecar. No tanks.
+- Every model was built in Blockbench through Blockbench MCP at 1:1 scale. Each has an interior, see-through glass, opening doors, a turning steering wheel or fork, and headlights, tail lights and brake lights. Crawlers have turning road wheels, sprockets and moving track links (the existing track animation now also drives `hna_su` crawlers), plus steering clutch levers. The model check reports no floating parts and no overlapping faces in any vehicle body.
+- Added original synthesized sounds: petrol, diesel and motorcycle start, run and stop loops, car, truck and motorcycle horns, and a siren for the fire engine and ambulance.
+- Vehicles handle according to their real mass, engine, gearing and drive layout (rear-wheel, four- and six-wheel drive, skid-steered crawlers). Trucks carry cargo crates, the tanker carries fuel barrels, the ambulance carries a medical cabinet, the workshop carries a tool locker and tractors have a tow hitch.
+- NPC crews can now drive `hna_su` vehicles through the existing road adapter, and cargo delivery recognises Soviet cargo crates. Civilian workers are refused as drivers of military vehicles, as for the German ones.
+- Added 48 Create deployer recipes (casing plus a fitting that matches the vehicle's job) with calendar dates and the existing licence rules. The Lend-Lease Studebaker US6 is never domestic, even for the Soviet Union, so it has no recipe.
+- Added three English and Turkish creative tabs: Soviet Civilian Vehicles, Soviet Military Transport and Soviet Industrial & Agricultural Vehicles. Each lists the kit and, when the pack is installed, the finished vehicle.
+
+## 0.12.0 — Soviet Union, Phase I · 21 December 2026
+
+- Added an ideology-independent Soviet equipment profile, 24 firearms, 41 military wearables, 21 civilian pieces, 12 field and supply items and 22 military loadouts.
+- Added four English and Turkish tabs, ten synthesized effects and 98 Create production pairs. The existing licensing, calendar and factory services handle progression.
+- Military crew assignments can issue complete clothing kits to unequipped personnel from the assigning player's supplies. Owners can exchange an employed Soviet Worker’s clothing with a crouch interaction.
+- Added [local tests and model tools](tools/soviet). Soviet vehicles are outside Phase I. The German vehicle and aviation JARs carry the new version for compatibility.
+
 ## 0.11.0 · Crew, transport and commercial fishing · 21 December 2026
 
 - Added persistent citizen and entity assignments, operator checks against HNC service and employment, physical boarding and three vehicle adapters. No NPC weapon controller was introduced.

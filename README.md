@@ -8,7 +8,7 @@ military recruitment, territory, economy and the historical calendar all stay in
 equipment content and reads HNC; it never creates factions, citizens, soldiers or a second calendar.
 
 ## Status
-The current local acceptance build is **0.11.0**. Open the [crew and commercial fishing guide](docs/CREW.md) or watch the [gameplay capture](docs/crew/HNA-0.11.0-gameplay.mp4). Press K beside the vehicle and Shift+K to edit the selected route. See the [naval guide and test record](docs/NAVAL.md) and [Z1 gameplay](docs/naval/HNA-0.10.0-Z1.mp4). See the [aviation guide](docs/AVIATION.md), the [armour guide in English and Turkish](docs/ARMOUR.md), [development progress](DEVELOPMENT_PROGRESS.md), [vehicles](docs/COMPAT_VEHICLES.md), [factory production](docs/INDUSTRY.md) and [technology and licenses](docs/TECHNOLOGY.md).
+The current local development build is **0.12.0**. Select the Soviet Union in `/hna profile`. See the [Soviet equipment catalogue](CONTENT_CATALOG.md), [Minecraft preview](docs/soviet/collection.png) and [test results and remaining checks](DEVELOPMENT_PROGRESS.md). Open the [crew and commercial fishing guide](docs/CREW.md) or watch the [gameplay capture](docs/crew/HNA-0.11.0-gameplay.mp4). Press K beside the vehicle and Shift+K to edit the selected route. See the [naval guide and test record](docs/NAVAL.md) and [Z1 gameplay](docs/naval/HNA-0.10.0-Z1.mp4). See the [aviation guide](docs/AVIATION.md), the [armour guide in English and Turkish](docs/ARMOUR.md), [development progress](DEVELOPMENT_PROGRESS.md), [vehicles](docs/COMPAT_VEHICLES.md), [factory production](docs/INDUSTRY.md) and [technology and licenses](docs/TECHNOLOGY.md).
 
 | Version | Scope | State |
 |---|---|---|
@@ -25,6 +25,7 @@ The current local acceptance build is **0.11.0**. Open the [crew and commercial 
 | 0.9.1 | Aviation Creative tab | All 28 aircraft kits appear in the aviation tab and Creative inventory search |
 | 0.10.0 | German naval engine, 32 vessels, industrial docks | Local acceptance build |
 | 0.11.0 | NPC operators, commercial fishing and transport | Local candidate, wider multiplayer QA remains |
+| 0.12.0 | Soviet weapons, uniforms and personal equipment | Local development build with 98 items and 22 loadouts |
 
 ## Building
 ```
