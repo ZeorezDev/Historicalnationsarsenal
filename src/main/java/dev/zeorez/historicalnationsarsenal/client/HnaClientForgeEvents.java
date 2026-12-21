@@ -22,8 +22,39 @@ import org.lwjgl.glfw.GLFW;
 public final class HnaClientForgeEvents {
     private HnaClientForgeEvents() {}
 
+    @SubscribeEvent
+    public static void factoryButton(net.minecraftforge.client.event.ScreenEvent.Init.Post event) {
+        var screen = event.getScreen();
+        if (!screen.getClass().getName().equals("dev.zeorez.historicalnations.client.FactoryManagementScreen")) return;
+        // HNC 14.2.1 exposes no public snapshot getter. Only read its ID. Server rechecks report permission.
+        try {
+            var field = screen.getClass().getDeclaredField("snap");
+            field.setAccessible(true);
+            Object snapshot = field.get(screen);
+            var id = (java.util.UUID)snapshot.getClass().getMethod("factoryId").invoke(snapshot);
+            int right = (screen.width + Math.min(760,screen.width-16))/2;
+            int top = (screen.height - Math.min(410,screen.height-14))/2;
+            var label = net.minecraft.network.chat.Component.translatable("hna.line.title");
+            event.addListener(net.minecraft.client.gui.components.Button.builder(
+                    net.minecraft.network.chat.Component.literal("+"),
+                    b -> HnaNetwork.sendToServer(new dev.zeorez.historicalnationsarsenal.network.ProductionRequest(id)))
+                    .tooltip(net.minecraft.client.gui.components.Tooltip.create(label))
+                    .bounds(right-128,top+5,18,16).build());
+        } catch (ReflectiveOperationException | RuntimeException ex) {
+            HistoricalNationsArsenal.LOGGER.warn("Factory screen API changed, use /hna production",ex);
+        }
+    }
+
     public static final KeyMapping RELOAD = new KeyMapping("key.historical_nations_arsenal.reload",
             InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_R, "key.categories.historical_nations_arsenal");
+
+    public static final KeyMapping MAIN = new KeyMapping("key.hna.main", GLFW.GLFW_KEY_V, "key.categories.historical_nations_arsenal");
+    public static final KeyMapping COAX = new KeyMapping("key.hna.coax", GLFW.GLFW_KEY_B, "key.categories.historical_nations_arsenal");
+
+    @SubscribeEvent
+    public static void shake(net.minecraftforge.client.event.ViewportEvent.ComputeCameraAngles event) {
+        if (net.minecraftforge.fml.ModList.get().isLoaded("mts")) TankVisuals.shake(event);
+    }
 
     private static long lastSeenShot;
 
@@ -31,6 +62,7 @@ public final class HnaClientForgeEvents {
     public static void onClientTick(TickEvent.ClientTickEvent e) {
         if (e.phase != TickEvent.Phase.END) return;
         var mc = Minecraft.getInstance();
+        if (net.minecraftforge.fml.ModList.get().isLoaded("mts")) TankVisuals.tick(mc);
         if (mc.player == null) return;
         while (RELOAD.consumeClick()) {
             if (mc.player.getMainHandItem().getItem() instanceof FirearmItem || mc.player.getOffhandItem().getItem() instanceof FirearmItem)

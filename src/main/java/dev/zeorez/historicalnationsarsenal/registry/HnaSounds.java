@@ -24,7 +24,7 @@ public final class HnaSounds {
     private static final Map<String, RegistryObject<SoundEvent>> BY_KEY = new LinkedHashMap<>();
 
     public static final String[] KEYS = {
-            "shot.rifle", "shot.pistol", "shot.smg", "shot.mg", "shot.assault", "shot.launcher",
+            "shot.tank", "shot.rifle", "shot.pistol", "shot.smg", "shot.mg", "shot.assault", "shot.launcher",
             "reload.bolt", "reload.magazine", "reload.belt", "reload.pistol", "empty", "grenade.throw",
             "equipment.binoculars", "equipment.bandage", "equipment.telephone", "equipment.toolkit", "equipment.pack"
     };

@@ -1,0 +1,27 @@
+{
+ "paint": {
+  "materials": [
+   {
+    "match": "tyre|tread",
+    "material": "rubber",
+    "color": "#262626"
+   },
+   {
+    "match": "nut|valve|hub_cap",
+    "material": "metal",
+    "color": "#7a7c78"
+   },
+   {
+    "match": "brake",
+    "material": "metal",
+    "color": "#353836"
+   },
+   {
+    "match": ".*",
+    "material": "metal",
+    "color": "#4a4f4c"
+   }
+  ]
+ },
+ "marks": []
+}

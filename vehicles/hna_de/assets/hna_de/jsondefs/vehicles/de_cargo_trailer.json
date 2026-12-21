@@ -1,0 +1,191 @@
+{
+ "definitions": [
+  {
+   "subName": "",
+   "name": "Tandem-axle cargo trailer",
+   "extraMaterialLists": [
+    []
+   ]
+  }
+ ],
+ "general": {
+  "description": "Wooden drop-side cargo trailer with a canvas cover. Hooks onto the tow hitch of the Opel Blitz, the Horch 901 or the Lanz Bulldog.",
+  "materialLists": [
+   [
+    "historical_nations_arsenal:de_cargo_trailer:0:1"
+   ]
+  ],
+  "stackSize": 1
+ },
+ "motorized": {
+  "isTrailer": true,
+  "emptyMass": 900,
+  "hasRunningLights": true,
+  "brakingFactor": 1.0
+ },
+ "parts": [
+  {
+   "pos": [
+    0.82,
+    0.375,
+    0.45
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_600x18",
+   "minValue": 0.7,
+   "maxValue": 0.8
+  },
+  {
+   "pos": [
+    -0.82,
+    0.375,
+    0.45
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_600x18",
+   "minValue": 0.7,
+   "maxValue": 0.8,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true
+  },
+  {
+   "pos": [
+    0.82,
+    0.375,
+    -0.45
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_600x18",
+   "minValue": 0.7,
+   "maxValue": 0.8
+  },
+  {
+   "pos": [
+    -0.82,
+    0.375,
+    -0.45
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_600x18",
+   "minValue": 0.7,
+   "maxValue": 0.8,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true
+  },
+  {
+   "pos": [
+    0,
+    1.1,
+    0.0
+   ],
+   "types": [
+    "interactable_crate"
+   ],
+   "defaultPart": "hna_de:de_storage_truck",
+   "isPermanent": true,
+   "minValue": 0,
+   "maxValue": 64
+  }
+ ],
+ "connectionGroups": [
+  {
+   "groupName": "Drawbar",
+   "isHookup": true,
+   "canInitiateConnections": true,
+   "connections": [
+    {
+     "type": "tow",
+     "pos": [
+      0,
+      0.56,
+      2.42
+     ],
+     "distance": 2.0
+    }
+   ]
+  }
+ ],
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "block",
+    "entity",
+    "attack"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.4,
+      -0.85
+     ],
+     "width": 1.7,
+     "height": 1.2
+    },
+    {
+     "pos": [
+      0,
+      1.4,
+      0.85
+     ],
+     "width": 1.7,
+     "height": 1.2
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "lightObjects": [
+   {
+    "objectName": "&taillight_l",
+    "color": "#c8241c",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_r",
+    "color": "#c8241c",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

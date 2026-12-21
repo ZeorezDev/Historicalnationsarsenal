@@ -1,0 +1,67 @@
+{
+ "paint": {
+  "materials": [
+   {
+    "match": "glass|window_(l|r|left|right)$",
+    "material": "glass",
+    "color": "#a9bcc4"
+   },
+   {
+    "match": "lens",
+    "material": "emissive",
+    "color": "#e9e3c4"
+   },
+   {
+    "match": "taillight_(l|r|left|right)$",
+    "material": "glass",
+    "color": "#7a1f1a"
+   },
+   {
+    "match": "tyre",
+    "material": "rubber",
+    "color": "#232323"
+   },
+   {
+    "match": "seat_front|bench",
+    "material": "cloth",
+    "color": "#5b5145"
+   },
+   {
+    "match": "steering_rim|steering_hub|gear_lever",
+    "material": "plastic",
+    "color": "#1d1b19"
+   },
+   {
+    "match": "plate_(front|rear)",
+    "material": "matte",
+    "color": "#d9d5c7"
+   },
+   {
+    "match": "instrument",
+    "material": "matte",
+    "color": "#1a1a1a"
+   },
+   {
+    "match": "rb_tread",
+    "material": "rubber",
+    "color": "#2a2a2a"
+   },
+   {
+    "match": "bumper_front$|bumper_rear$|headlight_(l|r|left|right)$|handle|hinge|emblem|wiper|lid_trim|exhaust_tip|horn_grille|plate_lamp|window_bar",
+    "material": "metal",
+    "color": "#b9bcbd"
+   },
+   {
+    "match": "axle|engine_block|tunnel|floor|bumper_iron|link|column|seat_base",
+    "material": "metal",
+    "color": "#4c4e4b"
+   },
+   {
+    "match": ".*",
+    "material": "metal",
+    "color": "#4b5249"
+   }
+  ]
+ },
+ "marks": []
+}

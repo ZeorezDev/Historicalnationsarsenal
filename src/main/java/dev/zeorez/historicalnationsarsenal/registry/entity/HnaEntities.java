@@ -18,5 +18,9 @@ public final class HnaEntities {
             () -> EntityType.Builder.<ExplosiveProjectile>of(ExplosiveProjectile::new, MobCategory.MISC)
                     .sized(0.3f, 0.3f).clientTrackingRange(8).updateInterval(2).build("explosive_projectile"));
 
+    public static final RegistryObject<EntityType<ArmourRound>> ROUND = ENTITIES.register("armour_round",
+            () -> EntityType.Builder.<ArmourRound>of(ArmourRound::new, MobCategory.MISC)
+                    .sized(.13f, .13f).clientTrackingRange(10).updateInterval(1).noSave().build("armour_round"));
+
     public static void register(IEventBus modBus) { ENTITIES.register(modBus); }
 }

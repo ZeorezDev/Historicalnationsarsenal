@@ -16,7 +16,7 @@ import java.util.List;
 import java.util.Locale;
 
 /**
- * One creative tab per content group (clothing, weapons, equipment), registered only when the
+ * One creative tab per visible content group, registered only when the
  * group has at least one active item. Items are ordered by country, category, introduction date.
  * Retired items stay registered for existing worlds but are hidden from creative tabs.
  */

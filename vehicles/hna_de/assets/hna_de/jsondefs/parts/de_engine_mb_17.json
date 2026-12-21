@@ -1,0 +1,38 @@
+{
+ "general": {
+  "name": "Mercedes-Benz 1.7 l four-cylinder engine",
+  "description": "Side-valve petrol engine of the 170 V.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:8",
+    "create:precision_mechanism:0:1"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 50,
+  "shiftSpeed": 22,
+  "maxRPM": 3800,
+  "idleRPM": 650,
+  "startRPM": 500,
+  "stallRPM": 400,
+  "fuelConsumption": 0.8,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -4.6,
+   0,
+   4.6,
+   2.6,
+   1.6,
+   1.0
+  ],
+  "clutchTime": 10
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

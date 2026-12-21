@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "6.00-18 cross-country wheel",
+  "description": "Pressed-steel disc wheel with a cross-country tyre.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:2",
+    "create:iron_sheet:0:3"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.155,
+  "height": 0.75,
+  "motiveFriction": 0.85,
+  "lateralFriction": 0.8,
+  "flatHeight": 0.66
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "paint": {
+  "materials": [
+   {
+    "match": "lens",
+    "material": "emissive",
+    "color": "#e9e3c4"
+   },
+   {
+    "match": "taillight_(l|r|left|right)$",
+    "material": "glass",
+    "color": "#7a1f1a"
+   },
+   {
+    "match": "seat_pan|seat_back",
+    "material": "metal",
+    "color": "#2e2b28"
+   },
+   {
+    "match": "steering_rim|steering_hub",
+    "material": "plastic",
+    "color": "#1d1b19"
+   },
+   {
+    "match": "maker_plate",
+    "material": "matte",
+    "color": "#c9b46a"
+   },
+   {
+    "match": "exhaust|glow_bulb|cylinder_head|drawbar|pin|lever|column|spring|axle|pivot|final_drive|gearbox|sump|radiator_core|grille|platform|step|bracket|flywheel_hub|cap|weight|hanger",
+    "material": "metal",
+    "color": "#3f4240"
+   },
+   {
+    "match": "flywheel|belt_pulley",
+    "material": "metal",
+    "color": "#9a2b22"
+   },
+   {
+    "match": ".*",
+    "material": "metal",
+    "color": "#4f6170"
+   }
+  ]
+ },
+ "marks": []
+}

@@ -1,0 +1,42 @@
+{
+ "paint": {
+  "materials": [
+   {
+    "match": "taillight_(l|r|left|right)$",
+    "material": "glass",
+    "color": "#7a1f1a"
+   },
+   {
+    "match": "reflector",
+    "material": "glass",
+    "color": "#a3241b"
+   },
+   {
+    "match": "tyre",
+    "material": "rubber",
+    "color": "#232323"
+   },
+   {
+    "match": "tarp",
+    "material": "cloth",
+    "color": "#5f604f"
+   },
+   {
+    "match": "plank|floor_board|bed_floor|side_(l|r|left|right)$|headboard|tailgate$",
+    "material": "wood",
+    "color": "#6b5a43"
+   },
+   {
+    "match": "plate_",
+    "material": "matte",
+    "color": "#d9d5c7"
+   },
+   {
+    "match": ".*",
+    "material": "metal",
+    "color": "#4a4f4c"
+   }
+  ]
+ },
+ "marks": []
+}

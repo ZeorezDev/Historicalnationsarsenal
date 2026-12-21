@@ -1,0 +1,348 @@
+{
+ "items": [
+  {
+   "id": "de_pz_iv_h",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Panzerkampfwagen IV Ausf. H (Sd.Kfz. 161/2)",
+   "availability": {
+    "introduced": "1943-04",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Ausf. H with Schürzen and Dunkelgelb factory finish. Fictional gameplay armour values."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_pz_iv_h",
+    "sector": "MILITARY",
+    "length_m": 7.36,
+    "width_m": 3.23,
+    "height_m": 2.68,
+    "seats": 5
+   },
+   "references": [
+    {
+     "title": "Panzerkampfwagen IV",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Panzerkampfwagen_IV"
+    },
+    {
+     "title": "Panzer IV",
+     "institution": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Panzer_IV"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_pz_iv_h.json",
+    "texture": "textures/item/de_pz_iv_h.png",
+    "blockbench": "art/blockbench/vehicles/de_pz_iv_h.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_panther_g",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Panzerkampfwagen V Panther Ausf. G (Sd.Kfz. 171)",
+   "availability": {
+    "introduced": "1944-03",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Ausf. G with chin mantlet and side skirts. Fictional gameplay armour values."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_panther_g",
+    "sector": "MILITARY",
+    "length_m": 8.66,
+    "width_m": 3.44,
+    "height_m": 2.98,
+    "seats": 5
+   },
+   "references": [
+    {
+     "title": "Panzerkampfwagen V Panther",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Panzerkampfwagen_V_Panther"
+    },
+    {
+     "title": "Panther tank",
+     "institution": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Panther_tank"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_panther_g.json",
+    "texture": "textures/item/de_panther_g.png",
+    "blockbench": "art/blockbench/vehicles/de_panther_g.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_tiger_ii",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Panzerkampfwagen VI Tiger Ausf. B (Sd.Kfz. 182)",
+   "availability": {
+    "introduced": "1944-06",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Production (Henschel) turret. Fictional gameplay armour values."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_tiger_ii",
+    "sector": "MILITARY",
+    "length_m": 10.5,
+    "width_m": 3.77,
+    "height_m": 3.09,
+    "seats": 5
+   },
+   "references": [
+    {
+     "title": "Tiger II",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Tiger_II"
+    },
+    {
+     "title": "Tiger II",
+     "institution": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tiger_II"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_tiger_ii.json",
+    "texture": "textures/item/de_tiger_ii.png",
+    "blockbench": "art/blockbench/vehicles/de_tiger_ii.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_pz_iii_m",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Panzerkampfwagen III Ausf. M (Sd.Kfz. 141/1)",
+   "availability": {
+    "introduced": "1942-10",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Ausf. M with Schürzen. Fictional gameplay armour values."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_pz_iii_m",
+    "sector": "MILITARY",
+    "length_m": 6.73,
+    "width_m": 3.19,
+    "height_m": 2.5,
+    "seats": 5
+   },
+   "references": [
+    {
+     "title": "Panzerkampfwagen III",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Panzerkampfwagen_III"
+    },
+    {
+     "title": "Panzer III",
+     "institution": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Panzer_III"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_pz_iii_m.json",
+    "texture": "textures/item/de_pz_iii_m.png",
+    "blockbench": "art/blockbench/vehicles/de_pz_iii_m.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_stug_iii_g",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Sturmgeschütz III Ausf. G (Sd.Kfz. 142/1)",
+   "availability": {
+    "introduced": "1942-12",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Welded casemate with commander cupola and Schürzen. Fictional gameplay armour values."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_stug_iii_g",
+    "sector": "MILITARY",
+    "length_m": 7.08,
+    "width_m": 3.19,
+    "height_m": 2.16,
+    "seats": 4
+   },
+   "references": [
+    {
+     "title": "Sturmgeschütz III",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Sturmgesch%C3%BCtz_III"
+    },
+    {
+     "title": "Sturmgeschütz III",
+     "institution": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sturmgesch%C3%BCtz_III"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_stug_iii_g.json",
+    "texture": "textures/item/de_stug_iii_g.png",
+    "blockbench": "art/blockbench/vehicles/de_stug_iii_g.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_pz_38t",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Panzerkampfwagen 38(t) Ausf. E/F",
+   "availability": {
+    "introduced": "1939-03",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Riveted hull, leaf-spring bogies. Fictional gameplay armour values."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_pz_38t",
+    "sector": "MILITARY",
+    "length_m": 5.14,
+    "width_m": 2.15,
+    "height_m": 2.4,
+    "seats": 5
+   },
+   "references": [
+    {
+     "title": "Panzer 38(t)",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Panzerkampfwagen_38(t)"
+    },
+    {
+     "title": "Panzer 38(t)",
+     "institution": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Panzer_38(t)"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_pz_38t.json",
+    "texture": "textures/item/de_pz_38t.png",
+    "blockbench": "art/blockbench/vehicles/de_pz_38t.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_pz_ii_f",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Panzerkampfwagen II Ausf. F (Sd.Kfz. 121)",
+   "availability": {
+    "introduced": "1941-03",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Ausf. F with the flat front plate and cupola. Fictional gameplay armour values."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_pz_ii_f",
+    "sector": "MILITARY",
+    "length_m": 5.35,
+    "width_m": 2.28,
+    "height_m": 2.15,
+    "seats": 3
+   },
+   "references": [
+    {
+     "title": "Panzerkampfwagen II",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Panzerkampfwagen_II"
+    },
+    {
+     "title": "Panzer II",
+     "institution": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Panzer_II"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_pz_ii_f.json",
+    "texture": "textures/item/de_pz_ii_f.png",
+    "blockbench": "art/blockbench/vehicles/de_pz_ii_f.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_pz_i_b",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Panzerkampfwagen I Ausf. B (Sd.Kfz. 101)",
+   "availability": {
+    "introduced": "1936-08",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Used in Poland and France 1939-1940, training and conversion afterwards. Fictional gameplay armour values."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_pz_i_b",
+    "sector": "MILITARY",
+    "length_m": 4.95,
+    "width_m": 2.16,
+    "height_m": 1.72,
+    "seats": 2
+   },
+   "references": [
+    {
+     "title": "Panzerkampfwagen I",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Panzerkampfwagen_I"
+    },
+    {
+     "title": "Panzer I",
+     "institution": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Panzer_I"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_pz_i_b.json",
+    "texture": "textures/item/de_pz_i_b.png",
+    "blockbench": "art/blockbench/vehicles/de_pz_i_b.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  }
+ ]
+}

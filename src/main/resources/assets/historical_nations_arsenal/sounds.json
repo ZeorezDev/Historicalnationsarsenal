@@ -1,114 +1,264 @@
 {
- "shot.rifle": {
-  "subtitle": "subtitles.historical_nations_arsenal.shot.rifle",
-  "sounds": [
-   "historical_nations_arsenal:shot/rifle1",
-   "historical_nations_arsenal:shot/rifle2",
-   "historical_nations_arsenal:shot/rifle3"
-  ]
- },
- "shot.pistol": {
-  "subtitle": "subtitles.historical_nations_arsenal.shot.pistol",
-  "sounds": [
-   "historical_nations_arsenal:shot/pistol1",
-   "historical_nations_arsenal:shot/pistol2",
-   "historical_nations_arsenal:shot/pistol3"
-  ]
- },
- "shot.smg": {
-  "subtitle": "subtitles.historical_nations_arsenal.shot.smg",
-  "sounds": [
-   "historical_nations_arsenal:shot/smg1",
-   "historical_nations_arsenal:shot/smg2",
-   "historical_nations_arsenal:shot/smg3"
-  ]
- },
- "shot.mg": {
-  "subtitle": "subtitles.historical_nations_arsenal.shot.mg",
-  "sounds": [
-   "historical_nations_arsenal:shot/mg1",
-   "historical_nations_arsenal:shot/mg2",
-   "historical_nations_arsenal:shot/mg3"
-  ]
- },
- "shot.assault": {
-  "subtitle": "subtitles.historical_nations_arsenal.shot.assault",
-  "sounds": [
-   "historical_nations_arsenal:shot/assault1",
-   "historical_nations_arsenal:shot/assault2",
-   "historical_nations_arsenal:shot/assault3"
-  ]
- },
- "shot.launcher": {
-  "subtitle": "subtitles.historical_nations_arsenal.shot.launcher",
-  "sounds": [
-   "historical_nations_arsenal:shot/launcher"
-  ]
- },
- "reload.bolt": {
-  "subtitle": "subtitles.historical_nations_arsenal.reload.bolt",
-  "sounds": [
-   "historical_nations_arsenal:reload/bolt"
-  ]
- },
- "reload.magazine": {
-  "subtitle": "subtitles.historical_nations_arsenal.reload.magazine",
-  "sounds": [
-   "historical_nations_arsenal:reload/magazine"
-  ]
- },
- "reload.belt": {
-  "subtitle": "subtitles.historical_nations_arsenal.reload.belt",
-  "sounds": [
-   "historical_nations_arsenal:reload/belt"
-  ]
- },
- "reload.pistol": {
-  "subtitle": "subtitles.historical_nations_arsenal.reload.pistol",
-  "sounds": [
-   "historical_nations_arsenal:reload/pistol"
-  ]
- },
- "empty": {
-  "subtitle": "subtitles.historical_nations_arsenal.empty",
-  "sounds": [
-   "historical_nations_arsenal:empty"
-  ]
- },
- "grenade.throw": {
-  "subtitle": "subtitles.historical_nations_arsenal.grenade.throw",
-  "sounds": [
-   "historical_nations_arsenal:grenade/throw"
-  ]
- },
- "equipment.binoculars": {
-  "subtitle": "subtitles.historical_nations_arsenal.equipment.binoculars",
-  "sounds": [
-   "historical_nations_arsenal:equipment/binoculars"
-  ]
- },
- "equipment.bandage": {
-  "subtitle": "subtitles.historical_nations_arsenal.equipment.bandage",
-  "sounds": [
-   "historical_nations_arsenal:equipment/bandage"
-  ]
- },
- "equipment.telephone": {
-  "subtitle": "subtitles.historical_nations_arsenal.equipment.telephone",
-  "sounds": [
-   "historical_nations_arsenal:equipment/telephone"
-  ]
- },
- "equipment.toolkit": {
-  "subtitle": "subtitles.historical_nations_arsenal.equipment.toolkit",
-  "sounds": [
-   "historical_nations_arsenal:equipment/toolkit"
-  ]
- },
- "equipment.pack": {
-  "subtitle": "subtitles.historical_nations_arsenal.equipment.pack",
-  "sounds": [
-   "historical_nations_arsenal:equipment/pack"
-  ]
- }
+  "shot.rifle": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.rifle",
+    "sounds": [
+      "historical_nations_arsenal:shot/rifle1",
+      "historical_nations_arsenal:shot/rifle2",
+      "historical_nations_arsenal:shot/rifle3"
+    ]
+  },
+  "shot.pistol": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.pistol",
+    "sounds": [
+      "historical_nations_arsenal:shot/pistol1",
+      "historical_nations_arsenal:shot/pistol2",
+      "historical_nations_arsenal:shot/pistol3"
+    ]
+  },
+  "shot.smg": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.smg",
+    "sounds": [
+      "historical_nations_arsenal:shot/smg1",
+      "historical_nations_arsenal:shot/smg2",
+      "historical_nations_arsenal:shot/smg3"
+    ]
+  },
+  "shot.mg": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.mg",
+    "sounds": [
+      "historical_nations_arsenal:shot/mg1",
+      "historical_nations_arsenal:shot/mg2",
+      "historical_nations_arsenal:shot/mg3"
+    ]
+  },
+  "shot.assault": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.assault",
+    "sounds": [
+      "historical_nations_arsenal:shot/assault1",
+      "historical_nations_arsenal:shot/assault2",
+      "historical_nations_arsenal:shot/assault3"
+    ]
+  },
+  "shot.launcher": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.launcher",
+    "sounds": [
+      "historical_nations_arsenal:shot/launcher"
+    ]
+  },
+  "reload.bolt": {
+    "subtitle": "subtitles.historical_nations_arsenal.reload.bolt",
+    "sounds": [
+      "historical_nations_arsenal:reload/bolt"
+    ]
+  },
+  "reload.magazine": {
+    "subtitle": "subtitles.historical_nations_arsenal.reload.magazine",
+    "sounds": [
+      "historical_nations_arsenal:reload/magazine"
+    ]
+  },
+  "reload.belt": {
+    "subtitle": "subtitles.historical_nations_arsenal.reload.belt",
+    "sounds": [
+      "historical_nations_arsenal:reload/belt"
+    ]
+  },
+  "reload.pistol": {
+    "subtitle": "subtitles.historical_nations_arsenal.reload.pistol",
+    "sounds": [
+      "historical_nations_arsenal:reload/pistol"
+    ]
+  },
+  "empty": {
+    "subtitle": "subtitles.historical_nations_arsenal.empty",
+    "sounds": [
+      "historical_nations_arsenal:empty"
+    ]
+  },
+  "grenade.throw": {
+    "subtitle": "subtitles.historical_nations_arsenal.grenade.throw",
+    "sounds": [
+      "historical_nations_arsenal:grenade/throw"
+    ]
+  },
+  "equipment.binoculars": {
+    "subtitle": "subtitles.historical_nations_arsenal.equipment.binoculars",
+    "sounds": [
+      "historical_nations_arsenal:equipment/binoculars"
+    ]
+  },
+  "equipment.bandage": {
+    "subtitle": "subtitles.historical_nations_arsenal.equipment.bandage",
+    "sounds": [
+      "historical_nations_arsenal:equipment/bandage"
+    ]
+  },
+  "equipment.telephone": {
+    "subtitle": "subtitles.historical_nations_arsenal.equipment.telephone",
+    "sounds": [
+      "historical_nations_arsenal:equipment/telephone"
+    ]
+  },
+  "equipment.toolkit": {
+    "subtitle": "subtitles.historical_nations_arsenal.equipment.toolkit",
+    "sounds": [
+      "historical_nations_arsenal:equipment/toolkit"
+    ]
+  },
+  "equipment.pack": {
+    "subtitle": "subtitles.historical_nations_arsenal.equipment.pack",
+    "sounds": [
+      "historical_nations_arsenal:equipment/pack"
+    ]
+  },
+  "shot.tank": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.tank",
+    "sounds": [
+      "historical_nations_arsenal:shot/tank"
+    ]
+  },
+  "naval.engine_small": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/engine_small",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.engine"
+  },
+  "naval.engine_large": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/engine_large",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.engine"
+  },
+  "naval.engine_start": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/engine_start",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.engine_start"
+  },
+  "naval.hull_water": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/hull_water",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.water"
+  },
+  "naval.horn_small": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/horn_small",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.horn"
+  },
+  "naval.horn_large": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/horn_large",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.horn"
+  },
+  "naval.anchor": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/anchor",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.anchor"
+  },
+  "naval.telegraph": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/telegraph",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.telegraph"
+  },
+  "naval.cannon_large": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/cannon_large",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.cannon"
+  },
+  "naval.cannon_medium": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/cannon_medium",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.cannon"
+  },
+  "naval.cannon_distant": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/cannon_distant",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.cannon_distant"
+  },
+  "naval.shell_splash": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/shell_splash",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.splash"
+  },
+  "naval.shell_impact": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/shell_impact",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.impact"
+  },
+  "naval.turret_traverse": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/turret_traverse",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.turret"
+  },
+  "naval.underwater": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/underwater",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.underwater"
+  },
+  "naval.creak": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/creak",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.creak"
+  }
 }

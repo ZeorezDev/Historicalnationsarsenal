@@ -17,12 +17,13 @@ public enum ContentCategory {
     WEAPON(CreativeGroup.WEAPONS, true),
     EQUIPMENT(CreativeGroup.EQUIPMENT, true),
     MILITARY_LOADOUT(CreativeGroup.NONE, false),
-    GROUND_VEHICLE(CreativeGroup.VEHICLES, false),
-    ARMORED_VEHICLE(CreativeGroup.VEHICLES, false),
-    AIRCRAFT(CreativeGroup.VEHICLES, false),
-    NAVAL_VEHICLE(CreativeGroup.VEHICLES, false);
+    // Ground vehicles register their factory assembly kit as an item; the vehicle itself lives in the MTS pack.
+    GROUND_VEHICLE(CreativeGroup.VEHICLES, true),
+    ARMORED_VEHICLE(CreativeGroup.VEHICLES, true),
+    AIRCRAFT(CreativeGroup.AVIATION, true),
+    NAVAL_VEHICLE(CreativeGroup.VEHICLES, true);
 
-    public enum CreativeGroup { CLOTHING, WEAPONS, EQUIPMENT, VEHICLES, NONE }
+    public enum CreativeGroup { CLOTHING, WEAPONS, EQUIPMENT, AVIATION, VEHICLES, NONE }
 
     private final CreativeGroup group;
     private final boolean itemBacked;

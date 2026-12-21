@@ -1,0 +1,13 @@
+import groovy.json.JsonOutput
+allprojects {
+    afterEvaluate {
+        tasks.matching { it.name == "runClient" }.configureEach {
+            doFirst { jvmArgs '-version' }
+            doLast {
+                def out=[main:mainClass.get(),classpath:classpath.asPath,vm:allJvmArgs,arguments:args,mods:environment['MOD_CLASSES']]
+                project.file('build/naval-dev.json').text=JsonOutput.toJson(out)
+            }
+        }
+    }
+}
+

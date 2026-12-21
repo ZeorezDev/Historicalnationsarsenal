@@ -1,0 +1,38 @@
+{
+ "general": {
+  "name": "Opel 1.5 l four-cylinder engine",
+  "description": "Overhead-valve petrol engine of the Olympia OL 38.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:7",
+    "create:precision_mechanism:0:1"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 45,
+  "shiftSpeed": 22,
+  "maxRPM": 3800,
+  "idleRPM": 650,
+  "startRPM": 500,
+  "stallRPM": 400,
+  "fuelConsumption": 0.7,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -4.2,
+   0,
+   4.2,
+   2.4,
+   1.5,
+   1.0
+  ],
+  "clutchTime": 10
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

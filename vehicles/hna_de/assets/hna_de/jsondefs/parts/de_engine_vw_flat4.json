@@ -1,0 +1,38 @@
+{
+ "general": {
+  "name": "VW air-cooled flat-four engine (985 cm³)",
+  "description": "Rear-mounted engine of the Type 82 and Type 11 family.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:6",
+    "create:precision_mechanism:0:1"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 60,
+  "shiftSpeed": 20,
+  "maxRPM": 3600,
+  "idleRPM": 800,
+  "startRPM": 500,
+  "stallRPM": 400,
+  "fuelConsumption": 0.6,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -3.6,
+   0,
+   3.6,
+   2.1,
+   1.25,
+   0.8
+  ],
+  "clutchTime": 10
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

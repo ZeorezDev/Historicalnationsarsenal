@@ -1,0 +1,170 @@
+{
+  "de_fi156": {
+    "sounds": [
+      "hna_aviation:de_fi156"
+    ],
+    "subtitle": "entity.hna_aviation.de_fi156"
+  },
+  "de_bf109_e": {
+    "sounds": [
+      "hna_aviation:de_bf109_e"
+    ],
+    "subtitle": "entity.hna_aviation.de_bf109_e"
+  },
+  "de_bf109_f": {
+    "sounds": [
+      "hna_aviation:de_bf109_f"
+    ],
+    "subtitle": "entity.hna_aviation.de_bf109_f"
+  },
+  "de_bf109_g": {
+    "sounds": [
+      "hna_aviation:de_bf109_g"
+    ],
+    "subtitle": "entity.hna_aviation.de_bf109_g"
+  },
+  "de_bf109_k": {
+    "sounds": [
+      "hna_aviation:de_bf109_k"
+    ],
+    "subtitle": "entity.hna_aviation.de_bf109_k"
+  },
+  "de_fw190_a": {
+    "sounds": [
+      "hna_aviation:de_fw190_a"
+    ],
+    "subtitle": "entity.hna_aviation.de_fw190_a"
+  },
+  "de_fw190_d": {
+    "sounds": [
+      "hna_aviation:de_fw190_d"
+    ],
+    "subtitle": "entity.hna_aviation.de_fw190_d"
+  },
+  "de_ta152": {
+    "sounds": [
+      "hna_aviation:de_ta152"
+    ],
+    "subtitle": "entity.hna_aviation.de_ta152"
+  },
+  "de_bf110": {
+    "sounds": [
+      "hna_aviation:de_bf110"
+    ],
+    "subtitle": "entity.hna_aviation.de_bf110"
+  },
+  "de_me262": {
+    "sounds": [
+      "hna_aviation:de_me262"
+    ],
+    "subtitle": "entity.hna_aviation.de_me262"
+  },
+  "de_he162": {
+    "sounds": [
+      "hna_aviation:de_he162"
+    ],
+    "subtitle": "entity.hna_aviation.de_he162"
+  },
+  "de_ju87": {
+    "sounds": [
+      "hna_aviation:de_ju87"
+    ],
+    "subtitle": "entity.hna_aviation.de_ju87"
+  },
+  "de_ju88": {
+    "sounds": [
+      "hna_aviation:de_ju88"
+    ],
+    "subtitle": "entity.hna_aviation.de_ju88"
+  },
+  "de_he111": {
+    "sounds": [
+      "hna_aviation:de_he111"
+    ],
+    "subtitle": "entity.hna_aviation.de_he111"
+  },
+  "de_do17": {
+    "sounds": [
+      "hna_aviation:de_do17"
+    ],
+    "subtitle": "entity.hna_aviation.de_do17"
+  },
+  "de_do217": {
+    "sounds": [
+      "hna_aviation:de_do217"
+    ],
+    "subtitle": "entity.hna_aviation.de_do217"
+  },
+  "de_hs129": {
+    "sounds": [
+      "hna_aviation:de_hs129"
+    ],
+    "subtitle": "entity.hna_aviation.de_hs129"
+  },
+  "de_he177": {
+    "sounds": [
+      "hna_aviation:de_he177"
+    ],
+    "subtitle": "entity.hna_aviation.de_he177"
+  },
+  "de_ar234": {
+    "sounds": [
+      "hna_aviation:de_ar234"
+    ],
+    "subtitle": "entity.hna_aviation.de_ar234"
+  },
+  "de_ju52": {
+    "sounds": [
+      "hna_aviation:de_ju52"
+    ],
+    "subtitle": "entity.hna_aviation.de_ju52"
+  },
+  "de_ju90": {
+    "sounds": [
+      "hna_aviation:de_ju90"
+    ],
+    "subtitle": "entity.hna_aviation.de_ju90"
+  },
+  "de_fw200": {
+    "sounds": [
+      "hna_aviation:de_fw200"
+    ],
+    "subtitle": "entity.hna_aviation.de_fw200"
+  },
+  "de_me323": {
+    "sounds": [
+      "hna_aviation:de_me323"
+    ],
+    "subtitle": "entity.hna_aviation.de_me323"
+  },
+  "de_si204": {
+    "sounds": [
+      "hna_aviation:de_si204"
+    ],
+    "subtitle": "entity.hna_aviation.de_si204"
+  },
+  "de_fw189": {
+    "sounds": [
+      "hna_aviation:de_fw189"
+    ],
+    "subtitle": "entity.hna_aviation.de_fw189"
+  },
+  "de_hs126": {
+    "sounds": [
+      "hna_aviation:de_hs126"
+    ],
+    "subtitle": "entity.hna_aviation.de_hs126"
+  },
+  "de_ar96": {
+    "sounds": [
+      "hna_aviation:de_ar96"
+    ],
+    "subtitle": "entity.hna_aviation.de_ar96"
+  },
+  "de_bu131": {
+    "sounds": [
+      "hna_aviation:de_bu131"
+    ],
+    "subtitle": "entity.hna_aviation.de_bu131"
+  }
+}

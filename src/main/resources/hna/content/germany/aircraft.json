@@ -1,0 +1,1205 @@
+{
+  "items": [
+    {
+      "id": "de_fi156",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Fieseler Fi 156 Storch",
+      "availability": {
+        "introduced": "1937",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Unarmed liaison configuration."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "length_m": 9.9,
+        "width_m": 14.25,
+        "height_m": 3.05,
+        "seats": 2
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Fieseler Fi 156",
+          "institution": "Aeronautica Militare",
+          "url": "https://www.aeronautica.difesa.it/en/2023/10/10/fieseler_fi_156_/"
+        },
+        {
+          "title": "Fieseler Fi 156C-2 Storch",
+          "institution": "National Museum of the United States Air Force",
+          "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196289/fieseler-fi-156c-2-storch/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_fi156.json",
+        "texture": "textures/item/de_fi156.png",
+        "blockbench": "art/blockbench/vehicles/de_fi156.bbmodel"
+      }
+    },
+    {
+      "id": "de_bf109_e",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Messerschmitt Bf 109 E",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 9.87,
+        "length_m": 8.64,
+        "height_m": 3.4,
+        "seats": 1,
+        "air_damage": 3,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Messerschmitt Bf 109 E",
+          "institution": "www.luftfahrtmuseum-hannover.de",
+          "url": "https://www.luftfahrtmuseum-hannover.de/index.php/en/museum/modell-of-the-month/model-of-the-month-april-2018-messerschmitt-bf-109"
+        },
+        {
+          "title": "Messerschmitt Bf 109 E",
+          "institution": "www.flugmuseum-messerschmitt.com",
+          "url": "https://www.flugmuseum-messerschmitt.com/AIRCRAFT-AND-CREW/Bf-Me-109-G2%20FACTS/index.php"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_bf109_e.json",
+        "texture": "textures/item/de_bf109_e.png",
+        "blockbench": "art/blockbench/vehicles/de_bf109_e.bbmodel"
+      }
+    },
+    {
+      "id": "de_bf109_f",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Messerschmitt Bf 109 F",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 9.92,
+        "length_m": 8.94,
+        "height_m": 3.4,
+        "seats": 1,
+        "air_damage": 4,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Messerschmitt Bf 109 F",
+          "institution": "www.warbirdsresourcegroup.org",
+          "url": "https://www.warbirdsresourcegroup.org/LRG/bf109_variants_F.html"
+        },
+        {
+          "title": "Messerschmitt Bf 109 F",
+          "institution": "www.nationalmuseum.af.mil",
+          "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196264/messerschmitt-bf-109g-10/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_bf109_f.json",
+        "texture": "textures/item/de_bf109_f.png",
+        "blockbench": "art/blockbench/vehicles/de_bf109_f.bbmodel"
+      }
+    },
+    {
+      "id": "de_bf109_g",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Messerschmitt Bf 109 G",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 9.92,
+        "length_m": 9.02,
+        "height_m": 3.4,
+        "seats": 1,
+        "air_damage": 5,
+        "air_reload": 6
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Messerschmitt Bf 109 G",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109_variants"
+        },
+        {
+          "title": "Messerschmitt Bf 109 G",
+          "institution": "muzeumlotnictwa.pl",
+          "url": "https://muzeumlotnictwa.pl/en/eksponaty/messerschmitt-bf-109g-6-2/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_bf109_g.json",
+        "texture": "textures/item/de_bf109_g.png",
+        "blockbench": "art/blockbench/vehicles/de_bf109_g.bbmodel"
+      }
+    },
+    {
+      "id": "de_bf109_k",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Messerschmitt Bf 109 K",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 9.92,
+        "length_m": 9.04,
+        "height_m": 3.54,
+        "seats": 1,
+        "air_damage": 3,
+        "air_reload": 7
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Messerschmitt Bf 109 K",
+          "institution": "www.warbirdsresourcegroup.org",
+          "url": "https://www.warbirdsresourcegroup.org/LRG/bf109_variants_K.html"
+        },
+        {
+          "title": "Messerschmitt Bf 109 K",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_bf_109K.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_bf109_k.json",
+        "texture": "textures/item/de_bf109_k.png",
+        "blockbench": "art/blockbench/vehicles/de_bf109_k.bbmodel"
+      }
+    },
+    {
+      "id": "de_fw190_a",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Focke-Wulf Fw 190 A",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 10.51,
+        "length_m": 8.95,
+        "height_m": 3.95,
+        "seats": 1,
+        "air_damage": 4,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Focke-Wulf Fw 190 A",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_focke-wulf_Fw_190A.html"
+        },
+        {
+          "title": "Focke-Wulf Fw 190 A",
+          "institution": "collections.si.edu",
+          "url": "https://collections.si.edu/search/detail/edanmdm%3Anasm_A19600318000?fq=-place%3A%22United+States+of+America%22&hlterm=set_name%3A%26quot%3BWorld%2BWar%2BII%2BGerman%2BAviation%26quot%3B&q=set_name%3A%22World+War+II+German+Aviation%22&record=12"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_fw190_a.json",
+        "texture": "textures/item/de_fw190_a.png",
+        "blockbench": "art/blockbench/vehicles/de_fw190_a.bbmodel"
+      }
+    },
+    {
+      "id": "de_fw190_d",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Focke-Wulf Fw 190 D",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 10.51,
+        "length_m": 10.19,
+        "height_m": 3.35,
+        "seats": 1,
+        "air_damage": 5,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Focke-Wulf Fw 190 D",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_focke-wulf_Fw_190D.html"
+        },
+        {
+          "title": "Focke-Wulf Fw 190 D",
+          "institution": "www.si.edu",
+          "url": "https://www.si.edu/object/focke-wulf-fw-190-d-9%3Anasm_A19600319000"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_fw190_d.json",
+        "texture": "textures/item/de_fw190_d.png",
+        "blockbench": "art/blockbench/vehicles/de_fw190_d.bbmodel"
+      }
+    },
+    {
+      "id": "de_ta152",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Focke-Wulf Ta 152 H",
+      "availability": {
+        "introduced": "1945",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 14.44,
+        "length_m": 10.82,
+        "height_m": 3.36,
+        "seats": 1,
+        "air_damage": 3,
+        "air_reload": 6
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Focke-Wulf Ta 152 H",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_focke-wulf_Ta_152.html"
+        },
+        {
+          "title": "Focke-Wulf Ta 152 H",
+          "institution": "www.si.edu",
+          "url": "https://www.si.edu/object/nasm_A19600317000"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_ta152.json",
+        "texture": "textures/item/de_ta152.png",
+        "blockbench": "art/blockbench/vehicles/de_ta152.bbmodel"
+      }
+    },
+    {
+      "id": "de_bf110",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Messerschmitt Bf 110 C",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 16.25,
+        "length_m": 12.07,
+        "height_m": 3.5,
+        "seats": 2,
+        "air_damage": 4,
+        "air_reload": 7
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Messerschmitt Bf 110 C",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_bf_110_peter.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_bf110.json",
+        "texture": "textures/item/de_bf110.png",
+        "blockbench": "art/blockbench/vehicles/de_bf110.bbmodel"
+      }
+    },
+    {
+      "id": "de_me262",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Messerschmitt Me 262",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 12.6,
+        "length_m": 10.6,
+        "height_m": 3.83,
+        "seats": 1,
+        "air_damage": 5,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Messerschmitt Me 262",
+          "institution": "www.history.navy.mil",
+          "url": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/m/me-262.html"
+        },
+        {
+          "title": "Messerschmitt Me 262",
+          "institution": "airandspace.si.edu",
+          "url": "https://airandspace.si.edu/collection-objects/messerschmitt-me-262-a-1a-schwalbe-swallow/nasm_A19600328000"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_me262.json",
+        "texture": "textures/item/de_me262.png",
+        "blockbench": "art/blockbench/vehicles/de_me262.bbmodel"
+      }
+    },
+    {
+      "id": "de_he162",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Heinkel He 162",
+      "availability": {
+        "introduced": "1945",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 7.2,
+        "length_m": 9.05,
+        "height_m": 2.6,
+        "seats": 1,
+        "air_damage": 3,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Heinkel He 162",
+          "institution": "www.si.edu",
+          "url": "https://www.si.edu/object/heinkel-he-162-sparrow%3Anasm_A19600321000"
+        },
+        {
+          "title": "Heinkel He 162",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_heinkel_he_162.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_he162.json",
+        "texture": "textures/item/de_he162.png",
+        "blockbench": "art/blockbench/vehicles/de_he162.bbmodel"
+      }
+    },
+    {
+      "id": "de_ju87",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Junkers Ju 87 B Stuka",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 13.8,
+        "length_m": 11,
+        "height_m": 4.23,
+        "seats": 2,
+        "air_damage": 4,
+        "air_reload": 6
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Junkers Ju 87 B Stuka",
+          "institution": "www.cyberaerobreton.fr",
+          "url": "https://www.cyberaerobreton.fr/societe/document/junkers.pdf#page=19"
+        },
+        {
+          "title": "Junkers Ju 87 B Stuka",
+          "institution": "www.archives.norfolk.gov.uk",
+          "url": "https://www.archives.norfolk.gov.uk/media/14791/Impact-Of-2nd-Air-Division-Ks2/pdf/8mimpact-of-2nd-air-division-ks2.pdf?m=1701429466017#page=165"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_ju87.json",
+        "texture": "textures/item/de_ju87.png",
+        "blockbench": "art/blockbench/vehicles/de_ju87.bbmodel"
+      }
+    },
+    {
+      "id": "de_ju88",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Junkers Ju 88 A-1",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 18.37,
+        "length_m": 14.36,
+        "height_m": 4.8,
+        "seats": 4,
+        "air_damage": 5,
+        "air_reload": 7
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Junkers Ju 88 A-1",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_ju88A.html"
+        },
+        {
+          "title": "Junkers Ju 88 A-1",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_ju88_peter.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_ju88.json",
+        "texture": "textures/item/de_ju88.png",
+        "blockbench": "art/blockbench/vehicles/de_ju88.bbmodel"
+      }
+    },
+    {
+      "id": "de_he111",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Heinkel He 111 P",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 22.6,
+        "length_m": 16.4,
+        "height_m": 4,
+        "seats": 4,
+        "air_damage": 3,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Heinkel He 111 P",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Heinkel_He_111"
+        },
+        {
+          "title": "Heinkel He 111 P",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_he111_peter.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_he111.json",
+        "texture": "textures/item/de_he111.png",
+        "blockbench": "art/blockbench/vehicles/de_he111.bbmodel"
+      }
+    },
+    {
+      "id": "de_do17",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Dornier Do 17 Z",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 18,
+        "length_m": 15.8,
+        "height_m": 4.56,
+        "seats": 3,
+        "air_damage": 4,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Dornier Do 17 Z",
+          "institution": "www.warbirdsresourcegroup.org",
+          "url": "https://www.warbirdsresourcegroup.org/LRG/luftwaffe_dornier_do17_specifications.html"
+        },
+        {
+          "title": "Dornier Do 17 Z",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_do17_peter.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_do17.json",
+        "texture": "textures/item/de_do17.png",
+        "blockbench": "art/blockbench/vehicles/de_do17.bbmodel"
+      }
+    },
+    {
+      "id": "de_do217",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Dornier Do 217 E",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 19,
+        "length_m": 18.2,
+        "height_m": 5.03,
+        "seats": 4,
+        "air_damage": 5,
+        "air_reload": 6
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Dornier Do 217 E",
+          "institution": "www.ospreypublishing.com",
+          "url": "https://www.ospreypublishing.com/uk/osprey-blog/2021/dornier-do-217-units-of-world-war-2/"
+        },
+        {
+          "title": "Dornier Do 217 E",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_do217.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_do217.json",
+        "texture": "textures/item/de_do217.png",
+        "blockbench": "art/blockbench/vehicles/de_do217.bbmodel"
+      }
+    },
+    {
+      "id": "de_hs129",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Henschel Hs 129 B",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 14.2,
+        "length_m": 9.75,
+        "height_m": 3.25,
+        "seats": 1,
+        "air_damage": 3,
+        "air_reload": 7
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Henschel Hs 129 B",
+          "institution": "aams.museum",
+          "url": "https://aams.museum/wp-content/uploads/revues/Prendre-lair-n-11.pdf#page=18"
+        },
+        {
+          "title": "Henschel Hs 129 B",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_henschel_hs_129.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_hs129.json",
+        "texture": "textures/item/de_hs129.png",
+        "blockbench": "art/blockbench/vehicles/de_hs129.bbmodel"
+      }
+    },
+    {
+      "id": "de_he177",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Heinkel He 177 Greif",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 31.44,
+        "length_m": 22,
+        "height_m": 6.67,
+        "seats": 6,
+        "air_damage": 4,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Heinkel He 177 Greif",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_he177.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_he177.json",
+        "texture": "textures/item/de_he177.png",
+        "blockbench": "art/blockbench/vehicles/de_he177.bbmodel"
+      }
+    },
+    {
+      "id": "de_ar234",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Arado Ar 234 B Blitz",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 14.41,
+        "length_m": 12.64,
+        "height_m": 4.29,
+        "seats": 1,
+        "air_damage": 5,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Arado Ar 234 B Blitz",
+          "institution": "www.si.edu",
+          "url": "https://www.si.edu/object/arado-ar-234-b-2-blitz-lightning%3Anasm_A19600312000"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_ar234.json",
+        "texture": "textures/item/de_ar234.png",
+        "blockbench": "art/blockbench/vehicles/de_ar234.bbmodel"
+      }
+    },
+    {
+      "id": "de_ju52",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Junkers Ju 52/3m",
+      "availability": {
+        "introduced": "1932",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "width_m": 29.25,
+        "length_m": 18.9,
+        "height_m": 4.52,
+        "seats": 12,
+        "air_damage": 3,
+        "air_reload": 6
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Junkers Ju 52/3m",
+          "institution": "www.si.edu",
+          "url": "https://www.si.edu/object/junkers-ju52%3Anasm_A19880044000"
+        },
+        {
+          "title": "Junkers Ju 52/3m",
+          "institution": "www.nationalmuseum.af.mil",
+          "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195965/junkers-ju-52/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_ju52.json",
+        "texture": "textures/item/de_ju52.png",
+        "blockbench": "art/blockbench/vehicles/de_ju52.bbmodel"
+      }
+    },
+    {
+      "id": "de_ju90",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Junkers Ju 90",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "width_m": 35.02,
+        "length_m": 26.3,
+        "height_m": 7.5,
+        "seats": 16,
+        "air_damage": 4,
+        "air_reload": 7
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Junkers Ju 90",
+          "institution": "www.gruppofalchi.com",
+          "url": "https://www.gruppofalchi.com/files/2009-Aircraft-of-the-Luftwaffe-1935-1945-An-Illustrated-Guide.pdf#page=349"
+        },
+        {
+          "title": "Junkers Ju 90",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_junkers_ju90.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_ju90.json",
+        "texture": "textures/item/de_ju90.png",
+        "blockbench": "art/blockbench/vehicles/de_ju90.bbmodel"
+      }
+    },
+    {
+      "id": "de_fw200",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Focke-Wulf Fw 200 Condor",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "width_m": 32.84,
+        "length_m": 23.45,
+        "height_m": 6.3,
+        "seats": 14,
+        "air_damage": 5,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Focke-Wulf Fw 200 Condor",
+          "institution": "www.fzt.haw-hamburg.de",
+          "url": "https://www.fzt.haw-hamburg.de/pers/Scholz/dglr/hh/text_2008_03_13_Fw200_Restauration_Teil2.pdf#page=5"
+        },
+        {
+          "title": "Focke-Wulf Fw 200 Condor",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_fw_200.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_fw200.json",
+        "texture": "textures/item/de_fw200.png",
+        "blockbench": "art/blockbench/vehicles/de_fw200.bbmodel"
+      }
+    },
+    {
+      "id": "de_me323",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Messerschmitt Me 323 Gigant",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "width_m": 55,
+        "length_m": 28.2,
+        "height_m": 10.15,
+        "seats": 20,
+        "air_damage": 3,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Messerschmitt Me 323 Gigant",
+          "institution": "www.gruppofalchi.com",
+          "url": "https://www.gruppofalchi.com/files/2009-Aircraft-of-the-Luftwaffe-1935-1945-An-Illustrated-Guide.pdf#page=357"
+        },
+        {
+          "title": "Messerschmitt Me 323 Gigant",
+          "institution": "www.wehrmacht-history.com",
+          "url": "https://www.wehrmacht-history.com/luftwaffe/transports/messerschmitt-me-323-transport.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_me323.json",
+        "texture": "textures/item/de_me323.png",
+        "blockbench": "art/blockbench/vehicles/de_me323.bbmodel"
+      }
+    },
+    {
+      "id": "de_si204",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Siebel Si 204 D",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "width_m": 21.33,
+        "length_m": 11.9,
+        "height_m": 4.25,
+        "seats": 6,
+        "air_damage": 4,
+        "air_reload": 6
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Siebel Si 204 D",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Siebel_Si_204"
+        },
+        {
+          "title": "Siebel Si 204 D",
+          "institution": "warbirdsresourcegroup.org",
+          "url": "https://warbirdsresourcegroup.org/LRG/luftwaffe_siebel_si204_design.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_si204.json",
+        "texture": "textures/item/de_si204.png",
+        "blockbench": "art/blockbench/vehicles/de_si204.bbmodel"
+      }
+    },
+    {
+      "id": "de_fw189",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Focke-Wulf Fw 189 Uhu",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 18.4,
+        "length_m": 12.03,
+        "height_m": 3.1,
+        "seats": 3,
+        "air_damage": 5,
+        "air_reload": 7
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Focke-Wulf Fw 189 Uhu",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_focke-wulf_Fw_189_Uhu.html"
+        },
+        {
+          "title": "Focke-Wulf Fw 189 Uhu",
+          "institution": "www.ibiblio.org",
+          "url": "https://www.ibiblio.org/hyperwar/USN/ref/ONI/ONI-Misc/ArmyNavyAircraftRecogMan.pdf#page=148"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_fw189.json",
+        "texture": "textures/item/de_fw189.png",
+        "blockbench": "art/blockbench/vehicles/de_fw189.bbmodel"
+      }
+    },
+    {
+      "id": "de_hs126",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Henschel Hs 126",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "width_m": 14.5,
+        "length_m": 10.85,
+        "height_m": 3.75,
+        "seats": 2,
+        "air_damage": 3,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Henschel Hs 126",
+          "institution": "germanwarmachine.com",
+          "url": "https://germanwarmachine.com/weapons-technology/aircraft/henschel-hs-126.html"
+        },
+        {
+          "title": "Henschel Hs 126",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_henschel_hs_126.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_hs126.json",
+        "texture": "textures/item/de_hs126.png",
+        "blockbench": "art/blockbench/vehicles/de_hs126.bbmodel"
+      }
+    },
+    {
+      "id": "de_ar96",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Arado Ar 96",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "width_m": 11,
+        "length_m": 9.13,
+        "height_m": 2.6,
+        "seats": 2,
+        "air_damage": 4,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Arado Ar 96",
+          "institution": "www.jaermuseet.no",
+          "url": "https://www.jaermuseet.no/flyhistorisk/en/arado-ar-96b-1-2/"
+        },
+        {
+          "title": "Arado Ar 96",
+          "institution": "www.historyofwar.org",
+          "url": "https://www.historyofwar.org/articles/weapons_arado_ar_96.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_ar96.json",
+        "texture": "textures/item/de_ar96.png",
+        "blockbench": "art/blockbench/vehicles/de_ar96.bbmodel"
+      }
+    },
+    {
+      "id": "de_bu131",
+      "country": "germany",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Bücker Bü 131 Jungmann",
+      "availability": {
+        "introduced": "1934",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "width_m": 7.4,
+        "length_m": 6.62,
+        "height_m": 2.25,
+        "seats": 2,
+        "air_damage": 5,
+        "air_reload": 6
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Bücker Bü 131 Jungmann",
+          "institution": "www.gruppofalchi.com",
+          "url": "https://www.gruppofalchi.com/files/2009-Aircraft-of-the-Luftwaffe-1935-1945-An-Illustrated-Guide.pdf#page=382"
+        },
+        {
+          "title": "Bücker Bü 131 Jungmann",
+          "institution": "muzeumlotnictwa.pl",
+          "url": "https://muzeumlotnictwa.pl/en/exhibits/bucker-bu-131-b-jungmann-2/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_bu131.json",
+        "texture": "textures/item/de_bu131.png",
+        "blockbench": "art/blockbench/vehicles/de_bu131.bbmodel"
+      }
+    }
+  ]
+}

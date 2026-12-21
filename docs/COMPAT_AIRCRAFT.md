@@ -1,4 +1,6 @@
-# Future aircraft architecture: Immersive Aircraft
+# Aircraft architecture: Immersive Aircraft
+
+**Status 0.9.0:** implemented against Immersive Aircraft **1.4.1+1.20.1** (`libs/immersive_aircraft-1.4.1.jar`, compile-only). The addon `hna_aviation` subclasses `AirplaneEntity`, loads its stats, slots, seats and hit boxes from `data/hna_aviation/aircraft/<id>.json` and renders the exported Blockbench OBJ with its own renderer. IA airplane controls: W/S are the elevator (push/pull), Space/Shift the throttle, A/D roll and yaw. At rest IA uses `groundPitch`. The HNA controller assists idle pushback and lets level-stance aircraft raise the nose during powered takeoff. The sections below are the original pre-implementation notes.
 
 Scope: design only. Aircraft content belongs to a later version than 0.4.0.
 

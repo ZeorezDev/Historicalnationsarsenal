@@ -1,0 +1,42 @@
+{
+ "items": [
+  {
+   "id": "de_251_8",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Mittlerer Krankenpanzerwagen Ausf. D",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Ausf. D. Open body with elevated stretcher cover bows. Fictional teal service marks."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_251_8",
+    "sector": "MILITARY",
+    "length_m": 5.98,
+    "width_m": 2.1,
+    "height_m": 2.15,
+    "seats": 2
+   },
+   "references": [
+    {
+     "title": "Sd.Kfz. 251/8 mittlere Krankenpanzerwagen Ausf. D",
+     "institution": "Wehrmacht History",
+     "url": "https://www.wehrmacht-history.com/heer/sd-kfz-251/sd-kfz-251-8-mittlere-krankenpanzerwagen-ausf-d.html"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_251_8.json",
+    "texture": "textures/item/de_251_8.png",
+    "blockbench": "art/blockbench/vehicles/de_251_8.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  }
+ ]
+}

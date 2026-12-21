@@ -23,6 +23,12 @@ public final class HnaItems {
     public static void registerAll(IEventBus modBus) {
         for (ContentDefinition d : ContentRegistry.catalog().sorted()) {
             if (!d.category().itemBacked()) continue;
+            if (d.category() == dev.zeorez.historicalnationsarsenal.content.ContentCategory.NAVAL_VEHICLE) {
+                var kit = dev.zeorez.historicalnationsarsenal.naval.NavalRegistry.KITS.get(d.id().replaceFirst("_kit$", ""));
+                if (kit == null || !kit.getId().getPath().equals(d.id())) throw new IllegalStateException(d.id());
+                BY_ID.put(d.id(), kit);
+                continue;
+            }
             var factory = ItemBehaviors.factory(d.behavior());
             if (factory.isEmpty()) {
                 HistoricalNationsArsenal.LOGGER.error("[HNA content] {}: behavior '{}' is not implemented in this version; item not registered",

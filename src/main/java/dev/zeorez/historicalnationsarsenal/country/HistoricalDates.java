@@ -10,7 +10,7 @@ import java.time.format.DateTimeParseException;
 
 /**
  * Availability queries against the HNC historical calendar (the only calendar on the server).
- * Extension point for the later technology/production version; it gates nothing in 0.1–0.4.
+ * The fallback is for catalog display. Technology.production requires a live HNC date.
  */
 public final class HistoricalDates {
     private HistoricalDates() {}

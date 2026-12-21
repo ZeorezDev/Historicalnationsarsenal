@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0"
+
+[[mods]]
+modId="hna_de"
+version="${version}"
+displayName="Historical Nations Arsenal - German Vehicles"
+description='''Immersive Vehicles (MTS) content pack: historical German ground vehicles, 1936-1950, modelled at 1:1 scale.
+Requires Immersive Vehicles 1.20.1 and Historical Nations Arsenal (assembly kits). Models were made in Blockbench through Blockbench MCP.'''
+
+[[dependencies.hna_de]]
+    modId="mts"
+    mandatory=true
+    versionRange="[23.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.hna_de]]
+    modId="historical_nations_arsenal"
+    mandatory=true
+    versionRange="[0.8.0,)"
+    ordering="NONE"
+    side="BOTH"

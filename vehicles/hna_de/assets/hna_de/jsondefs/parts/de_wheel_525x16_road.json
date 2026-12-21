@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "5.25-16 road wheel",
+  "description": "Pressed-steel wheel with a road tyre and a hub cap.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:2",
+    "create:iron_sheet:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.135,
+  "height": 0.67,
+  "motiveFriction": 0.9,
+  "lateralFriction": 0.85,
+  "flatHeight": 0.58
+ }
+}

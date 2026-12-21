@@ -7,9 +7,14 @@ public final class HnaConfig {
     private HnaConfig() {}
 
     public static final ForgeConfigSpec SERVER_SPEC;
+    public static final ForgeConfigSpec.DoubleValue SHELL_SPEED, SHELL_DRAG, SHELL_GRAVITY;
+    public static final ForgeConfigSpec.IntValue RELOAD_TICKS;
+    public static final ForgeConfigSpec.BooleanValue INDUSTRIAL_PRODUCTION;
     public static final ForgeConfigSpec.BooleanValue ALLOW_HIGH_COMMAND;
     public static final ForgeConfigSpec.BooleanValue ALLOW_OPERATOR_OVERRIDE;
     public static final ForgeConfigSpec.IntValue PROFILE_CHANGE_COOLDOWN_MINUTES;
+    public static final ForgeConfigSpec.BooleanValue LICENSES_ENABLED;
+    public static final ForgeConfigSpec.IntValue MAX_LICENSE_PRICE;
     public static final ForgeConfigSpec.BooleanValue ENFORCE_AVAILABILITY;
     public static final ForgeConfigSpec.ConfigValue<String> FALLBACK_DATE;
     public static final ForgeConfigSpec.BooleanValue LOAD_OVERRIDES;
@@ -27,6 +32,10 @@ public final class HnaConfig {
     public static final ForgeConfigSpec.BooleanValue LOADOUT_CREATIVE_FREE;
     public static final ForgeConfigSpec.BooleanValue LOADOUT_ENFORCE_DATES;
     public static final ForgeConfigSpec.IntValue LOADOUT_GROUP_RADIUS;
+    public static final ForgeConfigSpec.BooleanValue VEHICLE_PROTECTION;
+    public static final ForgeConfigSpec.BooleanValue VEHICLE_OPEN_PASSENGER_SEATS;
+    public static final ForgeConfigSpec.BooleanValue VEHICLE_WAR_SEIZURE;
+    public static final ForgeConfigSpec.BooleanValue VEHICLE_OPERATOR_BYPASS;
 
     static {
         ForgeConfigSpec.Builder b = new ForgeConfigSpec.Builder();
@@ -40,10 +49,11 @@ public final class HnaConfig {
                 .defineInRange("changeCooldownMinutes", 0, 0, 525600);
         b.pop();
 
-        b.comment("Historical availability. In 0.1–0.4 availability is metadata with validation and an extension",
-                "point; technology unlocking and production belong to later versions.").push("availability");
-        ENFORCE_AVAILABILITY = b.comment("Reserved for the later technology version. Has no gameplay effect yet.")
-                .define("enforce", false);
+        b.comment("Technology and new production only. Existing items remain usable.").push("availability");
+        ENFORCE_AVAILABILITY = b.define("enforce", true);
+        LICENSES_ENABLED = b.comment("Allow new license offers and acceptance.").define("licensesEnabled", true);
+        MAX_LICENSE_PRICE = b.comment("Maximum negotiated price in the issuer's official currency.")
+                .defineInRange("maxLicensePrice", 1000000, 0, Integer.MAX_VALUE);
         FALLBACK_DATE = b.comment("Historical date used for availability queries when Historical Nations Core is absent.")
                 .define("fallbackDate", "1936-01-01");
         b.pop();
@@ -70,9 +80,29 @@ public final class HnaConfig {
         LOADOUT_GROUP_RADIUS = b.comment("Radius for applying a loadout to a whole Recruits group.").defineInRange("loadoutGroupRadius", 32, 4, 128);
         b.pop();
 
+        b.comment("Immersive Vehicles (MTS) ownership. A vehicle is registered to the player who places it and can be",
+                "handed to that player's HNC town or nation. HNC stays authoritative for towns, nations and wars.").push("vehicles");
+        VEHICLE_PROTECTION = b.comment("Only the owner and authorised drivers may drive, open storage, use doors, fit or",
+                "remove parts of a registered vehicle.").define("protectRegistered", true);
+        VEHICLE_OPEN_PASSENGER_SEATS = b.comment("Anyone may take a passenger seat of an unlocked registered vehicle.")
+                .define("openPassengerSeats", true);
+        VEHICLE_WAR_SEIZURE = b.comment("During an ongoing HNC war, the enemy nation's players may use the vehicle as if",
+                "authorised. Off by default: property protection holds even in war.").define("warSeizure", false);
+        VEHICLE_OPERATOR_BYPASS = b.comment("Server operators (permission level 3) may use and manage every vehicle.")
+                .define("operatorBypass", true);
+        b.pop();
+
+        INDUSTRIAL_PRODUCTION = b.comment("Allow factory production via Create 6.0.8 and HNC.")
+                .define("industry.enabled", true);
         b.push("content");
         LOAD_OVERRIDES = b.comment("Load gameplay-value overrides from config/historical_nations_arsenal/overrides/*.json.",
                 "Overrides can only rebalance existing content IDs; they can never add new items.").define("loadOverrides", true);
+        b.pop();
+        b.push("armour");
+        SHELL_SPEED = b.defineInRange("blocksPerTick", 3.6, 0.5, 12.0);
+        SHELL_DRAG = b.defineInRange("dragPerTick", 0.009, 0.0, 0.15);
+        SHELL_GRAVITY = b.defineInRange("gravityPerTick", 0.038, 0.001, 0.25);
+        RELOAD_TICKS = b.defineInRange("reloadTicks", 80, 24, 400);
         b.pop();
         SERVER_SPEC = b.build();
     }

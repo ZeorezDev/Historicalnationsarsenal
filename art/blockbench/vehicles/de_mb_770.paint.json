@@ -1,0 +1,89 @@
+{
+ "paint": {
+  "materials": [
+   {
+    "match": "glass|windscreen|rear_window",
+    "material": "glass",
+    "color": "#a9bcc4"
+   },
+   {
+    "match": "lens",
+    "material": "emissive",
+    "color": "#e9e3c4"
+   },
+   {
+    "match": "taillight_(l|r|left|right)$",
+    "material": "glass",
+    "color": "#7a1f1a"
+   },
+   {
+    "match": "tyre",
+    "material": "rubber",
+    "color": "#232323"
+   },
+   {
+    "match": "top_|hood",
+    "material": "cloth",
+    "color": "#2a2724"
+   },
+   {
+    "match": "bench|seat_divider",
+    "material": "leather",
+    "color": "#4a3a2c"
+   },
+   {
+    "match": "steering_rim|steering_hub|gear_lever",
+    "material": "plastic",
+    "color": "#1d1b19"
+   },
+   {
+    "match": "plate_",
+    "material": "matte",
+    "color": "#d9d5c7"
+   },
+   {
+    "match": "roof_sign$",
+    "material": "matte",
+    "color": "#d9d5c7"
+   },
+   {
+    "match": "taxi_band",
+    "material": "matte",
+    "color": "#d8c34a"
+   },
+   {
+    "match": "instrument",
+    "material": "matte",
+    "color": "#1a1a1a"
+   },
+   {
+    "match": "rb_tread",
+    "material": "rubber",
+    "color": "#2a2a2a"
+   },
+   {
+    "match": "grille|radiator_shell|surround|emblem|bumper_front$|bumper_rear$|lamp_bar|lamp_stem|headlight_(l|r|left|right)$|horn|handle|wiper|radiator_cap|spare_cover|spare_hub|hinge|rain_gutter|exhaust_tip|fog_bar",
+    "material": "metal",
+    "color": "#b9bcbd"
+   },
+   {
+    "match": "frame_rail|axle|diff|prop_shaft|engine|exhaust|bumper_iron|bracket|catch|mount|ws_post|ws_header|ws_base|rack|strap|radiator_core|floor|column|rb_bracket|bow|link",
+    "material": "metal",
+    "color": "#4c4e4b"
+   },
+   {
+    "match": ".*",
+    "material": "metal",
+    "color": "#161b25",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#161b25",
+      "density": 0.0
+     }
+    ]
+   }
+  ]
+ },
+ "marks": []
+}

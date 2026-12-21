@@ -1,0 +1,86 @@
+{
+ "items": [
+  {
+   "id": "de_tiger_i",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Panzerkampfwagen VI Tiger Ausf. E",
+   "availability": {
+    "introduced": "1942-08",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Early Tiger I. Fictional gameplay ammunition."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_tiger_i",
+    "sector": "MILITARY",
+    "length_m": 8.45,
+    "width_m": 3.56,
+    "height_m": 3,
+    "seats": 5
+   },
+   "references": [
+    {
+     "title": "Tiger I early production",
+     "institution": "WWII48",
+     "url": "https://wwii48.su/MyFiles/Kevin/07_kevin_townsend_tiger_i.pdf"
+    },
+    {
+     "title": "Tiger I early production dates",
+     "institution": "Wardrawings",
+     "url": "https://www.wardrawings.be/WW2/Files/1-Vehicles/Axis/1-Germany/03-sPanzers/Pz.Kpfw6-Tiger1/Tiger1-early.htm"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_tiger_i.json",
+    "texture": "textures/item/de_tiger_i.png",
+    "blockbench": "art/blockbench/vehicles/de_tiger_i.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_tank_shell",
+   "category": "equipment",
+   "behavior": "equipment",
+   "historical_name": "Turmpatrone (Spielmodell)",
+   "availability": {
+    "introduced": "1942-08",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Early Tiger I. Fictional gameplay ammunition."
+   },
+   "gameplay": {
+    "function": "ammunition",
+    "stack": 16
+   },
+   "references": [
+    {
+     "title": "Tiger I early production",
+     "institution": "WWII48",
+     "url": "https://wwii48.su/MyFiles/Kevin/07_kevin_townsend_tiger_i.pdf"
+    },
+    {
+     "title": "Tiger I early production dates",
+     "institution": "Wardrawings",
+     "url": "https://www.wardrawings.be/WW2/Files/1-Vehicles/Axis/1-Germany/03-sPanzers/Pz.Kpfw6-Tiger1/Tiger1-early.htm"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_tank_shell.json",
+    "texture": "textures/item/de_tank_shell.png",
+    "blockbench": "art/blockbench/vehicles/hna_shell.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  }
+ ]
+}

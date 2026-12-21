@@ -1,0 +1,13 @@
+{
+  "conditions": [{"type": "forge:mod_loaded", "modid": "create"}],
+  "type": "create:mixing",
+  "ingredients": [
+    {"item": "minecraft:string"},
+    {"item": "minecraft:string"},
+    {"item": "minecraft:string"},
+    {"item": "minecraft:string"},
+    {"tag": "forge:dyes/green"},
+    {"fluid": "minecraft:water", "amount": 250, "nbt": {}}
+  ],
+  "results": [{"item": "minecraft:green_wool"}]
+}
