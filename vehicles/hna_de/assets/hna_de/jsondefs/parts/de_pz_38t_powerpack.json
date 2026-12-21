@@ -1,0 +1,41 @@
+{
+ "general": {
+  "name": "Praga EPA power unit",
+  "description": "Integral tank power unit",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:12",
+    "create:precision_mechanism:0:2"
+   ]
+  ],
+  "hideOnCreativeTab": true
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 40,
+  "shiftSpeed": 24,
+  "maxRPM": 2600,
+  "idleRPM": 600,
+  "startRPM": 450,
+  "stallRPM": 350,
+  "fuelConsumption": 1.1,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -5.2,
+   0,
+   6.5,
+   4.3,
+   2.9,
+   1.95,
+   1.32,
+   1.0
+  ],
+  "clutchTime": 12
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

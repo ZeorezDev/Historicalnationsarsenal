@@ -1,0 +1,691 @@
+{
+ "definitions": [
+  {
+   "subName": "",
+   "name": "VW Type 82 Kübelwagen (Kfz. 1)",
+   "extraMaterialLists": [
+    []
+   ]
+  }
+ ],
+ "general": {
+  "description": "Light four-seat military utility car. Production from 1940; dark grey (RAL 7021) finish used until 1943.",
+  "materialLists": [
+   [
+    "historical_nations_arsenal:de_vw_type82:0:1"
+   ]
+  ],
+  "stackSize": 1
+ },
+ "motorized": {
+  "isRearWheelDrive": true,
+  "axleRatio": 6.7,
+  "emptyMass": 725,
+  "fuelCapacity": 12000,
+  "defaultFuelQty": 0,
+  "hasOpenTop": true,
+  "hasHeadlights": true,
+  "hasRunningLights": true,
+  "brakingFactor": 1.0
+ },
+ "parts": [
+  {
+   "pos": [
+    0.678,
+    0.345,
+    1.2
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_525x16",
+   "minValue": 0.6,
+   "maxValue": 0.75,
+   "turnsWithSteer": true
+  },
+  {
+   "pos": [
+    -0.678,
+    0.345,
+    1.2
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_525x16",
+   "minValue": 0.6,
+   "maxValue": 0.75,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "turnsWithSteer": true
+  },
+  {
+   "pos": [
+    0.678,
+    0.345,
+    -1.2
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_525x16",
+   "minValue": 0.6,
+   "maxValue": 0.75
+  },
+  {
+   "pos": [
+    -0.678,
+    0.345,
+    -1.2
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_525x16",
+   "minValue": 0.6,
+   "maxValue": 0.75,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true
+  },
+  {
+   "pos": [
+    0,
+    0.55,
+    -1.42
+   ],
+   "types": [
+    "engine_car"
+   ],
+   "defaultPart": "hna_de:de_engine_vw_flat4",
+   "minValue": 0.01,
+   "maxValue": 4.0,
+   "isPermanent": false,
+   "linkedParts": [
+    3,
+    4
+   ]
+  },
+  {
+   "pos": [
+    0.34,
+    0.56,
+    0.12
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "isController": true,
+   "dismountPos": [
+    1.2,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "pos": [
+    -0.34,
+    0.56,
+    0.12
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    -1.2,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "pos": [
+    0.3,
+    0.56,
+    -0.68
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    1.2,
+    0.3,
+    -0.3
+   ]
+  },
+  {
+   "pos": [
+    -0.3,
+    0.56,
+    -0.68
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    -1.2,
+    0.3,
+    -0.3
+   ]
+  },
+  {
+   "pos": [
+    0,
+    0.85,
+    1.25
+   ],
+   "types": [
+    "interactable_crate"
+   ],
+   "defaultPart": "hna_de:de_storage_boot",
+   "isPermanent": true,
+   "minValue": 0,
+   "maxValue": 64
+  }
+ ],
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "block",
+    "entity",
+    "attack"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      0.68,
+      -1.15
+     ],
+     "width": 1.5,
+     "height": 0.6
+    },
+    {
+     "pos": [
+      0,
+      0.68,
+      0.0
+     ],
+     "width": 1.5,
+     "height": 0.6
+    },
+    {
+     "pos": [
+      0,
+      0.68,
+      1.15
+     ],
+     "width": 1.5,
+     "height": 0.6
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "click"
+   ],
+   "applyAfter": "$door_fl",
+   "collisions": [
+    {
+     "pos": [
+      0.72,
+      0.5865,
+      0.1212
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    },
+    {
+     "pos": [
+      0.72,
+      0.5865,
+      0.2637
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    },
+    {
+     "pos": [
+      0.72,
+      0.5865,
+      0.4062
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    },
+    {
+     "pos": [
+      0.72,
+      0.5865,
+      0.5487
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "click"
+   ],
+   "applyAfter": "$door_rl",
+   "collisions": [
+    {
+     "pos": [
+      0.72,
+      0.5865,
+      -0.5225
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_rl"
+     }
+    },
+    {
+     "pos": [
+      0.72,
+      0.5865,
+      -0.3675
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_rl"
+     }
+    },
+    {
+     "pos": [
+      0.72,
+      0.5865,
+      -0.2125
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_rl"
+     }
+    },
+    {
+     "pos": [
+      0.72,
+      0.5865,
+      -0.0575
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_rl"
+     }
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "click"
+   ],
+   "applyAfter": "$door_fr",
+   "collisions": [
+    {
+     "pos": [
+      -0.72,
+      0.5865,
+      0.1212
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    },
+    {
+     "pos": [
+      -0.72,
+      0.5865,
+      0.2637
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    },
+    {
+     "pos": [
+      -0.72,
+      0.5865,
+      0.4062
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    },
+    {
+     "pos": [
+      -0.72,
+      0.5865,
+      0.5487
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "click"
+   ],
+   "applyAfter": "$door_rr",
+   "collisions": [
+    {
+     "pos": [
+      -0.72,
+      0.5865,
+      -0.5225
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_rr"
+     }
+    },
+    {
+     "pos": [
+      -0.72,
+      0.5865,
+      -0.3675
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_rr"
+     }
+    },
+    {
+     "pos": [
+      -0.72,
+      0.5865,
+      -0.2125
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_rr"
+     }
+    },
+    {
+     "pos": [
+      -0.72,
+      0.5865,
+      -0.0575
+     ],
+     "width": 0.16,
+     "height": 0.333,
+     "action": {
+      "action": "toggle",
+      "variable": "door_rr"
+     }
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "animatedObjects": [
+   {
+    "objectName": "$steering_wheel",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "rudder",
+      "centerPoint": [
+       0.33,
+       1.0,
+       0.4
+      ],
+      "axis": [
+       0,
+       3.18,
+       5.09
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$door_fl",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "door_fl",
+      "centerPoint": [
+       0.74,
+       0.7,
+       0.62
+      ],
+      "axis": [
+       0,
+       -70,
+       0
+      ],
+      "duration": 12,
+      "forwardsEasing": "easeoutquad",
+      "reverseEasing": "easeinquad"
+     }
+    ]
+   },
+   {
+    "objectName": "$door_rl",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "door_rl",
+      "centerPoint": [
+       0.74,
+       0.7,
+       0.02
+      ],
+      "axis": [
+       0,
+       -70,
+       0
+      ],
+      "duration": 12,
+      "forwardsEasing": "easeoutquad",
+      "reverseEasing": "easeinquad"
+     }
+    ]
+   },
+   {
+    "objectName": "$door_fr",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "door_fr",
+      "centerPoint": [
+       -0.74,
+       0.7,
+       0.62
+      ],
+      "axis": [
+       0,
+       70,
+       0
+      ],
+      "duration": 12,
+      "forwardsEasing": "easeoutquad",
+      "reverseEasing": "easeinquad"
+     }
+    ]
+   },
+   {
+    "objectName": "$door_rr",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "door_rr",
+      "centerPoint": [
+       -0.74,
+       0.7,
+       0.02
+      ],
+      "axis": [
+       0,
+       70,
+       0
+      ],
+      "duration": 12,
+      "forwardsEasing": "easeoutquad",
+      "reverseEasing": "easeinquad"
+     }
+    ]
+   }
+  ],
+  "lightObjects": [
+   {
+    "objectName": "&headlight_l",
+    "color": "#fff1c8",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       0.68,
+       0.81,
+       1.55
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 14.0
+     }
+    ]
+   },
+   {
+    "objectName": "&headlight_r",
+    "color": "#fff1c8",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       -0.68,
+       0.81,
+       1.55
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 14.0
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_l",
+    "color": "#c8241c",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_r",
+    "color": "#c8241c",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

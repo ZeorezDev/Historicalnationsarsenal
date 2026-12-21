@@ -32,8 +32,35 @@ public final class DevAutoScreenshot {
     public static void onClientTick(TickEvent.ClientTickEvent event) {
         if (INTERVAL == 0 || event.phase != TickEvent.Phase.END) return;
         Minecraft mc = Minecraft.getInstance();
-        if (mc.level == null || mc.player == null) { ticks = 0; return; }
-        if (++ticks % INTERVAL != 0) return;
+        if (mc.level == null || mc.player == null) {
+            ticks = 0;
+            if (Boolean.getBoolean("hna.loopback") && mc.screen instanceof net.minecraft.client.gui.screens.DisconnectedScreen)
+                mc.stop();
+            return;
+        }
+        ++ticks;
+        if (Boolean.getBoolean("hna.loopback")) {
+            if (ticks == 55 || ticks == 190) mc.player.connection.sendCommand("hna production");
+            if (ticks == 240) HistoricalNationsArsenal.LOGGER.info("LOOPBACK GUI {} {}",mc.player.getName().getString(),
+                    mc.screen instanceof ProductionScreen);
+            if (ticks == 360) mc.stop();
+        }
+        if (Boolean.getBoolean("hna.factorypreview")) {
+            if (ticks == 60) mc.player.connection.sendCommand("hna production");
+            if (ticks == INTERVAL + 50) mc.stop();
+        }
+        if (Boolean.getBoolean("hna.techpreview")) {
+            if (ticks == 40) mc.player.connection.sendCommand("hna technology");
+            if (ticks == INTERVAL + 50) mc.stop();
+        }
+        if (Boolean.getBoolean("hna.vehiclepreview")) {
+            if (ticks == 20) mc.options.setCameraType(net.minecraft.client.CameraType.THIRD_PERSON_BACK);
+            int end = INTERVAL * Integer.getInteger("hna.vehicleshots", 4) + 40;
+            if (ticks == end) mc.stop();
+            // dev-only fallback: a client seated in an MTS vehicle has been seen to ignore stop()
+            if (ticks == end + 200) Runtime.getRuntime().halt(0);
+        }
+        if (ticks % INTERVAL != 0) return;
         Screenshot.grab(mc.gameDirectory, mc.getMainRenderTarget(),
                 msg -> HistoricalNationsArsenal.LOGGER.info("[HNA dev] {}", msg.getString()));
     }

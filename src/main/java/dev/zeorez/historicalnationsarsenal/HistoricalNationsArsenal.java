@@ -35,9 +35,21 @@ public final class HistoricalNationsArsenal {
         dev.zeorez.historicalnationsarsenal.registry.HnaSounds.register(modBus);
         dev.zeorez.historicalnationsarsenal.registry.entity.HnaEntities.register(modBus);
         HnaCreativeTabs.registerAll(modBus);
+        dev.zeorez.historicalnationsarsenal.naval.NavalRegistry.register(modBus);
+        ModLoadingContext.get().registerConfig(ModConfig.Type.SERVER, dev.zeorez.historicalnationsarsenal.naval.NavalConfig.SERVER_SPEC, "historical_nations_arsenal-naval-server.toml");
+        ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT, dev.zeorez.historicalnationsarsenal.naval.NavalConfig.CLIENT_SPEC, "historical_nations_arsenal-naval-client.toml");
+        ModLoadingContext.get().registerConfig(ModConfig.Type.SERVER, dev.zeorez.historicalnationsarsenal.crew.CrewConfig.SPEC,"historical_nations_arsenal-crew-server.toml");
         HnaNetwork.init();
+        var mods = net.minecraftforge.fml.ModList.get();
+        if (mods.isLoaded("historical_nations") && mods.getModContainerById("create")
+                .map(m -> m.getModInfo().getVersion().toString().matches("6\\.0\\.8(?:[-+].*)?")).orElse(false)) {
+            dev.zeorez.historicalnationsarsenal.industry.FactoryLine.install();
+        }
 
+        if (mods.isLoaded("mts")) dev.zeorez.historicalnationsarsenal.compat.mts.MtsVehicles.install();
         MinecraftForge.EVENT_BUS.addListener(HnaCommands::register);
+        MinecraftForge.EVENT_BUS.addListener(dev.zeorez.historicalnationsarsenal.naval.NavalCommands::register);
+        dev.zeorez.historicalnationsarsenal.naval.NavalFleet.install();
         MinecraftForge.EVENT_BUS.addListener(ContentRegistry::onServerAboutToStart);
     }
 }

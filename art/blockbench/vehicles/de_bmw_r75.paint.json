@@ -1,0 +1,42 @@
+{
+ "paint": {
+  "materials": [
+   {
+    "match": "lens",
+    "material": "emissive",
+    "color": "#e9e3c4"
+   },
+   {
+    "match": "taillight",
+    "material": "glass",
+    "color": "#7a1f1a"
+   },
+   {
+    "match": "tyre",
+    "material": "rubber",
+    "color": "#232323"
+   },
+   {
+    "match": "saddle$|pillion$|sc_seat|sc_backrest|grip|tank_pad",
+    "material": "leather",
+    "color": "#2e2b28"
+   },
+   {
+    "match": "plate_",
+    "material": "matte",
+    "color": "#d9d5c7"
+   },
+   {
+    "match": "crankcase|cylinder|fin|gearbox|drive|frame|fork|exhaust|silencer|handlebar|bracket|spring|post|link|axle|kick|stay|rack|mount|rail|hub|cap|filter|step|footboard",
+    "material": "metal",
+    "color": "#3f4240"
+   },
+   {
+    "match": ".*",
+    "material": "metal",
+    "color": "#4a4f4c"
+   }
+  ]
+ },
+ "marks": []
+}

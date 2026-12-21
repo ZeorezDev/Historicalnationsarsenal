@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "dev.zeorez.historicalnationsarsenal.mixin",
+  "plugin": "dev.zeorez.historicalnationsarsenal.mixin.HnaMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "mts.PacketEntityInteractMixin",
+    "mts.EntityVehicleMixin",
+    "mts.WorkerSeatMixin",
+    "naval.EntityCollideMixin",
+    "naval.ServerFloatMixin"
+  ],
+  "client": [
+    "naval.CameraFluidMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "historical_nations_arsenal.refmap.json"
+}

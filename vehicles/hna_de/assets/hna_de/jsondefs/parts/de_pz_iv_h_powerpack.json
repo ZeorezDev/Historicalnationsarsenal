@@ -1,0 +1,41 @@
+{
+ "general": {
+  "name": "Maybach HL 120 power unit",
+  "description": "Integral tank power unit",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:12",
+    "create:precision_mechanism:0:2"
+   ]
+  ],
+  "hideOnCreativeTab": true
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 60,
+  "shiftSpeed": 24,
+  "maxRPM": 3000,
+  "idleRPM": 600,
+  "startRPM": 450,
+  "stallRPM": 350,
+  "fuelConsumption": 2.0,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -5.2,
+   0,
+   6.5,
+   4.3,
+   2.9,
+   1.95,
+   1.32,
+   1.0
+  ],
+  "clutchTime": 12
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

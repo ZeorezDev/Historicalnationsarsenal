@@ -1,0 +1,737 @@
+{
+ "definitions": [
+  {
+   "subName": "",
+   "name": "Opel Blitz 3.6-36 S cargo truck",
+   "extraMaterialLists": [
+    []
+   ]
+  }
+ ],
+ "general": {
+  "description": "Three-ton 4x2 cargo truck with drop-side bed and canvas cover. Presented in 1936; Wehrmacht procurement from 1937. Up to two in the cab and six on the bed benches.",
+  "materialLists": [
+   [
+    "historical_nations_arsenal:de_opel_blitz:0:1"
+   ]
+  ],
+  "stackSize": 1
+ },
+ "motorized": {
+  "isRearWheelDrive": true,
+  "axleRatio": 5.7,
+  "emptyMass": 2480,
+  "fuelCapacity": 82000,
+  "defaultFuelQty": 0,
+  "hasHeadlights": true,
+  "hasRunningLights": true,
+  "brakingFactor": 1.0
+ },
+ "parts": [
+  {
+   "pos": [
+    0.77,
+    0.435,
+    1.8
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_190x20",
+   "minValue": 0.8,
+   "maxValue": 0.95,
+   "turnsWithSteer": true
+  },
+  {
+   "pos": [
+    -0.77,
+    0.435,
+    1.8
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_190x20",
+   "minValue": 0.8,
+   "maxValue": 0.95,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "turnsWithSteer": true
+  },
+  {
+   "pos": [
+    0.81,
+    0.435,
+    -1.8
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_190x20",
+   "minValue": 0.8,
+   "maxValue": 0.95
+  },
+  {
+   "pos": [
+    -0.81,
+    0.435,
+    -1.8
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_wheel_190x20",
+   "minValue": 0.8,
+   "maxValue": 0.95,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true
+  },
+  {
+   "pos": [
+    0,
+    0.9,
+    1.65
+   ],
+   "types": [
+    "engine_car"
+   ],
+   "defaultPart": "hna_de:de_engine_opel_36",
+   "minValue": 0.01,
+   "maxValue": 4.0,
+   "isPermanent": false,
+   "linkedParts": [
+    3,
+    4
+   ]
+  },
+  {
+   "pos": [
+    0.42,
+    1.18,
+    0.02
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "isController": true,
+   "dismountPos": [
+    1.6,
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "pos": [
+    -0.42,
+    1.18,
+    0.02
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    -1.6,
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "pos": [
+    0.88,
+    1.4,
+    -1.0
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    0.6,
+    0.3,
+    -4.0
+   ]
+  },
+  {
+   "pos": [
+    -0.88,
+    1.4,
+    -1.0
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    -0.6,
+    0.3,
+    -4.0
+   ]
+  },
+  {
+   "pos": [
+    0.88,
+    1.4,
+    -1.85
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    0.6,
+    0.3,
+    -4.0
+   ]
+  },
+  {
+   "pos": [
+    -0.88,
+    1.4,
+    -1.85
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    -0.6,
+    0.3,
+    -4.0
+   ]
+  },
+  {
+   "pos": [
+    0.88,
+    1.4,
+    -2.7
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    0.6,
+    0.3,
+    -4.0
+   ]
+  },
+  {
+   "pos": [
+    -0.88,
+    1.4,
+    -2.7
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    -0.6,
+    0.3,
+    -4.0
+   ]
+  },
+  {
+   "pos": [
+    0,
+    1.45,
+    -2.95
+   ],
+   "types": [
+    "interactable_crate"
+   ],
+   "defaultPart": "hna_de:de_storage_truck",
+   "isPermanent": true,
+   "minValue": 0,
+   "maxValue": 64
+  }
+ ],
+ "connectionGroups": [
+  {
+   "groupName": "Tow hitch",
+   "isHitch": true,
+   "canInitiateConnections": true,
+   "connections": [
+    {
+     "type": "tow",
+     "pos": [
+      0,
+      0.72,
+      -3.42
+     ],
+     "distance": 2.0
+    }
+   ]
+  }
+ ],
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "block",
+    "entity",
+    "attack",
+    "click"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.05,
+      1.45
+     ],
+     "width": 1.0,
+     "height": 0.8
+    },
+    {
+     "pos": [
+      0,
+      1.05,
+      2.2
+     ],
+     "width": 1.0,
+     "height": 0.8
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block",
+    "entity",
+    "attack"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.55,
+      1.65,
+      -2.8
+     ],
+     "width": 1.1,
+     "height": 1.5
+    },
+    {
+     "pos": [
+      0.55,
+      1.65,
+      -1.75
+     ],
+     "width": 1.1,
+     "height": 1.5
+    },
+    {
+     "pos": [
+      0.55,
+      1.65,
+      -0.95
+     ],
+     "width": 1.1,
+     "height": 1.5
+    },
+    {
+     "pos": [
+      -0.55,
+      1.65,
+      -2.8
+     ],
+     "width": 1.1,
+     "height": 1.5
+    },
+    {
+     "pos": [
+      -0.55,
+      1.65,
+      -1.75
+     ],
+     "width": 1.1,
+     "height": 1.5
+    },
+    {
+     "pos": [
+      -0.55,
+      1.65,
+      -0.95
+     ],
+     "width": 1.1,
+     "height": 1.5
+    },
+    {
+     "pos": [
+      0.5,
+      1.4,
+      0.35
+     ],
+     "width": 1.0,
+     "height": 1.2
+    },
+    {
+     "pos": [
+      -0.5,
+      1.4,
+      0.35
+     ],
+     "width": 1.0,
+     "height": 1.2
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "click"
+   ],
+   "applyAfter": "$door_l",
+   "collisions": [
+    {
+     "pos": [
+      0.96,
+      1.07,
+      0.1533
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_l"
+     }
+    },
+    {
+     "pos": [
+      0.96,
+      1.07,
+      0.3
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_l"
+     }
+    },
+    {
+     "pos": [
+      0.96,
+      1.07,
+      0.4467
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_l"
+     }
+    },
+    {
+     "pos": [
+      0.96,
+      1.07,
+      0.5933
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_l"
+     }
+    },
+    {
+     "pos": [
+      0.96,
+      1.07,
+      0.74
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_l"
+     }
+    },
+    {
+     "pos": [
+      0.96,
+      1.07,
+      0.8867
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_l"
+     }
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "click"
+   ],
+   "applyAfter": "$door_r",
+   "collisions": [
+    {
+     "pos": [
+      -0.96,
+      1.07,
+      0.1533
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_r"
+     }
+    },
+    {
+     "pos": [
+      -0.96,
+      1.07,
+      0.3
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_r"
+     }
+    },
+    {
+     "pos": [
+      -0.96,
+      1.07,
+      0.4467
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_r"
+     }
+    },
+    {
+     "pos": [
+      -0.96,
+      1.07,
+      0.5933
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_r"
+     }
+    },
+    {
+     "pos": [
+      -0.96,
+      1.07,
+      0.74
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_r"
+     }
+    },
+    {
+     "pos": [
+      -0.96,
+      1.07,
+      0.8867
+     ],
+     "width": 0.16,
+     "height": 0.3,
+     "action": {
+      "action": "toggle",
+      "variable": "door_r"
+     }
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "animatedObjects": [
+   {
+    "objectName": "$steering_wheel",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "rudder",
+      "centerPoint": [
+       0.42,
+       1.62,
+       0.7
+      ],
+      "axis": [
+       0,
+       -3.86,
+       4.6
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$door_l",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "door_l",
+      "centerPoint": [
+       0.99,
+       1.3,
+       0.98
+      ],
+      "axis": [
+       0,
+       -70,
+       0
+      ],
+      "duration": 12,
+      "forwardsEasing": "easeoutquad",
+      "reverseEasing": "easeinquad"
+     }
+    ]
+   },
+   {
+    "objectName": "$door_r",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "door_r",
+      "centerPoint": [
+       -0.99,
+       1.3,
+       0.98
+      ],
+      "axis": [
+       0,
+       70,
+       0
+      ],
+      "duration": 12,
+      "forwardsEasing": "easeoutquad",
+      "reverseEasing": "easeinquad"
+     }
+    ]
+   }
+  ],
+  "lightObjects": [
+   {
+    "objectName": "&headlight_l",
+    "color": "#fff1c8",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       0.78,
+       1.38,
+       2.4
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 14.0
+     }
+    ]
+   },
+   {
+    "objectName": "&headlight_r",
+    "color": "#fff1c8",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       -0.78,
+       1.38,
+       2.4
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 14.0
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_l",
+    "color": "#c8241c",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_r",
+    "color": "#c8241c",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "items": [
+  {
+   "id": "de_bmw_r75",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BMW R 75 Wehrmachtsgespann",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Built from 1941 to 1944. Modelled as a three-wheeled vehicle so it stands and steers like the real outfit."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_bmw_r75",
+    "sector": "MILITARY",
+    "length_m": 2.4,
+    "width_m": 1.73,
+    "height_m": 1.0,
+    "seats": 3
+   },
+   "references": [
+    {
+     "title": "BMW R 75",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/BMW_R_75",
+     "note": "Length 2.40 m, width 1.73 m, height 1.00 m, wheelbase 1.444 m, about 420 kg, 4.50-16 tyres, driven sidecar wheel, from 1941 (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_bmw_r75.json",
+    "texture": "textures/item/de_bmw_r75.png",
+    "blockbench": "art/blockbench/vehicles/de_bmw_r75.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_cargo_trailer",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Zweiachsiger Lastanhänger",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Representative of light cargo trailers of the period, not one documented type; dimensions are typical values, not taken from a single source."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_cargo_trailer",
+    "sector": "TRANSPORT",
+    "length_m": 4.0,
+    "width_m": 1.86,
+    "height_m": 2.0,
+    "seats": 0
+   },
+   "references": [
+    {
+     "title": "Opel Blitz 3,6",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Opel_Blitz_3,6",
+     "note": "Body proportions follow the Blitz drop-side bed; no single trailer type is modelled"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_cargo_trailer.json",
+    "texture": "textures/item/de_cargo_trailer.png",
+    "blockbench": "art/blockbench/vehicles/de_cargo_trailer.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_horch_901",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Horch 901, mittlerer geländegängiger Personenkraftwagen (Kfz. 15)",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Built by Horch and other makers from 1937 to 1943 (dates and figures from a single secondary source)."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_horch_901",
+    "sector": "MILITARY",
+    "length_m": 4.7,
+    "width_m": 1.86,
+    "height_m": 2.07,
+    "seats": 5
+   },
+   "references": [
+    {
+     "title": "Horch 901",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Horch_901",
+     "note": "Length 4.70 m, width 1.86 m, height 2.07 m, wheelbase 3.10 m; single secondary source, to be checked"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_horch_901.json",
+    "texture": "textures/item/de_horch_901.png",
+    "blockbench": "art/blockbench/vehicles/de_horch_901.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_lanz_bulldog",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lanz Bulldog D 9506 (HR 8)",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "HR 8 series from 1937, built on after the war; production dates to be confirmed with a museum source. In-game engine revs are scaled for the vehicle physics; top speed is about 20 km/h."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_lanz_bulldog",
+    "sector": "TRANSPORT",
+    "length_m": 3.445,
+    "width_m": 1.78,
+    "height_m": 2.185,
+    "seats": 1
+   },
+   "references": [
+    {
+     "title": "Lanz Bulldog D 9506",
+     "institution": "Wikibooks Traktorenlexikon",
+     "url": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Lanz_Bulldog_D_9506",
+     "note": "Length 3.445 m, width 1.78 m, height 2.185 m, wheelbase 2.035 m"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_lanz_bulldog.json",
+    "texture": "textures/item/de_lanz_bulldog.png",
+    "blockbench": "art/blockbench/vehicles/de_lanz_bulldog.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_mb_170v",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Mercedes-Benz 170 V (W 136) Limousine",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Presented February 1936; civilian production stopped in 1942 and resumed in 1946."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_mb_170v",
+    "sector": "TRANSPORT",
+    "length_m": 4.27,
+    "width_m": 1.57,
+    "height_m": 1.56,
+    "seats": 4
+   },
+   "references": [
+    {
+     "title": "Mercedes-Benz W 136",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_W_136",
+     "note": "Wheelbase 2.845 m, length 4.27 m, width 1.57 m, height about 1.56 m, 5.25-16 tyres, 38 PS, 108 km/h, production dates (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_mb_170v.json",
+    "texture": "textures/item/de_mb_170v.png",
+    "blockbench": "art/blockbench/vehicles/de_mb_170v.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_mb_770",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Mercedes-Benz 770 (W 150) Offener Tourenwagen",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "The W 150 replaced the first 770 (W 07) in 1938; production ended in 1943. Used for state and representation duties only."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_mb_770",
+    "sector": "TRANSPORT",
+    "length_m": 6.0,
+    "width_m": 2.07,
+    "height_m": 1.75,
+    "seats": 5
+   },
+   "references": [
+    {
+     "title": "Mercedes-Benz 770",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_770",
+     "note": "W 150 from 1938, wheelbase 3.88 m, length about 6.0 m, width about 2.07 m (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_mb_770.json",
+    "texture": "textures/item/de_mb_770.png",
+    "blockbench": "art/blockbench/vehicles/de_mb_770.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_opel_blitz",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Opel Blitz 3,6-36 S",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Presented in May 1936; Wehrmacht procurement from mid-1937. Brandenburg production ended after the air raid of 6 August 1944. Surviving trucks stayed in civilian use after 1945."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_opel_blitz",
+    "sector": "TRANSPORT",
+    "length_m": 6.05,
+    "width_m": 2.26,
+    "height_m": 2.56,
+    "seats": 8
+   },
+   "references": [
+    {
+     "title": "Opel Blitz 3,6",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Opel_Blitz_3,6",
+     "note": "Wheelbase 3.60 m, length 6.05 m, width 2.26 m, height 2.02 m (2.56 m with canvas), track 1.54/1.62 m, kerb weight 2.48 t, payload 3.31 t, 68 PS six-cylinder, 5-speed, 85 km/h, 82 l fuel, 190-20 tyres; production history"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_opel_blitz.json",
+    "texture": "textures/item/de_opel_blitz.png",
+    "blockbench": "art/blockbench/vehicles/de_opel_blitz.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_opel_blitz_ambulance",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Opel Blitz 3,6-36 S Krankenkraftwagen (Kfz. 305)",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Box bodies (Kofferaufbau) on the 3.6 chassis are documented; no dimensions of the ambulance body were found, so the body uses the cargo truck's envelope. Source pending."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_opel_blitz_ambulance",
+    "sector": "TRANSPORT",
+    "length_m": 6.05,
+    "width_m": 2.24,
+    "height_m": 2.68,
+    "seats": 5
+   },
+   "references": [
+    {
+     "title": "Opel Blitz 3,6",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Opel_Blitz_3,6",
+     "note": "Chassis dimensions; body types listed as cargo, box body (Kofferwagen) and bus. PENDING: no ambulance body dimensions in the source"
+    },
+    {
+     "title": "Kfz. 305 Blitz",
+     "institution": "WW2DB",
+     "url": "https://ww2db.com/vehicle_spec.php?q=R298",
+     "note": "Names the Kfz. 305 designation on the Blitz; secondary, no body data"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_opel_blitz_ambulance.json",
+    "texture": "textures/item/de_opel_blitz_ambulance.png",
+    "blockbench": "art/blockbench/vehicles/de_opel_blitz_ambulance.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_opel_blitz_bus",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Opel Blitz 3,6-47 Omnibus (Ludewig W39)",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "Ludewig built Blitz buses from 1939 to 1944; about 100 more were finished at Rüsselsheim after the war. The real body had 28-30 seats; the game model seats 25 including the driver."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_opel_blitz_bus",
+    "sector": "TRANSPORT",
+    "length_m": 7.45,
+    "width_m": 2.04,
+    "height_m": 2.83,
+    "seats": 25
+   },
+   "references": [
+    {
+     "title": "Opel Blitz 3,6",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Opel_Blitz_3,6",
+     "note": "3.6-47: extra-long chassis 4,650 mm, length 7.45 m, width 2.04 m, 28-30 seats, body makers incl. Ludewig (W39 standard body), Ludewig production 1939-1944, 8,336 type 47 chassis"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_opel_blitz_bus.json",
+    "texture": "textures/item/de_opel_blitz_bus.png",
+    "blockbench": "art/blockbench/vehicles/de_opel_blitz_bus.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_opel_olympia",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Opel Olympia OL 38 Limousine",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "occupation",
+     "two_states"
+    ],
+    "note": "The Olympia appeared in 1935; the OL 38 version with the 1.5 l engine was built from late 1937 until civilian production stopped in 1940. The Olympia returned from 1947."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_opel_olympia",
+    "sector": "TRANSPORT",
+    "length_m": 3.95,
+    "width_m": 1.5,
+    "height_m": 1.5,
+    "seats": 4
+   },
+   "references": [
+    {
+     "title": "Opel Olympia",
+     "institution": "Wikipedia (de)",
+     "url": "https://de.wikipedia.org/wiki/Opel_Olympia",
+     "note": "Unitary body from 1935, OL 38 wheelbase 2.43 m; length and width of the OL 38 not confirmed (secondary source)"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_opel_olympia.json",
+    "texture": "textures/item/de_opel_olympia.png",
+    "blockbench": "art/blockbench/vehicles/de_opel_olympia.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_vw_type11",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Volkswagen Typ 11 Limousine",
+   "availability": {
+    "introduced": "1945",
+    "periods": [
+     "occupation",
+     "two_states"
+    ],
+    "note": "Series production from 27 December 1945 at Wolfsburg under the British military government. Earlier pre-war cars were prototypes and small batches and are not represented here."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_vw_type11",
+    "sector": "TRANSPORT",
+    "length_m": 4.07,
+    "width_m": 1.54,
+    "height_m": 1.55,
+    "seats": 4
+   },
+   "references": [
+    {
+     "title": "Volkswagen Type 11 history",
+     "institution": "Volkswagen newsroom",
+     "url": "https://www.volkswagen-newsroom.com/",
+     "note": "Length 4.07 m, width 1.54 m, height 1.55 m, wheelbase 2.40 m, start of series production 27 Dec 1945"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_vw_type11.json",
+    "texture": "textures/item/de_vw_type11.png",
+    "blockbench": "art/blockbench/vehicles/de_vw_type11.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  },
+  {
+   "id": "de_vw_type82",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Kübelwagen Typ 82 (Kfz. 1)",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "occupation"
+    ],
+    "note": "Series production 1940-1945; a few were assembled under British control in 1945-46."
+   },
+   "gameplay": {
+    "mts_item": "hna_de.de_vw_type82",
+    "sector": "MILITARY",
+    "length_m": 3.74,
+    "width_m": 1.6,
+    "height_m": 1.65,
+    "seats": 4
+   },
+   "references": [
+    {
+     "title": "Volkswagen Kübelwagen",
+     "institution": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Volkswagen_K%C3%BCbelwagen",
+     "note": "Production dates, length 3.74 m, width 1.60 m, height 1.65 m, wheelbase 2.40 m"
+    }
+   ],
+   "model": {
+    "model": "models/item/de_vw_type82.json",
+    "texture": "textures/item/de_vw_type82.png",
+    "blockbench": "art/blockbench/vehicles/de_vw_type82.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "germany"
+  }
+ ]
+}

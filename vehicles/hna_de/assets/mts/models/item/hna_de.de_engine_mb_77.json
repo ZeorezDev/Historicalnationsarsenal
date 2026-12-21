@@ -1,0 +1,6 @@
+{
+ "parent": "mts:item/basic",
+ "textures": {
+  "layer0": "hna_de:item/parts/de_engine_mb_77"
+ }
+}

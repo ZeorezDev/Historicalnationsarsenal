@@ -24,6 +24,25 @@ public final class GameplayRules {
         if (BehaviorIds.FIREARM.equals(behavior)) firearm(g, where, r);
         else if (BehaviorIds.EQUIPMENT.equals(behavior)) equipment(g, where, r);
         else if (BehaviorIds.LOADOUT.equals(behavior)) loadout(g, where, r);
+        else if (BehaviorIds.MTS_VEHICLE.equals(behavior)) vehicle(g, where, r);
+    }
+
+    public static final Set<String> VEHICLE_SECTORS = Set.of("TRANSPORT", "MILITARY");
+
+    /** An assembly kit names the Immersive Vehicles item it builds and the HNC factory sector that makes it. */
+    private static void vehicle(JsonObject g, String where, ValidationReport r) {
+        String mts = str(g, "mts_item");
+        if (mts == null || !mts.matches("[a-z0-9_]+\\.[a-z0-9_]+")) r.error(where, "gameplay.mts_item must be '<packid>.<systemName>'");
+        String sector = str(g, "sector");
+        if (sector == null || !VEHICLE_SECTORS.contains(sector)) r.error(where, "gameplay.sector must be one of " + VEHICLE_SECTORS);
+        for (String k : new String[]{"length_m", "width_m", "height_m"}) {
+            if (!g.has(k)) { r.error(where, "gameplay." + k + " (real 1:1 size in metres) is required"); continue; }
+            double v = g.get(k).getAsDouble();
+            if (v < 0.5 || v > 15) r.error(where, "gameplay." + k + " = " + v + " is not a plausible real vehicle size");
+        }
+        for (String k : g.keySet())
+            if (!Set.of("mts_item", "sector", "length_m", "width_m", "height_m", "seats").contains(k))
+                r.error(where, "unknown vehicle key gameplay." + k);
     }
 
     /** Slots a loadout may fill; ids are cross-checked against the catalog in {@link ContentCatalog}. */

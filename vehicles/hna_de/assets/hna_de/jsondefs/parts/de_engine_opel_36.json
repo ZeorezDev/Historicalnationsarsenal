@@ -1,0 +1,39 @@
+{
+ "general": {
+  "name": "Opel 3.6 l six-cylinder engine (68 PS)",
+  "description": "Water-cooled petrol engine of the Opel Blitz 3.6, derived from the Admiral car engine.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:12",
+    "create:precision_mechanism:0:2"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 50,
+  "shiftSpeed": 24,
+  "maxRPM": 3300,
+  "idleRPM": 600,
+  "startRPM": 450,
+  "stallRPM": 350,
+  "fuelConsumption": 1.4,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -6.0,
+   0,
+   6.0,
+   3.6,
+   2.2,
+   1.4,
+   1.0
+  ],
+  "clutchTime": 12
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

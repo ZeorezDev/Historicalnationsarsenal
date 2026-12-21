@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "190-20 truck wheel",
+  "description": "Pressed-steel disc wheel with a 190-20 truck tyre.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:3",
+    "create:iron_sheet:0:3"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.19,
+  "height": 0.87,
+  "motiveFriction": 0.9,
+  "lateralFriction": 0.8,
+  "flatHeight": 0.75
+ }
+}

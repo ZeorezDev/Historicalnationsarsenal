@@ -1,0 +1,39 @@
+{
+ "general": {
+  "name": "Mercedes-Benz 7.7 l eight-cylinder engine",
+  "description": "Large straight-eight petrol engine of the 770.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:16",
+    "create:precision_mechanism:0:3"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 70,
+  "shiftSpeed": 26,
+  "maxRPM": 3200,
+  "idleRPM": 550,
+  "startRPM": 450,
+  "stallRPM": 350,
+  "fuelConsumption": 2.2,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -4.0,
+   0,
+   4.0,
+   2.4,
+   1.5,
+   1.0,
+   0.75
+  ],
+  "clutchTime": 12
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

@@ -1,0 +1,1003 @@
+{
+ "definitions": [
+  {
+   "subName": "",
+   "name": "Panther Ausf. G medium tank",
+   "extraMaterialLists": [
+    []
+   ]
+  }
+ ],
+ "general": {
+  "description": "Five seats. Long 7.5 cm KwK 42, sloped armour and interleaved road wheels. Gunner left of the gun, loader right, commander under the cupola. Load shells and rifle rounds into the engine-deck rack.",
+  "materialLists": [
+   [
+    "historical_nations_arsenal:de_panther_g:0:1"
+   ]
+  ],
+  "stackSize": 1,
+  "health": 120
+ },
+ "motorized": {
+  "isRearWheelDrive": true,
+  "isFrontWheelDrive": true,
+  "hasPermanentSkidSteer": true,
+  "emptyMass": 4700,
+  "axleRatio": 11.5,
+  "fuelCapacity": 110000,
+  "defaultFuelQty": 0,
+  "brakingFactor": 1.3
+ },
+ "parts": [
+  {
+   "pos": [
+    1.33,
+    0.45,
+    2.3
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_track_contact",
+   "minValue": 0.85,
+   "maxValue": 0.95,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    -1.33,
+    0.45,
+    2.3
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_track_contact",
+   "minValue": 0.85,
+   "maxValue": 0.95,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    1.33,
+    0.45,
+    0.8
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_track_contact",
+   "minValue": 0.85,
+   "maxValue": 0.95,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    -1.33,
+    0.45,
+    0.8
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_track_contact",
+   "minValue": 0.85,
+   "maxValue": 0.95,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    1.33,
+    0.45,
+    -0.8
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_track_contact",
+   "minValue": 0.85,
+   "maxValue": 0.95,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    -1.33,
+    0.45,
+    -0.8
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_track_contact",
+   "minValue": 0.85,
+   "maxValue": 0.95,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    1.33,
+    0.45,
+    -2.3
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_track_contact",
+   "minValue": 0.85,
+   "maxValue": 0.95,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    -1.33,
+    0.45,
+    -2.3
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_de:de_track_contact",
+   "minValue": 0.85,
+   "maxValue": 0.95,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    0,
+    1.2,
+    -2.0
+   ],
+   "types": [
+    "engine_car"
+   ],
+   "defaultPart": "hna_de:de_panther_g_powerpack",
+   "minValue": 0.01,
+   "maxValue": 4.0,
+   "isPermanent": true,
+   "linkedParts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "pos": [
+    0,
+    1.7,
+    -2.0
+   ],
+   "types": [
+    "interactable_crate"
+   ],
+   "defaultPart": "hna_de:de_storage_boot",
+   "isPermanent": true,
+   "minValue": 0,
+   "maxValue": 64
+  },
+  {
+   "pos": [
+    0.6,
+    0.62,
+    2.2
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "isController": true,
+   "dismountPos": [
+    2.2199999999999998,
+    0.3,
+    2.2
+   ]
+  },
+  {
+   "pos": [
+    -0.6,
+    0.62,
+    2.2
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    -2.2199999999999998,
+    0.3,
+    2.2
+   ]
+  },
+  {
+   "pos": [
+    0.38,
+    0.95,
+    0.45
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    2.2199999999999998,
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "pos": [
+    -0.45,
+    0.95,
+    0.25
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    -2.2199999999999998,
+    0.3,
+    0.25
+   ]
+  },
+  {
+   "pos": [
+    0.42,
+    0.95,
+    -0.5
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_de:de_seat_builtin",
+   "isPermanent": true,
+   "dismountPos": [
+    2.2199999999999998,
+    0.3,
+    -0.5
+   ]
+  }
+ ],
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "block",
+    "entity",
+    "attack"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.2,
+      -2.4
+     ],
+     "width": 2.0,
+     "height": 1.4
+    },
+    {
+     "pos": [
+      0,
+      1.2,
+      -0.8
+     ],
+     "width": 2.0,
+     "height": 1.4
+    },
+    {
+     "pos": [
+      0,
+      1.2,
+      0.8
+     ],
+     "width": 2.0,
+     "height": 1.4
+    },
+    {
+     "pos": [
+      0,
+      1.2,
+      2.4
+     ],
+     "width": 2.0,
+     "height": 1.4
+    },
+    {
+     "pos": [
+      -1.38,
+      1.58,
+      -2.5
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      -1.38,
+      1.58,
+      -1.25
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      -1.38,
+      1.58,
+      0
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      -1.38,
+      1.58,
+      1.25
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      -1.38,
+      1.58,
+      2.5
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      1.38,
+      1.58,
+      -2.5
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      1.38,
+      1.58,
+      -1.25
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      1.38,
+      1.58,
+      0
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      1.38,
+      1.58,
+      1.25
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      1.38,
+      1.58,
+      2.5
+     ],
+     "width": 0.62,
+     "height": 0.56
+    },
+    {
+     "pos": [
+      0,
+      2.27,
+      0.15
+     ],
+     "width": 1.9,
+     "height": 0.82
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "animatedObjects": [
+   {
+    "objectName": "$hull",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_kick",
+      "axis": [
+       0,
+       -0.04,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$turret",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_yaw",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "centerPoint": [
+       0,
+       1.86,
+       0.15
+      ]
+     }
+    ],
+    "applyAfter": "$hull"
+   },
+   {
+    "objectName": "$cannon",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_pitch",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       0,
+       2.3,
+       1.3
+      ]
+     }
+    ],
+    "applyAfter": "$turret"
+   },
+   {
+    "objectName": "$recoil",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_kick",
+      "axis": [
+       0,
+       0,
+       -0.3
+      ]
+     }
+    ],
+    "applyAfter": "$cannon"
+   },
+   {
+    "objectName": "$secondary",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_mg",
+      "axis": [
+       0,
+       0,
+       -0.045
+      ]
+     }
+    ],
+    "applyAfter": "$cannon"
+   },
+   {
+    "objectName": "$hatch",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_hatch",
+      "axis": [
+       -99,
+       0,
+       0
+      ],
+      "centerPoint": [
+       0.42,
+       2.97,
+       -0.83
+      ]
+     }
+    ],
+    "applyAfter": "$turret"
+   },
+   {
+    "objectName": "$loader",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_reload",
+      "axis": [
+       0,
+       0,
+       55
+      ],
+      "centerPoint": [
+       0.0,
+       2.54,
+       -1.17
+      ]
+     }
+    ],
+    "applyAfter": "$turret"
+   },
+   {
+    "objectName": "$wheel_l0",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.43,
+       2.35
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l1",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.43,
+       1.69
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l2",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.43,
+       1.03
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l3",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.43,
+       0.37
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l4",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.43,
+       -0.29
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l5",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.43,
+       -0.95
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l6",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.43,
+       -1.61
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l7",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.43,
+       -2.27
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l8",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.95,
+       3.0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l9",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.33,
+       0.78,
+       -3.05
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$track_l",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_phasel",
+      "axis": [
+       0,
+       0,
+       0.153
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$lower_l",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_phasel",
+      "axis": [
+       0,
+       0,
+       -0.153
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r0",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.43,
+       2.35
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r1",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.43,
+       1.69
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r2",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.43,
+       1.03
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r3",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.43,
+       0.37
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r4",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.43,
+       -0.29
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r5",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.43,
+       -0.95
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r6",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.43,
+       -1.61
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r7",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.43,
+       -2.27
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r8",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.95,
+       3.0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r9",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.33,
+       0.78,
+       -3.05
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$track_r",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_phaser",
+      "axis": [
+       0,
+       0,
+       0.153
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$lower_r",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_phaser",
+      "axis": [
+       0,
+       0,
+       -0.153
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

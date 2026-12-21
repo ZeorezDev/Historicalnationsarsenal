@@ -44,6 +44,15 @@ public final class HnaCommands {
     public static void register(RegisterCommandsEvent event) {
         CommandDispatcher<CommandSourceStack> d = event.getDispatcher();
         d.register(Commands.literal("hna")
+                .then(Commands.literal("production").executes(c -> {
+                    new dev.zeorez.historicalnationsarsenal.network.ProductionRequest(
+                            dev.zeorez.historicalnationsarsenal.network.ProductionRequest.HERE).open(c.getSource().getPlayerOrException());
+                    return 1;
+                }))
+                .then(Commands.literal("technology").executes(c -> {
+                    dev.zeorez.historicalnationsarsenal.network.TechSnapshot.send(c.getSource().getPlayerOrException(), "");
+                    return 1;
+                }))
                 .then(Commands.literal("profile")
                         .executes(HnaCommands::openScreen)
                         .then(Commands.literal("list").executes(HnaCommands::listProfiles))
@@ -63,6 +72,7 @@ public final class HnaCommands {
                         .suggests(IDS).executes(HnaCommands::item)))
                 .then(LoadoutCommands.node())
                 .then(Commands.literal("date").executes(HnaCommands::date))
+                .then(dev.zeorez.historicalnationsarsenal.vehicle.VehicleCommands.node())
                 .then(Commands.literal("compat").executes(HnaCommands::compat))
                 .then(Commands.literal("validate").requires(s -> s.hasPermission(2)).executes(HnaCommands::validate)));
     }

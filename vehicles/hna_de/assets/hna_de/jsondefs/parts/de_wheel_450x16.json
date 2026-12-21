@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "4.50-16 motorcycle wheel",
+  "description": "Spoked motorcycle wheel with a cross-country tyre.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:1",
+    "create:iron_sheet:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.11,
+  "height": 0.66,
+  "motiveFriction": 0.85,
+  "lateralFriction": 0.8,
+  "flatHeight": 0.56
+ }
+}

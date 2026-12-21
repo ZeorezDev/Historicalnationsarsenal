@@ -1,0 +1,1096 @@
+{
+  "_comment": "Shared by TankSpecs.java and vehicles/tanks.py. Metres in the MTS vehicle frame: +z forward, +x the vehicle's left, y up from the ground. Armour, penetration and damage are fictional gameplay points, not millimetres.",
+  "tanks": [
+    {
+      "id": "de_tiger_i",
+      "health": 120,
+      "turret": {
+        "y": 1.81,
+        "z": 0.22,
+        "traverse": 1.65,
+        "limit": 180
+      },
+      "gun": {
+        "y": 2.21,
+        "z": 1.325,
+        "muzzle": 3.967,
+        "elevation": [
+          -18,
+          7
+        ],
+        "reloadScale": 1.0,
+        "penetration": 120,
+        "damage": 24,
+        "round": "shell",
+        "speedScale": 1.0,
+        "kick": 0.045
+      },
+      "coax": {
+        "x": -0.45,
+        "length": 0.671
+      },
+      "seats": {
+        "gunner": [
+          0.59,
+          0.42
+        ],
+        "loader": [
+          -0.59,
+          0.42
+        ],
+        "commander": [
+          0.59,
+          -0.45
+        ]
+      },
+      "armour": {
+        "front": 100,
+        "frontSlope": 10,
+        "side": 80,
+        "sideSlope": 0,
+        "rear": 80,
+        "roof": 25
+      },
+      "tracks": {
+        "radius": 0.413,
+        "step": 0.168,
+        "half": 1.42
+      },
+      "optic": {
+        "forward": 0.62,
+        "up": 0.31
+      }
+    },
+    {
+      "id": "de_pz_iv_h",
+      "health": 100,
+      "turret": {
+        "y": 1.74,
+        "z": 0.32,
+        "traverse": 1.35,
+        "limit": 180
+      },
+      "gun": {
+        "y": 2.06,
+        "z": 1.2,
+        "muzzle": 2.98,
+        "elevation": [
+          -20,
+          8
+        ],
+        "reloadScale": 0.85,
+        "penetration": 100,
+        "damage": 22,
+        "round": "shell",
+        "speedScale": 1.0,
+        "kick": 0.035
+      },
+      "coax": {
+        "x": -0.3,
+        "length": 0.52
+      },
+      "seats": {
+        "gunner": [
+          0.4,
+          0.42
+        ],
+        "loader": [
+          -0.4,
+          0.42
+        ],
+        "commander": [
+          0.0,
+          -0.28
+        ]
+      },
+      "armour": {
+        "front": 80,
+        "frontSlope": 10,
+        "side": 38,
+        "sideSlope": 0,
+        "rear": 20,
+        "roof": 12
+      },
+      "tracks": {
+        "radius": 0.235,
+        "step": 0.12,
+        "half": 1.24
+      },
+      "optic": {
+        "forward": 0.5,
+        "up": 0.26
+      },
+      "model": {
+        "scheme": "yellow",
+        "trackX": 1.24,
+        "trackW": 0.4,
+        "linkT": 0.045,
+        "wheels": [
+          {
+            "z": 2.005,
+            "y": 0.28,
+            "r": 0.235
+          },
+          {
+            "z": 1.485,
+            "y": 0.28,
+            "r": 0.235
+          },
+          {
+            "z": 0.885,
+            "y": 0.28,
+            "r": 0.235
+          },
+          {
+            "z": 0.365,
+            "y": 0.28,
+            "r": 0.235
+          },
+          {
+            "z": -0.235,
+            "y": 0.28,
+            "r": 0.235
+          },
+          {
+            "z": -0.755,
+            "y": 0.28,
+            "r": 0.235
+          },
+          {
+            "z": -1.355,
+            "y": 0.28,
+            "r": 0.235
+          },
+          {
+            "z": -1.875,
+            "y": 0.28,
+            "r": 0.235
+          }
+        ],
+        "sprocket": {
+          "z": 2.69,
+          "y": 0.83,
+          "r": 0.33
+        },
+        "idler": {
+          "z": -2.64,
+          "y": 0.66,
+          "r": 0.3
+        },
+        "rollers": [
+          {
+            "z": 1.85,
+            "y": 1.04,
+            "r": 0.1
+          },
+          {
+            "z": 0.9,
+            "y": 1.04,
+            "r": 0.1
+          },
+          {
+            "z": -0.05,
+            "y": 1.04,
+            "r": 0.1
+          },
+          {
+            "z": -1.0,
+            "y": 1.04,
+            "r": 0.1
+          }
+        ],
+        "hullLength": 5.89,
+        "hullWidth": 2.88,
+        "height": 2.68
+      }
+    },
+    {
+      "id": "de_panther_g",
+      "health": 120,
+      "turret": {
+        "y": 1.86,
+        "z": 0.15,
+        "traverse": 1.2,
+        "limit": 180
+      },
+      "gun": {
+        "y": 2.3,
+        "z": 1.3,
+        "muzzle": 3.92,
+        "elevation": [
+          -18,
+          8
+        ],
+        "reloadScale": 0.95,
+        "penetration": 150,
+        "damage": 24,
+        "round": "shell",
+        "speedScale": 1.12,
+        "kick": 0.04
+      },
+      "coax": {
+        "x": -0.3,
+        "length": 0.55
+      },
+      "seats": {
+        "gunner": [
+          0.38,
+          0.45
+        ],
+        "loader": [
+          -0.45,
+          0.25
+        ],
+        "commander": [
+          0.42,
+          -0.5
+        ]
+      },
+      "armour": {
+        "front": 80,
+        "frontSlope": 55,
+        "side": 45,
+        "sideSlope": 30,
+        "rear": 40,
+        "roof": 16
+      },
+      "tracks": {
+        "radius": 0.43,
+        "step": 0.153,
+        "half": 1.33
+      },
+      "optic": {
+        "forward": 0.55,
+        "up": 0.3
+      },
+      "model": {
+        "scheme": "yellow",
+        "trackX": 1.33,
+        "trackW": 0.66,
+        "linkT": 0.05,
+        "wheelGap": 0.09,
+        "tyreW": 0.07,
+        "wheels": [
+          {
+            "z": 2.35,
+            "y": 0.43,
+            "r": 0.43,
+            "dx": -0.13
+          },
+          {
+            "z": 1.69,
+            "y": 0.43,
+            "r": 0.43,
+            "dx": 0.13
+          },
+          {
+            "z": 1.03,
+            "y": 0.43,
+            "r": 0.43,
+            "dx": -0.13
+          },
+          {
+            "z": 0.37,
+            "y": 0.43,
+            "r": 0.43,
+            "dx": 0.13
+          },
+          {
+            "z": -0.29,
+            "y": 0.43,
+            "r": 0.43,
+            "dx": -0.13
+          },
+          {
+            "z": -0.95,
+            "y": 0.43,
+            "r": 0.43,
+            "dx": 0.13
+          },
+          {
+            "z": -1.61,
+            "y": 0.43,
+            "r": 0.43,
+            "dx": -0.13
+          },
+          {
+            "z": -2.27,
+            "y": 0.43,
+            "r": 0.43,
+            "dx": 0.13
+          }
+        ],
+        "sprocket": {
+          "z": 3.0,
+          "y": 0.95,
+          "r": 0.37
+        },
+        "idler": {
+          "z": -3.05,
+          "y": 0.78,
+          "r": 0.33
+        },
+        "rollers": [],
+        "hullLength": 6.87,
+        "hullWidth": 3.27,
+        "height": 2.98
+      }
+    },
+    {
+      "id": "de_tiger_ii",
+      "health": 140,
+      "turret": {
+        "y": 2.03,
+        "z": 0.05,
+        "traverse": 1.0,
+        "limit": 180
+      },
+      "gun": {
+        "y": 2.5,
+        "z": 1.32,
+        "muzzle": 5.28,
+        "elevation": [
+          -15,
+          8
+        ],
+        "reloadScale": 1.15,
+        "penetration": 190,
+        "damage": 28,
+        "round": "shell",
+        "speedScale": 1.15,
+        "kick": 0.05
+      },
+      "coax": {
+        "x": -0.32,
+        "length": 0.55
+      },
+      "seats": {
+        "gunner": [
+          0.42,
+          0.5
+        ],
+        "loader": [
+          -0.5,
+          0.2
+        ],
+        "commander": [
+          0.5,
+          -0.55
+        ]
+      },
+      "armour": {
+        "front": 150,
+        "frontSlope": 50,
+        "side": 80,
+        "sideSlope": 25,
+        "rear": 80,
+        "roof": 40
+      },
+      "tracks": {
+        "radius": 0.4,
+        "step": 0.15,
+        "half": 1.47
+      },
+      "optic": {
+        "forward": 0.6,
+        "up": 0.3
+      },
+      "model": {
+        "scheme": "yellow",
+        "trackX": 1.47,
+        "trackW": 0.8,
+        "linkT": 0.055,
+        "wheelGap": 0.1,
+        "tyreW": 0.07,
+        "wheels": [
+          {
+            "z": 2.75,
+            "y": 0.4,
+            "r": 0.4,
+            "dx": -0.14
+          },
+          {
+            "z": 2.13,
+            "y": 0.4,
+            "r": 0.4,
+            "dx": 0.14
+          },
+          {
+            "z": 1.51,
+            "y": 0.4,
+            "r": 0.4,
+            "dx": -0.14
+          },
+          {
+            "z": 0.89,
+            "y": 0.4,
+            "r": 0.4,
+            "dx": 0.14
+          },
+          {
+            "z": 0.27,
+            "y": 0.4,
+            "r": 0.4,
+            "dx": -0.14
+          },
+          {
+            "z": -0.35,
+            "y": 0.4,
+            "r": 0.4,
+            "dx": 0.14
+          },
+          {
+            "z": -0.97,
+            "y": 0.4,
+            "r": 0.4,
+            "dx": -0.14
+          },
+          {
+            "z": -1.59,
+            "y": 0.4,
+            "r": 0.4,
+            "dx": 0.14
+          },
+          {
+            "z": -2.21,
+            "y": 0.4,
+            "r": 0.4,
+            "dx": -0.14
+          }
+        ],
+        "sprocket": {
+          "z": 3.4,
+          "y": 1.0,
+          "r": 0.4
+        },
+        "idler": {
+          "z": -3.35,
+          "y": 0.82,
+          "r": 0.33
+        },
+        "rollers": [],
+        "hullLength": 7.38,
+        "hullWidth": 3.75,
+        "height": 3.09
+      }
+    },
+    {
+      "id": "de_pz_iii_m",
+      "health": 90,
+      "turret": {
+        "y": 1.64,
+        "z": 0.1,
+        "traverse": 1.5,
+        "limit": 180
+      },
+      "gun": {
+        "y": 1.95,
+        "z": 0.95,
+        "muzzle": 2.7,
+        "elevation": [
+          -20,
+          10
+        ],
+        "reloadScale": 0.75,
+        "penetration": 65,
+        "damage": 15,
+        "round": "shell",
+        "speedScale": 1.05,
+        "kick": 0.025
+      },
+      "coax": {
+        "x": -0.22,
+        "length": 0.5
+      },
+      "seats": {
+        "gunner": [
+          0.38,
+          0.35
+        ],
+        "loader": [
+          -0.38,
+          0.35
+        ],
+        "commander": [
+          0.0,
+          -0.55
+        ]
+      },
+      "armour": {
+        "front": 70,
+        "frontSlope": 9,
+        "side": 30,
+        "sideSlope": 0,
+        "rear": 50,
+        "roof": 10
+      },
+      "tracks": {
+        "radius": 0.26,
+        "step": 0.12,
+        "half": 1.25
+      },
+      "optic": {
+        "forward": 0.45,
+        "up": 0.25
+      },
+      "model": {
+        "scheme": "yellow",
+        "trackX": 1.25,
+        "trackW": 0.4,
+        "linkT": 0.04,
+        "wheelGap": 0.08,
+        "tyreW": 0.07,
+        "wheels": [
+          {
+            "z": 1.72,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": 1.04,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": 0.36,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": -0.36,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": -1.04,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": -1.72,
+            "y": 0.26,
+            "r": 0.26
+          }
+        ],
+        "sprocket": {
+          "z": 2.42,
+          "y": 0.7,
+          "r": 0.3
+        },
+        "idler": {
+          "z": -2.45,
+          "y": 0.58,
+          "r": 0.28
+        },
+        "rollers": [
+          {
+            "z": 1.3,
+            "y": 0.93,
+            "r": 0.09
+          },
+          {
+            "z": 0.0,
+            "y": 0.93,
+            "r": 0.09
+          },
+          {
+            "z": -1.3,
+            "y": 0.93,
+            "r": 0.09
+          }
+        ],
+        "hullLength": 5.52,
+        "hullWidth": 2.9,
+        "height": 2.5
+      }
+    },
+    {
+      "id": "de_stug_iii_g",
+      "health": 95,
+      "turret": {
+        "y": 1.4,
+        "z": 1.3,
+        "traverse": 0.8,
+        "limit": 10
+      },
+      "gun": {
+        "y": 1.78,
+        "z": 1.6,
+        "muzzle": 2.41,
+        "elevation": [
+          -17,
+          6
+        ],
+        "reloadScale": 0.9,
+        "penetration": 100,
+        "damage": 22,
+        "round": "shell",
+        "speedScale": 1.0,
+        "kick": 0.035
+      },
+      "coax": {
+        "x": -0.2,
+        "length": 0.4
+      },
+      "seats": {
+        "gunner": [
+          0.45,
+          0.75
+        ],
+        "loader": [
+          -0.45,
+          0.6
+        ],
+        "commander": [
+          0.45,
+          0.05
+        ]
+      },
+      "armour": {
+        "front": 80,
+        "frontSlope": 10,
+        "side": 30,
+        "sideSlope": 10,
+        "rear": 30,
+        "roof": 10
+      },
+      "tracks": {
+        "radius": 0.26,
+        "step": 0.12,
+        "half": 1.25
+      },
+      "optic": {
+        "forward": 0.45,
+        "up": 0.2
+      },
+      "model": {
+        "scheme": "yellow",
+        "trackX": 1.25,
+        "trackW": 0.4,
+        "linkT": 0.04,
+        "wheelGap": 0.08,
+        "tyreW": 0.07,
+        "wheels": [
+          {
+            "z": 1.72,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": 1.04,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": 0.36,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": -0.36,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": -1.04,
+            "y": 0.26,
+            "r": 0.26
+          },
+          {
+            "z": -1.72,
+            "y": 0.26,
+            "r": 0.26
+          }
+        ],
+        "sprocket": {
+          "z": 2.42,
+          "y": 0.7,
+          "r": 0.3
+        },
+        "idler": {
+          "z": -2.45,
+          "y": 0.58,
+          "r": 0.28
+        },
+        "rollers": [
+          {
+            "z": 1.3,
+            "y": 0.93,
+            "r": 0.09
+          },
+          {
+            "z": 0.0,
+            "y": 0.93,
+            "r": 0.09
+          },
+          {
+            "z": -1.3,
+            "y": 0.93,
+            "r": 0.09
+          }
+        ],
+        "hullLength": 5.52,
+        "hullWidth": 2.9,
+        "height": 2.16
+      }
+    },
+    {
+      "id": "de_pz_38t",
+      "health": 70,
+      "turret": {
+        "y": 1.55,
+        "z": 0.15,
+        "traverse": 1.8,
+        "limit": 180
+      },
+      "gun": {
+        "y": 1.8,
+        "z": 0.75,
+        "muzzle": 1.75,
+        "elevation": [
+          -25,
+          10
+        ],
+        "reloadScale": 0.6,
+        "penetration": 40,
+        "damage": 10,
+        "round": "shell",
+        "speedScale": 1.0,
+        "kick": 0.02
+      },
+      "coax": {
+        "x": -0.2,
+        "length": 0.42
+      },
+      "seats": {
+        "gunner": [
+          0.28,
+          0.2
+        ],
+        "loader": [
+          -0.28,
+          0.2
+        ],
+        "commander": [
+          0.2,
+          -0.35
+        ]
+      },
+      "armour": {
+        "front": 50,
+        "frontSlope": 10,
+        "side": 30,
+        "sideSlope": 0,
+        "rear": 22,
+        "roof": 10
+      },
+      "tracks": {
+        "radius": 0.36,
+        "step": 0.1,
+        "half": 0.86
+      },
+      "optic": {
+        "forward": 0.4,
+        "up": 0.2
+      },
+      "model": {
+        "scheme": "grey",
+        "trackX": 0.86,
+        "trackW": 0.3,
+        "linkT": 0.035,
+        "wheelGap": 0.07,
+        "tyreW": 0.07,
+        "wheels": [
+          {
+            "z": 1.2,
+            "y": 0.36,
+            "r": 0.36
+          },
+          {
+            "z": 0.4,
+            "y": 0.36,
+            "r": 0.36
+          },
+          {
+            "z": -0.4,
+            "y": 0.36,
+            "r": 0.36
+          },
+          {
+            "z": -1.2,
+            "y": 0.36,
+            "r": 0.36
+          }
+        ],
+        "sprocket": {
+          "z": 1.92,
+          "y": 0.6,
+          "r": 0.26
+        },
+        "idler": {
+          "z": -1.95,
+          "y": 0.5,
+          "r": 0.26
+        },
+        "rollers": [
+          {
+            "z": 0.8,
+            "y": 0.74,
+            "r": 0.06
+          },
+          {
+            "z": -0.8,
+            "y": 0.74,
+            "r": 0.06
+          }
+        ],
+        "hullLength": 4.61,
+        "hullWidth": 2.14,
+        "height": 2.4
+      }
+    },
+    {
+      "id": "de_pz_ii_f",
+      "health": 60,
+      "turret": {
+        "y": 1.42,
+        "z": 0.1,
+        "traverse": 2.0,
+        "limit": 180
+      },
+      "gun": {
+        "y": 1.68,
+        "z": 0.65,
+        "muzzle": 1.25,
+        "elevation": [
+          -20,
+          9
+        ],
+        "reloadScale": 0.15,
+        "penetration": 25,
+        "damage": 5,
+        "round": "shell",
+        "speedScale": 1.1,
+        "kick": 0.01
+      },
+      "coax": {
+        "x": -0.18,
+        "length": 0.4
+      },
+      "seats": {
+        "gunner": [
+          0.25,
+          0.15
+        ],
+        "loader": [
+          -0.25,
+          0.15
+        ],
+        "commander": null
+      },
+      "armour": {
+        "front": 35,
+        "frontSlope": 10,
+        "side": 20,
+        "sideSlope": 0,
+        "rear": 15,
+        "roof": 10
+      },
+      "tracks": {
+        "radius": 0.27,
+        "step": 0.1,
+        "half": 0.9
+      },
+      "optic": {
+        "forward": 0.35,
+        "up": 0.2
+      },
+      "model": {
+        "scheme": "grey",
+        "trackX": 0.9,
+        "trackW": 0.28,
+        "linkT": 0.035,
+        "wheelGap": 0.06,
+        "tyreW": 0.06,
+        "wheels": [
+          {
+            "z": 1.36,
+            "y": 0.27,
+            "r": 0.27
+          },
+          {
+            "z": 0.68,
+            "y": 0.27,
+            "r": 0.27
+          },
+          {
+            "z": 0,
+            "y": 0.27,
+            "r": 0.27
+          },
+          {
+            "z": -0.68,
+            "y": 0.27,
+            "r": 0.27
+          },
+          {
+            "z": -1.36,
+            "y": 0.27,
+            "r": 0.27
+          }
+        ],
+        "sprocket": {
+          "z": 2.02,
+          "y": 0.55,
+          "r": 0.25
+        },
+        "idler": {
+          "z": -2.06,
+          "y": 0.45,
+          "r": 0.24
+        },
+        "rollers": [
+          {
+            "z": 1.0,
+            "y": 0.67,
+            "r": 0.06
+          },
+          {
+            "z": 0.34,
+            "y": 0.67,
+            "r": 0.06
+          },
+          {
+            "z": -0.34,
+            "y": 0.67,
+            "r": 0.06
+          },
+          {
+            "z": -1.0,
+            "y": 0.67,
+            "r": 0.06
+          }
+        ],
+        "hullLength": 4.81,
+        "hullWidth": 2.28,
+        "height": 2.15
+      }
+    },
+    {
+      "id": "de_pz_i_b",
+      "health": 45,
+      "turret": {
+        "y": 1.25,
+        "z": 0.3,
+        "traverse": 2.4,
+        "limit": 180
+      },
+      "gun": {
+        "y": 1.47,
+        "z": 0.75,
+        "muzzle": 0.75,
+        "elevation": [
+          -18,
+          12
+        ],
+        "reloadScale": 0.1,
+        "penetration": 20,
+        "damage": 3,
+        "round": "mg",
+        "speedScale": 1.2,
+        "kick": 0.004
+      },
+      "coax": null,
+      "seats": {
+        "gunner": [
+          0,
+          0.05
+        ],
+        "loader": null,
+        "commander": null
+      },
+      "armour": {
+        "front": 13,
+        "frontSlope": 20,
+        "side": 13,
+        "sideSlope": 0,
+        "rear": 13,
+        "roof": 8
+      },
+      "tracks": {
+        "radius": 0.27,
+        "step": 0.1,
+        "half": 0.83
+      },
+      "optic": {
+        "forward": 0.3,
+        "up": 0.15
+      },
+      "model": {
+        "scheme": "grey",
+        "trackX": 0.83,
+        "trackW": 0.28,
+        "linkT": 0.035,
+        "wheelGap": 0.06,
+        "tyreW": 0.06,
+        "wheels": [
+          {
+            "z": 1.25,
+            "y": 0.27,
+            "r": 0.27
+          },
+          {
+            "z": 0.6,
+            "y": 0.27,
+            "r": 0.27
+          },
+          {
+            "z": -0.05,
+            "y": 0.27,
+            "r": 0.27
+          },
+          {
+            "z": -0.7,
+            "y": 0.27,
+            "r": 0.27
+          },
+          {
+            "z": -1.35,
+            "y": 0.27,
+            "r": 0.27
+          }
+        ],
+        "sprocket": {
+          "z": 1.86,
+          "y": 0.55,
+          "r": 0.23
+        },
+        "idler": {
+          "z": -1.96,
+          "y": 0.45,
+          "r": 0.25
+        },
+        "rollers": [
+          {
+            "z": 0.9,
+            "y": 0.67,
+            "r": 0.06
+          },
+          {
+            "z": -0.05,
+            "y": 0.67,
+            "r": 0.06
+          },
+          {
+            "z": -1.0,
+            "y": 0.67,
+            "r": 0.06
+          }
+        ],
+        "hullLength": 4.42,
+        "hullWidth": 2.06,
+        "height": 1.72
+      }
+    }
+  ]
+}

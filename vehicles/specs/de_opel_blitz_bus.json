@@ -1,0 +1,3641 @@
+{
+ "id": "de_opel_blitz_bus",
+ "pack": "hna_de",
+ "type": "vehicles",
+ "subject": "1939 Opel Blitz 3.6-47 bus with Ludewig W39-type body: the Blitz bonnet and wings in front of a long rounded-roof passenger body, window band of six side windows, front entrance door, roof luggage rail, rounded rear with small rear window, dark grey",
+ "kind": "mechanism",
+ "detail": "hero",
+ "materials": {
+  "paint": "#4a4f4c",
+  "canvas": "#5f604f",
+  "wood": "#6b5a43",
+  "tyre": "#232323",
+  "metal": "#686a66",
+  "glass": "#a9bcc4",
+  "seat": "#3b3631",
+  "lens": "#e9e3c4",
+  "cross": "#a52a22",
+  "white": "#d9d5c7"
+ },
+ "motifs": [
+  "vertical radiator bars",
+  "bonnet side louvres",
+  "window band",
+  "roof luggage rail"
+ ],
+ "layers": {
+  "frame_rail": "mass",
+  "crossmember": "mass",
+  "crossmember_mid": "mass",
+  "axle": "mass",
+  "diff": "mass",
+  "prop_shaft": "mass",
+  "spring_rear": "mass",
+  "rear_crossbar": "mass",
+  "engine_block": "mass",
+  "bonnet_top": "mass",
+  "bonnet_shoulder": "mass",
+  "bonnet_side": "mass",
+  "inner_apron": "mass",
+  "radiator_shell": "mass",
+  "radiator_core": "mass",
+  "scuttle": "mass",
+  "fender_front": "mass",
+  "fender_crown": "mass",
+  "fender_back": "mass",
+  "fender_tail": "mass",
+  "fender_apron": "mass",
+  "cab_front_lower": "mass",
+  "ws_post": "mass",
+  "ws_post_centre": "mass",
+  "ws_header": "mass",
+  "bumper": "mass",
+  "bumper_iron": "mass",
+  "spring_front": "mass",
+  "door_lower": "mass",
+  "door_frame_rear": "mass",
+  "door_frame_top": "mass",
+  "bus_floor": "mass",
+  "bus_skirt_rear": "mass",
+  "bus_skirt_mid": "mass",
+  "bus_arch_top": "mass",
+  "bus_door_sill": "mass",
+  "bus_door_lintel": "mass",
+  "bus_belt": "mass",
+  "bus_panel_front": "mass",
+  "bus_cant": "mass",
+  "bus_roof": "mass",
+  "bus_roof_edge": "mass",
+  "bus_front_cap": "mass",
+  "bus_rear_wall": "mass",
+  "bus_rear_roof": "mass",
+  "bus_rear_corner": "mass",
+  "bus_pillar_left": "mass",
+  "bus_pillar_right": "mass",
+  "mudguard_rear": "mass",
+  "wheel_house": "mass",
+  "bus_luggage_rail": "mass",
+  "grille_bar": "detail",
+  "grille_badge": "detail",
+  "louvre": "detail",
+  "louvre_0": "detail",
+  "louvre_1": "detail",
+  "louvre_2": "detail",
+  "louvre_3": "detail",
+  "louvre_4": "detail",
+  "louvre_5": "detail",
+  "bonnet_hinge": "detail",
+  "bonnet_catch": "detail",
+  "radiator_cap": "detail",
+  "crank_handle": "detail",
+  "tow_hook_front": "detail",
+  "headlight_bracket": "detail",
+  "notek_lamp": "detail",
+  "sidelight": "detail",
+  "horn": "detail",
+  "fender_bead": "detail",
+  "plate": "detail",
+  "windscreen_glass": "detail",
+  "door_glass": "detail",
+  "door_handle": "detail",
+  "door_hinge": "detail",
+  "door_hinge_top": "detail",
+  "mirror_arm": "detail",
+  "mirror_glass": "detail",
+  "wiper": "detail",
+  "step": "detail",
+  "step_hanger": "detail",
+  "dash": "detail",
+  "instrument_panel": "detail",
+  "steering_column": "detail",
+  "gear_lever": "detail",
+  "handbrake": "detail",
+  "pedal": "detail",
+  "engine_tunnel": "detail",
+  "bench_seat": "detail",
+  "bench_base": "detail",
+  "bench_back": "detail",
+  "taillight": "detail",
+  "hitch": "detail",
+  "exhaust_pipe": "detail",
+  "brake_drum_rear": "detail",
+  "spring_shackle": "detail",
+  "bus_window_left": "detail",
+  "bus_window_right": "detail",
+  "bus_front_glass": "detail",
+  "bus_rear_window": "detail",
+  "bus_destination_board": "detail",
+  "bus_rub_strip": "detail",
+  "bus_ladder": "detail",
+  "bus_seat_leg_left": "detail",
+  "bus_seat_leg_right": "detail",
+  "bus_seat_left": "detail",
+  "bus_seat_back_left": "detail",
+  "bus_seat_right": "detail",
+  "bus_seat_back_right": "detail",
+  "bus_rear_bench": "detail",
+  "bus_luggage_rail_cross": "detail",
+  "steering_rim": "detail",
+  "steering_hub": "detail",
+  "headlight": "detail",
+  "headlight_lens": "detail",
+  "exhaust_tip": "detail",
+  "spare_tyre": "detail"
+ },
+ "groups": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "$door_l",
+   "origin": [
+    0.99,
+    1.3,
+    1.5050000000000001
+   ]
+  },
+  {
+   "name": "$door_r",
+   "origin": [
+    -0.99,
+    1.3,
+    1.5050000000000001
+   ]
+  },
+  {
+   "name": "$steering_wheel",
+   "origin": [
+    0.42,
+    1.62,
+    1.225
+   ],
+   "rotation": [
+    40,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "&headlight_l",
+   "origin": [
+    0.78,
+    1.2,
+    2.825
+   ]
+  },
+  {
+   "name": "&headlight_r",
+   "origin": [
+    -0.78,
+    1.2,
+    2.825
+   ]
+  },
+  {
+   "name": "&taillight_l",
+   "origin": [
+    0.98,
+    0.92,
+    -4.085
+   ]
+  },
+  {
+   "name": "&taillight_r",
+   "origin": [
+    -0.98,
+    0.92,
+    -4.085
+   ]
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "frame_rail_left",
+    "from": [
+     0.38,
+     0.58,
+     -4.045
+    ],
+    "to": [
+     0.48,
+     0.76,
+     2.975
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "frame_rail_right",
+    "from": [
+     -0.48,
+     0.58,
+     -4.045
+    ],
+    "to": [
+     -0.38,
+     0.76,
+     2.975
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "crossmember_rear",
+    "from": [
+     -0.38,
+     0.6,
+     -3.995
+    ],
+    "to": [
+     0.38,
+     0.74,
+     -3.895
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "crossmember_mid",
+    "from": [
+     -0.38,
+     0.6,
+     -0.05
+    ],
+    "to": [
+     0.38,
+     0.72,
+     0.05
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "axle_rear",
+    "from": [
+     -0.72,
+     0.38,
+     -2.4050000000000002
+    ],
+    "to": [
+     0.72,
+     0.52,
+     -2.245
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "diff_rear",
+    "from": [
+     -0.16,
+     0.32,
+     -2.5050000000000003
+    ],
+    "to": [
+     0.16,
+     0.56,
+     -2.145
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "prop_shaft",
+    "from": [
+     -0.04,
+     0.52,
+     -2.325
+    ],
+    "to": [
+     0.04,
+     0.64,
+     1.6250000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "spring_rear_left",
+    "from": [
+     0.4,
+     0.48,
+     -3.0250000000000004
+    ],
+    "to": [
+     0.48,
+     0.6,
+     -1.6250000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "spring_rear_right",
+    "from": [
+     -0.48,
+     0.48,
+     -3.0250000000000004
+    ],
+    "to": [
+     -0.4,
+     0.6,
+     -1.6250000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "rear_crossbar",
+    "from": [
+     -1.0,
+     0.7,
+     -4.1450000000000005
+    ],
+    "to": [
+     1.0,
+     0.82,
+     -4.045
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "crossmember_front",
+    "from": [
+     -0.38,
+     0.58,
+     2.825
+    ],
+    "to": [
+     0.38,
+     0.74,
+     2.925
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "engine_block",
+    "from": [
+     -0.3,
+     0.62,
+     1.5250000000000001
+    ],
+    "to": [
+     0.3,
+     1.2,
+     2.865
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bonnet_top",
+    "from": [
+     -0.3,
+     1.42,
+     1.5250000000000001
+    ],
+    "to": [
+     0.3,
+     1.48,
+     2.965
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bonnet_shoulder_left",
+    "from": [
+     0.28678341511453376,
+     1.4049999999999998,
+     1.5250000000000001
+    ],
+    "to": [
+     0.45321658488546623,
+     1.4449999999999998,
+     2.965
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -32.74
+    ],
+    "origin": [
+     0.37,
+     1.4249999999999998,
+     2.245
+    ]
+   },
+   {
+    "name": "bonnet_shoulder_right",
+    "from": [
+     -0.45321658488546623,
+     1.4049999999999998,
+     1.5250000000000001
+    ],
+    "to": [
+     -0.28678341511453376,
+     1.4449999999999998,
+     2.965
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     32.74
+    ],
+    "origin": [
+     -0.37,
+     1.4249999999999998,
+     2.245
+    ]
+   },
+   {
+    "name": "bonnet_side_left",
+    "from": [
+     0.42,
+     0.96,
+     1.5050000000000001
+    ],
+    "to": [
+     0.46,
+     1.38,
+     2.965
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bonnet_side_right",
+    "from": [
+     -0.46,
+     0.96,
+     1.5050000000000001
+    ],
+    "to": [
+     -0.42,
+     1.38,
+     2.965
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "inner_apron_left",
+    "from": [
+     0.42,
+     0.6,
+     1.5050000000000001
+    ],
+    "to": [
+     0.46,
+     0.97,
+     2.925
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "inner_apron_right",
+    "from": [
+     -0.46,
+     0.6,
+     1.5050000000000001
+    ],
+    "to": [
+     -0.42,
+     0.97,
+     2.925
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "radiator_shell",
+    "from": [
+     -0.44,
+     0.78,
+     2.965
+    ],
+    "to": [
+     0.44,
+     1.46,
+     3.0650000000000004
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "radiator_core",
+    "from": [
+     -0.36,
+     0.86,
+     2.925
+    ],
+    "to": [
+     0.36,
+     1.38,
+     2.965
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "scuttle",
+    "from": [
+     -0.62,
+     1.2,
+     1.4450000000000003
+    ],
+    "to": [
+     0.62,
+     1.5,
+     1.5450000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "fender_front_left",
+    "from": [
+     0.46,
+     1.04,
+     2.834772844544548
+    ],
+    "to": [
+     0.98,
+     1.08,
+     3.275227155455453
+    ],
+    "parent": "body",
+    "rotation": [
+     -140.53,
+     0,
+     0
+    ],
+    "origin": [
+     0.72,
+     1.06,
+     3.0550000000000006
+    ]
+   },
+   {
+    "name": "fender_front_right",
+    "from": [
+     -0.98,
+     1.04,
+     2.834772844544548
+    ],
+    "to": [
+     -0.46,
+     1.08,
+     3.275227155455453
+    ],
+    "parent": "body",
+    "rotation": [
+     -140.53,
+     0,
+     0
+    ],
+    "origin": [
+     -0.72,
+     1.06,
+     3.0550000000000006
+    ]
+   },
+   {
+    "name": "fender_crown_left",
+    "from": [
+     0.46,
+     1.18,
+     2.225
+    ],
+    "to": [
+     0.98,
+     1.22,
+     2.885
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "fender_crown_right",
+    "from": [
+     -0.98,
+     1.18,
+     2.225
+    ],
+    "to": [
+     -0.46,
+     1.22,
+     2.885
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "fender_back_left",
+    "from": [
+     0.46,
+     1.01,
+     1.6543555086598187
+    ],
+    "to": [
+     0.98,
+     1.05,
+     2.2756444913401817
+    ],
+    "parent": "body",
+    "rotation": [
+     146.82,
+     0,
+     0
+    ],
+    "origin": [
+     0.72,
+     1.03,
+     1.965
+    ]
+   },
+   {
+    "name": "fender_back_right",
+    "from": [
+     -0.98,
+     1.01,
+     1.6543555086598187
+    ],
+    "to": [
+     -0.46,
+     1.05,
+     2.2756444913401817
+    ],
+    "parent": "body",
+    "rotation": [
+     146.82,
+     0,
+     0
+    ],
+    "origin": [
+     -0.72,
+     1.03,
+     1.965
+    ]
+   },
+   {
+    "name": "fender_tail_left",
+    "from": [
+     0.62,
+     0.76,
+     1.4769375152513433
+    ],
+    "to": [
+     0.98,
+     0.8,
+     1.733062484748657
+    ],
+    "parent": "body",
+    "rotation": [
+     141.34,
+     0,
+     0
+    ],
+    "origin": [
+     0.8,
+     0.78,
+     1.6050000000000002
+    ]
+   },
+   {
+    "name": "fender_tail_right",
+    "from": [
+     -0.98,
+     0.76,
+     1.4769375152513433
+    ],
+    "to": [
+     -0.62,
+     0.8,
+     1.733062484748657
+    ],
+    "parent": "body",
+    "rotation": [
+     141.34,
+     0,
+     0
+    ],
+    "origin": [
+     -0.8,
+     0.78,
+     1.6050000000000002
+    ]
+   },
+   {
+    "name": "fender_apron_left",
+    "from": [
+     0.44,
+     0.8,
+     1.705
+    ],
+    "to": [
+     0.48,
+     1.2,
+     2.885
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "fender_apron_right",
+    "from": [
+     -0.48,
+     0.8,
+     1.705
+    ],
+    "to": [
+     -0.44,
+     1.2,
+     2.885
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cab_front_lower",
+    "from": [
+     -1.0,
+     0.92,
+     1.4450000000000003
+    ],
+    "to": [
+     1.0,
+     1.5,
+     1.5050000000000001
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "ws_post_left",
+    "from": [
+     0.94,
+     1.5,
+     1.4450000000000003
+    ],
+    "to": [
+     1.0,
+     1.96,
+     1.5050000000000001
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "ws_post_right",
+    "from": [
+     -1.0,
+     1.5,
+     1.4450000000000003
+    ],
+    "to": [
+     -0.94,
+     1.96,
+     1.5050000000000001
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "ws_post_centre",
+    "from": [
+     -0.03,
+     1.5,
+     1.4450000000000003
+    ],
+    "to": [
+     0.03,
+     1.96,
+     1.5050000000000001
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "ws_header",
+    "from": [
+     -1.0,
+     1.9,
+     1.4450000000000003
+    ],
+    "to": [
+     1.0,
+     1.96,
+     1.5050000000000001
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bumper_front",
+    "from": [
+     -1.0,
+     0.62,
+     3.1450000000000005
+    ],
+    "to": [
+     1.0,
+     0.76,
+     3.245
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bumper_iron_left",
+    "from": [
+     0.36,
+     0.6,
+     2.925
+    ],
+    "to": [
+     0.44,
+     0.8,
+     3.1450000000000005
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bumper_iron_right",
+    "from": [
+     -0.44,
+     0.6,
+     2.925
+    ],
+    "to": [
+     -0.36,
+     0.8,
+     3.1450000000000005
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "axle_front",
+    "from": [
+     -0.7,
+     0.4,
+     2.265
+    ],
+    "to": [
+     0.7,
+     0.5,
+     2.3850000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "spring_front_left",
+    "from": [
+     0.4,
+     0.5,
+     1.7750000000000001
+    ],
+    "to": [
+     0.48,
+     0.6,
+     2.875
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "spring_front_right",
+    "from": [
+     -0.48,
+     0.5,
+     1.7750000000000001
+    ],
+    "to": [
+     -0.4,
+     0.6,
+     2.875
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "door_lower_left",
+    "from": [
+     0.96,
+     0.92,
+     0.6050000000000001
+    ],
+    "to": [
+     1.0,
+     1.42,
+     1.485
+    ],
+    "parent": "$door_l"
+   },
+   {
+    "name": "door_lower_right",
+    "from": [
+     -1.0,
+     0.92,
+     0.6050000000000001
+    ],
+    "to": [
+     -0.96,
+     1.42,
+     1.485
+    ],
+    "parent": "$door_r"
+   },
+   {
+    "name": "door_frame_rear_left",
+    "from": [
+     0.96,
+     1.42,
+     0.6050000000000001
+    ],
+    "to": [
+     1.0,
+     1.9,
+     0.6650000000000001
+    ],
+    "parent": "$door_l"
+   },
+   {
+    "name": "door_frame_rear_right",
+    "from": [
+     -1.0,
+     1.42,
+     0.6050000000000001
+    ],
+    "to": [
+     -0.96,
+     1.9,
+     0.6650000000000001
+    ],
+    "parent": "$door_r"
+   },
+   {
+    "name": "door_frame_top_left",
+    "from": [
+     0.96,
+     1.86,
+     0.6050000000000001
+    ],
+    "to": [
+     1.0,
+     1.92,
+     1.485
+    ],
+    "parent": "$door_l"
+   },
+   {
+    "name": "door_frame_top_right",
+    "from": [
+     -1.0,
+     1.86,
+     0.6050000000000001
+    ],
+    "to": [
+     -0.96,
+     1.92,
+     1.485
+    ],
+    "parent": "$door_r"
+   },
+   {
+    "name": "bus_floor",
+    "from": [
+     -1.02,
+     0.92,
+     -4.105
+    ],
+    "to": [
+     1.02,
+     1.0,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_skirt_rear_left",
+    "from": [
+     0.98,
+     0.66,
+     -4.055
+    ],
+    "to": [
+     1.02,
+     1.5,
+     -2.845
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_skirt_rear_right",
+    "from": [
+     -1.02,
+     0.66,
+     -4.055
+    ],
+    "to": [
+     -0.98,
+     1.5,
+     -2.845
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_skirt_mid_left",
+    "from": [
+     0.98,
+     0.66,
+     -1.8050000000000002
+    ],
+    "to": [
+     1.02,
+     1.5,
+     0.6050000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_skirt_mid_right",
+    "from": [
+     -1.02,
+     0.66,
+     -1.8050000000000002
+    ],
+    "to": [
+     -0.98,
+     1.5,
+     0.6050000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_arch_top_left",
+    "from": [
+     0.98,
+     1.08,
+     -2.845
+    ],
+    "to": [
+     1.02,
+     1.5,
+     -1.8050000000000002
+    ],
+    "parent": "body"
+   }
+  ],
+  [
+   {
+    "name": "bus_arch_top_right",
+    "from": [
+     -1.02,
+     1.08,
+     -2.845
+    ],
+    "to": [
+     -0.98,
+     1.5,
+     -1.8050000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_door_sill_left",
+    "from": [
+     0.96,
+     0.54,
+     0.5650000000000003
+    ],
+    "to": [
+     1.02,
+     0.92,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_door_sill_right",
+    "from": [
+     -1.02,
+     0.54,
+     0.5650000000000003
+    ],
+    "to": [
+     -0.96,
+     0.92,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_door_lintel_left",
+    "from": [
+     0.96,
+     1.92,
+     0.5650000000000003
+    ],
+    "to": [
+     1.02,
+     2.08,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_door_lintel_right",
+    "from": [
+     -1.02,
+     1.92,
+     0.5650000000000003
+    ],
+    "to": [
+     -0.96,
+     2.08,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_belt_left",
+    "from": [
+     0.98,
+     1.5,
+     -4.055
+    ],
+    "to": [
+     1.02,
+     1.58,
+     0.6050000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_belt_right",
+    "from": [
+     -1.02,
+     1.5,
+     -4.055
+    ],
+    "to": [
+     -0.98,
+     1.58,
+     0.6050000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_panel_front_left",
+    "from": [
+     0.98,
+     1.58,
+     0.38500000000000023
+    ],
+    "to": [
+     1.02,
+     2.06,
+     0.6050000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_panel_front_right",
+    "from": [
+     -1.02,
+     1.58,
+     0.38500000000000023
+    ],
+    "to": [
+     -0.98,
+     2.06,
+     0.6050000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_cant_left",
+    "from": [
+     0.98,
+     2.06,
+     -4.055
+    ],
+    "to": [
+     1.02,
+     2.16,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_cant_right",
+    "from": [
+     -1.02,
+     2.06,
+     -4.055
+    ],
+    "to": [
+     -0.98,
+     2.16,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_roof",
+    "from": [
+     -0.9,
+     2.56,
+     -4.005
+    ],
+    "to": [
+     0.9,
+     2.62,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_roof_edge_left",
+    "from": [
+     0.7130805919319412,
+     2.345,
+     -4.005
+    ],
+    "to": [
+     1.196919408068059,
+     2.395,
+     1.4450000000000003
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -71.94
+    ],
+    "origin": [
+     0.9550000000000001,
+     2.37,
+     -1.2799999999999998
+    ]
+   },
+   {
+    "name": "bus_roof_edge_right",
+    "from": [
+     -1.196919408068059,
+     2.345,
+     -4.005
+    ],
+    "to": [
+     -0.7130805919319412,
+     2.395,
+     1.4450000000000003
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     71.94
+    ],
+    "origin": [
+     -0.9550000000000001,
+     2.37,
+     -1.2799999999999998
+    ]
+   },
+   {
+    "name": "bus_front_cap",
+    "from": [
+     -1.02,
+     1.96,
+     1.4050000000000002
+    ],
+    "to": [
+     1.02,
+     2.58,
+     1.4650000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_rear_wall",
+    "from": [
+     -1.0,
+     0.8,
+     -4.105
+    ],
+    "to": [
+     1.0,
+     2.2,
+     -4.045
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_rear_roof",
+    "from": [
+     -0.95,
+     2.365,
+     -4.189649754656399
+    ],
+    "to": [
+     0.95,
+     2.415,
+     -3.690350245343602
+    ],
+    "parent": "body",
+    "rotation": [
+     -57.26,
+     0,
+     0
+    ],
+    "origin": [
+     0.0,
+     2.39,
+     -3.9400000000000004
+    ]
+   },
+   {
+    "name": "bus_rear_corner_left",
+    "from": [
+     0.94,
+     0.8,
+     -4.105
+    ],
+    "to": [
+     1.02,
+     2.22,
+     -3.9050000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_rear_corner_right",
+    "from": [
+     -1.02,
+     0.8,
+     -4.105
+    ],
+    "to": [
+     -0.94,
+     2.22,
+     -3.9050000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_left_0",
+    "from": [
+     0.98,
+     1.58,
+     0.2950000000000002
+    ],
+    "to": [
+     1.02,
+     2.06,
+     0.3950000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_right_0",
+    "from": [
+     -1.02,
+     1.58,
+     0.2950000000000002
+    ],
+    "to": [
+     -0.98,
+     2.06,
+     0.3950000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_left_1",
+    "from": [
+     0.98,
+     1.58,
+     -0.4549999999999998
+    ],
+    "to": [
+     1.02,
+     2.06,
+     -0.3549999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_right_1",
+    "from": [
+     -1.02,
+     1.58,
+     -0.4549999999999998
+    ],
+    "to": [
+     -0.98,
+     2.06,
+     -0.3549999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_left_2",
+    "from": [
+     0.98,
+     1.58,
+     -1.2049999999999998
+    ],
+    "to": [
+     1.02,
+     2.06,
+     -1.1049999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_right_2",
+    "from": [
+     -1.02,
+     1.58,
+     -1.2049999999999998
+    ],
+    "to": [
+     -0.98,
+     2.06,
+     -1.1049999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_left_3",
+    "from": [
+     0.98,
+     1.58,
+     -1.9549999999999998
+    ],
+    "to": [
+     1.02,
+     2.06,
+     -1.8549999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_right_3",
+    "from": [
+     -1.02,
+     1.58,
+     -1.9549999999999998
+    ],
+    "to": [
+     -0.98,
+     2.06,
+     -1.8549999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_left_4",
+    "from": [
+     0.98,
+     1.58,
+     -2.7049999999999996
+    ],
+    "to": [
+     1.02,
+     2.06,
+     -2.605
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_right_4",
+    "from": [
+     -1.02,
+     1.58,
+     -2.7049999999999996
+    ],
+    "to": [
+     -0.98,
+     2.06,
+     -2.605
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_left_5",
+    "from": [
+     0.98,
+     1.58,
+     -3.4549999999999996
+    ],
+    "to": [
+     1.02,
+     2.06,
+     -3.355
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_pillar_right_5",
+    "from": [
+     -1.02,
+     1.58,
+     -3.4549999999999996
+    ],
+    "to": [
+     -0.98,
+     2.06,
+     -3.355
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "mudguard_rear_left",
+    "from": [
+     0.6,
+     1.02,
+     -2.825
+    ],
+    "to": [
+     1.0,
+     1.08,
+     -1.8250000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "mudguard_rear_right",
+    "from": [
+     -1.0,
+     1.02,
+     -2.825
+    ],
+    "to": [
+     -0.6,
+     1.08,
+     -1.8250000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "wheel_house_left",
+    "from": [
+     0.6,
+     0.66,
+     -2.845
+    ],
+    "to": [
+     0.64,
+     1.04,
+     -1.8050000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "wheel_house_right",
+    "from": [
+     -0.64,
+     0.66,
+     -2.845
+    ],
+    "to": [
+     -0.6,
+     1.04,
+     -1.8050000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_luggage_rail_left",
+    "from": [
+     0.7,
+     2.62,
+     -3.605
+    ],
+    "to": [
+     0.74,
+     2.7,
+     1.1450000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_luggage_rail_right",
+    "from": [
+     -0.74,
+     2.62,
+     -3.605
+    ],
+    "to": [
+     -0.7,
+     2.7,
+     1.1450000000000002
+    ],
+    "parent": "body"
+   }
+  ],
+  [
+   {
+    "name": "grille_bar_0",
+    "from": [
+     -0.3248888888888889,
+     0.88,
+     3.0549999999999997
+    ],
+    "to": [
+     -0.2795555555555556,
+     1.36,
+     3.085
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "grille_bar_1",
+    "from": [
+     -0.24933333333333338,
+     0.88,
+     3.0549999999999997
+    ],
+    "to": [
+     -0.20400000000000001,
+     1.36,
+     3.085
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "grille_bar_2",
+    "from": [
+     -0.1737777777777778,
+     0.88,
+     3.0549999999999997
+    ],
+    "to": [
+     -0.12844444444444444,
+     1.36,
+     3.085
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "grille_bar_3",
+    "from": [
+     -0.09822222222222222,
+     0.88,
+     3.0549999999999997
+    ],
+    "to": [
+     -0.05288888888888891,
+     1.36,
+     3.085
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "grille_bar_4",
+    "from": [
+     -0.02266666666666669,
+     0.88,
+     3.0549999999999997
+    ],
+    "to": [
+     0.022666666666666634,
+     1.36,
+     3.085
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "grille_bar_5",
+    "from": [
+     0.05288888888888885,
+     0.88,
+     3.0549999999999997
+    ],
+    "to": [
+     0.09822222222222222,
+     1.36,
+     3.085
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "grille_bar_6",
+    "from": [
+     0.12844444444444444,
+     0.88,
+     3.0549999999999997
+    ],
+    "to": [
+     0.17377777777777773,
+     1.36,
+     3.085
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "grille_bar_7",
+    "from": [
+     0.20399999999999993,
+     0.88,
+     3.0549999999999997
+    ],
+    "to": [
+     0.24933333333333332,
+     1.36,
+     3.085
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "grille_bar_8",
+    "from": [
+     0.27955555555555556,
+     0.88,
+     3.0549999999999997
+    ],
+    "to": [
+     0.3248888888888889,
+     1.36,
+     3.085
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "grille_badge",
+    "from": [
+     -0.05,
+     1.3,
+     3.0650000000000004
+    ],
+    "to": [
+     0.05,
+     1.4,
+     3.0949999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_0",
+    "from": [
+     0.455,
+     1.05,
+     2.0516666666666667
+    ],
+    "to": [
+     0.47,
+     1.3,
+     2.131666666666667
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_1",
+    "from": [
+     0.455,
+     1.05,
+     2.185
+    ],
+    "to": [
+     0.47,
+     1.3,
+     2.265
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_2",
+    "from": [
+     0.455,
+     1.05,
+     2.3183333333333334
+    ],
+    "to": [
+     0.47,
+     1.3,
+     2.3983333333333334
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_3",
+    "from": [
+     0.455,
+     1.05,
+     2.4516666666666667
+    ],
+    "to": [
+     0.47,
+     1.3,
+     2.5316666666666663
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_4",
+    "from": [
+     0.455,
+     1.05,
+     2.585
+    ],
+    "to": [
+     0.47,
+     1.3,
+     2.665
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_5",
+    "from": [
+     0.455,
+     1.05,
+     2.7183333333333337
+    ],
+    "to": [
+     0.47,
+     1.3,
+     2.798333333333333
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_0_right",
+    "from": [
+     -0.47,
+     1.05,
+     2.0516666666666667
+    ],
+    "to": [
+     -0.455,
+     1.3,
+     2.131666666666667
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_1_right",
+    "from": [
+     -0.47,
+     1.05,
+     2.185
+    ],
+    "to": [
+     -0.455,
+     1.3,
+     2.265
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_2_right",
+    "from": [
+     -0.47,
+     1.05,
+     2.3183333333333334
+    ],
+    "to": [
+     -0.455,
+     1.3,
+     2.3983333333333334
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_3_right",
+    "from": [
+     -0.47,
+     1.05,
+     2.4516666666666667
+    ],
+    "to": [
+     -0.455,
+     1.3,
+     2.5316666666666663
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_4_right",
+    "from": [
+     -0.47,
+     1.05,
+     2.585
+    ],
+    "to": [
+     -0.455,
+     1.3,
+     2.665
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "louvre_5_right",
+    "from": [
+     -0.47,
+     1.05,
+     2.7183333333333337
+    ],
+    "to": [
+     -0.455,
+     1.3,
+     2.798333333333333
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bonnet_hinge",
+    "from": [
+     -0.02,
+     1.47,
+     1.5250000000000001
+    ],
+    "to": [
+     0.02,
+     1.5,
+     2.965
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bonnet_catch_left",
+    "from": [
+     0.45,
+     1.1,
+     2.325
+    ],
+    "to": [
+     0.48,
+     1.16,
+     2.3850000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bonnet_catch_right",
+    "from": [
+     -0.48,
+     1.1,
+     2.325
+    ],
+    "to": [
+     -0.45,
+     1.16,
+     2.3850000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "radiator_cap",
+    "from": [
+     -0.04,
+     1.46,
+     2.9850000000000003
+    ],
+    "to": [
+     0.04,
+     1.52,
+     3.045
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "crank_handle",
+    "from": [
+     -0.02,
+     0.84,
+     3.0650000000000004
+    ],
+    "to": [
+     0.02,
+     0.88,
+     3.1850000000000005
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "tow_hook_front_left",
+    "from": [
+     0.3,
+     0.66,
+     3.245
+    ],
+    "to": [
+     0.36,
+     0.74,
+     3.325
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "tow_hook_front_right",
+    "from": [
+     -0.36,
+     0.66,
+     3.245
+    ],
+    "to": [
+     -0.3,
+     0.74,
+     3.325
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "headlight_bracket_left",
+    "from": [
+     0.74,
+     1.2,
+     2.7650000000000006
+    ],
+    "to": [
+     0.82,
+     1.3,
+     2.825
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "headlight_bracket_right",
+    "from": [
+     -0.82,
+     1.2,
+     2.7650000000000006
+    ],
+    "to": [
+     -0.74,
+     1.3,
+     2.825
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "notek_lamp",
+    "from": [
+     0.62,
+     1.22,
+     2.9050000000000002
+    ],
+    "to": [
+     0.7,
+     1.3,
+     2.9850000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sidelight_left",
+    "from": [
+     0.9,
+     1.22,
+     2.625
+    ],
+    "to": [
+     0.96,
+     1.28,
+     2.6850000000000005
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sidelight_right",
+    "from": [
+     -0.96,
+     1.22,
+     2.625
+    ],
+    "to": [
+     -0.9,
+     1.28,
+     2.6850000000000005
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "horn",
+    "from": [
+     -0.3,
+     1.1,
+     2.925
+    ],
+    "to": [
+     -0.22,
+     1.18,
+     3.0250000000000004
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "fender_bead_left",
+    "from": [
+     0.97,
+     1.18,
+     2.225
+    ],
+    "to": [
+     0.99,
+     1.22,
+     2.885
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "fender_bead_right",
+    "from": [
+     -0.99,
+     1.18,
+     2.225
+    ],
+    "to": [
+     -0.97,
+     1.22,
+     2.885
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "plate_front",
+    "from": [
+     -0.26,
+     0.64,
+     3.245
+    ],
+    "to": [
+     0.26,
+     0.74,
+     3.2650000000000006
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "windscreen_glass_left",
+    "from": [
+     0.03,
+     1.52,
+     1.465
+    ],
+    "to": [
+     0.94,
+     1.88,
+     1.475
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "windscreen_glass_right",
+    "from": [
+     -0.94,
+     1.52,
+     1.465
+    ],
+    "to": [
+     -0.03,
+     1.88,
+     1.475
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "door_glass_left",
+    "from": [
+     0.97,
+     1.42,
+     0.6650000000000001
+    ],
+    "to": [
+     0.98,
+     1.86,
+     1.465
+    ],
+    "parent": "$door_l"
+   },
+   {
+    "name": "door_glass_right",
+    "from": [
+     -0.98,
+     1.42,
+     0.6650000000000001
+    ],
+    "to": [
+     -0.97,
+     1.86,
+     1.465
+    ],
+    "parent": "$door_r"
+   },
+   {
+    "name": "door_handle_left",
+    "from": [
+     1.0,
+     1.3,
+     0.6850000000000002
+    ],
+    "to": [
+     1.02,
+     1.34,
+     0.8250000000000002
+    ],
+    "parent": "$door_l"
+   },
+   {
+    "name": "door_handle_right",
+    "from": [
+     -1.02,
+     1.3,
+     0.6850000000000002
+    ],
+    "to": [
+     -1.0,
+     1.34,
+     0.8250000000000002
+    ],
+    "parent": "$door_r"
+   },
+   {
+    "name": "door_hinge_left",
+    "from": [
+     1.0,
+     1.1,
+     1.4250000000000003
+    ],
+    "to": [
+     1.02,
+     1.2,
+     1.485
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "door_hinge_right",
+    "from": [
+     -1.02,
+     1.1,
+     1.4250000000000003
+    ],
+    "to": [
+     -1.0,
+     1.2,
+     1.485
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "door_hinge_top_left",
+    "from": [
+     1.0,
+     1.62,
+     1.4250000000000003
+    ],
+    "to": [
+     1.02,
+     1.72,
+     1.485
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "door_hinge_top_right",
+    "from": [
+     -1.02,
+     1.62,
+     1.4250000000000003
+    ],
+    "to": [
+     -1.0,
+     1.72,
+     1.485
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "mirror_arm_left",
+    "from": [
+     1.0,
+     1.7,
+     1.465
+    ],
+    "to": [
+     1.22,
+     1.72,
+     1.485
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "mirror_arm_right",
+    "from": [
+     -1.22,
+     1.7,
+     1.465
+    ],
+    "to": [
+     -1.0,
+     1.72,
+     1.485
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "mirror_glass_left",
+    "from": [
+     1.2,
+     1.62,
+     1.4450000000000003
+    ],
+    "to": [
+     1.24,
+     1.8,
+     1.5050000000000001
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "mirror_glass_right",
+    "from": [
+     -1.24,
+     1.62,
+     1.4450000000000003
+    ],
+    "to": [
+     -1.2,
+     1.8,
+     1.5050000000000001
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "wiper_left",
+    "from": [
+     0.3,
+     1.88,
+     1.475
+    ],
+    "to": [
+     0.6,
+     1.9,
+     1.485
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "wiper_right",
+    "from": [
+     -0.6,
+     1.88,
+     1.475
+    ],
+    "to": [
+     -0.3,
+     1.9,
+     1.485
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "step_left",
+    "from": [
+     0.92,
+     0.5,
+     0.7250000000000001
+    ],
+    "to": [
+     1.02,
+     0.54,
+     1.125
+    ],
+    "parent": "body"
+   }
+  ],
+  [
+   {
+    "name": "step_right",
+    "from": [
+     -1.02,
+     0.5,
+     0.7250000000000001
+    ],
+    "to": [
+     -0.92,
+     0.54,
+     1.125
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "step_hanger_left",
+    "from": [
+     0.96,
+     0.54,
+     0.7650000000000001
+    ],
+    "to": [
+     0.98,
+     0.66,
+     1.0850000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "step_hanger_right",
+    "from": [
+     -0.98,
+     0.54,
+     0.7650000000000001
+    ],
+    "to": [
+     -0.96,
+     0.66,
+     1.0850000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "dash",
+    "from": [
+     -0.94,
+     1.4,
+     1.3250000000000002
+    ],
+    "to": [
+     0.94,
+     1.5,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "instrument_panel",
+    "from": [
+     0.2,
+     1.42,
+     1.3150000000000002
+    ],
+    "to": [
+     0.6,
+     1.48,
+     1.3250000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "steering_column",
+    "from": [
+     0.4,
+     1.1,
+     1.225
+    ],
+    "to": [
+     0.44,
+     1.6,
+     1.4050000000000002
+    ],
+    "parent": "body",
+    "rotation": [
+     -40,
+     0,
+     0
+    ],
+    "origin": [
+     0.42,
+     1.35,
+     1.3250000000000002
+    ]
+   },
+   {
+    "name": "gear_lever",
+    "from": [
+     0.1,
+     0.92,
+     1.0250000000000001
+    ],
+    "to": [
+     0.13,
+     1.36,
+     1.0550000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "handbrake",
+    "from": [
+     0.62,
+     0.92,
+     0.9250000000000002
+    ],
+    "to": [
+     0.65,
+     1.25,
+     0.9550000000000001
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pedal_left",
+    "from": [
+     0.3,
+     0.92,
+     1.3050000000000002
+    ],
+    "to": [
+     0.56,
+     1.05,
+     1.3450000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "engine_tunnel",
+    "from": [
+     -0.3,
+     0.92,
+     0.9250000000000002
+    ],
+    "to": [
+     0.3,
+     1.12,
+     1.4450000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bench_seat",
+    "from": [
+     -0.9,
+     1.08,
+     0.27500000000000013
+    ],
+    "to": [
+     0.9,
+     1.22,
+     0.8250000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bench_base",
+    "from": [
+     -0.8,
+     0.9,
+     0.3250000000000001
+    ],
+    "to": [
+     0.8,
+     1.1,
+     0.7750000000000001
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bench_back",
+    "from": [
+     -0.9,
+     1.22,
+     0.22500000000000014
+    ],
+    "to": [
+     0.9,
+     1.72,
+     0.34500000000000014
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "taillight_left",
+    "from": [
+     0.94,
+     0.88,
+     -4.155
+    ],
+    "to": [
+     1.02,
+     0.96,
+     -4.105
+    ],
+    "parent": "&taillight_l"
+   },
+   {
+    "name": "taillight_right",
+    "from": [
+     -1.02,
+     0.88,
+     -4.155
+    ],
+    "to": [
+     -0.94,
+     0.96,
+     -4.105
+    ],
+    "parent": "&taillight_r"
+   },
+   {
+    "name": "plate_rear",
+    "from": [
+     -0.26,
+     0.78,
+     -4.175
+    ],
+    "to": [
+     0.26,
+     0.92,
+     -4.135
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "hitch",
+    "from": [
+     -0.06,
+     0.66,
+     -4.265
+    ],
+    "to": [
+     0.06,
+     0.78,
+     -4.1450000000000005
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "exhaust_pipe",
+    "from": [
+     -0.6,
+     0.52,
+     -3.645
+    ],
+    "to": [
+     -0.54,
+     0.58,
+     1.4250000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "brake_drum_rear_left",
+    "from": [
+     0.62,
+     0.3,
+     -2.4850000000000003
+    ],
+    "to": [
+     0.7,
+     0.62,
+     -2.165
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "brake_drum_rear_right",
+    "from": [
+     -0.7,
+     0.3,
+     -2.4850000000000003
+    ],
+    "to": [
+     -0.62,
+     0.62,
+     -2.165
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "spring_shackle_left",
+    "from": [
+     0.4,
+     0.58,
+     -1.645
+    ],
+    "to": [
+     0.48,
+     0.68,
+     -1.5850000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "spring_shackle_right",
+    "from": [
+     -0.48,
+     0.58,
+     -1.645
+    ],
+    "to": [
+     -0.4,
+     0.68,
+     -1.5850000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_left_0",
+    "from": [
+     0.99,
+     1.58,
+     -0.35499999999999976
+    ],
+    "to": [
+     1.0,
+     2.06,
+     0.2950000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_right_0",
+    "from": [
+     -1.0,
+     1.58,
+     -0.35499999999999976
+    ],
+    "to": [
+     -0.99,
+     2.06,
+     0.2950000000000002
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_left_1",
+    "from": [
+     0.99,
+     1.58,
+     -1.1049999999999998
+    ],
+    "to": [
+     1.0,
+     2.06,
+     -0.4549999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_right_1",
+    "from": [
+     -1.0,
+     1.58,
+     -1.1049999999999998
+    ],
+    "to": [
+     -0.99,
+     2.06,
+     -0.4549999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_left_2",
+    "from": [
+     0.99,
+     1.58,
+     -1.8549999999999998
+    ],
+    "to": [
+     1.0,
+     2.06,
+     -1.2049999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_right_2",
+    "from": [
+     -1.0,
+     1.58,
+     -1.8549999999999998
+    ],
+    "to": [
+     -0.99,
+     2.06,
+     -1.2049999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_left_3",
+    "from": [
+     0.99,
+     1.58,
+     -2.6049999999999995
+    ],
+    "to": [
+     1.0,
+     2.06,
+     -1.9549999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_right_3",
+    "from": [
+     -1.0,
+     1.58,
+     -2.6049999999999995
+    ],
+    "to": [
+     -0.99,
+     2.06,
+     -1.9549999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_left_4",
+    "from": [
+     0.99,
+     1.58,
+     -3.3549999999999995
+    ],
+    "to": [
+     1.0,
+     2.06,
+     -2.7049999999999996
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_right_4",
+    "from": [
+     -1.0,
+     1.58,
+     -3.3549999999999995
+    ],
+    "to": [
+     -0.99,
+     2.06,
+     -2.7049999999999996
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_left_5",
+    "from": [
+     0.99,
+     1.58,
+     -4.1049999999999995
+    ],
+    "to": [
+     1.0,
+     2.06,
+     -3.4549999999999996
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_window_right_5",
+    "from": [
+     -1.0,
+     1.58,
+     -4.1049999999999995
+    ],
+    "to": [
+     -0.99,
+     2.06,
+     -3.4549999999999996
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_front_glass_left",
+    "from": [
+     0.1,
+     1.98,
+     1.4650000000000003
+    ],
+    "to": [
+     0.94,
+     2.5,
+     1.4750000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_front_glass_right",
+    "from": [
+     -0.94,
+     1.98,
+     1.4650000000000003
+    ],
+    "to": [
+     -0.1,
+     2.5,
+     1.4750000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_rear_window",
+    "from": [
+     -0.45,
+     1.7,
+     -4.115
+    ],
+    "to": [
+     0.45,
+     2.05,
+     -4.105
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_destination_board",
+    "from": [
+     -0.5,
+     2.18,
+     1.4650000000000003
+    ],
+    "to": [
+     0.5,
+     2.3,
+     1.4850000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_rub_strip_left",
+    "from": [
+     1.02,
+     1.0,
+     -4.005
+    ],
+    "to": [
+     1.04,
+     1.04,
+     0.5850000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_rub_strip_right",
+    "from": [
+     -1.04,
+     1.0,
+     -4.005
+    ],
+    "to": [
+     -1.02,
+     1.04,
+     0.5850000000000003
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_ladder_left",
+    "from": [
+     0.86,
+     0.9,
+     -4.1450000000000005
+    ],
+    "to": [
+     0.9,
+     2.6,
+     -4.105
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_ladder_right",
+    "from": [
+     -0.9,
+     0.9,
+     -4.1450000000000005
+    ],
+    "to": [
+     -0.86,
+     2.6,
+     -4.105
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_leg_left_0",
+    "from": [
+     0.5,
+     1.0,
+     -0.00499999999999963
+    ],
+    "to": [
+     0.6,
+     1.2,
+     0.09500000000000038
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_leg_right_0",
+    "from": [
+     -0.6,
+     1.0,
+     -0.00499999999999963
+    ],
+    "to": [
+     -0.5,
+     1.2,
+     0.09500000000000038
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_left_0",
+    "from": [
+     0.2,
+     1.2,
+     -0.20499999999999963
+    ],
+    "to": [
+     0.92,
+     1.32,
+     0.2950000000000004
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_left_0",
+    "from": [
+     0.2,
+     1.32,
+     -0.2549999999999996
+    ],
+    "to": [
+     0.92,
+     1.8,
+     -0.19499999999999962
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_right_0",
+    "from": [
+     -0.92,
+     1.2,
+     -0.20499999999999963
+    ],
+    "to": [
+     -0.2,
+     1.32,
+     0.2950000000000004
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_right_0",
+    "from": [
+     -0.92,
+     1.32,
+     -0.2549999999999996
+    ],
+    "to": [
+     -0.2,
+     1.8,
+     -0.19499999999999962
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_leg_left_1",
+    "from": [
+     0.5,
+     1.0,
+     -0.8049999999999997
+    ],
+    "to": [
+     0.6,
+     1.2,
+     -0.7049999999999996
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_leg_right_1",
+    "from": [
+     -0.6,
+     1.0,
+     -0.8049999999999997
+    ],
+    "to": [
+     -0.5,
+     1.2,
+     -0.7049999999999996
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_left_1",
+    "from": [
+     0.2,
+     1.2,
+     -1.0049999999999997
+    ],
+    "to": [
+     0.92,
+     1.32,
+     -0.5049999999999997
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_left_1",
+    "from": [
+     0.2,
+     1.32,
+     -1.0549999999999997
+    ],
+    "to": [
+     0.92,
+     1.8,
+     -0.9949999999999997
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_right_1",
+    "from": [
+     -0.92,
+     1.2,
+     -1.0049999999999997
+    ],
+    "to": [
+     -0.2,
+     1.32,
+     -0.5049999999999997
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_right_1",
+    "from": [
+     -0.92,
+     1.32,
+     -1.0549999999999997
+    ],
+    "to": [
+     -0.2,
+     1.8,
+     -0.9949999999999997
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_leg_left_2",
+    "from": [
+     0.5,
+     1.0,
+     -1.6049999999999998
+    ],
+    "to": [
+     0.6,
+     1.2,
+     -1.5049999999999997
+    ],
+    "parent": "body"
+   }
+  ],
+  [
+   {
+    "name": "bus_seat_leg_right_2",
+    "from": [
+     -0.6,
+     1.0,
+     -1.6049999999999998
+    ],
+    "to": [
+     -0.5,
+     1.2,
+     -1.5049999999999997
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_left_2",
+    "from": [
+     0.2,
+     1.2,
+     -1.8049999999999997
+    ],
+    "to": [
+     0.92,
+     1.32,
+     -1.3049999999999997
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_left_2",
+    "from": [
+     0.2,
+     1.32,
+     -1.8549999999999998
+    ],
+    "to": [
+     0.92,
+     1.8,
+     -1.7949999999999997
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_right_2",
+    "from": [
+     -0.92,
+     1.2,
+     -1.8049999999999997
+    ],
+    "to": [
+     -0.2,
+     1.32,
+     -1.3049999999999997
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_right_2",
+    "from": [
+     -0.92,
+     1.32,
+     -1.8549999999999998
+    ],
+    "to": [
+     -0.2,
+     1.8,
+     -1.7949999999999997
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_leg_left_3",
+    "from": [
+     0.5,
+     1.0,
+     -2.405
+    ],
+    "to": [
+     0.6,
+     1.2,
+     -2.305
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_leg_right_3",
+    "from": [
+     -0.6,
+     1.0,
+     -2.405
+    ],
+    "to": [
+     -0.5,
+     1.2,
+     -2.305
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_left_3",
+    "from": [
+     0.2,
+     1.2,
+     -2.605
+    ],
+    "to": [
+     0.92,
+     1.32,
+     -2.105
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_left_3",
+    "from": [
+     0.2,
+     1.32,
+     -2.655
+    ],
+    "to": [
+     0.92,
+     1.8,
+     -2.5949999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_right_3",
+    "from": [
+     -0.92,
+     1.2,
+     -2.605
+    ],
+    "to": [
+     -0.2,
+     1.32,
+     -2.105
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_right_3",
+    "from": [
+     -0.92,
+     1.32,
+     -2.655
+    ],
+    "to": [
+     -0.2,
+     1.8,
+     -2.5949999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_leg_left_4",
+    "from": [
+     0.5,
+     1.0,
+     -3.2049999999999996
+    ],
+    "to": [
+     0.6,
+     1.2,
+     -3.105
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_leg_right_4",
+    "from": [
+     -0.6,
+     1.0,
+     -3.2049999999999996
+    ],
+    "to": [
+     -0.5,
+     1.2,
+     -3.105
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_left_4",
+    "from": [
+     0.2,
+     1.2,
+     -3.405
+    ],
+    "to": [
+     0.92,
+     1.32,
+     -2.905
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_left_4",
+    "from": [
+     0.2,
+     1.32,
+     -3.4549999999999996
+    ],
+    "to": [
+     0.92,
+     1.8,
+     -3.3949999999999996
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_right_4",
+    "from": [
+     -0.92,
+     1.2,
+     -3.405
+    ],
+    "to": [
+     -0.2,
+     1.32,
+     -2.905
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_seat_back_right_4",
+    "from": [
+     -0.92,
+     1.32,
+     -3.4549999999999996
+    ],
+    "to": [
+     -0.2,
+     1.8,
+     -3.3949999999999996
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_rear_bench",
+    "from": [
+     -0.92,
+     1.0,
+     -4.005
+    ],
+    "to": [
+     0.92,
+     1.32,
+     -3.505
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "bus_luggage_rail_cross",
+    "from": [
+     -0.74,
+     2.66,
+     -3.625
+    ],
+    "to": [
+     0.74,
+     2.7,
+     -3.585
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "cylinders": [
+  {
+   "name": "steering_rim",
+   "center": [
+    0.42,
+    1.62,
+    1.225
+   ],
+   "radius": 0.22,
+   "length": 0.03,
+   "axis": "z",
+   "sides": 16,
+   "parent": "$steering_wheel",
+   "inner_radius": 0.195
+  },
+  {
+   "name": "steering_hub",
+   "center": [
+    0.42,
+    1.62,
+    1.225
+   ],
+   "radius": 0.05,
+   "length": 0.05,
+   "axis": "z",
+   "sides": 8,
+   "parent": "$steering_wheel"
+  },
+  {
+   "name": "headlight_left",
+   "center": [
+    0.78,
+    1.38,
+    2.825
+   ],
+   "radius": 0.12,
+   "length": 0.18,
+   "axis": "z",
+   "sides": 12,
+   "parent": "body"
+  },
+  {
+   "name": "headlight_lens_left",
+   "center": [
+    0.78,
+    1.38,
+    2.92
+   ],
+   "radius": 0.1,
+   "length": 0.01,
+   "axis": "z",
+   "sides": 12,
+   "parent": "&headlight_l"
+  },
+  {
+   "name": "headlight_right",
+   "center": [
+    -0.78,
+    1.38,
+    2.825
+   ],
+   "radius": 0.12,
+   "length": 0.18,
+   "axis": "z",
+   "sides": 12,
+   "parent": "body"
+  },
+  {
+   "name": "headlight_lens_right",
+   "center": [
+    -0.78,
+    1.38,
+    2.92
+   ],
+   "radius": 0.1,
+   "length": 0.01,
+   "axis": "z",
+   "sides": 12,
+   "parent": "&headlight_r"
+  },
+  {
+   "name": "exhaust_tip",
+   "center": [
+    -0.57,
+    0.55,
+    -3.685
+   ],
+   "radius": 0.04,
+   "length": 0.1,
+   "axis": "z",
+   "sides": 8,
+   "parent": "body"
+  },
+  {
+   "name": "spare_tyre",
+   "center": [
+    0,
+    2.7,
+    -2.9050000000000002
+   ],
+   "radius": 0.42,
+   "length": 0.18,
+   "axis": "y",
+   "sides": 16,
+   "parent": "body",
+   "inner_radius": 0.26
+  }
+ ],
+ "paint": {
+  "materials": [
+   {
+    "match": "window|glass",
+    "material": "glass",
+    "color": "#a9bcc4"
+   },
+   {
+    "match": "lens",
+    "material": "emissive",
+    "color": "#e9e3c4"
+   },
+   {
+    "match": "taillight",
+    "material": "glass",
+    "color": "#7a1f1a"
+   },
+   {
+    "match": "cross_bar",
+    "material": "matte",
+    "color": "#a52a22"
+   },
+   {
+    "match": "cross_panel|destination",
+    "material": "matte",
+    "color": "#d9d5c7"
+   },
+   {
+    "match": "tyre",
+    "material": "rubber",
+    "color": "#232323"
+   },
+   {
+    "match": "tarp|stretcher_",
+    "material": "cloth",
+    "color": "#5f604f"
+   },
+   {
+    "match": "bed_|tailgate_plank|bench_side|bench_leg",
+    "material": "wood",
+    "color": "#6b5a43"
+   },
+   {
+    "match": "bench_seat|bench_back|bus_seat|bus_rear_bench|attendant",
+    "material": "leather",
+    "color": "#3b3631"
+   },
+   {
+    "match": "steering_rim|steering_hub|gear_lever|handbrake",
+    "material": "plastic",
+    "color": "#1d1b19"
+   },
+   {
+    "match": "plate_",
+    "material": "matte",
+    "color": "#d9d5c7"
+   },
+   {
+    "match": "instrument",
+    "material": "matte",
+    "color": "#1a1a1a"
+   },
+   {
+    "match": "frame_rail|crossmember|axle|diff|prop_shaft|spring|engine|exhaust|drum|hitch|hinge|handle|catch|cap|crank|tow_hook|bracket|wiper|mirror_arm|step|bumper|grille_bar|radiator_core|horn|chain|jerrycan_holder|spare_rim|filler|steering_column|pedal|shackle|battery|rail|ladder|rack|vent|rub_strip",
+    "material": "metal",
+    "color": "#5a5c58"
+   },
+   {
+    "match": "jerrycan",
+    "material": "metal",
+    "color": "#4a4f4c"
+   },
+   {
+    "match": "floor|tunnel",
+    "material": "metal",
+    "color": "#3f4341"
+   },
+   {
+    "match": ".*",
+    "material": "metal",
+    "color": "#4a4f4c",
+    "pattern": [
+     {
+      "type": "speckle",
+      "color": "#424744",
+      "density": 0.05
+     }
+    ]
+   }
+  ]
+ }
+}

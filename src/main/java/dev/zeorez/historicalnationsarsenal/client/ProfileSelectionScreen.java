@@ -43,6 +43,9 @@ public final class ProfileSelectionScreen extends Screen {
         }
         addRenderableWidget(Button.builder(Component.translatable("gui.done"), btn -> onClose())
                 .bounds((width - 100) / 2, height - 30, 100, 20).build());
+        addRenderableWidget(Button.builder(Component.translatable("hna.tech.title"),
+                btn -> HnaNetwork.sendToServer(dev.zeorez.historicalnationsarsenal.network.TechRequest.open()))
+                .bounds(x, y, w, 20).build());
         notice = MultiLineLabel.create(font, Component.translatable("hna.screen.profile.notice"), Math.min(320, width - 40));
     }
 

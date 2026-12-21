@@ -1,0 +1,731 @@
+[
+ {
+  "id": "de_bf109_e",
+  "name": "Messerschmitt Bf 109 E",
+  "year": 1939,
+  "n": [
+   9.87,
+   8.64,
+   3.4,
+   1.02,
+   1.75,
+   2.62,
+   -0.56,
+   -0.34,
+   1.97,
+   1.16,
+   0.1,
+   1,
+   3,
+   1,
+   2.9,
+   9
+  ],
+  "urls": [
+   "https://www.luftfahrtmuseum-hannover.de/index.php/en/museum/modell-of-the-month/model-of-the-month-april-2018-messerschmitt-bf-109",
+   "https://www.flugmuseum-messerschmitt.com/AIRCRAFT-AND-CREW/Bf-Me-109-G2%20FACTS/index.php"
+  ]
+ },
+ {
+  "id": "de_bf109_f",
+  "name": "Messerschmitt Bf 109 F",
+  "year": 1940,
+  "n": [
+   9.92,
+   8.94,
+   3.4,
+   0.98,
+   1.79,
+   2.84,
+   -0.57,
+   -0.31,
+   2,
+   1.08,
+   0.12,
+   1,
+   3,
+   1,
+   3,
+   9
+  ],
+  "urls": [
+   "https://www.warbirdsresourcegroup.org/LRG/bf109_variants_F.html",
+   "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196264/messerschmitt-bf-109g-10/"
+  ]
+ },
+ {
+  "id": "de_bf109_g",
+  "name": "Messerschmitt Bf 109 G",
+  "year": 1942,
+  "n": [
+   9.92,
+   9.02,
+   3.4,
+   1.03,
+   1.8,
+   2.91,
+   -0.58,
+   -0.34,
+   2.05,
+   1.1,
+   0.12,
+   1,
+   3,
+   1,
+   3,
+   9
+  ],
+  "urls": [
+   "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109_variants",
+   "https://muzeumlotnictwa.pl/en/eksponaty/messerschmitt-bf-109g-6-2/"
+  ]
+ },
+ {
+  "id": "de_bf109_k",
+  "name": "Messerschmitt Bf 109 K",
+  "year": 1944,
+  "n": [
+   9.92,
+   9.04,
+   3.54,
+   1.06,
+   1.85,
+   2.93,
+   -0.56,
+   -0.36,
+   2.07,
+   1.09,
+   0.12,
+   1,
+   3,
+   1,
+   3.05,
+   9
+  ],
+  "urls": [
+   "https://www.warbirdsresourcegroup.org/LRG/bf109_variants_K.html",
+   "https://www.historyofwar.org/articles/weapons_bf_109K.html"
+  ]
+ },
+ {
+  "id": "de_fw190_a",
+  "name": "Focke-Wulf Fw 190 A",
+  "year": 1941,
+  "n": [
+   10.51,
+   8.95,
+   3.95,
+   1.29,
+   1.97,
+   2.66,
+   -0.74,
+   -0.42,
+   2.32,
+   1.02,
+   0.33,
+   1,
+   3,
+   1,
+   3.3,
+   11
+  ],
+  "urls": [
+   "https://www.historyofwar.org/articles/weapons_focke-wulf_Fw_190A.html",
+   "https://collections.si.edu/search/detail/edanmdm%3Anasm_A19600318000?fq=-place%3A%22United+States+of+America%22&hlterm=set_name%3A%26quot%3BWorld%2BWar%2BII%2BGerman%2BAviation%26quot%3B&q=set_name%3A%22World+War+II+German+Aviation%22&record=12"
+  ]
+ },
+ {
+  "id": "de_fw190_d",
+  "name": "Focke-Wulf Fw 190 D",
+  "year": 1944,
+  "n": [
+   10.51,
+   10.19,
+   3.35,
+   1.14,
+   1.95,
+   3.38,
+   -0.73,
+   -0.39,
+   2.32,
+   1.02,
+   0.33,
+   1,
+   3,
+   1,
+   3.5,
+   10
+  ],
+  "urls": [
+   "https://www.historyofwar.org/articles/weapons_focke-wulf_Fw_190D.html",
+   "https://www.si.edu/object/focke-wulf-fw-190-d-9%3Anasm_A19600319000"
+  ]
+ },
+ {
+  "id": "de_ta152",
+  "name": "Focke-Wulf Ta 152 H",
+  "year": 1945,
+  "n": [
+   14.44,
+   10.82,
+   3.36,
+   1.14,
+   1.96,
+   3.72,
+   -0.81,
+   -0.4,
+   2.39,
+   0.83,
+   0.49,
+   1,
+   3,
+   1,
+   3.6,
+   10
+  ],
+  "urls": [
+   "https://www.historyofwar.org/articles/weapons_focke-wulf_Ta_152.html",
+   "https://www.si.edu/object/nasm_A19600317000"
+  ]
+ },
+ {
+  "id": "de_bf110",
+  "name": "Messerschmitt Bf 110 C",
+  "year": 1939,
+  "n": [
+   16.25,
+   12.07,
+   3.5,
+   1.3,
+   2,
+   3.65,
+   0.76,
+   -0.32,
+   2.92,
+   1.28,
+   0.5,
+   2,
+   3,
+   2,
+   3.1,
+   9
+  ],
+  "urls": [
+   "https://www.historyofwar.org/articles/weapons_bf_110_peter.html",
+   "https://www.historyofwar.org/articles/weapons_bf_110_peter.html"
+  ]
+ },
+ {
+  "id": "de_me262",
+  "name": "Messerschmitt Me 262",
+  "year": 1944,
+  "n": [
+   12.6,
+   10.6,
+   3.83,
+   1.34,
+   1.72,
+   5.65,
+   2.08,
+   -0.43,
+   2.99,
+   1.14,
+   1.91,
+   2,
+   0,
+   1,
+   1.12,
+   0
+  ],
+  "urls": [
+   "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/m/me-262.html",
+   "https://airandspace.si.edu/collection-objects/messerschmitt-me-262-a-1a-schwalbe-swallow/nasm_A19600328000"
+  ]
+ },
+ {
+  "id": "de_he162",
+  "name": "Heinkel He 162",
+  "year": 1945,
+  "n": [
+   7.2,
+   9.05,
+   2.6,
+   0.98,
+   1.22,
+   4.45,
+   2.86,
+   0.42,
+   2.02,
+   0.89,
+   0.22,
+   1,
+   0,
+   1,
+   0.91,
+   0
+  ],
+  "urls": [
+   "https://www.si.edu/object/heinkel-he-162-sparrow%3Anasm_A19600321000",
+   "https://www.historyofwar.org/articles/weapons_heinkel_he_162.html"
+  ]
+ },
+ {
+  "id": "de_ju87",
+  "name": "Junkers Ju 87 B Stuka",
+  "year": 1938,
+  "n": [
+   13.8,
+   11,
+   4.23,
+   1.28,
+   2.06,
+   3.42,
+   0.16,
+   -0.23,
+   2.67,
+   1.42,
+   0.42,
+   1,
+   3,
+   2,
+   3.4,
+   10
+  ],
+  "urls": [
+   "https://www.cyberaerobreton.fr/societe/document/junkers.pdf#page=19",
+   "https://www.archives.norfolk.gov.uk/media/14791/Impact-Of-2nd-Air-Division-Ks2/pdf/8mimpact-of-2nd-air-division-ks2.pdf?m=1701429466017#page=165"
+  ]
+ },
+ {
+  "id": "de_ju88",
+  "name": "Junkers Ju 88 A-1",
+  "year": 1939,
+  "n": [
+   18.37,
+   14.36,
+   4.8,
+   1.87,
+   2.51,
+   4.61,
+   3.24,
+   -0.45,
+   3.59,
+   1.35,
+   0.43,
+   2,
+   3,
+   4,
+   3.6,
+   9
+  ],
+  "urls": [
+   "https://www.historyofwar.org/articles/weapons_ju88A.html",
+   "https://www.historyofwar.org/articles/weapons_ju88_peter.html"
+  ]
+ },
+ {
+  "id": "de_he111",
+  "name": "Heinkel He 111 P",
+  "year": 1939,
+  "n": [
+   22.6,
+   16.4,
+   4,
+   2.01,
+   2.42,
+   5.67,
+   4.32,
+   -0.51,
+   4.45,
+   1.48,
+   0.6,
+   2,
+   3,
+   4,
+   3.5,
+   8
+  ],
+  "urls": [
+   "https://en.wikipedia.org/wiki/Heinkel_He_111",
+   "https://www.historyofwar.org/articles/weapons_he111_peter.html"
+  ]
+ },
+ {
+  "id": "de_do17",
+  "name": "Dornier Do 17 Z",
+  "year": 1939,
+  "n": [
+   18,
+   15.8,
+   4.56,
+   1.52,
+   2.29,
+   4.72,
+   3.4,
+   0.51,
+   3.35,
+   1.49,
+   0.47,
+   2,
+   3,
+   3,
+   3.3,
+   7
+  ],
+  "urls": [
+   "https://www.warbirdsresourcegroup.org/LRG/luftwaffe_dornier_do17_specifications.html",
+   "https://www.historyofwar.org/articles/weapons_do17_peter.html"
+  ]
+ },
+ {
+  "id": "de_do217",
+  "name": "Dornier Do 217 E",
+  "year": 1941,
+  "n": [
+   19,
+   18.2,
+   5.03,
+   1.85,
+   2.68,
+   5.21,
+   3.6,
+   0.61,
+   3.82,
+   1.41,
+   0.65,
+   2,
+   3,
+   4,
+   3.8,
+   8
+  ],
+  "urls": [
+   "https://www.ospreypublishing.com/uk/osprey-blog/2021/dornier-do-217-units-of-world-war-2/",
+   "https://www.historyofwar.org/articles/weapons_do217.html"
+  ]
+ },
+ {
+  "id": "de_hs129",
+  "name": "Henschel Hs 129 B",
+  "year": 1942,
+  "n": [
+   14.2,
+   9.75,
+   3.25,
+   1,
+   1.8,
+   3.49,
+   2.17,
+   -0.27,
+   2.71,
+   1.29,
+   0.12,
+   2,
+   3,
+   1,
+   2.6,
+   9
+  ],
+  "urls": [
+   "https://aams.museum/wp-content/uploads/revues/Prendre-lair-n-11.pdf#page=18",
+   "https://www.historyofwar.org/articles/weapons_henschel_hs_129.html"
+  ]
+ },
+ {
+  "id": "de_he177",
+  "name": "Heinkel He 177 Greif",
+  "year": 1943,
+  "n": [
+   31.44,
+   22,
+   6.67,
+   2.63,
+   3.66,
+   7.3,
+   5.1,
+   -0.77,
+   5.62,
+   1.84,
+   0.75,
+   2,
+   4,
+   6,
+   4.5,
+   7
+  ],
+  "urls": [
+   "https://www.historyofwar.org/articles/weapons_he177.html",
+   "https://www.historyofwar.org/articles/weapons_he177.html"
+  ]
+ },
+ {
+  "id": "de_ar234",
+  "name": "Arado Ar 234 B Blitz",
+  "year": 1944,
+  "n": [
+   14.41,
+   12.64,
+   4.29,
+   1.57,
+   1.82,
+   6.44,
+   5.38,
+   0.52,
+   2.72,
+   1.13,
+   0.44,
+   2,
+   0,
+   1,
+   1.09,
+   0
+  ],
+  "urls": [
+   "https://www.si.edu/object/arado-ar-234-b-2-blitz-lightning%3Anasm_A19600312000",
+   "https://www.si.edu/object/arado-ar-234-b-2-blitz-lightning%3Anasm_A19600312000"
+  ]
+ },
+ {
+  "id": "de_ju52",
+  "name": "Junkers Ju 52/3m",
+  "year": 1932,
+  "n": [
+   29.25,
+   18.9,
+   4.52,
+   2.35,
+   2.56,
+   5.73,
+   3.24,
+   -0.8,
+   4.61,
+   1.49,
+   1.1,
+   3,
+   2,
+   12,
+   2.9,
+   8
+  ],
+  "urls": [
+   "https://www.si.edu/object/junkers-ju52%3Anasm_A19880044000",
+   "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195965/junkers-ju-52/"
+  ]
+ },
+ {
+  "id": "de_ju90",
+  "name": "Junkers Ju 90",
+  "year": 1938,
+  "n": [
+   35.02,
+   26.3,
+   7.5,
+   3.24,
+   4.09,
+   8.42,
+   5.9,
+   -0.91,
+   6.23,
+   2.18,
+   1.39,
+   4,
+   3,
+   16,
+   3.8,
+   8
+  ],
+  "urls": [
+   "https://www.gruppofalchi.com/files/2009-Aircraft-of-the-Luftwaffe-1935-1945-An-Illustrated-Guide.pdf#page=349",
+   "https://www.historyofwar.org/articles/weapons_junkers_ju90.html"
+  ]
+ },
+ {
+  "id": "de_fw200",
+  "name": "Focke-Wulf Fw 200 Condor",
+  "year": 1938,
+  "n": [
+   32.84,
+   23.45,
+   6.3,
+   2.64,
+   3.27,
+   7.97,
+   5.73,
+   -0.93,
+   5.4,
+   1.78,
+   1.13,
+   4,
+   3,
+   14,
+   3.5,
+   8
+  ],
+  "urls": [
+   "https://www.fzt.haw-hamburg.de/pers/Scholz/dglr/hh/text_2008_03_13_Fw200_Restauration_Teil2.pdf#page=5",
+   "https://www.historyofwar.org/articles/weapons_fw_200.html"
+  ]
+ },
+ {
+  "id": "de_me323",
+  "name": "Messerschmitt Me 323 Gigant",
+  "year": 1942,
+  "n": [
+   55,
+   28.2,
+   10.15,
+   5.47,
+   3.43,
+   9.05,
+   5.35,
+   2.47,
+   8.53,
+   3,
+   2.16,
+   6,
+   3,
+   20,
+   3.52,
+   0
+  ],
+  "urls": [
+   "https://www.gruppofalchi.com/files/2009-Aircraft-of-the-Luftwaffe-1935-1945-An-Illustrated-Guide.pdf#page=357",
+   "https://www.wehrmacht-history.com/luftwaffe/transports/messerschmitt-me-323-transport.html"
+  ]
+ },
+ {
+  "id": "de_si204",
+  "name": "Siebel Si 204 D",
+  "year": 1943,
+  "n": [
+   21.33,
+   11.9,
+   4.25,
+   1.84,
+   2.11,
+   4.29,
+   3.05,
+   -0.61,
+   3.02,
+   1.24,
+   0.54,
+   2,
+   2,
+   6,
+   2.52,
+   9
+  ],
+  "urls": [
+   "https://en.wikipedia.org/wiki/Siebel_Si_204",
+   "https://warbirdsresourcegroup.org/LRG/luftwaffe_siebel_si204_design.html"
+  ]
+ },
+ {
+  "id": "de_fw189",
+  "name": "Focke-Wulf Fw 189 Uhu",
+  "year": 1940,
+  "n": [
+   18.4,
+   12.03,
+   3.1,
+   1.43,
+   1.68,
+   4.29,
+   1.95,
+   -0.15,
+   2.95,
+   1.18,
+   0.48,
+   2,
+   2,
+   3,
+   2.59,
+   8
+  ],
+  "urls": [
+   "https://www.historyofwar.org/articles/weapons_focke-wulf_Fw_189_Uhu.html",
+   "https://www.ibiblio.org/hyperwar/USN/ref/ONI/ONI-Misc/ArmyNavyAircraftRecogMan.pdf#page=148"
+  ]
+ },
+ {
+  "id": "de_hs126",
+  "name": "Henschel Hs 126",
+  "year": 1938,
+  "n": [
+   14.5,
+   10.85,
+   3.75,
+   1.31,
+   1.89,
+   3.32,
+   0.34,
+   1.45,
+   2.52,
+   1.55,
+   0.39,
+   1,
+   3,
+   2,
+   3.1,
+   10
+  ],
+  "urls": [
+   "https://germanwarmachine.com/weapons-technology/aircraft/henschel-hs-126.html",
+   "https://www.historyofwar.org/articles/weapons_henschel_hs_126.html"
+  ]
+ },
+ {
+  "id": "de_ar96",
+  "name": "Arado Ar 96",
+  "year": 1939,
+  "n": [
+   11,
+   9.13,
+   2.6,
+   0.97,
+   1.39,
+   2.7,
+   0.2,
+   -0.28,
+   2.06,
+   0.98,
+   0.37,
+   1,
+   2,
+   2,
+   2.26,
+   8
+  ],
+  "urls": [
+   "https://www.jaermuseet.no/flyhistorisk/en/arado-ar-96b-1-2/",
+   "https://www.historyofwar.org/articles/weapons_arado_ar_96.html"
+  ]
+ },
+ {
+  "id": "de_bu131",
+  "name": "Bücker Bü 131 Jungmann",
+  "year": 1934,
+  "n": [
+   7.4,
+   6.62,
+   2.25,
+   0.86,
+   1.26,
+   1.86,
+   0.01,
+   -0.29,
+   1.42,
+   1.22,
+   0.44,
+   1,
+   2,
+   2,
+   1.81,
+   10
+  ],
+  "urls": [
+   "https://www.gruppofalchi.com/files/2009-Aircraft-of-the-Luftwaffe-1935-1945-An-Illustrated-Guide.pdf#page=382",
+   "https://muzeumlotnictwa.pl/en/exhibits/bucker-bu-131-b-jungmann-2/"
+  ]
+ }
+]

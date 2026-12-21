@@ -1,0 +1,1927 @@
+{
+ "id": "de_bmw_r75",
+ "pack": "hna_de",
+ "type": "vehicles",
+ "subject": "1941 BMW R75 German military motorcycle with sidecar: flat-twin engine with cylinders sticking out both sides, teardrop fuel tank, sprung saddle and pillion seat, deep mudguards, telescopic fork, boat-shaped sidecar on the right with a spare wheel on its rear deck, dark grey",
+ "kind": "mechanism",
+ "detail": "hero",
+ "materials": {
+  "paint": "#4a4f4c",
+  "metal": "#3f4240",
+  "tyre": "#232323",
+  "seat": "#2e2b28",
+  "lens": "#e9e3c4"
+ },
+ "motifs": [
+  "flat twin cylinders",
+  "boat sidecar"
+ ],
+ "layers": {
+  "frame_top": "mass",
+  "frame_down": "mass",
+  "frame_lower": "mass",
+  "frame_rear": "mass",
+  "crankcase": "mass",
+  "cylinder": "mass",
+  "gearbox": "mass",
+  "tank": "mass",
+  "tank_shoulder": "mass",
+  "fork": "mass",
+  "fork_crown": "mass",
+  "guard": "mass",
+  "guard_front_crown": "mass",
+  "guard_front_back": "mass",
+  "guard_rear": "mass",
+  "guard_rear_crown": "mass",
+  "guard_rear_back": "mass",
+  "cylinder_head": "detail",
+  "guard_front_stay": "detail",
+  "guard_rear_stay": "detail",
+  "final_drive": "detail",
+  "drive_shaft": "detail",
+  "saddle": "detail",
+  "saddle_spring": "detail",
+  "pillion": "detail",
+  "pillion_post": "detail",
+  "footboard": "detail",
+  "rack": "detail",
+  "sc_link": "detail",
+  "sc_frame_inner": "detail",
+  "sc_floor": "detail",
+  "sc_side_outer": "detail",
+  "sc_side_inner": "detail",
+  "sc_nose": "detail",
+  "sc_nose_bottom": "detail",
+  "sc_nose_side_inner": "detail",
+  "sc_nose_side_outer": "detail",
+  "sc_deck": "detail",
+  "sc_back": "detail",
+  "sc_tail": "detail",
+  "sc_guard": "detail",
+  "sc_guard_arm": "detail",
+  "sc_axle": "detail",
+  "handlebar": "detail",
+  "grip": "detail",
+  "lamp_bracket": "detail",
+  "taillight": "detail",
+  "tank_cap": "detail",
+  "tank_pad": "detail",
+  "cyl_fin_left": "detail",
+  "cyl_fin_right": "detail",
+  "air_filter": "detail",
+  "kick_start": "detail",
+  "plate": "detail",
+  "pannier": "detail",
+  "sc_seat": "detail",
+  "sc_backrest": "detail",
+  "sc_grab_rail": "detail",
+  "sc_step": "detail",
+  "sc_spare_mount": "detail",
+  "sc_lamp": "detail",
+  "lever": "detail",
+  "speedometer": "detail",
+  "horn": "detail",
+  "fork_gaiter": "detail",
+  "carburettor": "detail",
+  "plug_lead": "detail",
+  "engine_guard": "detail",
+  "gear_lever": "detail",
+  "pillion_peg": "detail",
+  "pannier_strap": "detail",
+  "sc_tonneau": "detail",
+  "sc_guard_stay": "detail",
+  "sc_taillight": "detail",
+  "sc_handle": "detail",
+  "sc_plate": "detail",
+  "sc_rub_strip": "detail",
+  "brake_rod": "detail",
+  "headlight_shell": "detail",
+  "headlight_lens": "detail",
+  "exhaust_pipe": "detail",
+  "silencer": "detail",
+  "sc_spare_tyre": "detail",
+  "sc_spare_hub": "detail"
+ },
+ "groups": [
+  {
+   "name": "body",
+   "origin": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "$steering_wheel",
+   "origin": [
+    0,
+    1.0,
+    0.622
+   ]
+  },
+  {
+   "name": "&headlight_c",
+   "origin": [
+    0,
+    0.9,
+    0.772
+   ]
+  },
+  {
+   "name": "&taillight_c",
+   "origin": [
+    0,
+    0.78,
+    -1.172
+   ]
+  }
+ ],
+ "passes": [
+  [
+   {
+    "name": "frame_top",
+    "from": [
+     -0.03,
+     0.74,
+     -0.8
+    ],
+    "to": [
+     0.03,
+     0.8,
+     0.542
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "frame_down_left",
+    "from": [
+     0.05,
+     0.3,
+     0.422
+    ],
+    "to": [
+     0.09,
+     0.76,
+     0.502
+    ],
+    "parent": "body",
+    "rotation": [
+     20,
+     0,
+     0
+    ],
+    "origin": [
+     0.07,
+     0.53,
+     0.46199999999999997
+    ]
+   },
+   {
+    "name": "frame_down_right",
+    "from": [
+     -0.09,
+     0.3,
+     0.422
+    ],
+    "to": [
+     -0.05,
+     0.76,
+     0.502
+    ],
+    "parent": "body",
+    "rotation": [
+     20,
+     0,
+     0
+    ],
+    "origin": [
+     -0.07,
+     0.53,
+     0.46199999999999997
+    ]
+   },
+   {
+    "name": "frame_lower_left",
+    "from": [
+     0.05,
+     0.26,
+     -0.622
+    ],
+    "to": [
+     0.09,
+     0.32,
+     0.422
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "frame_lower_right",
+    "from": [
+     -0.09,
+     0.26,
+     -0.622
+    ],
+    "to": [
+     -0.05,
+     0.32,
+     0.422
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "frame_rear_left",
+    "from": [
+     0.05,
+     0.32,
+     -0.6619999999999999
+    ],
+    "to": [
+     0.09,
+     0.8,
+     -0.602
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "frame_rear_right",
+    "from": [
+     -0.09,
+     0.32,
+     -0.6619999999999999
+    ],
+    "to": [
+     -0.05,
+     0.8,
+     -0.602
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "crankcase",
+    "from": [
+     -0.14,
+     0.28,
+     0.05
+    ],
+    "to": [
+     0.14,
+     0.58,
+     0.42
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cylinder_left",
+    "from": [
+     0.14,
+     0.36,
+     0.18
+    ],
+    "to": [
+     0.32,
+     0.52,
+     0.34
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cylinder_right",
+    "from": [
+     -0.32,
+     0.36,
+     0.18
+    ],
+    "to": [
+     -0.14,
+     0.52,
+     0.34
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "gearbox",
+    "from": [
+     -0.12,
+     0.3,
+     -0.25
+    ],
+    "to": [
+     0.12,
+     0.56,
+     0.05
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "tank",
+    "from": [
+     -0.13,
+     0.8,
+     -0.05
+    ],
+    "to": [
+     0.13,
+     0.96,
+     0.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "tank_shoulder_left",
+    "from": [
+     0.05799122874504311,
+     0.925,
+     -0.05
+    ],
+    "to": [
+     0.17200877125495687,
+     0.9650000000000001,
+     0.45
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -52.13
+    ],
+    "origin": [
+     0.11499999999999999,
+     0.9450000000000001,
+     0.2
+    ]
+   },
+   {
+    "name": "tank_shoulder_right",
+    "from": [
+     -0.17200877125495687,
+     0.925,
+     -0.05
+    ],
+    "to": [
+     -0.05799122874504311,
+     0.9650000000000001,
+     0.45
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     52.13
+    ],
+    "origin": [
+     -0.11499999999999999,
+     0.9450000000000001,
+     0.2
+    ]
+   },
+   {
+    "name": "fork_left",
+    "from": [
+     0.07,
+     0.33,
+     0.642
+    ],
+    "to": [
+     0.11,
+     0.98,
+     0.702
+    ],
+    "parent": "$steering_wheel",
+    "rotation": [
+     -25,
+     0,
+     0
+    ],
+    "origin": [
+     0.09,
+     0.66,
+     0.6719999999999999
+    ]
+   },
+   {
+    "name": "fork_right",
+    "from": [
+     -0.11,
+     0.33,
+     0.642
+    ],
+    "to": [
+     -0.07,
+     0.98,
+     0.702
+    ],
+    "parent": "$steering_wheel",
+    "rotation": [
+     -25,
+     0,
+     0
+    ],
+    "origin": [
+     -0.09,
+     0.66,
+     0.6719999999999999
+    ]
+   },
+   {
+    "name": "fork_crown",
+    "from": [
+     -0.11,
+     0.92,
+     0.482
+    ],
+    "to": [
+     0.11,
+     0.98,
+     0.582
+    ],
+    "parent": "$steering_wheel"
+   },
+   {
+    "name": "guard_front",
+    "from": [
+     -0.08,
+     0.57,
+     0.7726557858454168
+    ],
+    "to": [
+     0.08,
+     0.6,
+     1.1913442141545831
+    ],
+    "parent": "body",
+    "rotation": [
+     -139.84,
+     0,
+     0
+    ],
+    "origin": [
+     0.0,
+     0.585,
+     0.982
+    ]
+   },
+   {
+    "name": "guard_front_crown",
+    "from": [
+     -0.08,
+     0.7000000000000001,
+     0.522
+    ],
+    "to": [
+     0.08,
+     0.74,
+     0.822
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "guard_front_back",
+    "from": [
+     -0.08,
+     0.635,
+     0.299934443842663
+    ],
+    "to": [
+     0.08,
+     0.665,
+     0.544065556157337
+    ],
+    "parent": "body",
+    "rotation": [
+     145.01,
+     0,
+     0
+    ],
+    "origin": [
+     0.0,
+     0.65,
+     0.422
+    ]
+   },
+   {
+    "name": "guard_rear_front",
+    "from": [
+     -0.09,
+     0.67,
+     -0.5835650028374766
+    ],
+    "to": [
+     0.09,
+     0.7000000000000001,
+     -0.3104349971625233
+    ],
+    "parent": "body",
+    "rotation": [
+     -156.25,
+     0,
+     0
+    ],
+    "origin": [
+     0.0,
+     0.685,
+     -0.44699999999999995
+    ]
+   },
+   {
+    "name": "guard_rear_crown",
+    "from": [
+     -0.09,
+     0.72,
+     -0.972
+    ],
+    "to": [
+     0.09,
+     0.76,
+     -0.572
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "guard_rear_back",
+    "from": [
+     -0.09,
+     0.545,
+     -1.3161460700081111
+    ],
+    "to": [
+     0.09,
+     0.5750000000000001,
+     -0.8778539299918887
+    ],
+    "parent": "body",
+    "rotation": [
+     124.78,
+     0,
+     0
+    ],
+    "origin": [
+     0.0,
+     0.56,
+     -1.097
+    ]
+   }
+  ],
+  [
+   {
+    "name": "cylinder_head_left",
+    "from": [
+     0.32,
+     0.34,
+     0.16
+    ],
+    "to": [
+     0.38,
+     0.54,
+     0.36
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cylinder_head_right",
+    "from": [
+     -0.38,
+     0.34,
+     0.16
+    ],
+    "to": [
+     -0.32,
+     0.54,
+     0.36
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "guard_front_stay_left",
+    "from": [
+     0.08,
+     0.33,
+     0.702
+    ],
+    "to": [
+     0.1,
+     0.72,
+     0.742
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "guard_front_stay_right",
+    "from": [
+     -0.1,
+     0.33,
+     0.702
+    ],
+    "to": [
+     -0.08,
+     0.72,
+     0.742
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "guard_rear_stay_left",
+    "from": [
+     0.09,
+     0.33,
+     -0.742
+    ],
+    "to": [
+     0.11,
+     0.74,
+     -0.702
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "guard_rear_stay_right",
+    "from": [
+     -0.11,
+     0.33,
+     -0.742
+    ],
+    "to": [
+     -0.09,
+     0.74,
+     -0.702
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "final_drive",
+    "from": [
+     0.02,
+     0.23,
+     -0.822
+    ],
+    "to": [
+     0.16,
+     0.43000000000000005,
+     -0.622
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "drive_shaft",
+    "from": [
+     0.06,
+     0.29000000000000004,
+     -0.722
+    ],
+    "to": [
+     0.12,
+     0.37,
+     -0.25
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "saddle",
+    "from": [
+     -0.12,
+     0.84,
+     -0.4
+    ],
+    "to": [
+     0.12,
+     0.9,
+     -0.1
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "saddle_spring_left",
+    "from": [
+     0.02,
+     0.78,
+     -0.38
+    ],
+    "to": [
+     0.06,
+     0.84,
+     -0.32
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "saddle_spring_right",
+    "from": [
+     -0.06,
+     0.78,
+     -0.38
+    ],
+    "to": [
+     -0.02,
+     0.84,
+     -0.32
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pillion",
+    "from": [
+     -0.11,
+     0.86,
+     -0.82
+    ],
+    "to": [
+     0.11,
+     0.92,
+     -0.58
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pillion_post",
+    "from": [
+     -0.03,
+     0.8,
+     -0.74
+    ],
+    "to": [
+     0.03,
+     0.86,
+     -0.66
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "footboard_left",
+    "from": [
+     0.08,
+     0.24,
+     -0.15
+    ],
+    "to": [
+     0.3,
+     0.27,
+     0.1
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "footboard_right",
+    "from": [
+     -0.3,
+     0.24,
+     -0.15
+    ],
+    "to": [
+     -0.08,
+     0.27,
+     0.1
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "rack",
+    "from": [
+     -0.12,
+     0.76,
+     -1.1219999999999999
+    ],
+    "to": [
+     0.12,
+     0.78,
+     -0.822
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_link_front",
+    "from": [
+     -0.75,
+     0.3,
+     0.362
+    ],
+    "to": [
+     -0.05,
+     0.36,
+     0.422
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_link_rear",
+    "from": [
+     -0.75,
+     0.3,
+     -0.582
+    ],
+    "to": [
+     -0.05,
+     0.36,
+     -0.522
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_frame_inner",
+    "from": [
+     -0.75,
+     0.26,
+     -0.822
+    ],
+    "to": [
+     -0.69,
+     0.36,
+     0.522
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_floor",
+    "from": [
+     -1.12,
+     0.36,
+     -0.95
+    ],
+    "to": [
+     -0.58,
+     0.42,
+     0.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_side_outer",
+    "from": [
+     -1.15,
+     0.36,
+     -0.95
+    ],
+    "to": [
+     -1.1099999999999999,
+     0.8,
+     0.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_side_inner",
+    "from": [
+     -0.59,
+     0.36,
+     -0.95
+    ],
+    "to": [
+     -0.55,
+     0.8,
+     0.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_nose",
+    "from": [
+     -1.1099999999999999,
+     0.64,
+     0.4134690243621119
+    ],
+    "to": [
+     -0.59,
+     0.68,
+     0.9865309756378879
+    ],
+    "parent": "body",
+    "rotation": [
+     29.25,
+     0,
+     0
+    ],
+    "origin": [
+     -0.8499999999999999,
+     0.66,
+     0.7
+    ]
+   },
+   {
+    "name": "sc_nose_bottom",
+    "from": [
+     -1.0899999999999999,
+     0.42,
+     0.4429007973563512
+    ],
+    "to": [
+     -0.61,
+     0.46,
+     0.9570992026436487
+    ],
+    "parent": "body",
+    "rotation": [
+     -13.5,
+     0,
+     0
+    ],
+    "origin": [
+     -0.8499999999999999,
+     0.44,
+     0.7
+    ]
+   },
+   {
+    "name": "sc_nose_side_inner",
+    "from": [
+     -0.7652417469626002,
+     0.63,
+     0.45
+    ],
+    "to": [
+     -0.4547582530373996,
+     0.67,
+     0.85
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -104.93
+    ],
+    "origin": [
+     -0.6099999999999999,
+     0.65,
+     0.65
+    ]
+   },
+   {
+    "name": "sc_nose_side_outer",
+    "from": [
+     -1.2452417469626,
+     0.63,
+     0.45
+    ],
+    "to": [
+     -0.9347582530373997,
+     0.67,
+     0.85
+    ],
+    "parent": "body",
+    "rotation": [
+     0,
+     0,
+     -75.07
+    ],
+    "origin": [
+     -1.0899999999999999,
+     0.65,
+     0.65
+    ]
+   },
+   {
+    "name": "sc_deck_front",
+    "from": [
+     -1.13,
+     0.78,
+     0.1
+    ],
+    "to": [
+     -0.57,
+     0.82,
+     0.48
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_back",
+    "from": [
+     -1.13,
+     0.4,
+     -0.99
+    ],
+    "to": [
+     -0.57,
+     0.82,
+     -0.95
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_tail",
+    "from": [
+     -1.0899999999999999,
+     0.655,
+     -1.2548528775146304
+    ],
+    "to": [
+     -0.61,
+     0.6950000000000001,
+     -0.9151471224853697
+    ],
+    "parent": "body",
+    "rotation": [
+     132.61,
+     0,
+     0
+    ],
+    "origin": [
+     -0.8499999999999999,
+     0.675,
+     -1.085
+    ]
+   },
+   {
+    "name": "sc_guard",
+    "from": [
+     -1.47,
+     0.72,
+     -0.822
+    ],
+    "to": [
+     -1.27,
+     0.76,
+     -0.22199999999999998
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_guard_arm",
+    "from": [
+     -1.27,
+     0.5,
+     -0.572
+    ],
+    "to": [
+     -1.15,
+     0.76,
+     -0.472
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_axle",
+    "from": [
+     -1.35,
+     0.30000000000000004,
+     -0.5519999999999999
+    ],
+    "to": [
+     -1.15,
+     0.36,
+     -0.492
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "handlebar",
+    "from": [
+     -0.34,
+     0.97,
+     0.482
+    ],
+    "to": [
+     0.34,
+     1.0,
+     0.512
+    ],
+    "parent": "$steering_wheel"
+   },
+   {
+    "name": "grip_left",
+    "from": [
+     0.28,
+     0.96,
+     0.472
+    ],
+    "to": [
+     0.36,
+     1.01,
+     0.522
+    ],
+    "parent": "$steering_wheel"
+   },
+   {
+    "name": "grip_right",
+    "from": [
+     -0.36,
+     0.96,
+     0.472
+    ],
+    "to": [
+     -0.28,
+     1.01,
+     0.522
+    ],
+    "parent": "$steering_wheel"
+   },
+   {
+    "name": "lamp_bracket",
+    "from": [
+     -0.04,
+     0.82,
+     0.582
+    ],
+    "to": [
+     0.04,
+     0.92,
+     0.702
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "taillight",
+    "from": [
+     -0.04,
+     0.74,
+     -1.192
+    ],
+    "to": [
+     0.04,
+     0.8,
+     -1.152
+    ],
+    "parent": "&taillight_c"
+   },
+   {
+    "name": "tank_cap",
+    "from": [
+     -0.03,
+     0.96,
+     0.2
+    ],
+    "to": [
+     0.03,
+     0.99,
+     0.26
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "tank_pad_left",
+    "from": [
+     0.13,
+     0.82,
+     0.05
+    ],
+    "to": [
+     0.14,
+     0.92,
+     0.25
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "tank_pad_right",
+    "from": [
+     -0.14,
+     0.82,
+     0.05
+    ],
+    "to": [
+     -0.13,
+     0.92,
+     0.25
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cyl_fin_left_0",
+    "from": [
+     0.158,
+     0.35,
+     0.17
+    ],
+    "to": [
+     0.182,
+     0.53,
+     0.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cyl_fin_left_1",
+    "from": [
+     0.198,
+     0.35,
+     0.17
+    ],
+    "to": [
+     0.22199999999999998,
+     0.53,
+     0.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cyl_fin_left_2",
+    "from": [
+     0.238,
+     0.35,
+     0.17
+    ],
+    "to": [
+     0.262,
+     0.53,
+     0.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cyl_fin_left_3",
+    "from": [
+     0.278,
+     0.35,
+     0.17
+    ],
+    "to": [
+     0.302,
+     0.53,
+     0.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cyl_fin_right_0",
+    "from": [
+     -0.302,
+     0.35,
+     0.17
+    ],
+    "to": [
+     -0.278,
+     0.53,
+     0.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cyl_fin_right_1",
+    "from": [
+     -0.262,
+     0.35,
+     0.17
+    ],
+    "to": [
+     -0.238,
+     0.53,
+     0.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cyl_fin_right_2",
+    "from": [
+     -0.22199999999999998,
+     0.35,
+     0.17
+    ],
+    "to": [
+     -0.198,
+     0.53,
+     0.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "cyl_fin_right_3",
+    "from": [
+     -0.182,
+     0.35,
+     0.17
+    ],
+    "to": [
+     -0.158,
+     0.53,
+     0.35
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "air_filter",
+    "from": [
+     -0.08,
+     0.8,
+     0.46
+    ],
+    "to": [
+     0.08,
+     0.86,
+     0.58
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "kick_start",
+    "from": [
+     0.12,
+     0.3,
+     -0.18
+    ],
+    "to": [
+     0.14,
+     0.5,
+     -0.14
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "plate_front",
+    "from": [
+     -0.005,
+     0.74,
+     0.6719999999999999
+    ],
+    "to": [
+     0.005,
+     0.8600000000000001,
+     0.872
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "plate_rear",
+    "from": [
+     -0.1,
+     0.5,
+     -1.222
+    ],
+    "to": [
+     0.1,
+     0.62,
+     -1.202
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pannier_left",
+    "from": [
+     0.09,
+     0.48,
+     -1.022
+    ],
+    "to": [
+     0.22,
+     0.7,
+     -0.642
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pannier_right",
+    "from": [
+     -0.22,
+     0.48,
+     -1.022
+    ],
+    "to": [
+     -0.09,
+     0.7,
+     -0.642
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_seat",
+    "from": [
+     -1.07,
+     0.42,
+     -0.7
+    ],
+    "to": [
+     -0.63,
+     0.56,
+     -0.2
+    ],
+    "parent": "body"
+   }
+  ],
+  [
+   {
+    "name": "sc_backrest",
+    "from": [
+     -1.07,
+     0.56,
+     -0.8
+    ],
+    "to": [
+     -0.63,
+     0.8,
+     -0.7
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_grab_rail",
+    "from": [
+     -1.07,
+     0.82,
+     0.06
+    ],
+    "to": [
+     -0.63,
+     0.85,
+     0.1
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_step",
+    "from": [
+     -0.55,
+     0.36,
+     -0.3
+    ],
+    "to": [
+     -0.38999999999999996,
+     0.4,
+     0.0
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_spare_mount",
+    "from": [
+     -0.9,
+     0.8,
+     -1.1
+    ],
+    "to": [
+     -0.7999999999999999,
+     0.87,
+     -0.98
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_lamp",
+    "from": [
+     -0.89,
+     0.82,
+     0.4
+    ],
+    "to": [
+     -0.8099999999999999,
+     0.9,
+     0.48
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "lever_left",
+    "from": [
+     0.2,
+     0.965,
+     0.422
+    ],
+    "to": [
+     0.3,
+     0.98,
+     0.472
+    ],
+    "parent": "$steering_wheel"
+   },
+   {
+    "name": "lever_right",
+    "from": [
+     -0.3,
+     0.965,
+     0.422
+    ],
+    "to": [
+     -0.2,
+     0.98,
+     0.472
+    ],
+    "parent": "$steering_wheel"
+   },
+   {
+    "name": "speedometer",
+    "from": [
+     -0.04,
+     0.98,
+     0.502
+    ],
+    "to": [
+     0.04,
+     1.03,
+     0.5619999999999999
+    ],
+    "parent": "$steering_wheel"
+   },
+   {
+    "name": "horn",
+    "from": [
+     0.05,
+     0.7,
+     0.422
+    ],
+    "to": [
+     0.11,
+     0.76,
+     0.482
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "fork_gaiter_left",
+    "from": [
+     0.065,
+     0.38,
+     0.6819999999999999
+    ],
+    "to": [
+     0.115,
+     0.53,
+     0.762
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "fork_gaiter_right",
+    "from": [
+     -0.115,
+     0.38,
+     0.6819999999999999
+    ],
+    "to": [
+     -0.065,
+     0.53,
+     0.762
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "carburettor_left",
+    "from": [
+     0.14,
+     0.5,
+     0.05
+    ],
+    "to": [
+     0.2,
+     0.58,
+     0.15
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "carburettor_right",
+    "from": [
+     -0.2,
+     0.5,
+     0.05
+    ],
+    "to": [
+     -0.14,
+     0.58,
+     0.15
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "plug_lead_left",
+    "from": [
+     0.12,
+     0.54,
+     0.25
+    ],
+    "to": [
+     0.34,
+     0.555,
+     0.27
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "plug_lead_right",
+    "from": [
+     -0.34,
+     0.54,
+     0.25
+    ],
+    "to": [
+     -0.12,
+     0.555,
+     0.27
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "engine_guard",
+    "from": [
+     0.3,
+     0.3,
+     0.34
+    ],
+    "to": [
+     0.42,
+     0.35,
+     0.4
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "gear_lever",
+    "from": [
+     0.11,
+     0.56,
+     -0.1
+    ],
+    "to": [
+     0.14,
+     0.8,
+     -0.06
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pillion_peg_left",
+    "from": [
+     0.09,
+     0.36,
+     -0.7
+    ],
+    "to": [
+     0.2,
+     0.39,
+     -0.66
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pillion_peg_right",
+    "from": [
+     -0.2,
+     0.36,
+     -0.7
+    ],
+    "to": [
+     -0.09,
+     0.39,
+     -0.66
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pannier_strap_left",
+    "from": [
+     0.22,
+     0.48,
+     -0.842
+    ],
+    "to": [
+     0.225,
+     0.7,
+     -0.8019999999999999
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "pannier_strap_right",
+    "from": [
+     -0.225,
+     0.48,
+     -0.842
+    ],
+    "to": [
+     -0.22,
+     0.7,
+     -0.8019999999999999
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_tonneau",
+    "from": [
+     -1.1,
+     0.8,
+     -0.94
+    ],
+    "to": [
+     -0.6,
+     0.82,
+     -0.8
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_guard_stay",
+    "from": [
+     -1.47,
+     0.33,
+     -0.542
+    ],
+    "to": [
+     -1.43,
+     0.72,
+     -0.502
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_taillight",
+    "from": [
+     -0.89,
+     0.62,
+     -1.16
+    ],
+    "to": [
+     -0.8099999999999999,
+     0.68,
+     -1.12
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_handle",
+    "from": [
+     -0.6499999999999999,
+     0.79,
+     -0.4
+    ],
+    "to": [
+     -0.57,
+     0.84,
+     -0.3
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_plate",
+    "from": [
+     -0.95,
+     0.44,
+     -1.02
+    ],
+    "to": [
+     -0.75,
+     0.54,
+     -0.99
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "sc_rub_strip",
+    "from": [
+     -1.16,
+     0.6,
+     -0.95
+    ],
+    "to": [
+     -1.15,
+     0.64,
+     0.45
+    ],
+    "parent": "body"
+   },
+   {
+    "name": "brake_rod",
+    "from": [
+     0.1,
+     0.28,
+     -0.622
+    ],
+    "to": [
+     0.12,
+     0.3,
+     -0.1
+    ],
+    "parent": "body"
+   }
+  ]
+ ],
+ "cylinders": [
+  {
+   "name": "headlight_shell",
+   "center": [
+    0,
+    0.9,
+    0.722
+   ],
+   "radius": 0.09,
+   "length": 0.12,
+   "axis": "z",
+   "sides": 12,
+   "parent": "body"
+  },
+  {
+   "name": "headlight_lens",
+   "center": [
+    0,
+    0.9,
+    0.7869999999999999
+   ],
+   "radius": 0.075,
+   "length": 0.01,
+   "axis": "z",
+   "sides": 12,
+   "parent": "&headlight_c"
+  },
+  {
+   "name": "exhaust_pipe_left",
+   "center": [
+    0.2,
+    0.26,
+    -0.4
+   ],
+   "radius": 0.035,
+   "length": 0.9,
+   "axis": "z",
+   "sides": 8,
+   "parent": "body"
+  },
+  {
+   "name": "exhaust_pipe_right",
+   "center": [
+    -0.2,
+    0.26,
+    -0.4
+   ],
+   "radius": 0.035,
+   "length": 0.9,
+   "axis": "z",
+   "sides": 8,
+   "parent": "body"
+  },
+  {
+   "name": "silencer_left",
+   "center": [
+    0.2,
+    0.3,
+    -0.872
+   ],
+   "radius": 0.06,
+   "length": 0.4,
+   "axis": "z",
+   "sides": 10,
+   "parent": "body"
+  },
+  {
+   "name": "silencer_right",
+   "center": [
+    -0.2,
+    0.3,
+    -0.872
+   ],
+   "radius": 0.06,
+   "length": 0.4,
+   "axis": "z",
+   "sides": 10,
+   "parent": "body"
+  },
+  {
+   "name": "sc_spare_tyre",
+   "center": [
+    -0.85,
+    0.92,
+    -1.05
+   ],
+   "radius": 0.31,
+   "length": 0.11,
+   "axis": "y",
+   "sides": 16,
+   "parent": "body",
+   "inner_radius": 0.2
+  },
+  {
+   "name": "sc_spare_hub",
+   "center": [
+    -0.85,
+    0.92,
+    -1.05
+   ],
+   "radius": 0.21000000000000002,
+   "length": 0.12,
+   "axis": "y",
+   "sides": 10,
+   "parent": "body"
+  }
+ ],
+ "paint": {
+  "materials": [
+   {
+    "match": "lens",
+    "material": "emissive",
+    "color": "#e9e3c4"
+   },
+   {
+    "match": "taillight",
+    "material": "glass",
+    "color": "#7a1f1a"
+   },
+   {
+    "match": "tyre",
+    "material": "rubber",
+    "color": "#232323"
+   },
+   {
+    "match": "saddle$|pillion$|sc_seat|sc_backrest|grip|tank_pad",
+    "material": "leather",
+    "color": "#2e2b28"
+   },
+   {
+    "match": "plate_",
+    "material": "matte",
+    "color": "#d9d5c7"
+   },
+   {
+    "match": "crankcase|cylinder|fin|gearbox|drive|frame|fork|exhaust|silencer|handlebar|bracket|spring|post|link|axle|kick|stay|rack|mount|rail|hub|cap|filter|step|footboard",
+    "material": "metal",
+    "color": "#3f4240"
+   },
+   {
+    "match": ".*",
+    "material": "metal",
+    "color": "#4a4f4c"
+   }
+  ]
+ }
+}

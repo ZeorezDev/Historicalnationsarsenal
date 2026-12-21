@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "Lanz single-cylinder hot-bulb engine",
+  "description": "Slow-running two-stroke engine that burns cheap heavy fuel.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:14",
+    "create:precision_mechanism:0:1"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 30,
+  "shiftSpeed": 20,
+  "maxRPM": 2800,
+  "idleRPM": 500,
+  "startRPM": 400,
+  "stallRPM": 300,
+  "fuelConsumption": 0.9,
+  "fuelType": "diesel",
+  "gearRatios": [
+   -6.0,
+   0,
+   7.0,
+   4.6,
+   3.2,
+   2.2,
+   1.5,
+   1.0
+  ],
+  "clutchTime": 12
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

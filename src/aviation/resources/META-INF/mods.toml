@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="GPL-3.0"
+[[mods]]
+modId="hna_aviation"
+version="${version}"
+displayName="Historical Nations Arsenal - Aviation"
+description="German aviation and airfields for Immersive Aircraft"
+[[dependencies.hna_aviation]]
+modId="historical_nations_arsenal"
+mandatory=true
+versionRange="[0.9.0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.hna_aviation]]
+modId="immersive_aircraft"
+mandatory=true
+versionRange="[1.4.1,1.5)"
+ordering="AFTER"
+side="BOTH"

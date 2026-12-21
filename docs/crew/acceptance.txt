@@ -1,0 +1,135 @@
+HNA 0.11.0 | selected log excerpts | 2026-12-21
+
+trial-sea3/test.log
+[12:39:13] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS HNC food tag and puffer exclusion
+[12:39:13] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS crew roundtrip and duty uniqueness
+[12:39:14] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 40 IDLE  position (0.5, 59.8891868208915, 0.5) speed 0.0 fuel 12000.0 net 0.0 catch [0, 0, 0, 0] mspt 47.618214
+[12:39:15] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS Worker boarding [IDLE, ]
+[12:39:15] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 80 ROUTE  position (0.5, 59.888897812997115, 0.5) speed 0.0 fuel 12000.0 net 0.0 catch [0, 0, 0, 0] mspt 6.894453
+[12:39:17] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 120 ROUTE  position (0.5, 59.88888947966765, 3.0200001633353533) speed 0.13999998569488525 fuel 11970.024 net 0.0 catch [0, 0, 0, 0] mspt 4.7072067
+[12:39:19] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 160 ROUTE  position (0.5, 59.88888931507346, 10.03999971451237) speed 0.18000000715255737 fuel 11935.767 net 0.0 catch [0, 0, 0, 0] mspt 7.7437444
+[12:39:21] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 200 ROUTE  position (0.5, 59.8888893127594, 17.206999675888557) speed 0.16899996995925903 fuel 11903.818 net 0.0 catch [0, 0, 0, 0] mspt 5.3242536
+[12:39:23] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 240 ROUTE  position (0.5, 59.8888893127438, 22.162994236726366) speed 0.08099982887506485 fuel 11888.037 net 0.0 catch [0, 0, 0, 0] mspt 4.45851
+[12:39:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 280 ROUTE  position (0.5, 59.88888931274413, 24.652992697031078) speed 0.05999999865889549 fuel 11872.256 net 0.0 catch [0, 0, 0, 0] mspt 4.036878
+[12:39:27] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 320 ROUTE  position (0.5, 59.88888931274413, 27.052992697031026) speed 0.05999999865889549 fuel 11856.475 net 0.0 catch [0, 0, 0, 0] mspt 3.7771547
+[12:39:29] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 360 ROUTE  position (0.5, 59.88888931274413, 29.452992697030975) speed 0.05999999865889549 fuel 11840.693 net 0.0 catch [0, 0, 0, 0] mspt 3.794598
+[12:39:31] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 400 FISH  position (0.5, 59.88888931274413, 31.50499267401759) speed 0.0 fuel 11828.857 net 0.0 catch [0, 0, 0, 0] mspt 4.712703
+[12:39:33] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 440 FISH  position (0.5, 59.88888931274413, 31.50499267401759) speed 0.0 fuel 11815.803 net 0.875 catch [0, 0, 0, 0] mspt 2.8906944
+[12:39:35] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 480 FISH  position (0.5, 59.88888931274413, 31.50499267401759) speed 0.0 fuel 11802.748 net 0.625 catch [1, 1, 0, 0] mspt 3.4439082
+[12:39:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 520 FISH  position (0.5, 59.88888931274413, 31.50499267401759) speed 0.0 fuel 11789.693 net 0.375 catch [1, 1, 0, 0] mspt 2.9063735
+[12:39:39] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 560 FISH  position (0.5, 59.88888931274413, 31.50499267401759) speed 0.0 fuel 11776.639 net 1.0 catch [1, 1, 0, 0] mspt 2.6223457
+[12:39:41] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 600 HOME  position (0.5, 59.88888931274413, 29.704992593175024) speed -0.10000000149011612 fuel 11742.37 net 0.0 catch [1, 2, 0, 0] mspt 2.3739748
+[12:39:43] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 640 HOME  position (0.5, 59.88888931274413, 25.704992593174968) speed -0.10000000149011612 fuel 11698.8545 net 0.0 catch [1, 2, 0, 0] mspt 2.4967568
+[12:39:45] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 680 HOME  position (0.5, 59.88888931274413, 21.70499259317491) speed -0.10000000149011612 fuel 11655.339 net 0.0 catch [1, 2, 0, 0] mspt 2.8941839
+[12:39:47] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 720 HOME  position (0.5, 59.88888931274413, 17.704992593174854) speed -0.10000000149011612 fuel 11611.823 net 0.0 catch [1, 2, 0, 0] mspt 3.1099415
+[12:39:49] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 760 HOME  position (0.5, 59.88888931274413, 13.704992593174838) speed -0.10000000149011612 fuel 11568.308 net 0.0 catch [1, 2, 0, 0] mspt 2.780279
+[12:39:51] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 800 HOME  position (0.5, 59.88888931274413, 10.661592557638551) speed -0.05000000074505806 fuel 11538.649 net 0.0 catch [1, 2, 0, 0] mspt 3.1362069
+[12:39:53] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 840 HOME  position (0.5, 59.88888931274413, 8.661592557638523) speed -0.05000000074505806 fuel 11513.61 net 0.0 catch [1, 2, 0, 0] mspt 2.7642972
+[12:39:55] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 880 HOME  position (0.5, 59.88888931274413, 6.661592557638518) speed -0.05000000074505806 fuel 11488.571 net 0.0 catch [1, 2, 0, 0] mspt 4.2611904
+[12:39:57] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 920 HOME  position (0.5, 59.88888931274413, 4.661592557638525) speed -0.05000000074505806 fuel 11463.532 net 0.0 catch [1, 2, 0, 0] mspt 2.4182453
+[12:39:59] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW 960 HOME  position (0.5, 59.88888931274413, 2.757592556953079) speed -0.017999999225139618 fuel 11441.623 net 0.0 catch [1, 2, 0, 0] mspt 2.66363
+[12:40:00] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS full depot retained entire catch [3]
+[12:40:01] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS warehouse back pressure tested
+[12:40:01] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS trawler moved to ground and deployed net
+[12:40:01] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS actual return and warehouse conservation [3, 1, ]
+[12:40:01] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS physical return and fuel consumption [(0.5, 59.88888931274413, 2.740792558806784), 11441.623]
+[12:40:01] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] CREW FINISHED 0 failures heap 1394 MB
+
+trial-land5/test.log
+[12:39:55] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 120 road IDLE  (-11.5, 60.00000000238418, 0.5) fuel 20000.0 speed 0.0 air IDLE  engine 0.0/0.0 onGround true (9.50499475282921, 60.0, 0.6636832257927411) fuel 100.0 speed 0.002233233721054432 peak 60.1
+[12:39:57] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS MTS board
+[12:39:57] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS air board
+[12:39:57] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 160 road ROUTE  (-11.5, 60.00000000238418, 0.5) fuel 20000.0 speed 0.0 air ROUTE  engine 0.0/0.0 onGround true (9.504866747637271, 60.0, 0.6952269628882477) fuel 100.0 speed 2.1163406173051072E-4 peak 60.1
+[12:39:59] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 200 road ROUTE  (-11.192092970316022, 60.00000000238418, -1.1041461146177698) fuel 19977.515811106055 speed 0.20145969561051982 air ROUTE  engine 1.0/0.84222084 onGround true (9.490274561191208, 60.0, 4.168271332297285) fuel 100.0 speed 0.267988729490191 peak 60.1
+[12:40:01] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 240 road ROUTE  (-9.686917170363094, 60.00000000238418, -2.880548714206166) fuel 19950.254672588304 speed 0.15103727895294075 air ROUTE  engine 1.0/0.9797235 onGround false (9.396347395449316, 60.695681367706165, 23.032516743309138) fuel 100.0 speed 0.602248357760081 peak 60.695681367706165
+[12:40:03] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 280 road ROUTE  (-7.700920290391502, 60.00000000238418, -3.4825346574589884) fuel 19935.28167559964 speed 0.1491790540007018 air ROUTE  engine 1.0/0.99739426 onGround false (8.884712223813148, 63.63500797945077, 49.11331828141574) fuel 100.0 speed 0.6749863982517519 peak 63.63500797945077
+[12:40:05] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 320 road ROUTE  (-5.709589733619328, 60.00000000238418, -2.9936440817458005) fuel 19921.379322454726 speed 0.14736583280059212 air ROUTE  engine 0.48/0.775441 onGround false (8.4556431427765, 67.16998453338087, 76.05941697178446) fuel 100.0 speed 0.6187210314055682 peak 67.16998453338087
+[12:40:07] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 360 road ROUTE  (-4.253923842395908, 60.00000000238418, -1.584089898156035) fuel 19907.65848409203 speed 0.14559600473713621 air ROUTE  engine 0.48/0.51796746 onGround false (8.29389990446549, 67.15701365505308, 93.1835675697922) fuel 100.0 speed 0.312619637576673 peak 67.84252743902596
+[12:40:09] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 400 road ROUTE  (-3.666412642233691, 60.00000000238418, 0.5836770858405783) fuel 19893.71233092169 speed 0.3553007783902328 air ROUTE  engine 0.48/0.48487902 onGround false (8.208626320810422, 64.42793890794518, 104.76185866970454) fuel 100.0 speed 0.2740163951599501 peak 67.84252743902596
+[12:40:11] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 440 road ROUTE  (-4.275002415414339, 60.00000000238418, 5.071226800358052) fuel 19855.344767279836 speed 0.4155696678414965 air ROUTE  engine 0.0/0.21188766 onGround false (8.163895996855453, 61.31289410906117, 115.22748306370036) fuel 100.0 speed 0.22837719875943552 peak 67.84252743902596
+[12:40:13] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 480 road ROUTE  (-5.324275830600672, 60.00000000238418, 9.489063459793707) fuel 19827.421698309987 speed 0.3673109529816103 air ROUTE  engine 1.0/0.5871034 onGround true (8.107894203744443, 60.0, 121.32336755374406) fuel 100.0 speed 0.11368740330429716 peak 67.84252743902596
+[12:40:15] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 520 road ROUTE  (-6.553168470215903, 60.00000000238418, 14.477671828346356) fuel 19807.754341966516 speed 0.3770564368239253 air ROUTE  engine 0.0/0.60747683 onGround true (8.026828056033022, 60.0, 126.35154246882107) fuel 100.0 speed 0.13722842574922858 peak 67.84252743902596
+[12:40:17] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 560 road ROUTE  (-7.825862760567172, 60.00000000238418, 19.629759610041674) fuel 19789.266470246042 speed 0.3571588223032626 air IDLE  engine 0.0/0.078068115 onGround true (7.99262109499087, 60.0, 128.47293396328564) fuel 100.0 speed 0.013933757050072906 peak 67.84252743902596
+[12:40:19] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 600 road ROUTE  (-9.043503782463306, 60.00000000238418, 24.55803873413551) fuel 19770.797999074097 speed 0.38782417721067586 air IDLE  engine 0.0/0.0100326985 onGround true (7.989258940835289, 60.0, 128.68144255355904) fuel 100.0 speed 0.0013280452456784575 peak 67.84252743902596
+[12:40:21] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 640 road ROUTE  (-10.00128682275273, 60.00000000238418, 28.434484313506548) fuel 19752.061187883723 speed 0.1968533369341796 air IDLE  engine 0.0/0.0012893232 onGround true (7.988991893353519, 60.0, 128.69800386913872) fuel 100.0 speed 1.2578740587935612E-4 peak 67.84252743902596
+[12:40:23] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 680 road ROUTE  (-10.524176476653773, 60.00000000238418, 30.550718924549304) fuel 19736.932501423038 speed 0.15699790638442543 air IDLE  engine 0.0/1.6569362E-4 onGround true (7.988991893353519, 60.0, 128.69800386913872) fuel 100.0 speed 8.240826606531857E-34 peak 67.84252743902596
+[12:40:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] TRANSPORT 720 road IDLE  (-10.822660041710554, 60.00000000238418, 31.7587377698477) fuel 19729.580702514257 speed 0.0 air IDLE  engine 0.0/2.1293634E-5 onGround true (7.988991893353519, 60.0, 128.69800386913872) fuel 100.0 speed 4.0126374436192494E-66 peak 67.84252743902596
+[12:40:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS truck delivery [13 apple]
+[12:40:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS air return to ground
+[12:40:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS air cargo conservation [13 apple]
+[12:40:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS pilot disembarked with same citizen ID
+
+trial-marine3/test.log
+[12:50:09] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS recruit rejected without authority
+[12:50:09] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] RECRUIT info entity RecruitEntity['Piyade'/5, l='ServerLevel[hna-test-world]', x=1.00, y=60.84, z=1.00] citizen Optional[CitizenView[id=97484b96-d2bb-47e4-9c54-0509d82f77ad, entity=ab9242f5-6127-4dad-b8ac-fd8f6b75aa5b, town=8975311d-264f-4e35-8182-1aa0832bd420, name=Heinrich, kind=SOLDIER, status=LOADED, occupation=, employed=false, employmentEnded=false, militaryClass=recruits:recruit, arrived=0, historicalDate=0, died=0, housed=false]] service ACTIVE auth true side Optional[9059d55b-015d-454f-b3c2-a0c35af57f39] tag {HncCitizen:[I;-1756869738,-759478300,-1672215287,-667977811]}
+[12:50:09] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS recruit accepted by commander []
+[12:50:09] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] RECRUIT 40 BOARD  (0.5, 59.88914911034493, 0.5) 0.0
+[12:50:10] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS recruit at helm [IDLE, ]
+[12:50:11] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] RECRUIT 80 ROUTE  (0.5, 59.88889617728163, 0.6511999990664421) 0.03359999880194664
+[12:50:13] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] RECRUIT 120 ROUTE  (0.5, 59.88888946810134, 5.439198364707082) 0.20159989595413208
+[12:50:15] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] RECRUIT 160 ROUTE  (0.5, 59.88888931590866, 14.304135512534241) 0.1873200535774231
+[12:50:17] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] RECRUIT 200 ROUTE  (0.5, 59.88888931280306, 20.051569922698587) 0.11999999731779099
+[12:50:19] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] RECRUIT 240 ROUTE  (0.5, 59.888889312745135, 24.851569922698626) 0.11999999731779099
+[12:50:21] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] RECRUIT 280 ROUTE  (0.5, 59.88888931274415, 29.04004996463408) 0.0326400101184845
+[12:50:21] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS recruit naval transit and identity [(0.5, 59.88888931274415, 29.08516998399307)]
+[12:50:21] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS recruit command revoked [PAUSED, denied]
+
+crew-network-test/HelmTest/console.log
+[12:30:31] [Render thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS multiplayer two stations and passenger input refused [0.18000000715255737, 3, 2, helm]
+
+crew-network-test/DeckTest/console.log
+[12:30:31] [Render thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] PASS multiplayer two stations and passenger input refused [0.18000000715255737, 3, 2, seat_ferry]
+
+crew-network-test/console.log
+[12:30:29] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 3.628 ms. Mean TPS: 20.000
+[12:30:31] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 3.043 ms. Mean TPS: 20.000
+
+crew-restart.log
+[12:41:32] [Server thread/INFO] [minecraft/MinecraftServer]: 3, 60, 0 has the following block data: [{Slot: 0b, id: "minecraft:salmon", Count: 2b}, {Slot: 1b, id: "minecraft:cod", Count: 1b}]
+[12:41:32] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 16.046 ms. Mean TPS: 20.000
+PASS restart 0
+[12:42:10] [Server thread/INFO] [minecraft/MinecraftServer]: 3, 60, 0 has the following block data: [{Slot: 0b, id: "minecraft:salmon", Count: 2b}, {Slot: 1b, id: "minecraft:cod", Count: 1b}]
+[12:42:10] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 4.274 ms. Mean TPS: 20.000
+PASS restart 1
+
+crew-active.log
+[12:42:49] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 17.307592272460838d]
+[12:42:49] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 7.000 ms. Mean TPS: 20.000
+[12:42:54] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 26.173785255837835d]
+[12:42:54] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.847 ms. Mean TPS: 20.000
+[12:42:59] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 31.345785232824383d]
+[12:42:59] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.400 ms. Mean TPS: 20.000
+[12:42:59] [Server thread/INFO] [minecraft/MinecraftServer]: 3, 60, 0 has the following block data: [{Slot: 0b, id: "minecraft:salmon", Count: 2b}, {Slot: 1b, id: "minecraft:cod", Count: 1b}]
+[12:42:59] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.400 ms. Mean TPS: 20.000
+Runs 1 state b'\x00\x04FISH\x03\x00\x05'
+PASS restart 0
+[12:43:33] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 29.445785151981816d]
+[12:43:33] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 5.809 ms. Mean TPS: 20.000
+[12:43:38] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 19.445785151981674d]
+[12:43:38] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.920 ms. Mean TPS: 20.000
+[12:43:43] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 10.452385116445347d]
+[12:43:43] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.393 ms. Mean TPS: 20.000
+[12:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 5.452385116445321d]
+[12:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.410 ms. Mean TPS: 20.000
+[12:43:53] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 2.5815851176135833d]
+[12:43:53] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.272 ms. Mean TPS: 20.000
+[12:43:58] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 2.5815851176135833d]
+[12:43:58] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.149 ms. Mean TPS: 20.000
+[12:44:03] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 2.5815851176135833d]
+[12:44:03] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.044 ms. Mean TPS: 20.000
+[12:44:08] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 2.5815851176135833d]
+[12:44:08] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 1.007 ms. Mean TPS: 20.000
+[12:44:13] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 2.5815851176135833d]
+[12:44:13] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 0.996 ms. Mean TPS: 20.000
+[12:44:18] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 2.5815851176135833d]
+[12:44:18] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 0.960 ms. Mean TPS: 20.000
+[12:44:23] [Server thread/INFO] [minecraft/MinecraftServer]: Vessel has the following entity data: [0.5d, 59.88888931274413d, 2.5815851176135833d]
+[12:44:23] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 0.929 ms. Mean TPS: 20.000
+[12:44:23] [Server thread/INFO] [minecraft/MinecraftServer]: 3, 60, 0 has the following block data: [{Slot: 0b, id: "minecraft:salmon", Count: 3b}, {Slot: 1b, id: "minecraft:cod", Count: 3b}]
+[12:44:23] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 0.929 ms. Mean TPS: 20.000
+Runs 2 state b'\x00\x04IDLE\x03\x00\x05'
+PASS restart 1
+
+crew-final.log
+  lang keys:   en_us=889 tr_tr=889
+BUILD SUCCESSFUL in 47s

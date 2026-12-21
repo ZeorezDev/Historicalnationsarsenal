@@ -1,0 +1,28 @@
+{
+ "general": {
+  "name": "Half-track bogie",
+  "description": "Suspension contact",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:3",
+    "create:iron_sheet:0:3"
+   ]
+  ],
+  "hideOnCreativeTab": true
+ },
+ "generic": {
+  "type": "ground_wheel"
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.34,
+  "height": 0.7,
+  "motiveFriction": 1.5,
+  "lateralFriction": 1.1,
+  "flatHeight": 0.69
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

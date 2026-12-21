@@ -1,0 +1,21 @@
+#! Built-in cargo bed (hidden part)
+o=#2a2016
+w=#6b5a43
+l=#8a7556
+i=#5a5c58
+................
+................
+................
+..oooooooooooo..
+..oiiiiiiiiiio..
+..owllwllwllwo..
+..owllwllwllwo..
+..oiiiiiiiiiio..
+..owllwllwllwo..
+..owllwllwllwo..
+..owllwllwllwo..
+..oiiiiiiiiiio..
+..oooooooooooo..
+................
+................
+................

@@ -1,5 +1,86 @@
 # Changelog
 
+## 0.11.0 · Crew, transport and commercial fishing · 21 December 2026
+
+- Added persistent citizen and entity assignments, operator checks against HNC service and employment, physical boarding and three vehicle adapters. No NPC weapon controller was introduced.
+- Added K and Shift+K dispatch panels, stop capture, repeated routes, physical transfers, free transport and opt-in HNC ferry fares.
+- Added a trawl rig, anchored fishing cycles, pressure recovery, hold checks and port returns. Added edible vanilla fish to HNC's municipal tag.
+- Fixed: crew assignment rejected every Workers 2.x employee ("check permissions and employment"), because the owner check expected Workers 1.x's TamableAnimal base class. The owner is now read through the worker's own getOwnerUUID. Verified in the Forge client with Workers 2.1.0: both trawler seats were assigned through the panel's server handler and the full fishing trip passed.
+- Rewrote NPC boarding. Crew previously walked toward the vehicle's centre (on the water for ships), were re-ordered only every 20 ticks while Recruits/Workers AI overrode them, could only mount near the centre, and gave up after 20 s. A boarding goal now takes priority over their own AI. It walks to standable points around the real hull, splits long walks into reachable legs, opens and re-closes wooden doors and gates where the controller may interact, steers and jumps over small obstacles beside the hull, swims when needed and tries another side when an approach stalls. Last resort: after `boardingAssistSeconds` (45 s) an NPC within `boardingAssistRange` (32 blocks) may climb aboard directly; 0 disables it. Verified with Workers 2.1.0 through a closed door (assist disabled), plus Recruits naval and MTS/aircraft trials.
+- Fixed map route planning that appeared to do nothing. Right-clicks on unloaded areas were refused, and the refusal went to the action bar hidden behind the map. Ships can now take far map points at sea level without loading chunks; depth and protection are checked once the vessel reaches loaded terrain. The map card shows success or the exact reason in colour. The type toggle only offers types the selected vehicle can use, and a trawler starts on Fishing ground. New messages explain a missing port, a ground under 24 blocks from the port, shallow water and the wrong vessel; the crew panel uses them too.
+- A route now holds at most one fishing ground, and it must be the last stop, since expeditions fish at the final stop. Waypoints, fishing grounds and airports can no longer be stacked within 4 blocks of the previous stop. The map card and the crew panel explain each refusal.
+- Fixed riders dropping onto the deck from about 10 blocks up when leaving a ship seat or helm. Vanilla removes the seat before asking for the dismount spot, so the hull fell back to the top of its bounding box. Riders now step onto the floor under their station, and unseated riders onto the main deck amidships.
+- See [crew controls, recordings and qualification limits](docs/CREW.md). This is a local acceptance candidate.
+
+## 0.10.0 · German naval expansion · 20 December 2026
+
+- Added a standalone vessel engine, 17 surface combatants, five submarines, ten civilian ships and an editable portal crane. Added a dedicated naval tab, English and Turkish names, controls and dock messages.
+- Added walkable moving decks, stations, physical inventories, submerged compartment checks, engine and water loops, animated turrets, recoil, muzzle smoke, tracers, impact effects and optional camera shake.
+- Connected the 32 hull kits to Create deployers and the HNC production, ownership, calendar and licence systems. Added surveyed quays, timed assembly, supply deductions and loading services.
+- Added client and dedicated test fixtures and a packaging guard for naval Mixin mappings. [Evidence and limits](docs/NAVAL.md).
+
+
+## 0.9.1 · Aviation Creative tab · 20 December 2026
+
+- Added **Arsenal: Aviation** / **Cephanelik: Havacılık** to the Creative inventory and exposed all 28 aircraft kits in search. Existing hangar, ownership, calendar and production rules are unchanged.
+
+## 0.9.0 · German Aviation & Aircraft · 20 December 2026
+
+- Added 27 original Blockbench aircraft, individual engine loops, flight profiles, crew layouts, cockpit glazing and animated control surfaces. Corrected the existing Storch passenger layout.
+- Added calendar and license entries, Create factory recipes, scale-dependent hangars, runway service barrels and localized English and Turkish instructions.
+- Connected aircraft to the vehicle register and the existing projectile, ammunition and war protection systems. Eighteen types carry a fictional fixed forward gun. Practice fire uses ammunition.
+- Added flight, scale, airfield, ground and HNC integration tests. See [development status](DEVELOPMENT_PROGRESS.md) and [the aviation guide](docs/AVIATION.md).
+
+## 0.8.1-dev - German tank line 1939-1945 (19 December 2026)
+
+- Eight more tanks in the MTS pack, each a full-size Blockbench MCP model with turning turret, elevating and recoiling gun, cupola or roof hatch, animated wheels and tracks: Panzer I Ausf. B, Panzer II Ausf. F, Panzer 38(t), Panzer III Ausf. M, StuG III Ausf. G, Panzer IV Ausf. H, Panther Ausf. G and Tiger II.
+- One shared tank table (`hna/armour/tanks.json`) drives turret speed, traverse limit, gun line, reload, seats, armour and track motion for every tank; the Tiger I now uses it too.
+- Armour model: front, side, rear and roof plates with slope, ricochet above 70 degrees, penetration falling with range, rear hits x1.25 and 12 % damage on non-penetration. The gunner sees the result.
+- Practice fire with HNC: outside war conditions the tank's owner and named drivers can fire harmless practice rounds (ammunition used, no damage to anything); live fire still needs war, window and military authority.
+- The StuG III aims with limited traverse; the Panzer I's twin machine guns fire rifle rounds. Eight new assembly kits made in Create factories. English and Turkish text and guide ([docs/ARMOUR.md](docs/ARMOUR.md)).
+
+## 0.9.0-dev - German aviation (19 December 2026)
+
+- New addon `hna_aviation` for Immersive Aircraft 1.4.x with the Fieseler Fi 156 Storch: a two-seat liaison aircraft at 1:1 scale (14.25 m span) built in Blockbench through Blockbench MCP, with animated propeller, wheels, ailerons, elevator and rudder.
+- The assembly kit is made in Create factories (brass casing + propeller, from 1937) and assembled in a 19 x 15 hangar with roof, iron corner posts and a central iron block. Claims and HNC assembly rights are checked on every floor block.
+- The aircraft joins the HNC vehicle register: only authorized pilots may fly it or open its hold, strangers may ride as passengers and cannot eject the pilot, and `/hna vehicle` commands work while seated. English and Turkish guide in [docs/AVIATION.md](docs/AVIATION.md).
+
+## 0.8.0 - German armour (19 December 2026)
+
+- Added a five-seat Tiger I and a two-seat Sd.Kfz. 251/8 ambulance to the MTS pack. Both have full-size Blockbench models, animated running gear and accessible storage.
+- Added server-side turret control, physical ammunition, assisted reloads, a coaxial weapon, a gunner sight, recoil and sound effects. The custom 3D round uses swept collisions, configurable drag and gravity, and direct hits with HNC permission checks.
+- Added two assembly kits and recipes for shells and rifle ammunition. Existing license, calendar and factory rules apply. Added English and Turkish text and restored the compact seat icon.
+- Protocol 6 requires matching client and server versions. See [crew guide](docs/ARMOUR.md) for controls and restrictions.
+
+## 0.7.0 — German ground vehicles (Immersive Vehicles content pack)
+
+- New separate content pack `hna_german_vehicles-0.7.0.jar` (mod id `hna_de`) for Immersive Vehicles (MTS) 23.0.0: 12 German vehicles at 1:1 scale, 1936–1950: VW Type 82 Kübelwagen, Horch 901, BMW R 75 sidecar outfit, Opel Blitz truck, ambulance and bus, Mercedes-Benz 170 V with taxi and police variants, Opel Olympia OL 38, Mercedes-Benz 770, VW Type 11, Lanz Bulldog tractor and a cargo trailer. 8 wheels, 8 engines, seats and storage crates. MTS is not bundled.
+- Every vehicle was built in Blockbench through Blockbench MCP with doors, steering, lights and seats as separate groups; editable sources in `art/blockbench/vehicles/`.
+- Each vehicle is made from an assembly kit produced in Create factories (0.6.0 production lines).
+- HNC vehicle ownership: placed vehicles belong to the placing player and can be transferred to the player's HNC town (mayor) or nation (leader / high command). Only owners and named drivers may drive, open storage, use doors or change parts; passenger seats stay open unless locked. Checked on the server inside MTS's interaction packet.
+- `/hna vehicle info | help | transfer | driver | claim` and an English/Turkish vehicle help screen.
+- New `[vehicles]` server config section. Network protocol 5: clients must match the server version.
+- Fixes after playtesting:
+  - Boarding: every seat can be entered with a normal right-click. Body click boxes no longer cover seats; bus seats are smaller so the rear rows can be reached, and inner bus and truck seats are reached by moving from a neighbouring seat.
+  - Doors: each door's click area now lies on the lower part of the door itself and follows it when it swings, so every door opens and closes. Checked in game on all 12 vehicles (107 seats, doors and crates).
+  - Body gaps closed on the Olympia, 170 V (all variants), 770, Horch 901, Opel Blitz (all variants), VW Type 11 and Kübelwagen: rear quarters behind the doors, wheel arches, sloped rear sides, quarter windows, cab back and bus side panels. Kübelwagen pedals, rifle racks, fuel cap and wiper now touch the body. All models were rebuilt in Blockbench.
+
+## 0.6.0-dev — Industrial production
+
+- Added 67 conditional Create deployer recipes and 14 basin mixing recipes using existing items.
+- Reused HNC factory registration, OPaC parcel checks, machine ownership, nation technology and production statistics.
+- Added a bilingual production report accessible through the HNC factory header and /hna production.
+- Arsenal network protocol 4 requires matching client and server versions.
+- Development checkpoint requested while 0.5.0 remained in testing.
+
+## 0.5.0-dev — Historical technology and equipment licensing
+
+- Added the bilingual technology browser, linked from the profile screen.
+- Added server-side calendar, profile, diplomacy and production-right checks. Existing items stay in place.
+- Added bilateral offers, HNC national treasury settlement, term and revocation controls and saved transaction IDs.
+- Network protocol 3 requires matching Arsenal client and server versions.
+- Development build only. See DEVELOPMENT_PROGRESS.md for test coverage and remaining checks.
+
 ## 0.4.0 — Recruits Integration & Military Loadouts
 Built against **Villager Recruits 1.15.2** (the version HNC 14.2.1 targets) and HNC 14.2.1. No new items: 0.4.0 adds
 behaviour to existing Recruits soldiers and **15 German military loadouts** (106 content definitions, 91 items).

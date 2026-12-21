@@ -1,0 +1,1062 @@
+{
+  "items": [
+    {
+      "id": "de_harbour_tug_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Steam harbour tug",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1950",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Maritime collection, general context",
+          "url": "https://www.dsm.museum/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_harbour_tug_kit.json",
+        "texture": "textures/item/de_harbour_tug_kit.png",
+        "blockbench": "art/blockbench/naval/de_harbour_tug.bbmodel"
+      }
+    },
+    {
+      "id": "de_z1_1934_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Z1 Leberecht Maass",
+      "availability": {
+        "introduced": "1937",
+        "retired": "1940",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/destroyer/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_z1_1934_kit.json",
+        "texture": "textures/item/de_z1_1934_kit.png",
+        "blockbench": "art/blockbench/naval/de_z1_1934.bbmodel"
+      }
+    },
+    {
+      "id": "de_prinz_eugen_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Prinz Eugen",
+      "availability": {
+        "introduced": "1940",
+        "retired": "1945-05-08",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/heavycruiser/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_prinz_eugen_kit.json",
+        "texture": "textures/item/de_prinz_eugen_kit.png",
+        "blockbench": "art/blockbench/naval/de_prinz_eugen.bbmodel"
+      }
+    },
+    {
+      "id": "de_admiral_graf_spee_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Admiral Graf Spee",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1939",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/panzerschiffe/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_admiral_graf_spee_kit.json",
+        "texture": "textures/item/de_admiral_graf_spee_kit.png",
+        "blockbench": "art/blockbench/naval/de_admiral_graf_spee.bbmodel"
+      }
+    },
+    {
+      "id": "de_deutschland_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Deutschland",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1945-05-08",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/panzerschiffe/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_deutschland_kit.json",
+        "texture": "textures/item/de_deutschland_kit.png",
+        "blockbench": "art/blockbench/naval/de_deutschland.bbmodel"
+      }
+    },
+    {
+      "id": "de_nuernberg_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Nürnberg",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1945-05-08",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/lightcruiser/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_nuernberg_kit.json",
+        "texture": "textures/item/de_nuernberg_kit.png",
+        "blockbench": "art/blockbench/naval/de_nuernberg.bbmodel"
+      }
+    },
+    {
+      "id": "de_leipzig_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Leipzig",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1945-05-08",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/lightcruiser/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_leipzig_kit.json",
+        "texture": "textures/item/de_leipzig_kit.png",
+        "blockbench": "art/blockbench/naval/de_leipzig.bbmodel"
+      }
+    },
+    {
+      "id": "de_z17_1936_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Z17 Diether von Roeder",
+      "availability": {
+        "introduced": "1938",
+        "retired": "1940",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/destroyer/zerstorer1936/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_z17_1936_kit.json",
+        "texture": "textures/item/de_z17_1936_kit.png",
+        "blockbench": "art/blockbench/naval/de_z17_1936.bbmodel"
+      }
+    },
+    {
+      "id": "de_z23_1936a_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Z23 Type 1936A",
+      "availability": {
+        "introduced": "1940",
+        "retired": "1945-05-08",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/destroyer/zerstorer1936a/z23/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_z23_1936a_kit.json",
+        "texture": "textures/item/de_z23_1936a_kit.png",
+        "blockbench": "art/blockbench/naval/de_z23_1936a.bbmodel"
+      }
+    },
+    {
+      "id": "de_t22_1939_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "T22 fleet torpedo boat",
+      "availability": {
+        "introduced": "1942",
+        "retired": "1944",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/torpedoboats/flottentorpedoboot1939/t22/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_t22_1939_kit.json",
+        "texture": "textures/item/de_t22_1939_kit.png",
+        "blockbench": "art/blockbench/naval/de_t22_1939.bbmodel"
+      }
+    },
+    {
+      "id": "de_s100_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "S-100 Schnellboot",
+      "availability": {
+        "introduced": "1943",
+        "retired": "1945-05-08",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/fastattack/schnellboot1940/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_s100_kit.json",
+        "texture": "textures/item/de_s100_kit.png",
+        "blockbench": "art/blockbench/naval/de_s100.bbmodel"
+      }
+    },
+    {
+      "id": "de_m1935_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Type 1935 minesweeper",
+      "availability": {
+        "introduced": "1938",
+        "retired": "1945-05-08",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/minehunter/mboot35/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_m1935_kit.json",
+        "texture": "textures/item/de_m1935_kit.png",
+        "blockbench": "art/blockbench/naval/de_m1935.bbmodel"
+      }
+    },
+    {
+      "id": "de_vorpostenboot_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Coastal patrol trawler",
+      "availability": {
+        "introduced": "1939",
+        "retired": "1945-05-08",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/misc/vorpostenboot/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_vorpostenboot_kit.json",
+        "texture": "textures/item/de_vorpostenboot_kit.png",
+        "blockbench": "art/blockbench/naval/de_vorpostenboot.bbmodel"
+      }
+    },
+    {
+      "id": "de_admiral_hipper_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Admiral Hipper",
+      "availability": {
+        "introduced": "1939",
+        "retired": "1945-05-08",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/heavycruiser/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_admiral_hipper_kit.json",
+        "texture": "textures/item/de_admiral_hipper_kit.png",
+        "blockbench": "art/blockbench/naval/de_admiral_hipper.bbmodel"
+      }
+    },
+    {
+      "id": "de_uboot_iib_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Type IIB U-boat",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1945-05-08",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "U-boat types",
+          "url": "https://uboat.net/types/iib.htm"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_uboot_iib_kit.json",
+        "texture": "textures/item/de_uboot_iib_kit.png",
+        "blockbench": "art/blockbench/naval/de_uboot_iib.bbmodel"
+      }
+    },
+    {
+      "id": "de_uboot_viic_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Type VIIC U-boat",
+      "availability": {
+        "introduced": "1940",
+        "retired": "1945-05-08",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "U-boat types",
+          "url": "https://uboat.net/types/viic.htm"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_uboot_viic_kit.json",
+        "texture": "textures/item/de_uboot_viic_kit.png",
+        "blockbench": "art/blockbench/naval/de_uboot_viic.bbmodel"
+      }
+    },
+    {
+      "id": "de_uboot_ixc_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Type IXC U-boat",
+      "availability": {
+        "introduced": "1940",
+        "retired": "1945-05-08",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "U-boat types",
+          "url": "https://uboat.net/types/ixc.htm"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_uboot_ixc_kit.json",
+        "texture": "textures/item/de_uboot_ixc_kit.png",
+        "blockbench": "art/blockbench/naval/de_uboot_ixc.bbmodel"
+      }
+    },
+    {
+      "id": "de_uboot_xxi_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Type XXI U-boat",
+      "availability": {
+        "introduced": "1944",
+        "retired": "1945-05-08",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "U-boat types",
+          "url": "https://uboat.net/types/xxi.htm"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_uboot_xxi_kit.json",
+        "texture": "textures/item/de_uboot_xxi_kit.png",
+        "blockbench": "art/blockbench/naval/de_uboot_xxi.bbmodel"
+      }
+    },
+    {
+      "id": "de_uboot_xxiii_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Type XXIII U-boat",
+      "availability": {
+        "introduced": "1944",
+        "retired": "1945-05-08",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "U-boat types",
+          "url": "https://uboat.net/types/xxiii.htm"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_uboot_xxiii_kit.json",
+        "texture": "textures/item/de_uboot_xxiii_kit.png",
+        "blockbench": "art/blockbench/naval/de_uboot_xxiii.bbmodel"
+      }
+    },
+    {
+      "id": "de_bismarck_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Bismarck",
+      "availability": {
+        "introduced": "1940",
+        "retired": "1941",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/battleships/bismarck/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_bismarck_kit.json",
+        "texture": "textures/item/de_bismarck_kit.png",
+        "blockbench": "art/blockbench/naval/de_bismarck.bbmodel"
+      }
+    },
+    {
+      "id": "de_tirpitz_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Tirpitz",
+      "availability": {
+        "introduced": "1941",
+        "retired": "1944",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/battleships/tirpitz/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_tirpitz_kit.json",
+        "texture": "textures/item/de_tirpitz_kit.png",
+        "blockbench": "art/blockbench/naval/de_tirpitz.bbmodel"
+      }
+    },
+    {
+      "id": "de_scharnhorst_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Scharnhorst",
+      "availability": {
+        "introduced": "1939",
+        "retired": "1943",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/battleships/scharnhorst/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_scharnhorst_kit.json",
+        "texture": "textures/item/de_scharnhorst_kit.png",
+        "blockbench": "art/blockbench/naval/de_scharnhorst.bbmodel"
+      }
+    },
+    {
+      "id": "de_gneisenau_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Gneisenau",
+      "availability": {
+        "introduced": "1938",
+        "retired": "1945-05-08",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "MILITARY"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "German Naval History",
+          "url": "https://www.german-navy.de/kriegsmarine/ships/battleships/gneisenau/index.html"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_gneisenau_kit.json",
+        "texture": "textures/item/de_gneisenau_kit.png",
+        "blockbench": "art/blockbench/naval/de_gneisenau.bbmodel"
+      }
+    },
+    {
+      "id": "de_cargo_steamer_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Cargo steamer",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1950",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Maritime collection, general context",
+          "url": "https://www.dsm.museum/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_cargo_steamer_kit.json",
+        "texture": "textures/item/de_cargo_steamer_kit.png",
+        "blockbench": "art/blockbench/naval/de_cargo_steamer.bbmodel"
+      }
+    },
+    {
+      "id": "de_tanker_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Oil tanker",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1950",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Maritime collection, general context",
+          "url": "https://www.dsm.museum/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_tanker_kit.json",
+        "texture": "textures/item/de_tanker_kit.png",
+        "blockbench": "art/blockbench/naval/de_tanker.bbmodel"
+      }
+    },
+    {
+      "id": "de_transport_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Transport lighter",
+      "availability": {
+        "introduced": "1941",
+        "retired": "1950",
+        "periods": [
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Maritime collection, general context",
+          "url": "https://www.dsm.museum/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_transport_kit.json",
+        "texture": "textures/item/de_transport_kit.png",
+        "blockbench": "art/blockbench/naval/de_transport.bbmodel"
+      }
+    },
+    {
+      "id": "de_hansa_a_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Hansa A freighter",
+      "availability": {
+        "introduced": "1943",
+        "retired": "1950",
+        "periods": [
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Hansa Bauprogramm",
+          "url": "https://codenames.info/operation/hansa-bauprogramm/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_hansa_a_kit.json",
+        "texture": "textures/item/de_hansa_a_kit.png",
+        "blockbench": "art/blockbench/naval/de_hansa_a.bbmodel"
+      }
+    },
+    {
+      "id": "de_bremen_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "SS Bremen",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1941",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Royal Museums Greenwich",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-68739"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_bremen_kit.json",
+        "texture": "textures/item/de_bremen_kit.png",
+        "blockbench": "art/blockbench/naval/de_bremen.bbmodel"
+      }
+    },
+    {
+      "id": "de_europa_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "SS Europa",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1945",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Royal Museums Greenwich",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-68739"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_europa_kit.json",
+        "texture": "textures/item/de_europa_kit.png",
+        "blockbench": "art/blockbench/naval/de_europa.bbmodel"
+      }
+    },
+    {
+      "id": "de_coaster_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Postwar coaster",
+      "availability": {
+        "introduced": "1949",
+        "retired": "1950",
+        "periods": [
+          "occupation",
+          "two_states"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Maritime collection, general context",
+          "url": "https://www.dsm.museum/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_coaster_kit.json",
+        "texture": "textures/item/de_coaster_kit.png",
+        "blockbench": "art/blockbench/naval/de_coaster.bbmodel"
+      }
+    },
+    {
+      "id": "de_trawler_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Fishing trawler",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1950",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Maritime collection, general context",
+          "url": "https://www.dsm.museum/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_trawler_kit.json",
+        "texture": "textures/item/de_trawler_kit.png",
+        "blockbench": "art/blockbench/naval/de_trawler.bbmodel"
+      }
+    },
+    {
+      "id": "de_ferry_kit",
+      "country": "germany",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Passenger ferry",
+      "availability": {
+        "introduced": "1936",
+        "retired": "1950",
+        "periods": [
+          "prewar",
+          "wartime",
+          "occupation",
+          "two_states"
+        ],
+        "note": "Scenario production window. Pre-1936 designs begin at scenario start. Generic merchant hulls represent period roles."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Maritime collection, general context",
+          "url": "https://www.dsm.museum/"
+        }
+      ],
+      "model": {
+        "model": "models/item/de_ferry_kit.json",
+        "texture": "textures/item/de_ferry_kit.png",
+        "blockbench": "art/blockbench/naval/de_ferry.bbmodel"
+      }
+    }
+  ]
+}

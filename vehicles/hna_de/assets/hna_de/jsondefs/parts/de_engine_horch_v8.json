@@ -1,0 +1,39 @@
+{
+ "general": {
+  "name": "Horch 3.5 l V8 engine",
+  "description": "V8 petrol engine of the Horch 901.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:12",
+    "create:precision_mechanism:0:2"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 60,
+  "shiftSpeed": 24,
+  "maxRPM": 3600,
+  "idleRPM": 600,
+  "startRPM": 500,
+  "stallRPM": 400,
+  "fuelConsumption": 1.6,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -5.0,
+   0,
+   5.0,
+   3.0,
+   2.0,
+   1.4,
+   1.0
+  ],
+  "clutchTime": 10
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

@@ -23,6 +23,8 @@ public final class ItemBehaviors {
         register(BehaviorIds.CLOTHING, dev.zeorez.historicalnationsarsenal.registry.clothing.ClothingItem::new);
         register(BehaviorIds.FIREARM, dev.zeorez.historicalnationsarsenal.registry.firearm.FirearmItem::new);
         register(BehaviorIds.EQUIPMENT, dev.zeorez.historicalnationsarsenal.registry.equipment.EquipmentTools::create);
+        register(BehaviorIds.IA_AIRCRAFT, dev.zeorez.historicalnationsarsenal.registry.vehicle.AircraftKit::new);
+        register(BehaviorIds.MTS_VEHICLE, dev.zeorez.historicalnationsarsenal.registry.vehicle.VehicleKitItem::new);
     }
 
     public static void register(String behavior, Function<ContentDefinition, Item> factory) {
