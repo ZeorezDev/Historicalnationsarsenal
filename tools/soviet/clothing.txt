@@ -1,0 +1,62 @@
+pilotka 1935 head olive wine fold Pilotka field cap|Pilotka sahra kepi
+budenovka 1936 head felt red spike Winter budenovka|Kışlık budyonovka
+border_hood 1936 head olive pine spike Border guard budenovka|Sınır muhafızı budyonovkası
+visor 1935 head khaki wine visor Officer peaked cap|Subay şapkası
+border_cap 1935 head pine navy visor Border guard peaked cap|Sınır muhafızı şapkası
+general_cap 1940-07 head olive red general General’s dress cap|General tören şapkası
+ushanka 1940-07 head felt fur fur Ushanka|Uşanka
+ssh36 1936 head green dark ridge SSh-36 steel helmet|SŞ-36 çelik miğfer
+ssh39 1939 head olive green three SSh-39 steel helmet|SŞ-39 çelik miğfer
+ssh40 1940-12 head green olive six SSh-40 steel helmet|SŞ-40 çelik miğfer
+tank_helmet 1936 head black coal pads Padded tanker helmet|Dolgulu tankçı başlığı
+flight_helmet 1936 head leather felt goggles Flying helmet and goggles|Pilot başlığı ve gözlüğü
+navy_cap 1936 head white navy ribbon Sailor’s ribbon cap|Kurdeleli bahriye şapkası
+gas_mask 1941 head fur green mask Rubber gas mask|Kauçuk gaz maskesi
+gym35 1935 chest khaki wine tabs M1935 infantry gymnastyorka|M1935 piyade gimnastyorkası
+summer35 1935 chest sand wine tabs M1935 summer tunic|M1935 yazlık gömlek
+officer35 1935 chest olive red officer M1935 officer tunic|M1935 subay ceketi
+general40 1940-07 chest olive red star General’s service tunic|General hizmet üniforması
+greatcoat 1936 chest felt wine coat Infantry greatcoat|Piyade kaputu
+tank_suit 1936 chest coal black overall Tank crew coverall|Tankçı tulumu
+flight 1936 chest leather fur pilot Fur-collared flight jacket|Kürk yakalı uçuş ceketi
+sailor 1936 chest navy white stripe Sailor’s jumper and telnyashka|Bahriye bluzu ve çizgili fanila
+marine 1941 chest black navy marine Naval infantry reefer|Deniz piyadesi kruvaze ceketi
+artillery 1935 chest olive black tabs Artillery gymnastyorka|Topçu gimnastyorkası
+engineer 1935 chest khaki black engineer Engineer field tunic|İstihkâm eri sahra ceketi
+medic 1935 chest khaki pine medic Field orderly tunic|Sıhhiye eri gömleği
+padded 1941 chest olive khaki quilt Telogreika padded jacket|Telogreyka kapitone ceket
+scout 1938 chest green sand camo Scout camouflage smock|Keşif eri kamuflaj gömleği
+border 1935 chest olive pine tabs Border guard tunic|Sınır muhafızı gömleği
+gym43 1943-01-15 chest khaki olive boards M1943 standing-collar gymnastyorka|M1943 dik yakalı gimnastyorka
+officer43 1943-01-15 chest olive gold captain M1943 captain’s tunic|M1943 yüzbaşı ceketi
+parade45 1945-06 chest pine gold parade General’s parade tunic|General tören ceketi
+army46 1946-02-25 chest olive wine post Soviet Army service tunic|Sovyet Ordusu hizmet ceketi
+sn42 1943 chest green steel armor SN-42 steel breastplate|SN-42 çelik göğüslük
+breeches 1935 legs khaki khaki field Field breeches|Sahra pantolonu
+officer_legs 1935 legs navy red piping Officer riding breeches|Subay külot pantolonu
+crew_legs 1936 legs coal black field Tank crew trousers|Tankçı pantolonu
+navy_legs 1936 legs navy black flare Sailor’s trousers|Bahriye pantolonu
+winter_legs 1941 legs olive khaki quilt Quilted winter trousers|Kapitone kışlık pantolon
+boots 1936 feet ebony dark tall Service boots|Askerî çizme
+valenki 1936 feet felt fur felt Valenki felt boots|Valenki keçe çizme
+worker_cap 1936 head denim coal flat Worker’s flat cap|İşçi kasketi
+miner_cap 1936 head leather brass lamp Miner’s lamp helmet|Madenci lambalı başlığı
+rail_cap 1936 head navy red visor Railway peaked cap|Demiryolu görevlisi şapkası
+nurse_cap 1936 head white red nurse Nurse’s kerchief|Hemşire başörtüsü
+civil_hat 1936 head felt fur fur Civilian fur hat|Sivil kürk şapka
+factory 1936 chest denim blue overall Factory overalls|Fabrika iş tulumu
+miner 1936 chest coal ebony overall Miner’s work jacket|Madenci iş ceketi
+farmer 1936 chest cream rust blouse Farmer’s kosovorotka|Çiftçi kosovorotkası
+railway 1936 chest navy red rail Railway service jacket|Demiryolu hizmet ceketi
+builder 1936 chest sand leather overall Construction bib overalls|İnşaat işçisi askılı tulumu
+fisher 1936 chest green web rain Fisherman’s oilskin|Balıkçı muşambası
+merchant 1936 chest blue navy stripe Merchant sailor’s jumper|Ticaret gemisi tayfa bluzu
+official 1936 chest coal navy rail Civil official’s jacket|Devlet memuru ceketi
+doctor 1936 chest white air coat Physician’s white coat|Doktor önlüğü
+nurse 1936 chest cream white nurse Nurse’s apron|Hemşire önlüğü
+citizen 1936 chest rust cream blouse Everyday belted shirt|Gündelik kuşaklı gömlek
+civil_winter 1936 chest felt fur quilt Padded civilian winter coat|Dolgulu sivil kışlık palto
+work_legs 1936 legs denim coal work Work trousers|İş pantolonu
+civil_legs 1936 legs coal felt field Civilian trousers|Sivil pantolon
+work_boots 1936 feet leather ebony tall Worker’s boots|İşçi çizmesi
+shoes 1936 feet ebony leather low Civilian lace-up shoes|Bağcıklı sivil ayakkabı

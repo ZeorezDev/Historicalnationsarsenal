@@ -1,0 +1,52 @@
+{
+ "general": {
+  "name": "10.50-20 ZIS transit bus wheel",
+  "description": "Heavy twenty-inch municipal transit bus wheel for ZIS-154 and ZIS-155.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:4",
+    "create:iron_sheet:0:3"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.25,
+  "height": 1.0,
+  "flatHeight": 0.86,
+  "climbHeight": 0.62,
+  "motiveFriction": 0.94,
+  "lateralFriction": 0.88,
+  "frictionModifiers": {
+   "dirt": 0.96,
+   "dirt_wet": 0.78,
+   "grass": 0.92,
+   "gravel": 0.94,
+   "sand": 0.74,
+   "sand_wet": 0.68,
+   "snow": 0.72,
+   "ice": 0.38,
+   "clay": 0.8
+  }
+ }
+}

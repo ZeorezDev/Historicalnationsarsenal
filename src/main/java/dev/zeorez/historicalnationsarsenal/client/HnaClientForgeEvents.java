@@ -57,13 +57,23 @@ public final class HnaClientForgeEvents {
     }
 
     private static long lastSeenShot;
+    private static float previousAim, currentAim;
+
+    public static float aim(float partialTick) {
+        return net.minecraft.util.Mth.lerp(partialTick, previousAim, currentAim);
+    }
 
     @SubscribeEvent
     public static void onClientTick(TickEvent.ClientTickEvent e) {
         if (e.phase != TickEvent.Phase.END) return;
         var mc = Minecraft.getInstance();
         if (net.minecraftforge.fml.ModList.get().isLoaded("mts")) TankVisuals.tick(mc);
-        if (mc.player == null) return;
+        if (mc.player == null) { previousAim = currentAim = 0; return; }
+        previousAim = currentAim;
+        var hand = mc.player.getMainHandItem();
+        boolean aiming = mc.player.isCrouching() && hand.getItem() instanceof FirearmItem
+                && !FirearmStack.reloading(hand);
+        currentAim = net.minecraft.util.Mth.clamp(currentAim + (aiming ? .2f : -.25f), 0, 1);
         while (RELOAD.consumeClick()) {
             if (mc.player.getMainHandItem().getItem() instanceof FirearmItem || mc.player.getOffhandItem().getItem() instanceof FirearmItem)
                 HnaNetwork.sendToServer(new ReloadPacket());

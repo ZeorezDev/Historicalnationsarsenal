@@ -1,0 +1,37 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.su_navy_legs",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "right_leg",
+					"pivot": [-1.9, 12, 0],
+					"cubes": [
+						{"origin": [-4.135, 1.785, -2.2], "size": [4.15, 10.81, 4.4], "uv": [1, 1]},
+						{"origin": [-4.39, 8.49, -2.285], "size": [4.42, 4, 4.57], "uv": [21, 1]},
+						{"origin": [-4.495, 1.645, -2.28], "size": [4.87, 1.37, 4.56], "uv": [41, 1]},
+						{"origin": [-4.3, 2.63, -0.18], "size": [0.22, 9.84, 0.36], "uv": [62, 1]}
+					]
+				},
+				{
+					"name": "left_leg",
+					"pivot": [1.9, 12, 0],
+					"cubes": [
+						{"origin": [-0.015, 1.785, -2.2], "size": [4.15, 10.81, 4.4], "uv": [66, 1]},
+						{"origin": [-0.03, 8.49, -2.285], "size": [4.42, 4, 4.57], "uv": [86, 1]},
+						{"origin": [-0.375, 1.645, -2.28], "size": [4.87, 1.37, 4.56], "uv": [106, 1]},
+						{"origin": [4.08, 2.63, -0.18], "size": [0.22, 9.84, 0.36], "uv": [1, 19]}
+					]
+				}
+			]
+		}
+	]
+}

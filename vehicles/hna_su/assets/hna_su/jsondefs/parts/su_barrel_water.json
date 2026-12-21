@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Fire pumper water tank (80 B)",
+  "description": "Pressurized water tank for the PMZ-2 centrifugal fire pump.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "create:fluid_tank:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_barrel",
+  "width": 1.0,
+  "height": 0.75
+ },
+ "interactable": {
+  "interactionType": "barrel",
+  "inventoryUnits": 8.0
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

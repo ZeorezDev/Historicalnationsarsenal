@@ -5,6 +5,8 @@ from pathlib import Path
 import os,sys,shutil,json,subprocess,time
 root=Path.cwd()
 mode=sys.argv[1]
+soviet=mode=='sutransport'   # 0.12.0: the same road trial with a civilian Soviet GAZ-51 from the hna_su pack
+if soviet:mode='transport'
 vehicle=mode in ('transport','public')
 name=sys.argv[2]
 assert name.isalnum()
@@ -16,11 +18,14 @@ shutil.copy(root/'build/naval-test/saves/hna_render_test/level.dat',world)
 (world/'serverconfig/historical_nations_arsenal-crew-server.toml').write_text('catchPercent=100\nnetCycleTicks=100\nexpeditionTicks=500\nfishLimit=3\nboardingAssistSeconds=0\n')
 (folder/'options.txt').write_text('onboardAccessibility:false\ntutorialStep:none\npauseOnLostFocus:false\nguiScale:2\nrenderDistance:7\nnarrator:0\nlang:tr_tr\nmaxFps:40\n')
 (folder/'mods').mkdir()
-shutil.copy(root/'build/libs/hna_german_vehicles-0.11.0.jar',folder/'mods')
+version=next(l.split('=')[1].strip() for l in (root/'gradle.properties').read_text().splitlines() if l.startswith('mod_version='))
+shutil.copy(root/f'build/libs/hna_german_vehicles-{version}.jar',folder/'mods')
+if soviet:shutil.copy(root/f'build/libs/hna_soviet_vehicles-{version}.jar',folder/'mods')
 (folder/'config').mkdir()
 shutil.copy(root/'build/armor-test/config/mtsconfig.json',folder/'config')
 details=json.loads((root/'build/crew-launch.json').read_text())
 vm=[v for v in details['vm'] if v!='-version' and (mode=='transport' or not v.startswith(('-Dhna.crewTransport','-Dhna.vehicletest')))]
+if soviet:vm=[v for v in vm if not v.startswith('-Dhna.vehicletest')]+['-Dhna.vehicletest=hna_su.su_gaz_51@-12,0,0']
 if mode=='recruit':vm.append('-Dhna.recruitTrial=true')
 if mode=='public':vm+=['-Dhna.publicTrial=true','-Dhna.vehicletest=hna_de.de_opel_blitz_bus@-10,4,0;hna_de.de_tiger_i@-16,4,0']
 args=vm+['-XX:ActiveProcessorCount=6','-classpath',details['classpath'],details['main']]+details['arguments']

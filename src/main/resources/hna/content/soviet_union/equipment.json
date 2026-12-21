@@ -1,0 +1,522 @@
+{
+  "items": [
+    {
+      "id": "su_meshok",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Veshmeshok rucksack",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Field storage for personal supplies."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 3,
+        "sound": "equipment.pack"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_meshok.geo.json",
+        "texture": "textures/item/model/su_meshok.png",
+        "blockbench": "art/blockbench/soviet/su_meshok.bbmodel",
+        "animation": "animations/item/su_meshok.animation.json"
+      }
+    },
+    {
+      "id": "su_pouches",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Twin ammunition pouches",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Field storage for personal supplies."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 1,
+        "sound": "equipment.pack"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_pouches.geo.json",
+        "texture": "textures/item/model/su_pouches.png",
+        "blockbench": "art/blockbench/soviet/su_pouches.bbmodel",
+        "animation": "animations/item/su_pouches.animation.json"
+      }
+    },
+    {
+      "id": "su_flask",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Canvas-covered canteen",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Water ration in a canvas cover."
+      },
+      "gameplay": {
+        "function": "canteen",
+        "durability": 8,
+        "food": 1,
+        "saturation": 0.6
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_flask.geo.json",
+        "texture": "textures/item/model/su_flask.png",
+        "blockbench": "art/blockbench/soviet/su_flask.bbmodel",
+        "animation": "animations/item/su_flask.animation.json"
+      }
+    },
+    {
+      "id": "su_field_bag",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Officer’s map case",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Field storage for personal supplies."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 1,
+        "sound": "equipment.pack"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_field_bag.geo.json",
+        "texture": "textures/item/model/su_field_bag.png",
+        "blockbench": "art/blockbench/soviet/su_field_bag.bbmodel",
+        "animation": "animations/item/su_field_bag.animation.json"
+      }
+    },
+    {
+      "id": "su_binoculars",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Field binoculars",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Optical aid for observers."
+      },
+      "gameplay": {
+        "function": "binoculars",
+        "zoom": 0.2,
+        "sound": "equipment.binoculars"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_binoculars.geo.json",
+        "texture": "textures/item/model/su_binoculars.png",
+        "blockbench": "art/blockbench/soviet/su_binoculars.bbmodel",
+        "animation": "animations/item/su_binoculars.animation.json"
+      }
+    },
+    {
+      "id": "su_spade",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Infantry entrenching spade",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Short field tool carried with the infantry kit."
+      },
+      "gameplay": {
+        "function": "shovel",
+        "durability": 300,
+        "speed": 5.0,
+        "attack_bonus": 1.5,
+        "tier": 2
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_spade.geo.json",
+        "texture": "textures/item/model/su_spade.png",
+        "blockbench": "art/blockbench/soviet/su_spade.bbmodel",
+        "animation": "animations/item/su_spade.animation.json"
+      }
+    },
+    {
+      "id": "su_medical",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Orderly’s medical satchel",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Field care for wounded personnel."
+      },
+      "gameplay": {
+        "function": "medical_kit",
+        "durability": 16,
+        "heal": 6,
+        "regeneration_ticks": 100,
+        "cooldown": 100,
+        "sound": "equipment.bandage"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_medical.geo.json",
+        "texture": "textures/item/model/su_medical.png",
+        "blockbench": "art/blockbench/soviet/su_medical.bbmodel",
+        "animation": "animations/item/su_medical.animation.json"
+      }
+    },
+    {
+      "id": "su_radio",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Portable field radio",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Wartime radio using the national field call network."
+      },
+      "gameplay": {
+        "function": "field_telephone",
+        "cooldown": 200,
+        "sound": "equipment.telephone"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_radio.geo.json",
+        "texture": "textures/item/model/su_radio.png",
+        "blockbench": "art/blockbench/soviet/su_radio.bbmodel",
+        "animation": "animations/item/su_radio.animation.json"
+      }
+    },
+    {
+      "id": "su_tools",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Field maintenance roll",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Maintenance supplies for field repairs."
+      },
+      "gameplay": {
+        "function": "toolkit",
+        "durability": 32,
+        "repair": 150,
+        "cooldown": 40,
+        "sound": "equipment.toolkit"
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_tools.geo.json",
+        "texture": "textures/item/model/su_tools.png",
+        "blockbench": "art/blockbench/soviet/su_tools.bbmodel",
+        "animation": "animations/item/su_tools.animation.json"
+      }
+    },
+    {
+      "id": "su_rifle_ammo",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Rifle supply box",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Abstract ammunition for Soviet equipment."
+      },
+      "gameplay": {
+        "function": "ammunition",
+        "stack": 64
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_rifle_ammo.geo.json",
+        "texture": "textures/item/model/su_rifle_ammo.png",
+        "blockbench": "art/blockbench/soviet/su_rifle_ammo.bbmodel",
+        "animation": "animations/item/su_rifle_ammo.animation.json"
+      }
+    },
+    {
+      "id": "su_pistol_ammo",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Light supply box",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Abstract ammunition for Soviet equipment."
+      },
+      "gameplay": {
+        "function": "ammunition",
+        "stack": 64
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_pistol_ammo.geo.json",
+        "texture": "textures/item/model/su_pistol_ammo.png",
+        "blockbench": "art/blockbench/soviet/su_pistol_ammo.bbmodel",
+        "animation": "animations/item/su_pistol_ammo.animation.json"
+      }
+    },
+    {
+      "id": "su_service_ammo",
+      "country": "soviet_union",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Postwar supply box",
+      "availability": {
+        "introduced": "1949-06-18",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Abstract ammunition for Soviet equipment."
+      },
+      "gameplay": {
+        "function": "ammunition",
+        "stack": 64
+      },
+      "references": [
+        {
+          "title": "Original Uniforms and Gear - Soviet Reenacting",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/original-kit-setups/"
+        },
+        {
+          "title": "70th Guards Impression Guide, RKKA 1943-1945",
+          "institution": "istochnik.us",
+          "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_service_ammo.geo.json",
+        "texture": "textures/item/model/su_service_ammo.png",
+        "blockbench": "art/blockbench/soviet/su_service_ammo.bbmodel",
+        "animation": "animations/item/su_service_ammo.animation.json"
+      }
+    }
+  ]
+}

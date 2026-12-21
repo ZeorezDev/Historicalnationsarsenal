@@ -10,3 +10,7 @@ libs/*.jar
 .idea/
 *.iml
 out/
+
+# Python bytecode from the pack generators
+__pycache__/
+*.pyc

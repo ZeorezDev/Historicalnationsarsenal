@@ -1,0 +1,39 @@
+{
+ "general": {
+  "name": "GAZ-11 / GAZ-51 3.48 l six-cylinder engine (70-76 hp)",
+  "description": "Smooth inline-six petrol engine powering the GAZ-11-73, GAZ-61, GAZ-51 and GAZ-63.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:11",
+    "create:precision_mechanism:0:2"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 55,
+  "shiftSpeed": 21,
+  "maxRPM": 3400,
+  "idleRPM": 620,
+  "startRPM": 460,
+  "stallRPM": 350,
+  "fuelConsumption": 1.15,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -5.6,
+   0,
+   5.4,
+   3.2,
+   1.9,
+   1.0
+  ],
+  "clutchTime": 11
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

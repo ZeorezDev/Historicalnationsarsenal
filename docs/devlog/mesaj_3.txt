@@ -1,0 +1,7 @@
+## :anchor: Mürettebat, Lojistik ve Balıkçılık
+- NPC işçiler ve askerler gemi, araç ve uçaklara mürettebat olarak atanabiliyor. `K` tuşuyla mürettebat paneli açılıyor.
+- Mürettebat kapıları açarak ve engelleri aşarak araca kendi yürüyerek biniyor.
+- Haritadan rota çizilebiliyor: duraklar, yükleme ve boşaltma, tekrarlanan seferler.
+- Belediye ve devlet otobüs ve feribot hatları kurabiliyor. Bilet geliri hazineye gidiyor.
+- Ticari balıkçılık: trol teknesi av sahasına gidiyor, ağ atıyor, limana dönüp avı depoya boşaltıyor. Balıklar şehrin gıda deposunu besliyor.
+- Aşırı avlanan sahalar zamanla yenileniyor.

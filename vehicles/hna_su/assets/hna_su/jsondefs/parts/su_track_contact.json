@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "Crawler track contact roller",
+  "description": "Internal ground-contact assembly for tracked Soviet agricultural and industrial crawlers.",
+  "stackSize": 8,
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "create:iron_sheet:0:4"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel"
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.38,
+  "height": 0.88,
+  "flatHeight": 0.88,
+  "climbHeight": 0.88,
+  "motiveFriction": 1.3,
+  "lateralFriction": 1.05,
+  "canGoFlat": false,
+  "frictionModifiers": {
+   "dirt": 1.15,
+   "dirt_wet": 1.08,
+   "grass": 1.12,
+   "gravel": 1.05,
+   "sand": 1.0,
+   "sand_wet": 0.98,
+   "snow": 1.02,
+   "ice": 0.56,
+   "clay": 1.1
+  }
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

@@ -10,6 +10,8 @@ import java.lang.reflect.Field;
 import java.util.*;
 
 final class Road implements Vehicle {
+    /** Ground vehicle packs NPC crews may drive: German (v0.9) and Soviet (v0.12). */
+    static final Set<String> PACKS=Set.of("hna_de","hna_su");
     private static final Field LINK;
     static {
         try{LINK=BuilderEntityExisting.class.getDeclaredField("entity");LINK.setAccessible(true);}
@@ -17,7 +19,7 @@ final class Road implements Vehicle {
     }
     static Vehicle find(Entity e){
         if(e instanceof BuilderEntityExisting b)try {
-            if(LINK.get(b) instanceof EntityVehicleF_Physics v && v.definition.packID.equals("hna_de")){
+            if(LINK.get(b) instanceof EntityVehicleF_Physics v && PACKS.contains(v.definition.packID)){
                 Road r=new Road(b,v);
                 if(!r.seats.isEmpty() && r.seats.get(0).placementDefinition.isController)return r;
             }
@@ -34,7 +36,9 @@ final class Road implements Vehicle {
     }
     public Entity body(){return body;}
     public UUID id(){return car.uniqueUUID;}
-    public boolean military(){return car.definition.systemName.matches("de_(pz_.*|tiger.*|panther.*|stug.*|251_.*|vw_type82|horch_901|bmw_r75)");}
+    public boolean military(){return car.definition.systemName.matches("de_(pz_.*|tiger.*|panther.*|stug.*|251_.*|vw_type82|horch_901|bmw_r75)"
+        +"|su_(gaz_m1_nkvd|gaz_61|gaz_aa|gaz_mm|gaz_aaa|gaz_55|gaz_aaa_prm|gaz_63|zis_5|zis_6|zis_6_bz35|yag_10|zis_151|studebaker_us6"
+        +"|gaz_64|gaz_67|gaz_67b|kommunar|s_60|s_65|pmz_a750_sidecar|tiz_am600_sidecar|m72|m72_sidecar)");}
     public List<String> roles(){
         var tank=dev.zeorez.historicalnationsarsenal.vehicle.TankSpecs.get(car.definition.systemName);
         return seats.stream().map(s->{
@@ -71,7 +75,7 @@ final class Road implements Vehicle {
     public void leave(Mob e,int i){if(aboard(e,i))seats.get(i).removeRider();}
     public net.minecraftforge.items.IItemHandler hold(){
         for(Object p:car.allParts)if(p instanceof PartInteractable part&&part.inventory!=null
-            &&part.definition.systemName.startsWith("de_storage"))return TruckHold.of(part.inventory);
+            &&(part.definition.systemName.startsWith("de_storage")||part.definition.systemName.startsWith("su_storage")))return TruckHold.of(part.inventory);
         return null;
     }
     public double fuel(){return car.fuelTank.getFluidLevel();}

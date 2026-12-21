@@ -1,0 +1,39 @@
+{
+ "general": {
+  "name": "YaAZ-204D two-stroke diesel-electric powerpack (110 hp)",
+  "description": "Four-cylinder Yaroslavl two-stroke diesel driving the ZIS-154 electric traction generator.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:16",
+    "create:precision_mechanism:0:3"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 68,
+  "shiftSpeed": 16,
+  "maxRPM": 2400,
+  "idleRPM": 550,
+  "startRPM": 400,
+  "stallRPM": 290,
+  "fuelConsumption": 1.35,
+  "fuelType": "diesel",
+  "gearRatios": [
+   -5.2,
+   0,
+   5.0,
+   2.8,
+   1.6,
+   1.0
+  ],
+  "clutchTime": 8
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

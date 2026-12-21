@@ -1,0 +1,20 @@
+# :classical_building: Hearts Of Steel II - Devlog
+
+## :scroll: Historical Nations Core - Devlet ve Şehir Sistemi
+- Sıfırdan Forge 1.20.1 altyapısıyla, Towny örnek alınarak yerli bir şehir ve devlet modu geliştirildi.
+- Şehir ve devlet kurma, vatandaşlık, davetler, belediye başkanlığı, arsalar ve 3 boyutlu alt parseller eklendi.
+- Şehir, devlet kurma ve toprak alma altın külçesiyle yapılıyor.
+- Oyuncu cüzdanı, belediye bankası ve devlet hazinesi eklendi. Devletler kendi parasını basabiliyor, kur ve enflasyon hesaplanıyor.
+- Uluslararası ticaret, gümrük vergisi ve ambargo eklendi.
+- `M` tuşuyla açılan etkileşimli Siyasi Dünya Haritası: 1:500 Dünya haritası, devlet ve şehir sınırları, şehir arama, savaş ve sanayi modları.
+- Şehirler gerçek dünya yerleşimlerine bağlanıyor. Yöneticiler şehirleri puanlayıp yıldız ve gelişim seviyesi veriyor.
+- Bayrak Savaşı: savaş ilanı, ittifaklar, hafta sonu savaş saatleri, çit dikerek toprak ele geçirme ve barış antlaşmasıyla ilhak.
+- 9 ideoloji, siyasi partiler ve seçimler. Oylar oy kabininde kâğıt pusula, EVET mührü ve sandıkla veriliyor.
+- Parlamento, anayasa, koalisyon, bakanlıklar, yasalar ve referandumlar eklendi.
+- Ticaret arsalarında sandıklı oyuncu dükkânları eklendi.
+- Create ile sanayi: fabrika kurma, çalışanlar, maaşlar ve üretim istatistikleri.
+- 1 Ocak 1936'dan başlayan tarihsel takvim, sağ üstte tarih göstergesi ve olayları kaydeden Dünya Kroniği.
+- Şehre girerken Towny tarzı sınır bildirimleri.
+- Partiler kendi logosunu ve rengini seçebiliyor. Şehirler ve devletler kendi bayrağını yükleyebiliyor.
+- Yaşayan şehirler: NPC vatandaşlar, konut, gıda deposu ve göç. Vatandaşlar Workers ile işçi olarak işe alınabiliyor.
+- Askerî sistem: seferberlik yasaları, insan gücü ve vatandaşların Recruits askerlerine dönüştürülmesi. Askerler devlet savaşlarına göre dost ve düşmanı tanıyor.

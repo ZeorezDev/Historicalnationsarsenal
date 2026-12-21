@@ -1,0 +1,492 @@
+{
+  "su_nagant": [
+    "iron_ingot",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "su_tt33": [
+    "iron_ingot",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "su_mosin30": [
+    "iron_ingot",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "su_mosin38": [
+    "iron_ingot",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "su_mosin44": [
+    "iron_ingot",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "su_avs36": [
+    "iron_ingot",
+    "shaft",
+    "MILITARY"
+  ],
+  "su_svt38": [
+    "copper_ingot",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "su_svt40": [
+    "copper_ingot",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "su_sks": [
+    "copper_ingot",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "su_ppd34": [
+    "copper_ingot",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "su_ppd40": [
+    "copper_ingot",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "su_ppsh41": [
+    "copper_ingot",
+    "shaft",
+    "MILITARY"
+  ],
+  "su_pps42": [
+    "gold_ingot",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "su_pps43": [
+    "gold_ingot",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "su_dp27": [
+    "gold_ingot",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "su_dpm": [
+    "gold_ingot",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "su_dt29": [
+    "gold_ingot",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "su_maxim": [
+    "gold_ingot",
+    "shaft",
+    "MILITARY"
+  ],
+  "su_ds39": [
+    "iron_nugget",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "su_sg43": [
+    "iron_nugget",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "su_dshk": [
+    "iron_nugget",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "su_rp46": [
+    "iron_nugget",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "su_rpd": [
+    "iron_nugget",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "su_ak47": [
+    "iron_nugget",
+    "shaft",
+    "MILITARY"
+  ],
+  "su_meshok": [
+    "gold_nugget",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "su_pouches": [
+    "gold_nugget",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "su_flask": [
+    "gold_nugget",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "su_field_bag": [
+    "gold_nugget",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "su_binoculars": [
+    "gold_nugget",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "su_spade": [
+    "gold_nugget",
+    "shaft",
+    "MILITARY"
+  ],
+  "su_medical": [
+    "chain",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "su_radio": [
+    "chain",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "su_tools": [
+    "chain",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "su_rifle_ammo": [
+    "chain",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "su_pistol_ammo": [
+    "chain",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "su_service_ammo": [
+    "chain",
+    "shaft",
+    "MILITARY"
+  ],
+  "su_pilotka": [
+    "green_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_budenovka": [
+    "green_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_border_hood": [
+    "green_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_visor": [
+    "green_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_border_cap": [
+    "green_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_general_cap": [
+    "green_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_ushanka": [
+    "brown_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_ssh36": [
+    "brown_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_ssh39": [
+    "brown_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_ssh40": [
+    "brown_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_tank_helmet": [
+    "brown_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_flight_helmet": [
+    "brown_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_navy_cap": [
+    "lime_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_gas_mask": [
+    "lime_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_gym35": [
+    "lime_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_summer35": [
+    "lime_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_officer35": [
+    "lime_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_general40": [
+    "lime_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_greatcoat": [
+    "blue_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_tank_suit": [
+    "blue_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_flight": [
+    "blue_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_sailor": [
+    "blue_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_marine": [
+    "blue_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_artillery": [
+    "blue_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_engineer": [
+    "cyan_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_medic": [
+    "cyan_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_padded": [
+    "cyan_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_scout": [
+    "cyan_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_border": [
+    "cyan_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_gym43": [
+    "cyan_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_officer43": [
+    "red_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_parade45": [
+    "red_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_army46": [
+    "red_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_sn42": [
+    "red_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_breeches": [
+    "red_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_officer_legs": [
+    "red_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_crew_legs": [
+    "gray_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_navy_legs": [
+    "gray_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_winter_legs": [
+    "gray_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_boots": [
+    "gray_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_valenki": [
+    "gray_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_worker_cap": [
+    "gray_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_miner_cap": [
+    "black_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_rail_cap": [
+    "black_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_nurse_cap": [
+    "black_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_civil_hat": [
+    "black_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_factory": [
+    "black_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_miner": [
+    "black_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_farmer": [
+    "white_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_railway": [
+    "white_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_builder": [
+    "white_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_fisher": [
+    "white_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_merchant": [
+    "white_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_official": [
+    "white_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_doctor": [
+    "yellow_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_nurse": [
+    "yellow_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "su_citizen": [
+    "yellow_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "su_civil_winter": [
+    "yellow_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "su_work_legs": [
+    "yellow_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "su_civil_legs": [
+    "yellow_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "su_work_boots": [
+    "light_gray_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "su_shoes": [
+    "light_gray_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ]
+}

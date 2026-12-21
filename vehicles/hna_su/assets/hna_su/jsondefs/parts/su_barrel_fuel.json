@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Fuel tanker cistern (160 B)",
+  "description": "3,200 l-class aviation and motor fuel cistern. Supplies nearby vehicles with stored fuel.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "create:fluid_tank:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_barrel",
+  "width": 1.2,
+  "height": 0.9
+ },
+ "interactable": {
+  "interactionType": "barrel",
+  "inventoryUnits": 16.0
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

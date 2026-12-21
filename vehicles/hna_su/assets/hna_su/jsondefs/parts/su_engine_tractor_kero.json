@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "Soviet agricultural carburetted tractor engine (22-60 hp)",
+  "description": "Slow-revving heavy-flywheel four-cylinder tractor engine (STZ-1, Universal-2, STZ-3, Kommunar, S-60).",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:12",
+    "create:precision_mechanism:0:1"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 48,
+  "shiftSpeed": 24,
+  "maxRPM": 2200,
+  "idleRPM": 480,
+  "startRPM": 360,
+  "stallRPM": 260,
+  "fuelConsumption": 1.05,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -6.5,
+   0,
+   6.8,
+   4.4,
+   2.8,
+   1.7,
+   1.0
+  ],
+  "clutchTime": 13
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

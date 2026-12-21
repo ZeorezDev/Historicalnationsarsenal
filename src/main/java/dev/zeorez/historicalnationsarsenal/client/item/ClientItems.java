@@ -18,6 +18,18 @@ public final class ClientItems {
             @Override public BlockEntityWithoutLevelRenderer getCustomRenderer() { return HnaItemRenderer.INSTANCE; }
 
             @Override
+            public boolean applyForgeHandTransform(com.mojang.blaze3d.vertex.PoseStack pose,
+                    net.minecraft.client.player.LocalPlayer player, net.minecraft.world.entity.HumanoidArm arm,
+                    ItemStack stack, float partialTick, float equip, float swing) {
+                if (item.definition().country().equals("soviet_union") && arm == player.getMainArm()) {
+                    float blend = dev.zeorez.historicalnationsarsenal.client.HnaClientForgeEvents.aim(partialTick);
+                    int side = arm == net.minecraft.world.entity.HumanoidArm.RIGHT ? 1 : -1;
+                    pose.translate(-side * .39 * blend, .17 * blend, -.04 * blend);
+                }
+                return false; // Continue vanilla hand motion and the shared BEWLR animation.
+            }
+
+            @Override
             public HumanoidModel.ArmPose getArmPose(LivingEntity entity, InteractionHand hand, ItemStack stack) {
                 if (item.type().equals("grenade")) return HumanoidModel.ArmPose.ITEM;
                 if (item.twoHanded()) return HumanoidModel.ArmPose.CROSSBOW_HOLD;

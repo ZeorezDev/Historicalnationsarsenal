@@ -1,0 +1,16 @@
+## :crossed_swords: Historical Nations Arsenal - Teçhizat
+- Tarihî teçhizatın tarihlere ve ülkelere bağlı olduğu ayrı bir mod geliştirildi. Devletler bir teçhizat profili seçiyor.
+- Almanya için 27 takımda 67 kıyafet: asker, subay, tank mürettebatı, Luftwaffe, denizci, polis, sivil ve işçi kıyafetleri.
+- 10 silah: Kar98k, Gewehr 43, P08, P38, MP 40, MG 34, MG 42, StG 44, Panzerfaust ve el bombası. Ayrıca mermiler, dürbün, telefon, sırt çantası, matara ve sıhhiye çantası.
+- Silahların ateş etme ve şarjör değiştirme animasyonları var. Hasar şehir korumalarına ve savaş kurallarına uyuyor.
+- Recruits askerleri HNA silahlarını kullanıyor, sırt çantalarından mermi alıyor ve birbirini iyileştiriyor.
+- 1936–1945 arası 15 hazır asker teçhizatı: tüfekçi, makineli tüfekçi, sıhhiyeci, dağ birliği, kış birliği ve daha fazlası.
+- Teknoloji ağacı ve devletler arası üretim lisansları.
+- Create fabrikalarında teçhizat üretimi.
+
+## :red_car: Araçlar, Uçaklar ve Gemiler
+- Immersive Vehicles için Alman araç paketi: Kübelwagen, Opel Blitz kamyon, ambulans ve otobüs, Mercedes, sepetli motosiklet, traktör ve daha fazlası.
+- 9 tank: Panzer I'den Tiger II'ye. Dönen taret, gerçek mermi, zırh açıları, sekme ve tatbikat atışı var.
+- 28 Alman uçağı: Bf 109, Bf 110, Ar 234 ve daha fazlası. Hareketli kanat yüzeyleri ve hangar sistemiyle geliyor.
+- 32 Alman gemisi: savaş gemileri, denizaltılar, feribot ve balıkçı teknesi. Üzerinde yürünebilen güverteler ve dönen taretler var.
+- Araçlar Create fabrikalarında montaj kitlerinden üretiliyor. Sahiplik şehir veya devlete devredilebiliyor.

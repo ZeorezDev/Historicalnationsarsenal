@@ -1,0 +1,39 @@
+{
+ "general": {
+  "name": "GAZ-M 3.28 l four-cylinder engine (50-54 hp)",
+  "description": "Upgraded 50 hp Gorky four-cylinder petrol engine used in the GAZ-M1, GAZ-MM, GAZ-64 and GAZ-67.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:9",
+    "create:precision_mechanism:0:1"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 48,
+  "shiftSpeed": 20,
+  "maxRPM": 3100,
+  "idleRPM": 600,
+  "startRPM": 450,
+  "stallRPM": 340,
+  "fuelConsumption": 0.92,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -4.8,
+   0,
+   4.5,
+   2.6,
+   1.55,
+   1.0
+  ],
+  "clutchTime": 10
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

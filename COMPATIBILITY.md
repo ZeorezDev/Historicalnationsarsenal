@@ -1,5 +1,9 @@
 # Arsenal compatibility
 
+## 0.12.0 · Soviet vehicle pack
+
+Install `hna_soviet_vehicles-0.12.0.jar` beside `historical_nations_arsenal-0.12.0.jar` on both client and server, with Immersive Vehicles (MTS) 23.0.0. It is a code-free MTS content pack (modId `hna_su`, one empty entry point) and can sit next to the German pack. Without it the Soviet assembly kits still exist, but no Soviet MTS vehicle can be built. Forge 47.4.28, Java 17, Create 6.0.8 (the recipes use Create 6 items such as seats, chain conveyor and mechanical plough), HNC 14.2.1, Workers 2.1.0 and Recruits 1.15.2 are unchanged from 0.11.0. NPC crews can drive `hna_su` vehicles through the existing road adapter. Remove any `-dev` vehicle pack from an instance before adding the release jars: two jars with the same modId stop Forge.
+
 ## 0.11.0 · Protocol 10
 
 Use matching builds on both sides. Forge 47.4.28, Java 17.0.12, HNC 14.2.1, OPaC 0.33.0, Workers 1.7.9.1, Recruits 1.15.2, MTS 23.0.0 and Immersive Aircraft 1.4.1. No dependency is bundled. HNC must supply actual registered citizen records. Workers retain their native owner and active job. Soldier checks read PopulationMilitary, MilitaryData and command authority. Install the HNA aviation companion for the pilot adapter and the German vehicle pack for road vehicles.

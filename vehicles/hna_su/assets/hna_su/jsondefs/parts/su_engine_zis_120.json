@@ -1,0 +1,40 @@
+{
+ "general": {
+  "name": "ZIS-120 / ZIS-121 5.55 l six-cylinder engine (90-95 hp)",
+  "description": "Postwar uprated ZIS inline-six petrol engine of the ZIS-150, ZIS-151 and ZIS-155.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": false,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:14",
+    "create:precision_mechanism:0:2"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 62,
+  "shiftSpeed": 23,
+  "maxRPM": 2900,
+  "idleRPM": 560,
+  "startRPM": 420,
+  "stallRPM": 310,
+  "fuelConsumption": 1.55,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -6.2,
+   0,
+   6.2,
+   3.6,
+   2.0,
+   1.35,
+   1.0
+  ],
+  "clutchTime": 12
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

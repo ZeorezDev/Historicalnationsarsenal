@@ -1,0 +1,389 @@
+{
+ "definitions": [
+  {
+   "subName": "",
+   "name": "PMZ-A-750",
+   "extraMaterialLists": [
+    []
+   ]
+  }
+ ],
+ "general": {
+  "description": "Soviet heavy motorcycle. Seats a rider and a pillion.",
+  "materialLists": [
+   [
+    "historical_nations_arsenal:su_pmz_a750:0:1"
+   ]
+  ],
+  "stackSize": 1,
+  "health": 45
+ },
+ "motorized": {
+  "isRearWheelDrive": true,
+  "axleRatio": 4.6,
+  "emptyMass": 330,
+  "fuelCapacity": 22000,
+  "defaultFuelQty": 0,
+  "hasHeadlights": true,
+  "hasRunningLights": true,
+  "brakingFactor": 1.0,
+  "hasOpenTop": true
+ },
+ "parts": [
+  {
+   "pos": [
+    0,
+    0.34,
+    0.735
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_wheel_moto",
+   "minValue": 0.612,
+   "maxValue": 0.748,
+   "turnsWithSteer": true
+  },
+  {
+   "pos": [
+    0,
+    0.34,
+    -0.715
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_wheel_moto",
+   "minValue": 0.612,
+   "maxValue": 0.748
+  },
+  {
+   "pos": [
+    0,
+    0.42,
+    0.1
+   ],
+   "types": [
+    "engine_car"
+   ],
+   "defaultPart": "hna_su:su_engine_moto_twin",
+   "minValue": 0.01,
+   "maxValue": 5.0,
+   "isPermanent": false,
+   "linkedParts": [
+    2
+   ]
+  },
+  {
+   "pos": [
+    0,
+    0.84,
+    -0.24
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_su:su_seat_compact",
+   "isPermanent": true,
+   "isController": true,
+   "dismountPos": [
+    0.85,
+    0.3,
+    -0.24
+   ]
+  },
+  {
+   "pos": [
+    0,
+    0.89,
+    -0.5475
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_su:su_seat_compact",
+   "isPermanent": true,
+   "dismountPos": [
+    0.85,
+    0.3,
+    -0.7
+   ]
+  }
+ ],
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "block",
+    "entity",
+    "attack",
+    "click"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      0.6,
+      0.615
+     ],
+     "width": 0.8,
+     "height": 1.0
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block",
+    "entity",
+    "attack"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      0.6,
+      -0.615
+     ],
+     "width": 0.8,
+     "height": 1.0
+    },
+    {
+     "pos": [
+      0,
+      0.6,
+      0.0
+     ],
+     "width": 0.8,
+     "height": 1.0
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "animatedObjects": [
+   {
+    "objectName": "$steering_wheel",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "rudder",
+      "centerPoint": [
+       0,
+       0.96,
+       0.4259
+      ],
+      "axis": [
+       0,
+       0.9063,
+       -0.4226
+      ]
+     }
+    ]
+   }
+  ],
+  "lightObjects": [
+   {
+    "objectName": "&headlight_c",
+    "color": "#fff1c8",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       0,
+       0.9,
+       0.6459
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 12.0
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_c",
+    "color": "#b82018",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&brakelight_c",
+    "color": "#ff2a1a",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "brake",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "clampMin": 0.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ],
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     -0.17,
+     0.31,
+     -0.985
+    ],
+    "initialVelocity": [
+     0.0,
+     -0.05,
+     -0.25
+    ],
+    "scale": 0.22,
+    "toScale": 0.44,
+    "transparency": 0.3,
+    "toTransparency": 0.01,
+    "duration": 18,
+    "quantity": 1,
+    "color": "#7d8084",
+    "toColor": "#b8bcc0",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "spawningAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ],
+  "sounds": [
+   {
+    "name": "hna_su:engine_gas_start",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_starter_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_starter_1",
+      "axis": [
+       0,
+       0.85,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "name": "hna_su:engine_gas_run",
+    "looping": true,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent_1",
+      "axis": [
+       0,
+       0.45,
+       0
+      ],
+      "offset": 0.55
+     }
+    ],
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent_1",
+      "axis": [
+       0,
+       0.65,
+       0
+      ],
+      "offset": 0.72
+     }
+    ]
+   },
+   {
+    "name": "hna_su:engine_gas_stop",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 0.0,
+      "clampMax": 0.0,
+      "reverseDelay": 1
+     }
+    ]
+   },
+   {
+    "name": "hna_su:horn_moto",
+    "looping": true,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "horn",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "horn",
+      "axis": [
+       0,
+       1.0,
+       0
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

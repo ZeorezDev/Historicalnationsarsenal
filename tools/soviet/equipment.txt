@@ -1,0 +1,12 @@
+meshok 1936 tornister Veshmeshok rucksack|Veşmeşok sırt çantası
+pouches 1936 cartridge_pouches Twin ammunition pouches|İkili mühimmat çantası
+flask 1936 canteen Canvas-covered canteen|Bez kılıflı matara
+field_bag 1936 bread_bag Officer’s map case|Subay harita çantası
+binoculars 1936 binoculars Field binoculars|Sahra dürbünü
+spade 1936 field_spade Infantry entrenching spade|Piyade siper küreği
+medical 1936 medical_bag Orderly’s medical satchel|Sıhhiye çantası
+radio 1942 field_telephone Portable field radio|Taşınabilir sahra telsizi
+tools 1936 weapon_toolkit Field maintenance roll|Sahra bakım takımı
+rifle_ammo 1936 rifle_ammo Rifle supply box|Tüfek mühimmat kutusu
+pistol_ammo 1936 pistol_ammo Light supply box|Hafif mühimmat kutusu
+service_ammo 1949-06-18 rifle_ammo Postwar supply box|Savaş sonrası mühimmat kutusu

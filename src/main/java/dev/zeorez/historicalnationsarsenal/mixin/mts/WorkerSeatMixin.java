@@ -17,7 +17,7 @@ abstract class WorkerSeatMixin {
     @Inject(method="getSeatOffset",at=@At("RETURN"),cancellable=true)
     private void hna$seat(CallbackInfoReturnable<Double> result){
         if(!(entity instanceof Mob)||!(entity.getVehicle() instanceof BuilderEntityLinkedSeat link)
-            ||!(link.entity instanceof PartSeat seat)||seat.vehicleOn==null||!seat.vehicleOn.definition.packID.equals("hna_de")
+            ||!(link.entity instanceof PartSeat seat)||seat.vehicleOn==null||!(seat.vehicleOn.definition.packID.equals("hna_de")||seat.vehicleOn.definition.packID.equals("hna_su"))
             ||seat.definition.seat.standing)return;
         var id=ForgeRegistries.ENTITY_TYPES.getKey(entity.getType());
         if(id!=null&&(id.getNamespace().equals("workers")||id.getNamespace().equals("recruits")))

@@ -1,0 +1,16 @@
+{
+ "general": {
+  "name": "Built-in Soviet vehicle seat",
+  "description": "Seat modelled into the Soviet vehicle body.",
+  "type": "seat",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:oak_planks:0:1"
+   ]
+  ]
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

@@ -1,0 +1,29 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.su_nurse_cap",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4.305, 30.925, -4.315], "size": [8.61, 1.59, 8.63], "uv": [1, 1]},
+						{"origin": [-4.73, 32.27, -5.04], "size": [9.46, 1.22, 9.52], "pivot": [0, 32.88, -0.28], "rotation": [5, 0, 0], "uv": [38, 1]},
+						{"origin": [-4.785, 33.34, -5.07], "size": [9.57, 0.24, 9.56], "pivot": [0, 33.46, -0.29], "rotation": [5, 0, 0], "uv": [78, 1]},
+						{"origin": [-0.56, 32.09, -5.035], "size": [1.12, 0.42, 0.23], "uv": [119, 1]},
+						{"origin": [-0.235, 31.76, -5.06], "size": [0.47, 1.08, 0.24], "uv": [124, 1]},
+						{"origin": [-0.16, 32.14, -5.14], "size": [0.32, 0.32, 0.12], "uv": [1, 14]}
+					]
+				}
+			]
+		}
+	]
+}

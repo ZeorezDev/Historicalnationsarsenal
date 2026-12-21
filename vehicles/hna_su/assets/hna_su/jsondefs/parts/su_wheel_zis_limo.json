@@ -1,0 +1,53 @@
+{
+ "general": {
+  "name": "7.50-17 ZIS state limousine whitewall wheel",
+  "description": "Heavy seventeen-inch limousine wheel with whitewall trim and ZIS chrome medallion cap.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "minecraft:black_dye:0:2",
+    "minecraft:white_dye:0:1",
+    "create:iron_sheet:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.19,
+  "height": 0.8,
+  "flatHeight": 0.69,
+  "climbHeight": 0.56,
+  "motiveFriction": 0.93,
+  "lateralFriction": 0.89,
+  "frictionModifiers": {
+   "dirt": 0.9,
+   "dirt_wet": 0.62,
+   "grass": 0.84,
+   "gravel": 0.86,
+   "sand": 0.58,
+   "sand_wet": 0.52,
+   "snow": 0.55,
+   "ice": 0.3,
+   "clay": 0.65
+  }
+ }
+}

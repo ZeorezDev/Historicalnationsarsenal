@@ -1,0 +1,1216 @@
+{
+  "items": [
+    {
+      "id": "su_nagant",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Nagant M1895",
+      "availability": {
+        "introduced": "1895",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Service revolver with fluted cylinder."
+      },
+      "gameplay": {
+        "type": "pistol",
+        "trail": true,
+        "ammo": "su_pistol_ammo",
+        "magazine": 8,
+        "damage": 6,
+        "range": 42,
+        "interval": 9,
+        "reload_ticks": 28,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 1.1,
+        "durability": 870,
+        "automatic": false,
+        "sound": "shot.su_pistol",
+        "reload_sound": "reload.pistol"
+      },
+      "references": [
+        {
+          "title": "Nagant m.1895 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/handguns/double-action-revolvers/russia-double-action-revolvers/nagan-obr-1895-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_nagant.geo.json",
+        "texture": "textures/item/model/su_nagant.png",
+        "blockbench": "art/blockbench/soviet/su_nagant.bbmodel",
+        "animation": "animations/item/su_nagant.animation.json"
+      }
+    },
+    {
+      "id": "su_tt33",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Tokarev TT-33",
+      "availability": {
+        "introduced": "1933",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Prewar service pistol with ribbed grips."
+      },
+      "gameplay": {
+        "type": "pistol",
+        "trail": true,
+        "ammo": "su_pistol_ammo",
+        "magazine": 9,
+        "damage": 6,
+        "range": 42,
+        "interval": 9,
+        "reload_ticks": 29,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 1.1,
+        "durability": 877,
+        "automatic": false,
+        "sound": "shot.su_pistol",
+        "reload_sound": "reload.pistol"
+      },
+      "references": [
+        {
+          "title": "Tokarev TT - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/handguns/handguns-en/russia-semi-automatic-pistols/tokarev-tt-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_tt33.geo.json",
+        "texture": "textures/item/model/su_tt33.png",
+        "blockbench": "art/blockbench/soviet/su_tt33.bbmodel",
+        "animation": "animations/item/su_tt33.animation.json"
+      }
+    },
+    {
+      "id": "su_mosin30",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Mosin-Nagant M1891/30",
+      "availability": {
+        "introduced": "1930",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Long infantry rifle of the interwar modernization."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 8,
+        "damage": 13,
+        "range": 96,
+        "interval": 22,
+        "reload_ticks": 52,
+        "spread": 4,
+        "aim_spread": 0.36,
+        "recoil": 4,
+        "durability": 884,
+        "automatic": false,
+        "sound": "shot.su_rifle",
+        "reload_sound": "reload.bolt"
+      },
+      "references": [
+        {
+          "title": "Mosin-Nagant Rifle - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/military-rifles/bolt-action-rifles/russia-bolt-action-rifles/mosin-nagant-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_mosin30.geo.json",
+        "texture": "textures/item/model/su_mosin30.png",
+        "blockbench": "art/blockbench/soviet/su_mosin30.bbmodel",
+        "animation": "animations/item/su_mosin30.animation.json"
+      }
+    },
+    {
+      "id": "su_mosin38",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Mosin-Nagant M1938",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Short carbine without the M1944 folding bayonet."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 6,
+        "damage": 13,
+        "range": 96,
+        "interval": 22,
+        "reload_ticks": 53,
+        "spread": 4,
+        "aim_spread": 0.36,
+        "recoil": 4,
+        "durability": 891,
+        "automatic": false,
+        "sound": "shot.su_rifle",
+        "reload_sound": "reload.bolt"
+      },
+      "references": [
+        {
+          "title": "Mosin-Nagant Rifle - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/military-rifles/bolt-action-rifles/russia-bolt-action-rifles/mosin-nagant-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_mosin38.geo.json",
+        "texture": "textures/item/model/su_mosin38.png",
+        "blockbench": "art/blockbench/soviet/su_mosin38.bbmodel",
+        "animation": "animations/item/su_mosin38.animation.json"
+      }
+    },
+    {
+      "id": "su_mosin44",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Mosin-Nagant M1944",
+      "availability": {
+        "introduced": "1944-01-17",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Late carbine with a folded side bayonet."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 7,
+        "damage": 13,
+        "range": 96,
+        "interval": 22,
+        "reload_ticks": 50,
+        "spread": 4,
+        "aim_spread": 0.36,
+        "recoil": 4,
+        "durability": 898,
+        "automatic": false,
+        "sound": "shot.su_rifle",
+        "reload_sound": "reload.bolt"
+      },
+      "references": [
+        {
+          "title": "Mosin-Nagant Rifle - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/military-rifles/bolt-action-rifles/russia-bolt-action-rifles/mosin-nagant-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_mosin44.geo.json",
+        "texture": "textures/item/model/su_mosin44.png",
+        "blockbench": "art/blockbench/soviet/su_mosin44.bbmodel",
+        "animation": "animations/item/su_mosin44.animation.json"
+      }
+    },
+    {
+      "id": "su_avs36",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Simonov AVS-36",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Early automatic rifle with a distinctive muzzle and curved magazine."
+      },
+      "gameplay": {
+        "type": "assault",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 20,
+        "damage": 8,
+        "range": 72,
+        "interval": 5,
+        "reload_ticks": 45,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.1,
+        "durability": 905,
+        "automatic": true,
+        "sound": "shot.su_assault",
+        "reload_sound": "reload.magazine"
+      },
+      "references": [
+        {
+          "title": "AVS-36 Simonov - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/military-rifles/self-loading-rifles/russia-self-loading-rifles/simonov-avs-36-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_avs36.geo.json",
+        "texture": "textures/item/model/su_avs36.png",
+        "blockbench": "art/blockbench/soviet/su_avs36.bbmodel",
+        "animation": "animations/item/su_avs36.animation.json"
+      }
+    },
+    {
+      "id": "su_svt38",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Tokarev SVT-38",
+      "availability": {
+        "introduced": "1939-02-26",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "First service pattern with a two-piece stock."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 10,
+        "damage": 10,
+        "range": 96,
+        "interval": 10,
+        "reload_ticks": 52,
+        "spread": 4,
+        "aim_spread": 0.36,
+        "recoil": 4,
+        "durability": 912,
+        "automatic": false,
+        "sound": "shot.su_rifle",
+        "reload_sound": "reload.bolt"
+      },
+      "references": [
+        {
+          "title": "SVT-38 SVT-40 Tokarev - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/military-rifles/self-loading-rifles/russia-self-loading-rifles/tokarev-svt-38-svt-40-eng/"
+        },
+        {
+          "title": "Дата 26 февраля 1939 года стала важной вехой в истории отечественного оружия | Военная история России | kskdivniy.ru",
+          "institution": "www.kskdivniy.ru",
+          "url": "https://www.kskdivniy.ru/museum/etot-den-v-istorii/data-26-fevralya-1939-goda-stala-vazhnoy-vehoy-v-istorii-otechestvennogo-oruzhiya/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_svt38.geo.json",
+        "texture": "textures/item/model/su_svt38.png",
+        "blockbench": "art/blockbench/soviet/su_svt38.bbmodel",
+        "animation": "animations/item/su_svt38.animation.json"
+      }
+    },
+    {
+      "id": "su_svt40",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Tokarev SVT-40",
+      "availability": {
+        "introduced": "1940-04-13",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Revised self-loading rifle with a shortened wooden fore-end."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 11,
+        "damage": 10,
+        "range": 96,
+        "interval": 10,
+        "reload_ticks": 53,
+        "spread": 4,
+        "aim_spread": 0.36,
+        "recoil": 4,
+        "durability": 919,
+        "automatic": false,
+        "sound": "shot.su_rifle",
+        "reload_sound": "reload.bolt"
+      },
+      "references": [
+        {
+          "title": "SVT-38 SVT-40 Tokarev - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/military-rifles/self-loading-rifles/russia-self-loading-rifles/tokarev-svt-38-svt-40-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_svt40.geo.json",
+        "texture": "textures/item/model/su_svt40.png",
+        "blockbench": "art/blockbench/soviet/su_svt40.bbmodel",
+        "animation": "animations/item/su_svt40.animation.json"
+      }
+    },
+    {
+      "id": "su_sks",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Simonov SKS",
+      "availability": {
+        "introduced": "1949-06-18",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Postwar service carbine with folding bayonet."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "trail": true,
+        "ammo": "su_service_ammo",
+        "magazine": 12,
+        "damage": 10,
+        "range": 96,
+        "interval": 10,
+        "reload_ticks": 50,
+        "spread": 4,
+        "aim_spread": 0.36,
+        "recoil": 4,
+        "durability": 926,
+        "automatic": false,
+        "sound": "shot.su_rifle",
+        "reload_sound": "reload.bolt"
+      },
+      "references": [
+        {
+          "title": "The Simonov SKS carbine (USSR)",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/military-rifles/self-loading-rifles/russia-self-loading-rifles/simonov-sks-eng/"
+        },
+        {
+          "title": "Post-war rearmament, decree 2611-1033ss",
+          "institution": "Tank Archives",
+          "url": "https://www.tankarchives.com/2020/01/post-war-rearmament.html"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_sks.geo.json",
+        "texture": "textures/item/model/su_sks.png",
+        "blockbench": "art/blockbench/soviet/su_sks.bbmodel",
+        "animation": "animations/item/su_sks.animation.json"
+      }
+    },
+    {
+      "id": "su_ppd34",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Degtyaryov PPD-34",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Early limited-issue pattern with a box magazine."
+      },
+      "gameplay": {
+        "type": "smg",
+        "trail": true,
+        "ammo": "su_pistol_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "range": 52,
+        "interval": 3,
+        "reload_ticks": 39,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 1.3,
+        "durability": 933,
+        "automatic": true,
+        "sound": "shot.su_smg",
+        "reload_sound": "reload.magazine"
+      },
+      "references": [
+        {
+          "title": "PPD-40 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/submachine-guns/russia-submachine-guns/ppd-40-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_ppd34.geo.json",
+        "texture": "textures/item/model/su_ppd34.png",
+        "blockbench": "art/blockbench/soviet/su_ppd34.bbmodel",
+        "animation": "animations/item/su_ppd34.animation.json"
+      }
+    },
+    {
+      "id": "su_ppd40",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Degtyaryov PPD-40",
+      "availability": {
+        "introduced": "1940-02",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Interrupted stock around a drum magazine."
+      },
+      "gameplay": {
+        "type": "smg",
+        "trail": true,
+        "ammo": "su_pistol_ammo",
+        "magazine": 25,
+        "damage": 5,
+        "range": 52,
+        "interval": 3,
+        "reload_ticks": 40,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 1.3,
+        "durability": 940,
+        "automatic": true,
+        "sound": "shot.su_smg",
+        "reload_sound": "reload.magazine"
+      },
+      "references": [
+        {
+          "title": "PPD-40 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/submachine-guns/russia-submachine-guns/ppd-40-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_ppd40.geo.json",
+        "texture": "textures/item/model/su_ppd40.png",
+        "blockbench": "art/blockbench/soviet/su_ppd40.bbmodel",
+        "animation": "animations/item/su_ppd40.animation.json"
+      }
+    },
+    {
+      "id": "su_ppsh41",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Shpagin PPSh-41",
+      "availability": {
+        "introduced": "1940-12-21",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Wartime drum variant with a sloping barrel jacket."
+      },
+      "gameplay": {
+        "type": "smg",
+        "trail": true,
+        "ammo": "su_pistol_ammo",
+        "magazine": 26,
+        "damage": 5,
+        "range": 52,
+        "interval": 3,
+        "reload_ticks": 41,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 1.3,
+        "durability": 947,
+        "automatic": true,
+        "sound": "shot.su_smg",
+        "reload_sound": "reload.magazine"
+      },
+      "references": [
+        {
+          "title": "PPSh-41 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/submachine-guns/russia-submachine-guns/ppsh-41-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_ppsh41.geo.json",
+        "texture": "textures/item/model/su_ppsh41.png",
+        "blockbench": "art/blockbench/soviet/su_ppsh41.bbmodel",
+        "animation": "animations/item/su_ppsh41.animation.json"
+      }
+    },
+    {
+      "id": "su_pps42",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Sudayev PPS-42",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Leningrad pattern with long folding stock."
+      },
+      "gameplay": {
+        "type": "smg",
+        "trail": true,
+        "ammo": "su_pistol_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "range": 52,
+        "interval": 3,
+        "reload_ticks": 38,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 1.3,
+        "durability": 954,
+        "automatic": true,
+        "sound": "shot.su_smg",
+        "reload_sound": "reload.magazine"
+      },
+      "references": [
+        {
+          "title": "PPS-43 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/submachine-guns/russia-submachine-guns/pps-43-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_pps42.geo.json",
+        "texture": "textures/item/model/su_pps42.png",
+        "blockbench": "art/blockbench/soviet/su_pps42.bbmodel",
+        "animation": "animations/item/su_pps42.animation.json"
+      }
+    },
+    {
+      "id": "su_pps43",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Sudayev PPS-43",
+      "availability": {
+        "introduced": "1943-05-20",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Shortened wartime folding-stock pattern."
+      },
+      "gameplay": {
+        "type": "smg",
+        "trail": true,
+        "ammo": "su_pistol_ammo",
+        "magazine": 25,
+        "damage": 5,
+        "range": 52,
+        "interval": 3,
+        "reload_ticks": 39,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 1.3,
+        "durability": 961,
+        "automatic": true,
+        "sound": "shot.su_smg",
+        "reload_sound": "reload.magazine"
+      },
+      "references": [
+        {
+          "title": "PPS-43 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/submachine-guns/russia-submachine-guns/pps-43-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_pps43.geo.json",
+        "texture": "textures/item/model/su_pps43.png",
+        "blockbench": "art/blockbench/soviet/su_pps43.bbmodel",
+        "animation": "animations/item/su_pps43.animation.json"
+      }
+    },
+    {
+      "id": "su_dp27",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Degtyaryov DP-27",
+      "availability": {
+        "introduced": "1927",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Infantry light machine gun with a flat pan."
+      },
+      "gameplay": {
+        "type": "mg",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 38,
+        "damage": 7,
+        "range": 78,
+        "interval": 4,
+        "reload_ticks": 80,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.7,
+        "durability": 968,
+        "automatic": true,
+        "sound": "shot.su_mg",
+        "reload_sound": "reload.belt"
+      },
+      "references": [
+        {
+          "title": "Degtyarov DP DPM RP-46 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/machineguns/russia-machineguns/dp-dpm-rp-46-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_dp27.geo.json",
+        "texture": "textures/item/model/su_dp27.png",
+        "blockbench": "art/blockbench/soviet/su_dp27.bbmodel",
+        "animation": "animations/item/su_dp27.animation.json"
+      }
+    },
+    {
+      "id": "su_dpm",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Degtyaryov DPM",
+      "availability": {
+        "introduced": "1944-10-14",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Revised infantry pattern with separate pistol grip."
+      },
+      "gameplay": {
+        "type": "mg",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "range": 78,
+        "interval": 4,
+        "reload_ticks": 81,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.7,
+        "durability": 975,
+        "automatic": true,
+        "sound": "shot.su_mg",
+        "reload_sound": "reload.belt"
+      },
+      "references": [
+        {
+          "title": "Degtyarov DP DPM RP-46 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/machineguns/russia-machineguns/dp-dpm-rp-46-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_dpm.geo.json",
+        "texture": "textures/item/model/su_dpm.png",
+        "blockbench": "art/blockbench/soviet/su_dpm.bbmodel",
+        "animation": "animations/item/su_dpm.animation.json"
+      }
+    },
+    {
+      "id": "su_dt29",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Degtyaryov DT-29",
+      "availability": {
+        "introduced": "1929",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Armoured crew variant with telescoping stock."
+      },
+      "gameplay": {
+        "type": "mg",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 37,
+        "damage": 7,
+        "range": 78,
+        "interval": 4,
+        "reload_ticks": 78,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.7,
+        "durability": 982,
+        "automatic": true,
+        "sound": "shot.su_mg",
+        "reload_sound": "reload.belt"
+      },
+      "references": [
+        {
+          "title": "7,62-мм танковый пулемет Дегтярева образца 1929 г. (ДТ-29) позднего типа | Ручные пулеметы | Стрелковое оружие | Экспонаты музея | Музей отечественной военной истории | Конноспортивный комплекс «Дивный» | kskdivniy.ru",
+          "institution": "www.kskdivniy.ru",
+          "url": "https://www.kskdivniy.ru/museum/eksponaty/dt-29-pozdnego-tipa/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_dt29.geo.json",
+        "texture": "textures/item/model/su_dt29.png",
+        "blockbench": "art/blockbench/soviet/su_dt29.bbmodel",
+        "animation": "animations/item/su_dt29.animation.json"
+      }
+    },
+    {
+      "id": "su_maxim",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Maxim M1910",
+      "availability": {
+        "introduced": "1910",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Water-jacketed gun on a wheeled carriage, abstracted for hand use."
+      },
+      "gameplay": {
+        "type": "mg",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 38,
+        "damage": 7,
+        "range": 78,
+        "interval": 4,
+        "reload_ticks": 79,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.7,
+        "durability": 989,
+        "automatic": true,
+        "sound": "shot.su_mg",
+        "reload_sound": "reload.belt"
+      },
+      "references": [
+        {
+          "title": "Maxim M1910/30 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/machineguns/russia-machineguns/maksim-m191030-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_maxim.geo.json",
+        "texture": "textures/item/model/su_maxim.png",
+        "blockbench": "art/blockbench/soviet/su_maxim.bbmodel",
+        "animation": "animations/item/su_maxim.animation.json"
+      }
+    },
+    {
+      "id": "su_ds39",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Degtyaryov DS-39",
+      "availability": {
+        "introduced": "1939-09",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Short-lived prewar tripod model with a ribbed barrel."
+      },
+      "gameplay": {
+        "type": "mg",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "range": 78,
+        "interval": 4,
+        "reload_ticks": 80,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.7,
+        "durability": 996,
+        "automatic": true,
+        "sound": "shot.su_mg",
+        "reload_sound": "reload.belt"
+      },
+      "references": [
+        {
+          "title": "Degtyarov DS-39 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/machineguns/russia-machineguns/ds-39-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_ds39.geo.json",
+        "texture": "textures/item/model/su_ds39.png",
+        "blockbench": "art/blockbench/soviet/su_ds39.bbmodel",
+        "animation": "animations/item/su_ds39.animation.json"
+      }
+    },
+    {
+      "id": "su_sg43",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Goryunov SG-43",
+      "availability": {
+        "introduced": "1943-05-15",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Wartime support weapon with carriage and shield."
+      },
+      "gameplay": {
+        "type": "mg",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 37,
+        "damage": 7,
+        "range": 78,
+        "interval": 4,
+        "reload_ticks": 81,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.7,
+        "durability": 1003,
+        "automatic": true,
+        "sound": "shot.su_mg",
+        "reload_sound": "reload.belt"
+      },
+      "references": [
+        {
+          "title": "Gorjunov SG-43 SGM - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/machineguns/russia-machineguns/sg-43-i-sgm-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_sg43.geo.json",
+        "texture": "textures/item/model/su_sg43.png",
+        "blockbench": "art/blockbench/soviet/su_sg43.bbmodel",
+        "animation": "animations/item/su_sg43.animation.json"
+      }
+    },
+    {
+      "id": "su_dshk",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "DShK M1938",
+      "availability": {
+        "introduced": "1939-02-26",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Heavy support model with prominent fins and muzzle."
+      },
+      "gameplay": {
+        "type": "mg",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 38,
+        "damage": 7,
+        "range": 78,
+        "interval": 4,
+        "reload_ticks": 78,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.7,
+        "durability": 1010,
+        "automatic": true,
+        "sound": "shot.su_mg",
+        "reload_sound": "reload.belt"
+      },
+      "references": [
+        {
+          "title": "DShK DShKM 12.7 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/machineguns/russia-machineguns/dshk-i-dshkm-12-7-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_dshk.geo.json",
+        "texture": "textures/item/model/su_dshk.png",
+        "blockbench": "art/blockbench/soviet/su_dshk.bbmodel",
+        "animation": "animations/item/su_dshk.animation.json"
+      }
+    },
+    {
+      "id": "su_rp46",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "RP-46",
+      "availability": {
+        "introduced": "1946",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Postwar company support variant with belt adapter."
+      },
+      "gameplay": {
+        "type": "mg",
+        "trail": true,
+        "ammo": "su_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "range": 78,
+        "interval": 4,
+        "reload_ticks": 79,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.7,
+        "durability": 1017,
+        "automatic": true,
+        "sound": "shot.su_mg",
+        "reload_sound": "reload.belt"
+      },
+      "references": [
+        {
+          "title": "Degtyarov DP DPM RP-46 - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/machineguns/russia-machineguns/dp-dpm-rp-46-eng/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_rp46.geo.json",
+        "texture": "textures/item/model/su_rp46.png",
+        "blockbench": "art/blockbench/soviet/su_rp46.bbmodel",
+        "animation": "animations/item/su_rp46.animation.json"
+      }
+    },
+    {
+      "id": "su_rpd",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Degtyaryov RPD",
+      "availability": {
+        "introduced": "1949-06-18",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Early postwar belt-fed pattern, wider issue followed later."
+      },
+      "gameplay": {
+        "type": "mg",
+        "trail": true,
+        "ammo": "su_service_ammo",
+        "magazine": 37,
+        "damage": 7,
+        "range": 78,
+        "interval": 4,
+        "reload_ticks": 80,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.7,
+        "durability": 1024,
+        "automatic": true,
+        "sound": "shot.su_mg",
+        "reload_sound": "reload.belt"
+      },
+      "references": [
+        {
+          "title": "Degtyarov RPD - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/machineguns/russia-machineguns/rpd-eng/"
+        },
+        {
+          "title": "Post-war rearmament, decree 2611-1033ss",
+          "institution": "Tank Archives",
+          "url": "https://www.tankarchives.com/2020/01/post-war-rearmament.html"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_rpd.geo.json",
+        "texture": "textures/item/model/su_rpd.png",
+        "blockbench": "art/blockbench/soviet/su_rpd.bbmodel",
+        "animation": "animations/item/su_rpd.animation.json"
+      }
+    },
+    {
+      "id": "su_ak47",
+      "country": "soviet_union",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Kalashnikov AK (AK-47)",
+      "availability": {
+        "introduced": "1949-06-18",
+        "periods": [
+          "postwar"
+        ],
+        "note": "First service pattern with wooden furniture, adopted as AK."
+      },
+      "gameplay": {
+        "type": "assault",
+        "trail": true,
+        "ammo": "su_service_ammo",
+        "magazine": 20,
+        "damage": 8,
+        "range": 72,
+        "interval": 5,
+        "reload_ticks": 47,
+        "spread": 4,
+        "aim_spread": 1.1,
+        "recoil": 2.1,
+        "durability": 1031,
+        "automatic": true,
+        "sound": "shot.su_assault",
+        "reload_sound": "reload.magazine"
+      },
+      "references": [
+        {
+          "title": "Kalashnikov AK-47 AK Avtomat Kalashnikova - Modern Firearms",
+          "institution": "modernfirearms.net",
+          "url": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/ak-47-akm-eng/"
+        },
+        {
+          "title": "18 июня 1949 года 7,62-мм автомат Калашникова (АК) принят на вооружение Советской Армии | Военная история России | kskdivniy.ru",
+          "institution": "www.kskdivniy.ru",
+          "url": "https://www.kskdivniy.ru/museum/dayinhistory/18-iyunya-1949-g-7-62-mm-avtomat-kalashnikova-ak-prinyat-na-vooruzhenie-sovetskoy-armii/"
+        },
+        {
+          "title": "Post-war rearmament, decree 2611-1033ss",
+          "institution": "Tank Archives",
+          "url": "https://www.tankarchives.com/2020/01/post-war-rearmament.html"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/su_ak47.geo.json",
+        "texture": "textures/item/model/su_ak47.png",
+        "blockbench": "art/blockbench/soviet/su_ak47.bbmodel",
+        "animation": "animations/item/su_ak47.animation.json"
+      }
+    }
+  ]
+}

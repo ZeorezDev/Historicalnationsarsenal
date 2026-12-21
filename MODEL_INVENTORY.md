@@ -1,5 +1,170 @@
 # Model inventory
 
+## 0.12.0 — Soviet ground vehicles (Blockbench MCP)
+
+Every model was built in a live Blockbench 5.2.4 through Blockbench MCP from a generated spec (`vehicles/specs_su/gen_su_*.py`) by `tools/soviet_vehicles/bb_runner.mjs`, at 1:1 scale (16 px = 1 m). The runner ran fix_z_fighting, pack_uv, create_texture, detail_cubes and check_model; `tools/soviet_vehicles/issues_su.py` reports 0 floating parts and 0 coplanar overlaps for all 49 vehicle models. The 13 wheel models still report coplanar faces inside their hubs. Sources: `art/blockbench/vehicles/su_*.bbmodel`; review renders were written to `build/su_vehicle_reviews/` (not shipped).
+
+| id | cubes | texture | layout |
+|---|---|---|---|
+| su_gaz_a | 225 | 256×512 | car, 4 seats, 4 opening doors |
+| su_gaz_m1 | 259 | 512×512 | car, 4 seats, 4 opening doors |
+| su_gaz_m1_taxi | 262 | 512×512 | car, 4 seats, 4 opening doors |
+| su_gaz_m1_nkvd | 260 | 512×512 | car, 4 seats, 4 opening doors |
+| su_gaz_11_73 | 253 | 512×512 | car, 4 seats, 4 opening doors |
+| su_gaz_61 | 259 | 512×512 | car, 4 seats, 4 opening doors |
+| su_gaz_m20 | 210 | 512×256 | car, 4 seats, 4 opening doors |
+| su_gaz_m20_taxi | 213 | 512×256 | car, 4 seats, 4 opening doors |
+| su_kim_10 | 211 | 256×512 | car, 4 seats, 2 opening doors |
+| su_moskvich_400 | 227 | 256×512 | car, 4 seats, 4 opening doors |
+| su_zis_101 | 290 | 512×512 | car, 6 seats, 4 opening doors |
+| su_zis_110 | 232 | 512×512 | car, 6 seats, 4 opening doors |
+| su_gaz_aa | 231 | 512×512 | truck, 6 seats, 2 opening doors |
+| su_gaz_mm | 222 | 512×512 | truck, 6 seats, 2 opening doors |
+| su_gaz_aaa | 289 | 512×512 | truck, 8 seats, 2 opening doors |
+| su_gaz_55 | 249 | 512×512 | truck, 5 seats, 4 opening doors |
+| su_gaz_aaa_prm | 272 | 512×512 | truck, 3 seats, 4 opening doors |
+| su_gaz_51 | 228 | 512×512 | truck, 6 seats, 2 opening doors |
+| su_gaz_63 | 258 | 512×512 | truck, 6 seats, 2 opening doors |
+| su_zis_5 | 233 | 512×512 | truck, 6 seats, 2 opening doors |
+| su_zis_6 | 266 | 512×512 | truck, 6 seats, 2 opening doors |
+| su_zis_6_bz35 | 274 | 512×1024 | truck, 2 seats, 2 opening doors |
+| su_zis_5_pmz2 | 284 | 512×1024 | truck, 8 seats, 2 opening doors |
+| su_yag_6 | 231 | 512×512 | truck, 6 seats, 2 opening doors |
+| su_yag_10 | 264 | 512×1024 | truck, 6 seats, 2 opening doors |
+| su_zis_150 | 222 | 512×512 | truck, 6 seats, 2 opening doors |
+| su_zis_151 | 269 | 512×1024 | truck, 10 seats, 2 opening doors |
+| su_studebaker_us6 | 282 | 512×1024 | truck, 8 seats, 2 opening doors |
+| su_gaz_03_30 | 221 | 512×512 | bus, 20 seats, 2 opening doors |
+| su_zis_8 | 231 | 1024×512 | bus, 24 seats, 2 opening doors |
+| su_zis_16 | 238 | 1024×1024 | bus, 28 seats, 2 opening doors |
+| su_zis_154 | 284 | 1024×1024 | bus, 32 seats, 3 opening doors |
+| su_zis_155 | 255 | 1024×1024 | bus, 28 seats, 3 opening doors |
+| su_gaz_64 | 215 | 256×512 | jeep, 4 seats, 0 opening doors |
+| su_gaz_67 | 215 | 256×512 | jeep, 4 seats, 0 opening doors |
+| su_gaz_67b | 233 | 256×512 | jeep, 4 seats, 0 opening doors |
+| su_stz_1 | 186 | 256×512 | wheeled_tractor, 1 seats, 0 opening doors |
+| su_universal | 185 | 256×256 | wheeled_tractor, 1 seats, 0 opening doors |
+| su_kommunar | 365 | 512×512 | crawler, 1 seats, 0 opening doors |
+| su_stz_3 | 302 | 512×256 | crawler, 1 seats, 0 opening doors |
+| su_s_60 | 334 | 512×512 | crawler, 1 seats, 0 opening doors |
+| su_s_65 | 353 | 512×512 | crawler, 1 seats, 2 opening doors |
+| su_dt_54 | 323 | 512×256 | crawler, 1 seats, 2 opening doors |
+| su_pmz_a750 | 119 | 128×128 | motorcycle, 2 seats, 0 opening doors |
+| su_pmz_a750_sidecar | 185 | 128×256 | motorcycle, 3 seats, 0 opening doors |
+| su_tiz_am600 | 112 | 128×128 | motorcycle, 2 seats, 0 opening doors |
+| su_tiz_am600_sidecar | 178 | 128×256 | motorcycle, 3 seats, 0 opening doors |
+| su_m72 | 127 | 128×128 | motorcycle, 2 seats, 0 opening doors |
+| su_m72_sidecar | 193 | 128×256 | motorcycle, 3 seats, 0 opening doors |
+
+Animated parts: doors and door glass (`$door_*`, `$window_door_*`), steering wheels or motorcycle forks, crawler road wheels, idlers and sprockets, moving track links and steering clutch levers. Glass objects are named `window*` so MTS renders them translucent. Item icons are 16×16 pixel-art from `art/icons/vehicles/`.
+
+## 0.12.0 — Soviet equipment
+
+98 editable Blockbench projects with embedded original textures, 3,192 cubes and 84 animation clips. The 128 × 128 box UV layout uses 256 × 256 PNGs. The 62 wearables follow HNA humanoid parts. The 36 handheld items have their own idle tracks. Firearms also move the action and feed groups.
+
+[Blockbench MCP source](tools/soviet/blockbench.js) accepts batches of rows from [models.json](tools/soviet/models.json). Run one batch at a time with at most ten rows and the project folders present. The Blockbench session writes projects, geometry, animation and previews. The script uses the repository's Windows location. Run `python tools/soviet/bundle.py` from the project root after export and `python tools/soviet/audit.py` to check files, UV bounds, animation references, faces and rest-pose bounding-box connectivity. This check cannot prove clearance during motion.
+
+| Editable project | Cubes | Bones | Animation clips |
+|---|---:|---:|---|
+| [su_worker_cap](art/blockbench/soviet/su_worker_cap.bbmodel) | 7 | 1 | Humanoid pose |
+| [su_miner_cap](art/blockbench/soviet/su_miner_cap.bbmodel) | 19 | 1 | Humanoid pose |
+| [su_rail_cap](art/blockbench/soviet/su_rail_cap.bbmodel) | 10 | 1 | Humanoid pose |
+| [su_nurse_cap](art/blockbench/soviet/su_nurse_cap.bbmodel) | 6 | 1 | Humanoid pose |
+| [su_civil_hat](art/blockbench/soviet/su_civil_hat.bbmodel) | 10 | 1 | Humanoid pose |
+| [su_factory](art/blockbench/soviet/su_factory.bbmodel) | 16 | 3 | Humanoid pose |
+| [su_miner](art/blockbench/soviet/su_miner.bbmodel) | 16 | 3 | Humanoid pose |
+| [su_farmer](art/blockbench/soviet/su_farmer.bbmodel) | 16 | 3 | Humanoid pose |
+| [su_railway](art/blockbench/soviet/su_railway.bbmodel) | 29 | 3 | Humanoid pose |
+| [su_builder](art/blockbench/soviet/su_builder.bbmodel) | 16 | 3 | Humanoid pose |
+| [su_fisher](art/blockbench/soviet/su_fisher.bbmodel) | 24 | 3 | Humanoid pose |
+| [su_merchant](art/blockbench/soviet/su_merchant.bbmodel) | 20 | 3 | Humanoid pose |
+| [su_official](art/blockbench/soviet/su_official.bbmodel) | 29 | 3 | Humanoid pose |
+| [su_doctor](art/blockbench/soviet/su_doctor.bbmodel) | 20 | 3 | Humanoid pose |
+| [su_nurse](art/blockbench/soviet/su_nurse.bbmodel) | 13 | 3 | Humanoid pose |
+| [su_citizen](art/blockbench/soviet/su_citizen.bbmodel) | 16 | 3 | Humanoid pose |
+| [su_civil_winter](art/blockbench/soviet/su_civil_winter.bbmodel) | 28 | 3 | Humanoid pose |
+| [su_work_legs](art/blockbench/soviet/su_work_legs.bbmodel) | 10 | 2 | Humanoid pose |
+| [su_civil_legs](art/blockbench/soviet/su_civil_legs.bbmodel) | 8 | 2 | Humanoid pose |
+| [su_work_boots](art/blockbench/soviet/su_work_boots.bbmodel) | 10 | 2 | Humanoid pose |
+| [su_shoes](art/blockbench/soviet/su_shoes.bbmodel) | 16 | 2 | Humanoid pose |
+| [su_meshok](art/blockbench/soviet/su_meshok.bbmodel) | 14 | 1 | idle |
+| [su_pouches](art/blockbench/soviet/su_pouches.bbmodel) | 17 | 1 | idle |
+| [su_flask](art/blockbench/soviet/su_flask.bbmodel) | 13 | 1 | idle |
+| [su_field_bag](art/blockbench/soviet/su_field_bag.bbmodel) | 10 | 1 | idle |
+| [su_binoculars](art/blockbench/soviet/su_binoculars.bbmodel) | 78 | 1 | idle |
+| [su_spade](art/blockbench/soviet/su_spade.bbmodel) | 11 | 1 | idle |
+| [su_medical](art/blockbench/soviet/su_medical.bbmodel) | 11 | 1 | idle |
+| [su_radio](art/blockbench/soviet/su_radio.bbmodel) | 35 | 1 | idle |
+| [su_tools](art/blockbench/soviet/su_tools.bbmodel) | 10 | 1 | idle |
+| [su_rifle_ammo](art/blockbench/soviet/su_rifle_ammo.bbmodel) | 11 | 1 | idle |
+| [su_pistol_ammo](art/blockbench/soviet/su_pistol_ammo.bbmodel) | 10 | 1 | idle |
+| [su_service_ammo](art/blockbench/soviet/su_service_ammo.bbmodel) | 12 | 1 | idle |
+| [su_pilotka](art/blockbench/soviet/su_pilotka.bbmodel) | 7 | 1 | Humanoid pose |
+| [su_budenovka](art/blockbench/soviet/su_budenovka.bbmodel) | 13 | 1 | Humanoid pose |
+| [su_border_hood](art/blockbench/soviet/su_border_hood.bbmodel) | 13 | 1 | Humanoid pose |
+| [su_visor](art/blockbench/soviet/su_visor.bbmodel) | 10 | 1 | Humanoid pose |
+| [su_border_cap](art/blockbench/soviet/su_border_cap.bbmodel) | 10 | 1 | Humanoid pose |
+| [su_general_cap](art/blockbench/soviet/su_general_cap.bbmodel) | 10 | 1 | Humanoid pose |
+| [su_ushanka](art/blockbench/soviet/su_ushanka.bbmodel) | 10 | 1 | Humanoid pose |
+| [su_ssh36](art/blockbench/soviet/su_ssh36.bbmodel) | 15 | 1 | Humanoid pose |
+| [su_ssh39](art/blockbench/soviet/su_ssh39.bbmodel) | 11 | 1 | Humanoid pose |
+| [su_ssh40](art/blockbench/soviet/su_ssh40.bbmodel) | 13 | 1 | Humanoid pose |
+| [su_tank_helmet](art/blockbench/soviet/su_tank_helmet.bbmodel) | 43 | 1 | Humanoid pose |
+| [su_flight_helmet](art/blockbench/soviet/su_flight_helmet.bbmodel) | 62 | 1 | Humanoid pose |
+| [su_navy_cap](art/blockbench/soviet/su_navy_cap.bbmodel) | 8 | 1 | Humanoid pose |
+| [su_gas_mask](art/blockbench/soviet/su_gas_mask.bbmodel) | 37 | 1 | Humanoid pose |
+| [su_gym35](art/blockbench/soviet/su_gym35.bbmodel) | 22 | 3 | Humanoid pose |
+| [su_summer35](art/blockbench/soviet/su_summer35.bbmodel) | 22 | 3 | Humanoid pose |
+| [su_officer35](art/blockbench/soviet/su_officer35.bbmodel) | 30 | 3 | Humanoid pose |
+| [su_general40](art/blockbench/soviet/su_general40.bbmodel) | 28 | 3 | Humanoid pose |
+| [su_greatcoat](art/blockbench/soviet/su_greatcoat.bbmodel) | 23 | 3 | Humanoid pose |
+| [su_tank_suit](art/blockbench/soviet/su_tank_suit.bbmodel) | 19 | 3 | Humanoid pose |
+| [su_flight](art/blockbench/soviet/su_flight.bbmodel) | 24 | 3 | Humanoid pose |
+| [su_sailor](art/blockbench/soviet/su_sailor.bbmodel) | 23 | 3 | Humanoid pose |
+| [su_marine](art/blockbench/soviet/su_marine.bbmodel) | 23 | 3 | Humanoid pose |
+| [su_artillery](art/blockbench/soviet/su_artillery.bbmodel) | 22 | 3 | Humanoid pose |
+| [su_engineer](art/blockbench/soviet/su_engineer.bbmodel) | 28 | 3 | Humanoid pose |
+| [su_medic](art/blockbench/soviet/su_medic.bbmodel) | 27 | 3 | Humanoid pose |
+| [su_padded](art/blockbench/soviet/su_padded.bbmodel) | 31 | 3 | Humanoid pose |
+| [su_scout](art/blockbench/soviet/su_scout.bbmodel) | 34 | 3 | Humanoid pose |
+| [su_border](art/blockbench/soviet/su_border.bbmodel) | 22 | 3 | Humanoid pose |
+| [su_gym43](art/blockbench/soviet/su_gym43.bbmodel) | 24 | 3 | Humanoid pose |
+| [su_officer43](art/blockbench/soviet/su_officer43.bbmodel) | 34 | 3 | Humanoid pose |
+| [su_parade45](art/blockbench/soviet/su_parade45.bbmodel) | 33 | 3 | Humanoid pose |
+| [su_army46](art/blockbench/soviet/su_army46.bbmodel) | 26 | 3 | Humanoid pose |
+| [su_sn42](art/blockbench/soviet/su_sn42.bbmodel) | 22 | 3 | Humanoid pose |
+| [su_breeches](art/blockbench/soviet/su_breeches.bbmodel) | 8 | 2 | Humanoid pose |
+| [su_officer_legs](art/blockbench/soviet/su_officer_legs.bbmodel) | 8 | 2 | Humanoid pose |
+| [su_crew_legs](art/blockbench/soviet/su_crew_legs.bbmodel) | 8 | 2 | Humanoid pose |
+| [su_navy_legs](art/blockbench/soviet/su_navy_legs.bbmodel) | 8 | 2 | Humanoid pose |
+| [su_winter_legs](art/blockbench/soviet/su_winter_legs.bbmodel) | 14 | 2 | Humanoid pose |
+| [su_boots](art/blockbench/soviet/su_boots.bbmodel) | 10 | 2 | Humanoid pose |
+| [su_valenki](art/blockbench/soviet/su_valenki.bbmodel) | 10 | 2 | Humanoid pose |
+| [su_nagant](art/blockbench/soviet/su_nagant.bbmodel) | 46 | 3 | idle, fire, reload |
+| [su_tt33](art/blockbench/soviet/su_tt33.bbmodel) | 46 | 3 | idle, fire, reload |
+| [su_mosin30](art/blockbench/soviet/su_mosin30.bbmodel) | 47 | 3 | idle, fire, reload |
+| [su_mosin38](art/blockbench/soviet/su_mosin38.bbmodel) | 47 | 3 | idle, fire, reload |
+| [su_mosin44](art/blockbench/soviet/su_mosin44.bbmodel) | 49 | 3 | idle, fire, reload |
+| [su_avs36](art/blockbench/soviet/su_avs36.bbmodel) | 61 | 3 | idle, fire, reload |
+| [su_svt38](art/blockbench/soviet/su_svt38.bbmodel) | 63 | 3 | idle, fire, reload |
+| [su_svt40](art/blockbench/soviet/su_svt40.bbmodel) | 63 | 3 | idle, fire, reload |
+| [su_sks](art/blockbench/soviet/su_sks.bbmodel) | 50 | 3 | idle, fire, reload |
+| [su_ppd34](art/blockbench/soviet/su_ppd34.bbmodel) | 62 | 3 | idle, fire, reload |
+| [su_ppd40](art/blockbench/soviet/su_ppd40.bbmodel) | 81 | 3 | idle, fire, reload |
+| [su_ppsh41](art/blockbench/soviet/su_ppsh41.bbmodel) | 90 | 3 | idle, fire, reload |
+| [su_pps42](art/blockbench/soviet/su_pps42.bbmodel) | 84 | 3 | idle, fire, reload |
+| [su_pps43](art/blockbench/soviet/su_pps43.bbmodel) | 78 | 3 | idle, fire, reload |
+| [su_dp27](art/blockbench/soviet/su_dp27.bbmodel) | 89 | 3 | idle, fire, reload |
+| [su_dpm](art/blockbench/soviet/su_dpm.bbmodel) | 109 | 3 | idle, fire, reload |
+| [su_dt29](art/blockbench/soviet/su_dt29.bbmodel) | 96 | 3 | idle, fire, reload |
+| [su_maxim](art/blockbench/soviet/su_maxim.bbmodel) | 106 | 3 | idle, fire, reload |
+| [su_ds39](art/blockbench/soviet/su_ds39.bbmodel) | 49 | 3 | idle, fire, reload |
+| [su_sg43](art/blockbench/soviet/su_sg43.bbmodel) | 88 | 3 | idle, fire, reload |
+| [su_dshk](art/blockbench/soviet/su_dshk.bbmodel) | 106 | 3 | idle, fire, reload |
+| [su_rp46](art/blockbench/soviet/su_rp46.bbmodel) | 102 | 3 | idle, fire, reload |
+| [su_rpd](art/blockbench/soviet/su_rpd.bbmodel) | 95 | 3 | idle, fire, reload |
+| [su_ak47](art/blockbench/soviet/su_ak47.bbmodel) | 69 | 3 | idle, fire, reload |
+
 ## 0.11.0 · Commercial fishing rig
 
 [Editable Blockbench assembly](art/blockbench/naval/trawl_rig.bbmodel) · [deployed net](docs/crew/naval_crew_net.png). This accessory uses 305 cubes and 27 meshes. The exporter emits a separate atlas and OBJ with fixed gantry and bins, a rotating drum and a deployable net. The renderer attaches the assembly to de_trawler in the existing vessel pose. The detached accessory check cannot see the host deck or cylinder contacts. Blockbench resolved 179 remaining coplanar warnings before export. Verify placement in the host model when changing the hull. No hull kit is added.

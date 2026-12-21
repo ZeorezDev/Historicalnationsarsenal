@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Agricultural implement & crop box",
+  "description": "Holds hoes/spades for plowing, seeds for planting, and harvested crops.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 0.75,
+  "height": 0.5
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 3
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}
