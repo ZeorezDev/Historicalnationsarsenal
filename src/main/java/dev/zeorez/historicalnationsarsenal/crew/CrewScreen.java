@@ -33,7 +33,8 @@ public final class CrewScreen extends Screen {
     @SubscribeEvent public static void link(ScreenEvent.Init.Post e){
         String name=e.getScreen().getClass().getName();
         if(!name.startsWith("dev.zeorez.historicalnations.")&&!name.startsWith("com.talhanation.workers."))return;
-        if(name.endsWith("MilitaryScreen")||name.endsWith("PoliticalPanel")||name.endsWith("WorkerScreen")||name.endsWith("PoliticalMapScreen"))
+        if(name.endsWith("PoliticalMapScreen")){MapToolbar.add(e,tr("crew"),()->open(hasShiftDown()));return;}
+        if(name.endsWith("MilitaryScreen")||name.endsWith("PoliticalPanel")||name.endsWith("WorkerScreen"))
             e.addListener(Button.builder(tr("crew"),b->open(hasShiftDown())).bounds(4,e.getScreen().height-23,85,19).build());
     }
     private CompoundTag n;

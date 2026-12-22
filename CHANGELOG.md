@@ -12,6 +12,7 @@
 - Fixed for all ships: wakes had hard square edges. Trails, propeller wash and bow foam now fade out.
 - Fixed: vent bubbles of a diving submarine appeared inside the pressure hull.
 - The server log now names the reason when a crew route is held.
+- The crew button on the HNC world map now sits in the map toolbar next to Routes, in the map's own style. It used to cover the coordinates in the bottom bar.
 - Fixed: guns can no longer train through the superstructure on the Soviet ships that define blind arcs.
 
 <!-- end of Soviet navy -->

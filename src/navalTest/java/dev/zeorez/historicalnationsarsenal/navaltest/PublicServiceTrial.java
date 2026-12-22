@@ -349,6 +349,23 @@ final class PublicServiceTrial {
         }
     }
 
+    static int step;
+    static net.minecraft.client.gui.components.Button find(Minecraft mc, String key) {
+        for (var c : mc.screen.children()) if (c instanceof net.minecraft.client.gui.components.Button b
+                && b.getMessage().getString().equals(net.minecraft.network.chat.Component.translatable(key).getString())) return b;
+        return null;
+    }
+    static void press(Minecraft mc, String key) { var b = find(mc, key); if (b != null) b.onPress(); }
+    /** The crew button sits right after the route layer, inside the bar and over no other widget. */
+    static void toolbar(Minecraft mc, String when) {
+        var b = find(mc, "hna.crew.crew"); var r = find(mc, "hna.crew.map_layer");
+        boolean ok = b != null && r != null && b.getX() + b.getWidth() <= mc.screen.width && b.getY() < mc.screen.height / 3
+                && (b.getY() == r.getY() ? b.getX() == r.getX() + r.getWidth() + 3 : b.getX() == 6);
+        if (ok) for (var c : mc.screen.children()) if (c != b && c instanceof net.minecraft.client.gui.components.AbstractWidget w
+                && w.getX() < b.getX() + b.getWidth() && b.getX() < w.getX() + w.getWidth() && w.getY() < b.getY() + b.getHeight() && b.getY() < w.getY() + w.getHeight()) ok = false;
+        check(ok, "crew button inside the HNC map toolbar, " + when, mc.screen.width, b == null ? "none" : b.getX() + "," + b.getY());
+    }
+
     static void client(Minecraft mc) {
         if (CrewTrial.finished) {
             mc.stop();
@@ -362,6 +379,11 @@ final class PublicServiceTrial {
         if (t >= 145 && mapOpened && !mapShot && mc.screen != null) {
             mapShot = true;
             NavalTestClient.shot("crew_map");
+            toolbar(mc, "default scale");
         }
+        if (t >= 149 && mapShot && step == 0) { step++; mc.options.guiScale().set(3); mc.resizeDisplay(); }
+        if (t >= 153 && step == 1) { step++; toolbar(mc, "scale 3"); NavalTestClient.shot("crew_map_scale3"); }
+        if (t >= 156 && step == 2) { step++; press(mc, "hna.crew.map_layer"); }
+        if (t >= 160 && step == 3) { step++; toolbar(mc, "after a mode change"); NavalTestClient.shot("crew_map_mode"); }
     }
 }
