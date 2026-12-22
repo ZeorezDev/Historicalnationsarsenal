@@ -13,6 +13,7 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 if (project.mod_version == '0.5.0-smoke') sourceSets.main.java.srcDir 'src/smoke/java'
 if (project.mod_version == '0.6.0-smoke') sourceSets.main.java.srcDir 'src/industryTest/java'
 
+if (project.hasProperty('hnaSovietInspect')) sourceSets.main.java.srcDir 'src/sovietTest/java'
 if (project.hasProperty('hnaArmorTest')) sourceSets.main.java.srcDir 'src/armorTest/java'
 // 0.10.0 naval engine test: disposable world in build/naval-test, never in release builds.
 if (project.hasProperty('hnaNavalTest')) sourceSets.main.java.srcDir 'src/navalTest/java'
@@ -71,6 +72,19 @@ minecraft {
                 args '--quickPlaySingleplayer', 'industry06', '--width', '1280', '--height', '720', '--username', 'HnaTester'
             }
             if (project.hasProperty('hnaArmorTest') && !project.hasProperty('hnaReachTest') && !project.hasProperty('hnaVehicleDrive')) jvmArgs '-Dhna.armorTest=true'
+            if (project.hasProperty('hnaSovietRange')) {
+                def scene = project.hasProperty('hnaVehicleDrive') ? 'build/su_armor/drive' : 'build/su_armor/gallery'
+                if (project.hasProperty('hnaSovietInspect')) {
+                    scene = 'build/su_armor/restart'
+                    jvmArgs '-Dhna.inspectSoviet=true'
+                }
+                workingDirectory project.file(scene)
+                jvmArgs '-Xmx5G', '-Dhna.sovietRange=true', '-Dhna.autoshot=26', '-Dhna.vehiclepreview=true',
+                    "-Dhna.vehicletest=${project.file(scene + '/vehicles.txt').text.trim()}",
+                    "-Dhna.vehicleshots=${project.hasProperty('hnaVehicleDrive') ? 26 : project.hasProperty('hnaSovietInspect') ? 84 : 51}"
+                if (project.hasProperty('hnaVehicleDrive')) jvmArgs '-Dhna.vehicledrive=true'
+                args '--quickPlaySingleplayer', 'hna_render_test', '--width', '1280', '--height', '720', '--username', 'HnaTester'
+            }
             if (project.hasProperty('hnaVehicleTest')) {
                 jvmArgs '-Dhna.autoshot=160', '-Dhna.vehiclepreview=true', "-Dhna.vehicletest=${project.property('hnaVehicleTest')}",
                         "-Dhna.vehicleshots=${project.findProperty('hnaVehicleShots') ?: 4}"
@@ -168,7 +182,7 @@ tasks.register('verifyNavalJar') {
         ['EntityCollideMixin', 'ServerFloatMixin', 'CameraFluidMixin'].each {
             if (!refmap.contains(it)) throw new GradleException("Missing naval mapping for $it")
         }
-        if (!contents.matching { include '**/navaltest/**' }.isEmpty())
+        if (!contents.matching { include '**/navaltest/**', '**/SovietInspection.class' }.isEmpty())
             throw new GradleException('Do not package development test fixtures')
     }
 }
@@ -261,7 +275,7 @@ tasks.register('installVehiclePackDev', Copy) {
     dependsOn buildVehiclePack, buildSovietVehiclePack
     from(tasks.named("buildVehiclePack").flatMap { it.archiveFile })
     from(tasks.named("buildSovietVehiclePack").flatMap { it.archiveFile })
-    into(project.hasProperty('hnaArmorTest') ? (project.hasProperty('hnaCorePreview') ? 'build/armor-core/mods' : (project.hasProperty('hnaReachTest') ? 'build/armor-reach/mods' : 'build/armor-test/mods')) : 'run/mods')
+    into(project.hasProperty('hnaSovietInspect') ? 'build/su_armor/restart/mods' : project.hasProperty('hnaSovietRange') ? (project.hasProperty('hnaVehicleDrive') ? 'build/su_armor/drive/mods' : 'build/su_armor/gallery/mods') : project.hasProperty('hnaArmorTest') ? (project.hasProperty('hnaCorePreview') ? 'build/armor-core/mods' : (project.hasProperty('hnaReachTest') ? 'build/armor-reach/mods' : 'build/armor-test/mods')) : 'run/mods')
 }
 if (project.hasProperty('hnaMts')) {
     tasks.matching { it.name == 'prepareRunClient' || it.name == 'prepareRunServer' }.configureEach { dependsOn installVehiclePackDev }

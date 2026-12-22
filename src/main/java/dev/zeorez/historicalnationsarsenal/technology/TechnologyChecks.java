@@ -17,6 +17,13 @@ public final class TechnologyChecks {
             if (!d.category().itemBacked() || d.retired()) continue;
             var date = d.availability().introduced();
             check(Technology.decide(d, date.minusDays(1), true, d.country(), true) == LOCKED);
+            if ("prototype".equals(d.gameplay().getString("production_status", ""))) {
+                check(Technology.decide(d, date, false, d.country(), true) == LOCKED);
+                check(Technology.decide(d, date.plusYears(1), true, "", true) == LOCKED);
+                check(dev.zeorez.historicalnationsarsenal.industry.ProductionPlan.ALL.stream().noneMatch(p -> p.product().equals(d.id())));
+                tested++;
+                continue;
+            }
             // a Lend-Lease import is never domestic, not even in the country that received it
             var home = d.gameplay().getBoolean("imported", false) ? UNLICENSED : DOMESTIC;
             check(Technology.decide(d, date.minusDays(1), false, d.country(), false) == home);

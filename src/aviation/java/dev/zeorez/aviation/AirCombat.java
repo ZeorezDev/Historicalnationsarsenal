@@ -40,21 +40,31 @@ final class AirCombat implements ArmourRound.Platform {
                 && HncBridge.combatArea(p.serverLevel(),plane.blockPosition(),side)
                 && HncBridge.combatArea(p.serverLevel(),p.blockPosition(),side);
     }
+    static Vec3 localToWorld(Aviation.Storch plane,float lx,float ly,float lz) {
+        return plane.position().add(new Vec3(lx,ly,lz)
+                .zRot((float)Math.toRadians(plane.getRoll()))
+                .xRot((float)Math.toRadians(-plane.getXRot()))
+                .yRot((float)Math.toRadians(-plane.getYRot())));
+    }
     static void fire(ServerPlayer p,Aviation.Storch plane){
         if(plane.reload()>0 || !operator(p,plane)) return;
         var level=p.serverLevel();
         var f=plane.frame();
         int slot=0;
-        while(slot<plane.getContainerSize() && !plane.getItem(slot).is(HnaItems.all().get("de_rifle_ammo").get())) slot++;
+        while(slot<plane.getContainerSize() && !f.validAmmo(plane.getItem(slot))) slot++;
         if(slot==plane.getContainerSize()){
             p.displayClientMessage(net.minecraft.network.chat.Component.translatable("hna.flight.empty"),true);
             return;
         }
         var values=ContentRegistry.gameplay(((AircraftKit)plane.asItem()).definition());
         var dir=Vec3.directionFromRotation(plane.getXRot(),plane.getYRot());
-        var start=plane.position().add(new Vec3(0,f.y(),0).zRot((float)Math.toRadians(plane.getRoll()))
-                .xRot((float)Math.toRadians(-plane.getXRot())).yRot((float)Math.toRadians(-plane.getYRot())));
-        var pos=start.add(dir.scale(f.nose()+.4));
+        float mx=0,my=f.y(),mz=f.nose()+.4f;
+        if(f.muzzles()!=null && !f.muzzles().isEmpty()) {
+            float[] m=f.muzzles().get(Math.floorMod(plane.muzzleIndex++,f.muzzles().size()));
+            if(m!=null && m.length>=3) { mx=m[0]; my=m[1]; mz=Math.max(f.nose()+.28f,m[2]); }
+        }
+        var start=localToWorld(plane,mx,my,0);
+        var pos=localToWorld(plane,mx,my,mz);
         UUID id=plane.getUUID(),side=nation(p);
         boolean live=ArmourRound.aviation.authorized(p,id,side);
         var gun=new ArmourRound.Gun(true,6,Math.max(1,Math.min(30,values.getInt("air_damage",3))),pos);
@@ -66,9 +76,13 @@ final class AirCombat implements ArmourRound.Platform {
         plane.removeItem(slot,1);
         plane.syncAmmo();
         plane.reload(Math.max(3,Math.min(200,values.getInt("air_reload",5))));
+        plane.notifyShot();
         if(!live) p.displayClientMessage(net.minecraft.network.chat.Component.translatable("hna.flight.practice"),true);
-        level.sendParticles(ParticleTypes.FLAME,pos.x,pos.y,pos.z,4,.05,.05,.05,.025);
-        HnaSounds.get("shot.mg").ifPresent(sound->plane.playSound(sound,1.6f,1.13f));
+        level.sendParticles(ParticleTypes.FLAME,pos.x,pos.y,pos.z,5,.05,.05,.05,.03);
+        level.sendParticles(ParticleTypes.CAMPFIRE_COSY_SMOKE,pos.x,pos.y,pos.z,3,.07,.06,.07,.02);
+        var custom=f.gunSound()!=null?Aviation.AUX_SOUNDS.get(f.gunSound()):null;
+        if(custom!=null) plane.playSound(custom.get(),1.7f,.96f+level.random.nextFloat()*.1f);
+        else HnaSounds.get(f.id().startsWith("su_")?"shot.su_mg":"shot.mg").ifPresent(sound->plane.playSound(sound,1.6f,1.13f));
     }
     @Override public boolean crew(LivingEntity e,UUID id){
         return e.getVehicle() instanceof Aviation.Storch plane && plane.getUUID().equals(id);

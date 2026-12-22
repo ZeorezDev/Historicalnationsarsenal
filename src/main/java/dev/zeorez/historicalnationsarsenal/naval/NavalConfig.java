@@ -8,7 +8,8 @@ public final class NavalConfig {
 
     public static final ForgeConfigSpec SERVER_SPEC, CLIENT_SPEC;
     public static final ForgeConfigSpec.DoubleValue SPEED_MULTIPLIER, ACCEL_MULTIPLIER, TURN_MULTIPLIER, FUEL_USE, COLLISION_DAMAGE;
-    public static final ForgeConfigSpec.BooleanValue REQUIRE_FUEL, PROTECT_VESSELS, CREATIVE_DEPLOY_ANYWHERE;
+    public static final ForgeConfigSpec.BooleanValue REQUIRE_FUEL, PROTECT_VESSELS, CREATIVE_DEPLOY_ANYWHERE, ICE_BREAKING, ICE_STOPS_SHIPS;
+    public static final ForgeConfigSpec.IntValue ICE_THICKNESS;
     public static final ForgeConfigSpec.IntValue MAX_VESSELS_PER_PLAYER;
     public static final ForgeConfigSpec.DoubleValue GUN_HULL_DAMAGE, GUN_BLAST, GUN_RELOAD;
     public static final ForgeConfigSpec.BooleanValue GUN_EXPLOSIONS, COMBAT_WITHOUT_HNC;
@@ -33,6 +34,12 @@ public final class NavalConfig {
                 "Uses the HNA vehicle register; HNC decides towns, nations and wars.").define("protectVessels", true);
         MAX_VESSELS_PER_PLAYER = b.comment("Privately registered vessels one player may own (0 = unlimited).").defineInRange("maxVesselsPerPlayer", 0, 0, 1000);
         CREATIVE_DEPLOY_ANYWHERE = b.comment("Creative-mode players may deploy a vessel kit on any water without a shipyard.").define("creativeDeployAnywhere", true);
+        b.push("ice");
+        ICE_BREAKING = b.comment("Icebreakers may open a channel through natural sea ice. Only ice, packed ice, frosted ice and the snow on it, at the water surface;",
+                "never inside another town's territory, a claim, a parcel, a war-flag zone or spawn protection, and other protection mods can cancel each block.").define("iceBreaking", true);
+        ICE_THICKNESS = b.comment("Thickest ice (blocks) the strongest icebreaker can open. Lighter icebreakers manage one block less.").defineInRange("maxThickness", 3, 1, 8);
+        ICE_STOPS_SHIPS = b.comment("Surface ice stops vessels that are not icebreakers (without hull damage). Off = ordinary ships pass through thin ice as before 0.12.0.").define("iceStopsShips", true);
+        b.pop();
         b.push("gunnery");
         GUN_HULL_DAMAGE = b.comment("Scales hull damage naval shells deal to vessels.").defineInRange("hullDamage", 1.0, 0.0, 10.0);
         GUN_BLAST = b.comment("Scales the (block-safe) blast of shell impacts that can hurt entities nearby.").defineInRange("blast", 1.0, 0.0, 4.0);
@@ -58,6 +65,9 @@ public final class NavalConfig {
 
     public static Quality quality() {
         try { return EFFECTS_QUALITY.get(); } catch (IllegalStateException e) { return Quality.HIGH; }
+    }
+    static int iceThickness() {
+        try { return ICE_THICKNESS.get(); } catch (IllegalStateException e) { return 3; }
     }
     static double server(ForgeConfigSpec.DoubleValue v, double def) {
         try { return v.get(); } catch (IllegalStateException e) { return def; }

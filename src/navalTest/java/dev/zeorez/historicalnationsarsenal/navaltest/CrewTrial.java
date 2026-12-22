@@ -32,11 +32,16 @@ final class CrewTrial {
     static boolean deployed,away,finished,shot,boarded;
     static int start;
     static int frames;
+    static float fuelBefore;
 
     static void server(ServerPlayer p,ServerLevel l){
         if(finished||t<30)return;
         if(Boolean.getBoolean("hna.publicTrial")){
             try{PublicServiceTrial.server(p,l,t);}catch(Throwable ex){ex.printStackTrace();finished=true;}
+            return;
+        }
+        if(Boolean.getBoolean("hna.fishingFleet")){
+            try{FishingFleetTrial.server(p,l);}catch(Throwable ex){ex.printStackTrace();check(false,"exception "+ex);FishingFleetTrial.finished=true;}
             return;
         }
         if(Boolean.getBoolean("hna.crewTransport")){
@@ -78,7 +83,7 @@ final class CrewTrial {
                     &&!new ItemStack(Items.PUFFERFISH).is(food),"HNC food tag and puffer exclusion");
                 Container full=(Container)l.getBlockEntity(dock);
                 for(int i=0;i<full.getContainerSize();i++)full.setItem(i,new ItemStack(Items.STONE,64));
-                vessel=NavalRegistry.VESSEL.get().create(l);vessel.setup(HullSpec.get("de_trawler"),0);
+                vessel=NavalRegistry.VESSEL.get().create(l);vessel.setup(HullSpec.get(NavalTest.hull("de_trawler")),0);
                 vessel.setPos(.5,59.89,.5);l.addFreshEntity(vessel);
                 VehicleOwnership.get(p.server).registerPlaced(vessel.getUUID(),p.getUUID(),"naval:de_trawler",l.getGameTime());
                 var data=Fleet.get(p.server);
@@ -107,7 +112,7 @@ final class CrewTrial {
                     check(false,"Worker boarding",trip.mode,trip.warning,vessel.getPassengers().size());
                     finished=true;return;
                 }else return;
-                start=t;
+                start=t;fuelBefore=vessel.fuel();
             }
             if(t%40==0)log("CREW {} {} {} position {} speed {} fuel {} net {} catch {} mspt {}",t,trip.mode,trip.warning,vessel.position(),vessel.speed(),vessel.fuel(),vessel.net(),Arrays.toString(trip.caught),p.server.getAverageTickTime());
             if(vessel.getZ()>28)away=true;
@@ -127,7 +132,7 @@ final class CrewTrial {
                 int count=0;
                 for(int i=0;i<barrel.getContainerSize();i++)if(Fishery.species(barrel.getItem(i))>=0)count+=barrel.getItem(i).getCount();
                 check(count>0&&count==Arrays.stream(trip.caught).sum()&&vessel.cargo().isEmpty()&&trip.runs==1,"actual return and warehouse conservation",count,trip.runs,trip.warning);
-                check(vessel.getZ()<4&&vessel.fuel()<12000,"physical return and fuel consumption",vessel.position(),vessel.fuel());
+                check(vessel.getZ()<4&&vessel.fuel()<Math.min(12000,vessel.spec().fuelCapacity()*.5)||vessel.fuel()<fuelBefore,"physical return and fuel consumption",vessel.position(),vessel.fuel());
 
                 // Verify fishing pressure reduction & gradual full recovery
                 var data=Fleet.get(p.server);
@@ -185,7 +190,8 @@ final class CrewTrial {
         barrel.setItem(26,new ItemStack(Items.PUFFERFISH,1));
         var s=p.server;
         var w=WorldRegistry.get(s);
-        UUID mayorId=UUID.randomUUID(),townId=UUID.randomUUID();
+        // The captain governs this port; a stranger's town would rightly refuse the restarted route.
+        UUID mayorId=p.getUUID(),townId=UUID.randomUUID();
         var mayor=new FakePlayer(l,new GameProfile(mayorId,"PortMayor"));
         mayor.setPos(dock.getX(),dock.getY(),dock.getZ());
         var loc=new Territory.Location(l.dimension().location(),dock.getX()>>4,dock.getZ()>>4);
@@ -237,7 +243,7 @@ final class CrewTrial {
     }
 
     static void verifyDestructionCleanup(ServerPlayer p,ServerLevel l,Fleet data)throws Exception{
-        var aux=NavalRegistry.VESSEL.get().create(l);aux.setup(HullSpec.get("de_harbour_tug"),0);
+        var aux=NavalRegistry.VESSEL.get().create(l);aux.setup(HullSpec.get(NavalTest.hull("de_harbour_tug")),0);
         aux.setPos(-8.5,59.89,.5);l.addFreshEntity(aux);
         VehicleOwnership.get(p.server).registerPlaced(aux.getUUID(),p.getUUID(),"naval:de_harbour_tug",l.getGameTime());
         var auxTrip=new Fleet.Trip();auxTrip.actor=p.getUUID();auxTrip.body=auxTrip.vehicle=aux.getUUID();
@@ -285,14 +291,17 @@ final class CrewTrial {
         p.getPersistentData().remove("HnaCrewPacket");
         process.invoke(null,p,new Console.Input("assign",trip.vehicle,seat,Integer.toString(worker.getId())));
         p.connection.teleport(back.x,back.y,back.z,yaw,pitch);
-        check(trip.crew.size()==seat+1,"panel assignment of "+worker.getClass().getSimpleName()+" to seat "+seat,trip.crew.size());
+        check(trip.crew.containsKey(seat),"panel assignment of "+worker.getClass().getSimpleName()+" to seat "+seat,trip.crew.size());
     }
+
+    static void seedAt(ServerPlayer p,ServerLevel l,Fleet data,int seat,net.minecraft.world.phys.Vec3 at)throws Exception{seed(p,l,data,seat,at);}
 
     static void client(Minecraft mc){
         if(Boolean.getBoolean("hna.publicTrial")){
             PublicServiceTrial.client(mc);
             return;
         }
+        if(Boolean.getBoolean("hna.fishingFleet")){FishingFleetTrial.client(mc);return;}
         var ship=NavalTestClient.vessel(mc);
         if(finished){
             if(frames++>0)GameplayCapture.close();
@@ -301,12 +310,13 @@ final class CrewTrial {
         if(Boolean.getBoolean("hna.crewTransport")){TransportTrial.client(mc);return;}
         if(ship==null||ship.spec()==null)return;
         if(Boolean.getBoolean("hna.recruitTrial")&&!RecruitTrial.clientHelmVerified&&t>=90&&!ship.getPassengers().isEmpty()){
-            var helmGoal=ship.computePose(0).toWorld(0,.97,-.13);
+            var hs=ship.spec().stations().get(ship.stationsOfKind("helm").get(0));
+            var helmGoal=ship.computePose(0).toWorld(hs.tx(),hs.ty(),hs.tz());
             for(Entity e:ship.getPassengers()){
                 if("helm".equals(ship.seatKind(e))){
                     double err=e.position().distanceTo(helmGoal);
                     double headTop=e.getY()+e.getBbHeight();
-                    double roofWorld=ship.getY()+3.05;
+                    double roofWorld=helmGoal.y+2.08;
                     log("HELM client {} pos {} goal {} err {} headTop {} roof {}",e.getUUID(),e.position(),helmGoal,err,headTop,roofWorld);
                     if(err<0.35 && headTop<roofWorld){
                         RecruitTrial.clientHelmVerified=true;

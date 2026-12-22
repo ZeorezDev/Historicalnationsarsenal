@@ -24,6 +24,7 @@ import static dev.zeorez.historicalnationsarsenal.HistoricalNationsArsenal.LOGGE
 @Mod.EventBusSubscriber(modid=Aviation.ID)
 public final class AirWarTest {
     static int ticks;
+    static final String FIGHTER=System.getProperty("hna.airwar.fighter","de_bf109_e"),TARGET=System.getProperty("hna.airwar.target","de_ju52");
     static final UUID PILOT=UUID.fromString("81111111-1271-4f00-8888-010000001111");
     static UUID found(Object registry,UUID player,int index) throws Exception {
         WorldRegistry w=(WorldRegistry)registry;
@@ -43,7 +44,7 @@ public final class AirWarTest {
             var owners=VehicleOwnership.get(server);
             var aircraft=level.getEntitiesOfClass(Aviation.Storch.class,new AABB(0,-63,0,16,-44,16));
             if(!aircraft.isEmpty()){
-                var old=aircraft.stream().filter(v->v.frame().id().equals("de_bf109_e")).findFirst().orElseThrow();
+                var old=aircraft.stream().filter(v->v.frame().id().equals(FIGHTER)).findFirst().orElseThrow();
                 FlightTest.check(owners.entry(old.getUUID()).filter(e->e.owner().equals(PILOT)).isPresent(),"pilot ownership after restart");
                 FlightTest.check(old.getItem(4).getCount()==3,"stored ammunition after restart");
                 return;
@@ -58,8 +59,8 @@ public final class AirWarTest {
             WarSchedule.setOverrideMode(WarSchedule.OverrideMode.FORCE_OPEN);
             var war=new WarRecord(UUID.randomUUID(),a,b,false,System.currentTimeMillis(),0,WarState.ACTIVE);
             w.wars.addWar(war);
-            var v=Aviation.PLANES.get("de_bf109_e").get().create(level);
-            var target=Aviation.PLANES.get("de_ju52").get().create(level);
+            var v=Aviation.PLANES.get(FIGHTER).get().create(level);
+            var target=Aviation.PLANES.get(TARGET).get().create(level);
             v.moveTo(6,-60,1,0,0);
             level.getChunk(0,1);
             target.moveTo(6,-60,25,0,0);
@@ -68,7 +69,7 @@ public final class AirWarTest {
             owners.registerPlaced(v.getUUID(),PILOT,v.frame().id(),0);
             owners.registerPlaced(target.getUUID(),PILOT,target.frame().id(),0);
             p.startRiding(v,true);
-            v.setItem(4,new ItemStack(HnaItems.all().get("de_rifle_ammo").get(),4));
+            v.setItem(4,new ItemStack(FlightTest.ammo(v.frame()),4));
             var guns=ArmourRound.aviation;
             FlightTest.check(guns.authorized(p,v.getUUID(),a),"HNC live fire");
             FlightTest.check(!AirCombat.enemy(p,target),"friendly plane protected");

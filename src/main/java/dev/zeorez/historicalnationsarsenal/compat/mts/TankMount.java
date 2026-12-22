@@ -40,7 +40,8 @@ public final class TankMount implements ArmourRound.Platform {
     }
 
     public static TankSpecs.Spec spec(EntityVehicleF_Physics v) {
-        if (v==null || v.definition==null || !"hna_de".equals(v.definition.packID)) return null;
+        if (v==null || v.definition==null || !("hna_de".equals(v.definition.packID) && v.definition.systemName.startsWith("de_")
+                || "hna_su".equals(v.definition.packID) && v.definition.systemName.startsWith("su_"))) return null;
         return TankSpecs.get(v.definition.systemName);
     }
 
@@ -98,10 +99,10 @@ public final class TankMount implements ArmourRound.Platform {
                 }
             }
             boolean moved=yaw!=state.yaw || pitch!=state.pitch;
-            if (moved && level.getGameTime()%10==0) sound(level,vec(v.position),SoundEvents.PISTON_EXTEND,.22f,.58f);
+            if (moved && !"hna_su".equals(v.definition.packID) && level.getGameTime()%10==0) sound(level,vec(v.position),SoundEvents.PISTON_EXTEND,.22f,.58f);
             if (state.mg>0) state.mg--;
             if (state.reload>0 && --state.reload==0) {
-                sound(level,vec(v.position),SoundEvents.IRON_TRAPDOOR_CLOSE,.85f,.72f);
+                if (!"hna_su".equals(v.definition.packID)) sound(level,vec(v.position),SoundEvents.IRON_TRAPDOOR_CLOSE,.85f,.72f);
                 if (gunner!=null) tell(gunner,"ready");
             }
             if ((moved || hatch!=state.hatch || level.getGameTime()%40==0) && (gunner!=null || hatch || state.hatch || state.total>0 || state.yaw!=0 || state.pitch!=0))
@@ -152,7 +153,7 @@ public final class TankMount implements ArmourRound.Platform {
         var turn=new RotationMatrix().rotateY(yaw);
         var elevation=new RotationMatrix().rotateX(pitch);
         var base=new Point3D(coax?spec.coaxX():0,0,spec.gunZ()-spec.turretZ()).rotate(turn)
-                .add(0,spec.gunY()-spec.kick()*kick,spec.turretZ()).rotate(v.orientation).add(v.position);
+                .add(spec.turretX(),spec.gunY()-spec.kick()*kick,spec.turretZ()).rotate(v.orientation).add(v.position);
         var dir=new Point3D(0,0,1).rotate(elevation).rotate(turn).rotate(v.orientation);
         return new Bore(vec(base),vec(base).add(vec(dir).scale(coax?spec.coaxLength():spec.muzzle())),vec(dir));
     }
@@ -213,7 +214,7 @@ public final class TankMount implements ArmourRound.Platform {
     }
 
     private static boolean consume(EntityVehicleF_Physics v,ArmourRound round,ServerLevel level,boolean light) {
-        String id="historical_nations_arsenal:"+(light?"de_rifle_ammo":"de_tank_shell");
+        String id="historical_nations_arsenal:"+("hna_su".equals(v.definition.packID)?"su_":"de_")+(light?"rifle_ammo":"tank_shell");
         for (Object o:v.allParts) if (o instanceof PartInteractable part && part.inventory!=null) {
             var rack=part.inventory;
             for (int i=0;i<rack.getSize();i++) {

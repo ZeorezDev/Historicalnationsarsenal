@@ -46,7 +46,55 @@ public final class HnaCreativeTabs {
         sovietVehicles("civilian", "su_gaz_m1");
         sovietVehicles("military", "su_zis_5");
         sovietVehicles("industrial", "su_stz_3");
+        sovietVehicles("light", "su_t26");
+        sovietVehicles("medium", "su_t28");
+        sovietVehicles("heavy", "su_t35");
+        sovietVehicles("spg", "su_su76");
+        sovietVehicles("cars", "su_ba6");
+        sovietVehicles("experimental", "su_smk");
+        sovietAviation("fighters", "su_yak3");
+        sovietAviation("bombers", "su_il2m");
+        sovietAviation("transport", "su_li2");
+        sovietAviation("training", "su_po2");
+        sovietAviation("maritime", "su_mbr2");
+        sovietAviation("jets", "su_mig15");
+        sovietNaval("capital", "su_marat_kit");
+        sovietNaval("destroyers", "su_gnevny_kit");
+        sovietNaval("submarines", "su_shchuka_kit");
+        sovietNaval("civilian", "su_krim_kit");
+        sovietNaval("fishing", "su_trawler_rt_kit");
+        sovietNaval("experimental", "su_sovetsky_soyuz_kit");
         TABS.register(modBus);
+    }
+
+    /** Soviet fleet tabs (0.12.0 Phase V) by gameplay.subtab. */
+    private static void sovietNaval(String subtab, String icon) {
+        var ids = ContentRegistry.catalog().sorted().stream()
+                .filter(d -> d.country().equals("soviet_union") && !d.retired() && d.category() == ContentCategory.NAVAL_VEHICLE
+                        && subtab.equals(d.gameplay().getString("subtab", ""))).map(ContentDefinition::id).toList();
+        var kits = dev.zeorez.historicalnationsarsenal.naval.NavalRegistry.KITS;
+        String name = "su_naval_" + subtab;
+        TABS.register(name, () -> CreativeModeTab.builder()
+                .title(Component.translatable("itemGroup." + HistoricalNationsArsenal.MODID + "." + name))
+                .icon(() -> new ItemStack(kits.get(icon.substring(0, icon.length() - 4)).get()))
+                .displayItems((params, out) -> ids.forEach(id -> out.accept(kits.get(id.substring(0, id.length() - 4)).get())))
+                .build());
+    }
+
+    /** Soviet aviation tabs (0.12.0 Phase IV) organized by historical role. */
+    private static void sovietAviation(String subtab, String icon) {
+        var ids = ContentRegistry.catalog().sorted().stream()
+                .filter(d -> d.country().equals("soviet_union") && !d.retired() && d.category() == ContentCategory.AIRCRAFT
+                        && subtab.equals(d.gameplay().getString("subtab", "")) && HnaItems.all().containsKey(d.id()))
+                .map(ContentDefinition::id).toList();
+        if (ids.isEmpty()) return;
+        String iconId = HnaItems.all().containsKey(icon) ? icon : ids.get(0);
+        String name = "su_aviation_" + subtab;
+        TABS.register(name, () -> CreativeModeTab.builder()
+                .title(Component.translatable("itemGroup." + HistoricalNationsArsenal.MODID + "." + name))
+                .icon(() -> new ItemStack(HnaItems.all().get(iconId).get()))
+                .displayItems((params, out) -> ids.forEach(id -> out.accept(HnaItems.all().get(id).get())))
+                .build());
     }
 
     /**
@@ -55,7 +103,8 @@ public final class HnaCreativeTabs {
      */
     private static void sovietVehicles(String subtab, String icon) {
         var ids = ContentRegistry.catalog().sorted().stream()
-                .filter(d -> d.country().equals("soviet_union") && !d.retired() && d.category() == ContentCategory.GROUND_VEHICLE
+                .filter(d -> d.country().equals("soviet_union") && !d.retired() && (d.category() == ContentCategory.GROUND_VEHICLE
+                        || d.category() == ContentCategory.ARMORED_VEHICLE)
                         && subtab.equals(d.gameplay().getString("subtab", "")))
                 .toList();
         String name = "su_vehicles_" + subtab;

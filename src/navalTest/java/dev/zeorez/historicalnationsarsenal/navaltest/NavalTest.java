@@ -42,6 +42,11 @@ public final class NavalTest {
     static final boolean ON = Boolean.getBoolean("hna.navalTest");
     static final int PHASE2 = Integer.getInteger("hna.navalPhase", 1);
     static final String HULL = System.getProperty("hna.navalHull", "de_harbour_tug");
+    /** -Dhna.trialNation=su runs the crew, ferry and port trials with the Soviet counterpart of each German hull. */
+    static String hull(String de) {
+        if (!"su".equals(System.getProperty("hna.trialNation"))) return de;
+        return switch (de) { case "de_trawler" -> "su_trawler_rt"; case "de_ferry" -> "su_moskvitch"; case "de_uboot_viic" -> "su_shchuka"; case "de_harbour_tug" -> "su_harbour_tug"; case "de_s100" -> "su_mo4"; case "de_bismarck" -> "su_marat"; default -> throw new IllegalArgumentException(de); };
+    }
     static final int X0 = -40, X1 = 40, Z0 = -24, Z1 = 110, FLOOR = -63, TOP = -60;
     public static volatile String phase = "";
     public static volatile int age;
@@ -73,6 +78,7 @@ public final class NavalTest {
         age++;
         if (PHASE2 == 11) { CrewTrial.server(p,level); return; }
         if (PHASE2 == 7) { navyInfo(p, level); return; }
+        if (PHASE2 == 5) { FleetTrial.server(p,level); return; }
         if (PHASE2 == 4) { gallery(p,level); return; }
         if (PHASE2 == 2) { phase2(p, level); return; }
         if (PHASE2 == 3) { phase3(p, level); return; }
@@ -481,7 +487,8 @@ public final class NavalTest {
     }
 
     // ------------------------------------------------------------------ phase 3: Type 1934 destroyer, wakes & gunnery
-    static final List<HullSpec> fleet = new ArrayList<>(HullSpec.all().values());
+    /** Every hull, or only those named in -Dhna.fleet: the full gallery now lives in phase 5. */
+    static final List<HullSpec> fleet = HullSpec.all().values().stream().filter(h -> FleetTrial.IDS.isEmpty() || FleetTrial.IDS.contains(h.id())).collect(java.util.stream.Collectors.toCollection(ArrayList::new));
     static int galleryIndex;
     static void gallery(ServerPlayer player, ServerLevel level) {
         if (t < 35) return;
@@ -630,6 +637,7 @@ public final class NavalTest {
             check(Math.abs(v.getY() - surf) < .08, "z1: destroyer buoyancy settles at waterline", v.getY(), surf);
             // Place player inside aft turbine room to verify walkable destroyer interior while accelerating
             Vec3 eng = v.pose().fromFrame(0.85, 1.13, -10.0);
+            p.getAbilities().flying = false; p.onUpdateAbilities();   // a flying player is deliberately not carried
             p.connection.teleport(eng.x, eng.y, eng.z, v.yawDegrees(), 8);
             for (int i = 0; i < 4; i++) v.helm(stranger, 1, 0, false, false);
         }

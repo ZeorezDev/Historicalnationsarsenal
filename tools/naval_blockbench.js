@@ -20,6 +20,8 @@ const shade = (hex, f) => {
   return '#' + c.map(x => x.toString(16).padStart(2, '0')).join('') + a
 }
 const cells = {}
+// Pictorial cells (names, flags and, on the Soviet fleet, windows, doors and scuttles) are mapped whole, not cropped.
+const WHOLE = new Set(Object.entries(P.mats).filter(([, m]) => ['name', 'flag'].includes(m.p) || P.id.startsWith('su_') && ['window', 'porthole', 'door'].includes(m.p)).map(([k]) => k))
 let next = 0
 function noise(x0, y0, n, light, dark, w = 2, h = 1) {
   for (let j = 0; j < n; j++) { ctx.fillStyle = rnd() < .5 ? light : dark; ctx.fillRect(x0 + rnd() * C, y0 + rnd() * C, 1 + rnd() * w, h + rnd() * h) }
@@ -115,6 +117,20 @@ function paintCell(name, m) {
     ctx.fillStyle = shade(col, .55); ctx.fillRect(x0, y0 + 74, C, 2)
     for (let x = 16; x < C; x += 32) ctx.fillRect(x0 + x, y0, 2, C)
     noise(x0, y0, 450, '#ffffff0e', '#00000014')
+  } else if (p === 'name') {                                            // Cyrillic ship's name, stretched to the plate's aspect
+    noise(x0, y0, 500, '#ffffff0e', '#00000016')
+    ctx.save(); ctx.translate(x0 + 64, y0 + 74); ctx.scale(1 / m.a, 1)
+    ctx.fillStyle = m.k; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = 'bold 84px Arial'
+    const w = ctx.measureText(m.t).width, room = C * m.a * .94
+    if (w > room) ctx.scale(room / w, 1)
+    ctx.fillText(m.t, 0, 0); ctx.restore()
+  } else if (p === 'flag') {
+    if (m.f === 'navy') { ctx.fillStyle = '#4aa3d8'; ctx.fillRect(x0, y0 + 104, C, 24) }
+    const star = (cx, cy, r) => { ctx.beginPath(); for (let k = 0; k < 10; k++) { const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? r * .39 : r; ctx.lineTo(cx + q * Math.cos(a), cy + q * Math.sin(a)) } ctx.closePath(); ctx.fill() }
+    ctx.fillStyle = m.f === 'navy' ? '#c22a20' : '#e7b930'; star(x0 + (m.f === 'navy' ? 36 : 30), y0 + (m.f === 'navy' ? 52 : 26), m.f === 'navy' ? 28 : 10)
+    ctx.strokeStyle = ctx.fillStyle; ctx.lineWidth = 6; const hx = x0 + (m.f === 'navy' ? 92 : 30), hy = y0 + 52
+    ctx.beginPath(); ctx.arc(hx, hy, 18, -Math.PI * .6, Math.PI * .75); ctx.stroke()
+    ctx.beginPath(); ctx.moveTo(hx - 14, hy + 20); ctx.lineTo(hx + 12, hy - 8); ctx.stroke()
   } else if (p === 'metal') {
     noise(x0, y0, 900, shade(col, 1.2) + '50', shade(col, .75) + '50')
   } else {                                                             // painted steel superstructure
@@ -140,6 +156,7 @@ function group(name) {
 }
 function uvRect(mat, w, h, k) {
   const [x0, y0] = cells[mat] || cells[Object.keys(cells)[0]]
+  if (WHOLE.has(mat)) return [x0 + 1, y0 + 1, x0 + C - 1, y0 + C - 1]
   const du = Math.max(1, Math.min(C - 2, w * 16)), dv = Math.max(1, Math.min(C - 2, h * 16))
   const ou = ((k * 37) % Math.max(1, C - 2 - du)), ov = ((k * 53) % Math.max(1, C - 2 - dv))
   return [x0 + 1 + ou, y0 + 1 + ov, x0 + 1 + ou + du, y0 + 1 + ov + dv]
@@ -156,6 +173,7 @@ for (const c of P.cubes) {
     const fm = typeof mat === 'string' ? mat : (mats[fn] || mats.all)
     const [w, h] = fn === 'north' || fn === 'south' ? [dx, dy] : fn === 'east' || fn === 'west' ? [dz, dy] : [dx, dz]
     f.uv = uvRect(fm, w, h, count + fn.length)
+    if (WHOLE.has(fm) && Math.min(w, h) < .12) { const [a, b] = f.uv; f.uv = [a + 1, b + 1, a + 3, b + 3] }   // panel edges: plain border colour
     f.texture = tex.uuid
   }
   count++
@@ -175,6 +193,13 @@ function loft(L) {
     keys.forEach((key, j) => f.uv[key] = corners[j % 4])
     mesh.addFaces(f)
   }
+  // Blockbench reorders strongly twisted quads into bow-ties (a pinhole at the knuckle): those are emitted as two triangles
+  const quad = (keys, mat, w, h) => {
+    const [a, b, c, d] = keys.map(q => new THREE.Vector3(...mesh.vertices[q]))
+    const n1 = b.clone().sub(a).cross(c.clone().sub(a)), n2 = c.clone().sub(a).cross(d.clone().sub(a))
+    if (P.id.startsWith('su_') && n1.length() > 1e-6 && n2.length() > 1e-6 && n1.normalize().dot(n2.normalize()) < .94) { face([keys[0], keys[1], keys[2]], mat, w, h); face([keys[0], keys[2], keys[3]], mat, w, h) }
+    else face(keys, mat, w, h)
+  }
   const matFor = y => y < (L.boot ?? 0.05) ? L.mb : y < (L.stripe ?? 0.2) ? L.ms : L.m
   let prev = null, prevPts = null, prevZ = 0
   for (const [z, half] of L.sections) {
@@ -184,7 +209,7 @@ function loft(L) {
       for (let j = 0; j < pts.length - 1; j++) {
         const ya = (pts[j][1] + pts[j + 1][1]) / 2
         const h = Math.hypot(pts[j + 1][0] - pts[j][0], pts[j + 1][1] - pts[j][1])
-        face([prev[j], prev[j + 1], ring[j + 1], ring[j]], matFor(ya), Math.abs(z - prevZ), h)
+        quad([prev[j], prev[j + 1], ring[j + 1], ring[j]], matFor(ya), Math.abs(z - prevZ), h)
       }
       const n = pts.length - 1
       if (L.deck) face([prev[n], prev[0], ring[0], ring[n]], L.deck, Math.abs(z - prevZ), Math.abs(pts[n][0] - pts[0][0]))

@@ -2,6 +2,19 @@
 
 [Oyun kaydı](naval/HNA-0.10.0-Z1.mp4) · [32 gemi ve görselleri](../MODEL_INVENTORY.md) · [Üretim tablosu](../CONTENT_CATALOG.md) · [Tarihsel kapsam](../HISTORICAL_REFERENCES.md)
 
+## 0.12.0 · Sovyet donanması ve ticaret filosu
+
+Yaratıcı envanterde altı yeni sekme var: Zırhlılar ve Kruvazörler, Muhripler ve Karakol Gemileri, Denizaltılar, Sivil Gemiler, Balıkçı Gemileri, Deneysel Projeler. Takımı seçin, derin suya bakıp sağ tıklayın. Kumandalar, rıhtım ve tersane adımları Alman gemileriyle aynıdır. [Galeri](soviet/naval/gallery.jpg) · [İç mekânlar](soviet/naval/interiors.jpg) · [Tam liste](../CONTENT_CATALOG.md)
+
+- **Buzkıranlar:** İosif Stalin, Kaganoviç, Mikoyan ve Lenin düz seyirde doğal buzu kırarak kanal açar. Başka bir kasabanın toprağında, korunan alanda, parselde ve doğuş korumasında buz kırılmaz, gemi durur. **Diğer gemiler artık yüzey buzunda durur.** Eski davranış için sunucudaki deniz ayarlarında `ice.iceStopsShips = false` yazın. `iceBreaking` ve `maxThickness` aynı bölümdedir.
+- **Balıkçılık:** RT trolü, gırgır teknesi ve motorbot [mürettebat kılavuzundaki](CREW.md) ağ, av sahası ve liman düzenini kullanır.
+- **Makinist:** Makine postasındaki makinist yakıtın onda birini korur. Gemi dururken ambardaki demir külçeleriyle gövdeyi onarır.
+- **Köken:** Yurt dışında yapılan, kiralanan veya devredilen gemiler yerli üretim lisansı vermez. Proje 23 ve Proje 69 hiç tamamlanmadı. Yalnızca yaratıcı modda bulunur ve alternatif tarih olarak etiketlidir.
+
+**In English.** Six new tabs hold 61 Soviet kits. Controls, quays and shipyards are the same as for the German ships. Icebreakers open natural ice where the territory allows it, and all other ships now stop at surface ice unless `iceStopsShips` is off. Foreign-built, leased and transferred ships never grant a domestic licence. The two unfinished projects are creative-only alternate history.
+
+<!-- end of Soviet navy -->
+
 ## Kurulum
 
 Forge 1.20.1, sürüm 47.4.28 ve Java 17 kullanın. Deniz motoru ana modun içinde. İstemci ve sunucuda aynı sürümü kullanın. Önceki HNA sürümlerini aynı mods klasöründe açık bırakmayın.

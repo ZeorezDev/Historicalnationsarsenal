@@ -54,7 +54,9 @@ public final class NavalRegistry {
     public static final String[] SOUND_KEYS = {
             "naval.engine_small", "naval.engine_large", "naval.engine_start", "naval.hull_water", "naval.horn_small", "naval.horn_large",
             "naval.anchor", "naval.telegraph", "naval.cannon_large", "naval.cannon_medium", "naval.cannon_distant", "naval.shell_splash",
-            "naval.shell_impact", "naval.turret_traverse", "naval.underwater", "naval.creak"};
+            "naval.shell_impact", "naval.turret_traverse", "naval.underwater", "naval.creak",
+            "naval.engine_steam", "naval.engine_diesel", "naval.engine_stop", "naval.propeller", "naval.interior", "naval.winch", "naval.ice_crack",
+            "naval.wave_slap", "naval.cannon_battleship"};
     private static final Map<String, RegistryObject<SoundEvent>> SOUND_BY_KEY = new LinkedHashMap<>();
     static {
         for (String k : SOUND_KEYS) {
@@ -66,8 +68,8 @@ public final class NavalRegistry {
 
     public static final RegistryObject<CreativeModeTab> TAB = TABS.register("naval", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.historical_nations_arsenal.naval"))
-            .icon(() -> new ItemStack(KITS.values().iterator().next().get()))
-            .displayItems((params, out) -> { KITS.values().forEach(k -> out.accept(k.get())); out.accept(CRANE_ITEM.get()); })
+            .icon(() -> new ItemStack(KITS.get("de_bismarck").get()))
+            .displayItems((params, out) -> { KITS.forEach((id, k) -> { if (id.startsWith("de_")) out.accept(k.get()); }); out.accept(CRANE_ITEM.get()); })
             .build());
 
     public static String nameKey(String hullId) { return "vessel.historical_nations_arsenal." + hullId; }

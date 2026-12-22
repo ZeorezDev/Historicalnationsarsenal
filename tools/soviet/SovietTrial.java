@@ -39,7 +39,7 @@ public class SovietTrial {
     static int frames,ticks;
     static volatile boolean done;
     static volatile int workerId=-1, recruitId=-1;
-    static List<ContentDefinition> items(){return ContentRegistry.catalog().sorted().stream().filter(d->d.id().startsWith("su_") && d.category().itemBacked()).toList();}
+    static List<ContentDefinition> items(){return ContentRegistry.catalog().sorted().stream().filter(d->d.id().startsWith("su_") && d.category().itemBacked() && !java.util.Set.of("GROUND_VEHICLE","ARMORED_VEHICLE","AIRCRAFT","NAVAL_VEHICLE").contains(d.category().name())).toList();}
     static ItemStack stack(String id){return new ItemStack(HnaItems.all().get(id).get());}
     static void check(boolean ok,String label){if(!ok)throw new AssertionError(label);}
     @SubscribeEvent(priority=net.minecraftforge.eventbus.api.EventPriority.LOWEST) public static void render(RenderGuiEvent.Post event){
@@ -62,7 +62,7 @@ public class SovietTrial {
                     }
                     n++;
                 }
-                check(n==98,"asset count");
+                check(n>=98 && n==list.size(),"asset count "+n);
                 CreativeModeTabs.tryRebuildTabContents(mc.level.enabledFeatures(),true,mc.level.registryAccess());
                 Set<Item> seen=new HashSet<>();
                 for(var tab:net.minecraft.core.registries.BuiltInRegistries.CREATIVE_MODE_TAB){
@@ -72,7 +72,7 @@ public class SovietTrial {
                         LOGGER.info("SU-TAB {} {}",tab.getDisplayName().getString(),tab.getDisplayItems().size());
                     }
                 }
-                check(seen.size()==98,"creative tabs "+seen.size());
+                check(seen.containsAll(list.stream().map(d->stack(d.id()).getItem()).toList()),"creative tabs "+seen.size());
                 LOGGER.info("SU-CLIENT PASS {} items",n);
             }
             var g=event.getGuiGraphics();

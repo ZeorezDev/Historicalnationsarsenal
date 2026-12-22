@@ -139,6 +139,10 @@ public final class ArmourRound extends Entity implements IEntityAdditionalSpawnD
             }
         } else if (!light && tickCount%2==0) {
             level().addParticle(ParticleTypes.SMOKE,a.x,a.y,a.z,0,.005,0);
+        } else if (light && HnaConfig.EFFECTS.get()>0) {
+            level().addParticle(ParticleTypes.CRIT,a.x,a.y,a.z,0,0,0);
+            if (tickCount%2==0 && HnaConfig.EFFECTS.get()>=2)
+                level().addParticle(ParticleTypes.SMOKE,a.x,a.y,a.z,0,.002,0);
         }
         setPos(b);
         setDeltaMovement(advance(v,gravity,drag));

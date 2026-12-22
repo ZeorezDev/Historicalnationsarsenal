@@ -1,0 +1,41 @@
+{
+ "general": {
+  "name": "Medium vehicle power unit",
+  "description": "Integral armoured vehicle engine",
+  "type": "engine_car",
+  "stackSize": 1,
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:14",
+    "create:precision_mechanism:0:2"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 65,
+  "shiftSpeed": 24,
+  "maxRPM": 3000,
+  "idleRPM": 460,
+  "startRPM": 350,
+  "stallRPM": 250,
+  "fuelConsumption": 2.1,
+  "fuelType": "diesel",
+  "gearRatios": [
+   -5.2,
+   0,
+   6.5,
+   4.3,
+   2.9,
+   1.95,
+   1.32,
+   1.0
+  ],
+  "clutchTime": 13
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

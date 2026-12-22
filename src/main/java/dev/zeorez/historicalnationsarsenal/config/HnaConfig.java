@@ -7,6 +7,15 @@ public final class HnaConfig {
     private HnaConfig() {}
 
     public static final ForgeConfigSpec SERVER_SPEC;
+    public static final ForgeConfigSpec ARMOUR_CLIENT;
+    public static final ForgeConfigSpec.DoubleValue SHAKE;
+    public static final ForgeConfigSpec.IntValue EFFECTS;
+    static {
+        var client = new ForgeConfigSpec.Builder();
+        SHAKE = client.comment("Camera movement on firing. Set to zero to disable.").defineInRange("shakeIntensity", 1.0, 0.0, 1.5);
+        EFFECTS = client.comment("Additional local smoke and terrain particles. Zero disables both.").defineInRange("effectQuality", 2, 0, 3);
+        ARMOUR_CLIENT = client.build();
+    }
     public static final ForgeConfigSpec.DoubleValue SHELL_SPEED, SHELL_DRAG, SHELL_GRAVITY;
     public static final ForgeConfigSpec.IntValue RELOAD_TICKS;
     public static final ForgeConfigSpec.BooleanValue INDUSTRIAL_PRODUCTION;

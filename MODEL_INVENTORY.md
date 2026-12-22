@@ -1,5 +1,206 @@
 # Model inventory
 
+## 0.12.0 — Soviet Union Phase V: naval and maritime · 22 December 2026
+
+61 editable Blockbench projects (`art/blockbench/naval/su_*.bbmodel`) with 41,759 elements, built through the real Blockbench MCP by `tools/soviet_naval/build_models.mjs` from the hull descriptions in `tools/fleet/soviet_*.py`. No German model was recoloured, and no paid or generative 3D service was used. [In-game gallery](docs/soviet/naval/gallery.jpg) · [interiors](docs/soviet/naval/interiors.jpg).
+
+Ships of one historical class share construction code (three Gangut battleships, six Kirov cruisers, three Project 51 icebreakers) but differ in bridge, funnels, armament, camouflage and lettering. Other vessels have their own hull lines and superstructure. They are stylised at the balanced gameplay scale of the German fleet and are not drawing-accurate replicas.
+
+`tools/soviet_naval/audit.py` checks every exported mesh for loose parts and open hull edges, and `walk.py` floods every deck and compartment to prove that all posts can be reached on foot. Both report no findings for the 61 ships.
+
+| Project | Length × beam | Elements | Rooms | Gun mounts | In game |
+|---|---|---:|---:|---:|---|
+| [su_marat](art/blockbench/naval/su_marat.bbmodel) | 72 × 10.4 | 1034 | 5 | 20 | [JPG](docs/soviet/naval/su_marat.jpg) |
+| [su_oktyabrskaya_revolyutsiya](art/blockbench/naval/su_oktyabrskaya_revolyutsiya.bbmodel) | 72 × 10.4 | 1040 | 5 | 20 | [JPG](docs/soviet/naval/su_oktyabrskaya_revolyutsiya.jpg) |
+| [su_parizhskaya_kommuna](art/blockbench/naval/su_parizhskaya_kommuna.bbmodel) | 72 × 11.3 | 1068 | 5 | 20 | [JPG](docs/soviet/naval/su_parizhskaya_kommuna.jpg) |
+| [su_arkhangelsk](art/blockbench/naval/su_arkhangelsk.bbmodel) | 74 × 11.5 | 1146 | 6 | 20 | [JPG](docs/soviet/naval/su_arkhangelsk.jpg) |
+| [su_kirov](art/blockbench/naval/su_kirov.bbmodel) | 56 × 5.9 | 1109 | 5 | 13 | [JPG](docs/soviet/naval/su_kirov.jpg) |
+| [su_voroshilov](art/blockbench/naval/su_voroshilov.bbmodel) | 56 × 5.9 | 1132 | 5 | 13 | [JPG](docs/soviet/naval/su_voroshilov.jpg) |
+| [su_maxim_gorky](art/blockbench/naval/su_maxim_gorky.bbmodel) | 56 × 5.9 | 1083 | 5 | 13 | [JPG](docs/soviet/naval/su_maxim_gorky.jpg) |
+| [su_molotov](art/blockbench/naval/su_molotov.bbmodel) | 56 × 5.9 | 1060 | 5 | 13 | [JPG](docs/soviet/naval/su_molotov.jpg) |
+| [su_kalinin](art/blockbench/naval/su_kalinin.bbmodel) | 56 × 5.9 | 1046 | 5 | 11 | [JPG](docs/soviet/naval/su_kalinin.jpg) |
+| [su_kaganovich](art/blockbench/naval/su_kaganovich.bbmodel) | 56 × 5.9 | 1046 | 5 | 11 | [JPG](docs/soviet/naval/su_kaganovich.jpg) |
+| [su_krasny_kavkaz](art/blockbench/naval/su_krasny_kavkaz.bbmodel) | 50 × 5.5 | 918 | 4 | 10 | [JPG](docs/soviet/naval/su_krasny_kavkaz.jpg) |
+| [su_krasny_krym](art/blockbench/naval/su_krasny_krym.bbmodel) | 47 × 5.5 | 904 | 4 | 12 | [JPG](docs/soviet/naval/su_krasny_krym.jpg) |
+| [su_chervona_ukraina](art/blockbench/naval/su_chervona_ukraina.bbmodel) | 49 × 5.5 | 898 | 4 | 12 | [JPG](docs/soviet/naval/su_chervona_ukraina.jpg) |
+| [su_admiral_makarov](art/blockbench/naval/su_admiral_makarov.bbmodel) | 50 × 6 | 904 | 4 | 11 | [JPG](docs/soviet/naval/su_admiral_makarov.jpg) |
+| [su_novik](art/blockbench/naval/su_novik.bbmodel) | 33 × 3.7 | 563 | 3 | 4 | [JPG](docs/soviet/naval/su_novik.jpg) |
+| [su_leningrad](art/blockbench/naval/su_leningrad.bbmodel) | 40.5 × 4.5 | 767 | 4 | 7 | [JPG](docs/soviet/naval/su_leningrad.jpg) |
+| [su_minsk](art/blockbench/naval/su_minsk.bbmodel) | 40.5 × 4.5 | 801 | 4 | 9 | [JPG](docs/soviet/naval/su_minsk.jpg) |
+| [su_tashkent](art/blockbench/naval/su_tashkent.bbmodel) | 44 × 5.1 | 754 | 4 | 6 | [JPG](docs/soviet/naval/su_tashkent.jpg) |
+| [su_gnevny](art/blockbench/naval/su_gnevny.bbmodel) | 36 × 3.96 | 719 | 4 | 8 | [JPG](docs/soviet/naval/su_gnevny.jpg) |
+| [su_storozhevoy](art/blockbench/naval/su_storozhevoy.bbmodel) | 36 × 4.04 | 734 | 4 | 8 | [JPG](docs/soviet/naval/su_storozhevoy.jpg) |
+| [su_ognevoy](art/blockbench/naval/su_ognevoy.bbmodel) | 37.4 × 4.36 | 688 | 4 | 5 | [JPG](docs/soviet/naval/su_ognevoy.jpg) |
+| [su_skoryy](art/blockbench/naval/su_skoryy.bbmodel) | 38.6 × 4.64 | 777 | 4 | 7 | [JPG](docs/soviet/naval/su_skoryy.jpg) |
+| [su_uragan](art/blockbench/naval/su_uragan.bbmodel) | 23 × 3.5 | 543 | 3 | 4 | [JPG](docs/soviet/naval/su_uragan.jpg) |
+| [su_g5](art/blockbench/naval/su_g5.bbmodel) | 10.4 × 2.24 | 126 | 1 | 1 | [JPG](docs/soviet/naval/su_g5.jpg) |
+| [su_d3](art/blockbench/naval/su_d3.bbmodel) | 12 × 2.76 | 255 | 1 | 2 | [JPG](docs/soviet/naval/su_d3.jpg) |
+| [su_mo4](art/blockbench/naval/su_mo4.bbmodel) | 13.8 × 2.8 | 344 | 1 | 3 | [JPG](docs/soviet/naval/su_mo4.jpg) |
+| [su_fugas](art/blockbench/naval/su_fugas.bbmodel) | 21 × 3.6 | 488 | 3 | 4 | [JPG](docs/soviet/naval/su_fugas.jpg) |
+| [su_pr122](art/blockbench/naval/su_pr122.bbmodel) | 18 × 3 | 405 | 2 | 3 | [JPG](docs/soviet/naval/su_pr122.jpg) |
+| [su_bka1124](art/blockbench/naval/su_bka1124.bbmodel) | 13.6 × 2.84 | 293 | 1 | 3 | [JPG](docs/soviet/naval/su_bka1124.jpg) |
+| [su_bka1125](art/blockbench/naval/su_bka1125.bbmodel) | 11.6 × 2.6 | 255 | 1 | 2 | [JPG](docs/soviet/naval/su_bka1125.jpg) |
+| [su_zheleznyakov](art/blockbench/naval/su_zheleznyakov.bbmodel) | 20 × 3.9 | 465 | 3 | 5 | [JPG](docs/soviet/naval/su_zheleznyakov.jpg) |
+| [su_marti](art/blockbench/naval/su_marti.bbmodel) | 42 × 5.4 | 772 | 4 | 8 | [JPG](docs/soviet/naval/su_marti.jpg) |
+| [su_dekabrist](art/blockbench/naval/su_dekabrist.bbmodel) | 28 × 3.44 | 277 | 1 | 2 | [JPG](docs/soviet/naval/su_dekabrist.jpg) |
+| [su_leninets](art/blockbench/naval/su_leninets.bbmodel) | 29.5 × 3.92 | 281 | 1 | 2 | [JPG](docs/soviet/naval/su_leninets.jpg) |
+| [su_shchuka](art/blockbench/naval/su_shchuka.bbmodel) | 21.6 × 3.6 | 262 | 1 | 2 | [JPG](docs/soviet/naval/su_shchuka.jpg) |
+| [su_srednyaya](art/blockbench/naval/su_srednyaya.bbmodel) | 28.4 × 3.76 | 278 | 1 | 2 | [JPG](docs/soviet/naval/su_srednyaya.jpg) |
+| [su_malyutka](art/blockbench/naval/su_malyutka.bbmodel) | 19.2 × 2.8 | 221 | 1 | 1 | [JPG](docs/soviet/naval/su_malyutka.jpg) |
+| [su_kreyser](art/blockbench/naval/su_kreyser.bbmodel) | 34.8 × 4.56 | 292 | 1 | 2 | [JPG](docs/soviet/naval/su_kreyser.jpg) |
+| [su_pravda](art/blockbench/naval/su_pravda.bbmodel) | 31.6 × 3.96 | 280 | 1 | 2 | [JPG](docs/soviet/naval/su_pravda.jpg) |
+| [su_kommuna](art/blockbench/naval/su_kommuna.bbmodel) | 35 × 7.2 | 460 | 3 | 0 | [JPG](docs/soviet/naval/su_kommuna.jpg) |
+| [su_harbour_tug](art/blockbench/naval/su_harbour_tug.bbmodel) | 12.8 × 3.9 | 259 | 2 | 0 | [JPG](docs/soviet/naval/su_harbour_tug.jpg) |
+| [su_epron_rescue](art/blockbench/naval/su_epron_rescue.bbmodel) | 22 × 4.7 | 381 | 4 | 0 | [JPG](docs/soviet/naval/su_epron_rescue.jpg) |
+| [su_moskvitch](art/blockbench/naval/su_moskvitch.bbmodel) | 15.2 × 3.2 | 353 | 2 | 0 | [JPG](docs/soviet/naval/su_moskvitch.jpg) |
+| [su_moscow_canal](art/blockbench/naval/su_moscow_canal.bbmodel) | 34 × 5.8 | 673 | 3 | 0 | [JPG](docs/soviet/naval/su_moscow_canal.jpg) |
+| [su_river_barge](art/blockbench/naval/su_river_barge.bbmodel) | 30 × 5.4 | 369 | 3 | 0 | [JPG](docs/soviet/naval/su_river_barge.jpg) |
+| [su_lesovoz](art/blockbench/naval/su_lesovoz.bbmodel) | 46 × 7 | 721 | 6 | 0 | [JPG](docs/soviet/naval/su_lesovoz.jpg) |
+| [su_liberty](art/blockbench/naval/su_liberty.bbmodel) | 58 × 7.9 | 839 | 8 | 2 | [JPG](docs/soviet/naval/su_liberty.jpg) |
+| [su_sovetskaya_neft](art/blockbench/naval/su_sovetskaya_neft.bbmodel) | 60 × 8.2 | 733 | 5 | 0 | [JPG](docs/soviet/naval/su_sovetskaya_neft.jpg) |
+| [su_kooperatsiya](art/blockbench/naval/su_kooperatsiya.bbmodel) | 45 × 7 | 863 | 6 | 0 | [JPG](docs/soviet/naval/su_kooperatsiya.jpg) |
+| [su_krim](art/blockbench/naval/su_krim.bbmodel) | 51 × 7.2 | 1206 | 7 | 0 | [JPG](docs/soviet/naval/su_krim.jpg) |
+| [su_abkhaziya](art/blockbench/naval/su_abkhaziya.bbmodel) | 51 × 7.2 | 1142 | 7 | 0 | [JPG](docs/soviet/naval/su_abkhaziya.jpg) |
+| [su_iosif_stalin](art/blockbench/naval/su_iosif_stalin.bbmodel) | 60 × 8.4 | 1258 | 5 | 0 | [JPG](docs/soviet/naval/su_iosif_stalin.jpg) |
+| [su_ib_stalin](art/blockbench/naval/su_ib_stalin.bbmodel) | 41 × 8.8 | 823 | 4 | 0 | [JPG](docs/soviet/naval/su_ib_stalin.jpg) |
+| [su_ib_kaganovich](art/blockbench/naval/su_ib_kaganovich.bbmodel) | 41 × 8.8 | 795 | 4 | 0 | [JPG](docs/soviet/naval/su_ib_kaganovich.jpg) |
+| [su_ib_mikoyan](art/blockbench/naval/su_ib_mikoyan.bbmodel) | 41 × 8.8 | 859 | 4 | 4 | [JPG](docs/soviet/naval/su_ib_mikoyan.jpg) |
+| [su_ib_lenin](art/blockbench/naval/su_ib_lenin.bbmodel) | 33 × 7.8 | 727 | 4 | 0 | [JPG](docs/soviet/naval/su_ib_lenin.jpg) |
+| [su_motobot](art/blockbench/naval/su_motobot.bbmodel) | 9.4 × 2.5 | 197 | 1 | 0 | [JPG](docs/soviet/naval/su_motobot.jpg) |
+| [su_seiner](art/blockbench/naval/su_seiner.bbmodel) | 13.6 × 3.5 | 248 | 2 | 0 | [JPG](docs/soviet/naval/su_seiner.jpg) |
+| [su_trawler_rt](art/blockbench/naval/su_trawler_rt.bbmodel) | 18.4 × 4.4 | 292 | 3 | 0 | [JPG](docs/soviet/naval/su_trawler_rt.jpg) |
+| [su_sovetsky_soyuz](art/blockbench/naval/su_sovetsky_soyuz.bbmodel) | 90 × 13.2 | 1322 | 6 | 17 | [JPG](docs/soviet/naval/su_sovetsky_soyuz.jpg) |
+| [su_kronshtadt](art/blockbench/naval/su_kronshtadt.bbmodel) | 82 × 10.6 | 1211 | 6 | 13 | [JPG](docs/soviet/naval/su_kronshtadt.jpg) |
+
+<!-- end of Soviet navy -->
+
+## 0.12.0 — Soviet Union Phase IV: aviation · 22 December 2026
+
+54 editable Blockbench projects (`art/blockbench/vehicles/su_*.bbmodel`) with 8,328 elements, all built through the real Blockbench MCP by `tools/soviet_aviation/build_models.mjs` from `roster.py` and `model.js`. No German project, texture or generated mesh was reused and no paid generator was involved. [In-game gallery](docs/soviet/aviation/gallery.jpg).
+
+Moving parts are separate groups with their own pivots: propellers, ailerons, elevators, rudders, main and nose or tail gear, stick and throttle. Glazing is a separate group drawn last. Related types share construction code, for example the Yak and Lavochkin families, but each has its own dimensions, engine, canopy, livery and texture. They are stylised at 1 block = 1 m and are not drawing-accurate replicas.
+
+Measured span and length stay within 2.5% of the real figures. Most models are 12 to 23 cm too long because the elevator edge projects past the tail, and the Tu-4 and Be-6 are 52 cm too long at the tail turret. `contact.py` measures the true distance between surfaces and found every element of all 54 aircraft attached. `audit_geometry.py` found no non-finite UVs, degenerate faces or overlapping faces. `view.py` casts rays from the pilot's eye and sets the seat height; the clear share of the forward view is at least 0.90 in every type.
+
+| Aircraft | Elements | Span × length (blocks) | Seats | Project |
+|---|---:|---|---:|---|
+| Polikarpov I-15 | 119 | 9.76 × 6.25 | 1 | su_i15.bbmodel |
+| Polikarpov I-15bis | 120 | 10.21 × 6.43 | 1 | su_i15bis.bbmodel |
+| Polikarpov I-16 | 111 | 9.01 × 6.28 | 1 | su_i16.bbmodel |
+| Polikarpov I-153 Chaika | 119 | 10.01 × 6.32 | 1 | su_i153.bbmodel |
+| Mikoyan-Gurevich MiG-1 | 133 | 10.21 × 8.32 | 1 | su_mig1.bbmodel |
+| Mikoyan-Gurevich MiG-3 | 133 | 10.21 × 8.41 | 1 | su_mig3.bbmodel |
+| Yakovlev Yak-1 | 135 | 10.01 × 8.64 | 1 | su_yak1.bbmodel |
+| Yakovlev Yak-7B | 135 | 10.01 × 8.66 | 1 | su_yak7.bbmodel |
+| Yakovlev Yak-9 | 131 | 9.75 × 8.71 | 1 | su_yak9.bbmodel |
+| Yakovlev Yak-3 | 132 | 9.21 × 8.66 | 1 | su_yak3.bbmodel |
+| Lavochkin-Gorbunov-Gudkov LaGG-3 | 135 | 9.81 × 8.97 | 1 | su_lagg3.bbmodel |
+| Lavochkin La-5 | 130 | 9.81 × 8.83 | 1 | su_la5.bbmodel |
+| Lavochkin La-5FN | 128 | 9.81 × 8.83 | 1 | su_la5fn.bbmodel |
+| Lavochkin La-7 | 130 | 9.81 × 8.76 | 1 | su_la7.bbmodel |
+| Bell P-39Q Airacobra (Lend-Lease) | 133 | 10.37 × 9.35 | 1 | su_p39.bbmodel |
+| Lavochkin La-9 | 129 | 9.81 × 8.79 | 1 | su_la9.bbmodel |
+| Lavochkin La-11 | 129 | 9.81 × 8.78 | 1 | su_la11.bbmodel |
+| Ilyushin Il-2 | 136 | 14.61 × 11.83 | 1 | su_il2.bbmodel |
+| Ilyushin Il-2M (Two-Seat) | 140 | 14.61 × 11.83 | 2 | su_il2m.bbmodel |
+| Ilyushin Il-10 | 138 | 13.41 × 11.29 | 2 | su_il10.bbmodel |
+| Sukhoi Su-2 | 136 | 14.31 × 10.63 | 2 | su_su2.bbmodel |
+| Tupolev TB-3 | 238 | 41.81 × 25.31 | 6 | su_tb3.bbmodel |
+| Tupolev SB | 163 | 20.34 × 12.40 | 3 | su_sb.bbmodel |
+| Ilyushin DB-3 | 192 | 21.45 × 14.36 | 4 | su_db3.bbmodel |
+| Ilyushin Il-4 | 192 | 21.45 × 14.95 | 4 | su_il4.bbmodel |
+| Petlyakov Pe-2 | 167 | 17.17 × 12.88 | 3 | su_pe2.bbmodel |
+| Petlyakov Pe-8 | 257 | 39.14 × 23.79 | 8 | su_pe8.bbmodel |
+| Tupolev Tu-2 | 193 | 18.87 × 14.03 | 4 | su_tu2.bbmodel |
+| Tupolev Tu-4 | 267 | 43.06 × 30.70 | 8 | su_tu4.bbmodel |
+| Lisunov Li-2 | 225 | 28.82 × 19.76 | 14 | su_li2.bbmodel |
+| Douglas C-47 Skytrain (Lend-Lease) | 230 | 29.12 × 19.54 | 14 | su_c47.bbmodel |
+| Ilyushin Il-12 | 245 | 31.71 × 21.43 | 16 | su_il12.bbmodel |
+| Antonov An-2 | 208 | 18.19 × 12.92 | 10 | su_an2.bbmodel |
+| Ilyushin Il-14 (1950 Prototype) | 245 | 31.71 × 21.44 | 16 | su_il14.bbmodel |
+| Polikarpov R-5 | 130 | 15.51 × 10.73 | 2 | su_r5.bbmodel |
+| Polikarpov U-2 / Po-2 | 150 | 11.41 × 8.33 | 2 | su_po2.bbmodel |
+| Yakovlev UT-1 | 108 | 7.31 × 5.89 | 1 | su_ut1.bbmodel |
+| Yakovlev UT-2 | 140 | 10.21 × 7.15 | 2 | su_ut2.bbmodel |
+| Petlyakov Pe-3 | 160 | 17.17 × 12.88 | 2 | su_pe3.bbmodel |
+| Yakovlev Yak-11 | 153 | 9.41 × 8.66 | 2 | su_yak11.bbmodel |
+| Yakovlev Yak-18 | 154 | 10.61 × 8.23 | 2 | su_yak18.bbmodel |
+| Beriev MBR-2 | 133 | 19.01 × 13.64 | 3 | su_mbr2.bbmodel |
+| Beriev Be-4 | 131 | 12.01 × 10.62 | 2 | su_be4.bbmodel |
+| Consolidated PBY-5A Catalina (Soviet Navy) | 213 | 31.71 × 19.63 | 6 | su_pby5.bbmodel |
+| Beriev Be-6 (1949 Prototype) | 203 | 33.01 × 24.02 | 6 | su_be6.bbmodel |
+| Mikoyan-Gurevich MiG-9 | 117 | 10.01 × 9.87 | 1 | su_mig9.bbmodel |
+| Sukhoi Su-9 (1946 Prototype) | 118 | 11.21 × 10.61 | 1 | su_su9_46.bbmodel |
+| Yakovlev Yak-15 | 118 | 9.21 × 8.75 | 1 | su_yak15.bbmodel |
+| Yakovlev Yak-17 | 121 | 9.36 × 8.75 | 1 | su_yak17.bbmodel |
+| Mikoyan-Gurevich MiG-15 | 122 | 10.09 × 10.02 | 1 | su_mig15.bbmodel |
+| Lavochkin La-15 | 122 | 8.84 × 9.66 | 1 | su_la15.bbmodel |
+| Yakovlev Yak-23 | 117 | 8.74 × 8.17 | 1 | su_yak23.bbmodel |
+| Mikoyan-Gurevich MiG-15bis | 124 | 10.09 × 10.03 | 1 | su_mig15bis.bbmodel |
+| Ilyushin Il-28 | 140 | 21.46 × 17.76 | 3 | su_il28.bbmodel |
+
+<!-- end of Soviet aviation -->
+
+## 0.12.0 — Soviet Union Phase III · 22 December 2026
+
+47 free-format Blockbench projects with embedded 256 × 256 atlases, 27,355 elements and 216 seat positions. The tables follow [the gameplay gallery](docs/soviet/armor/gallery.jpg), left to right. Dimensions are art targets in blocks, excluding gun overhang and aerials.
+
+The native OBJ is exported in Blockbench. The exporter groups faces by movement pivot, converts axes to MTS and renders inventory icons. The moving groups are controlled by MTS JSON and HNA variables. The editable files contain the geometry and pivots without a baked animation timeline. The Soviet ammunition item uses the existing Soviet supply box art.
+
+See the [Blockbench checks](docs/soviet/armor/blockbench-checks.json) for per-model warnings. The final pass reported no coplanar overlaps. Blockbench flags parts such as isolated cube groups attached to mesh surfaces for manual review. A bounding-box contact pass found six disconnected lamps on three vehicles. A crossmember was added and the full pass found zero separated parts. Bounding-box contact cannot certify every mesh seam, hidden face, seat clearance or animated joint. Curved end runs are fixed, with moving straight track runs and rotating wheels. Auxiliary turrets are visual details. The closed interiors and the lighter scout silhouettes still need individual review.
+
+| Source | Elements | MTS groups | Hull L × W and target height |
+|---|---:|---:|---|
+| [su_t26.bbmodel](art/blockbench/vehicles/su_t26.bbmodel) | 637 | 33 | 4.62 × 2.44 × 2.33 |
+| [su_bt5.bbmodel](art/blockbench/vehicles/su_bt5.bbmodel) | 581 | 25 | 5.58 × 2.23 × 2.25 |
+| [su_bt7.bbmodel](art/blockbench/vehicles/su_bt7.bbmodel) | 581 | 25 | 5.66 × 2.29 × 2.42 |
+| [su_bt7m.bbmodel](art/blockbench/vehicles/su_bt7m.bbmodel) | 587 | 25 | 5.66 × 2.29 × 2.42 |
+| [su_t37a.bbmodel](art/blockbench/vehicles/su_t37a.bbmodel) | 503 | 24 | 3.73 × 1.94 × 1.84 |
+| [su_t38.bbmodel](art/blockbench/vehicles/su_t38.bbmodel) | 511 | 24 | 3.78 × 2.33 × 1.63 |
+| [su_t40.bbmodel](art/blockbench/vehicles/su_t40.bbmodel) | 519 | 24 | 4.11 × 2.33 × 1.91 |
+| [su_t50.bbmodel](art/blockbench/vehicles/su_t50.bbmodel) | 616 | 29 | 5.2 × 2.47 × 2.16 |
+| [su_t60.bbmodel](art/blockbench/vehicles/su_t60.bbmodel) | 514 | 25 | 4.1 × 2.3 × 1.75 |
+| [su_t70.bbmodel](art/blockbench/vehicles/su_t70.bbmodel) | 546 | 27 | 4.29 × 2.32 × 2.04 |
+| [su_t80.bbmodel](art/blockbench/vehicles/su_t80.bbmodel) | 549 | 27 | 4.29 × 2.42 × 2.18 |
+| [su_t28.bbmodel](art/blockbench/vehicles/su_t28.bbmodel) | 860 | 41 | 7.44 × 2.87 × 2.82 |
+| [su_t34_40.bbmodel](art/blockbench/vehicles/su_t34_40.bbmodel) | 622 | 27 | 5.92 × 3.0 × 2.41 |
+| [su_t34_41.bbmodel](art/blockbench/vehicles/su_t34_41.bbmodel) | 622 | 27 | 5.92 × 3.0 × 2.43 |
+| [su_t34_42.bbmodel](art/blockbench/vehicles/su_t34_42.bbmodel) | 630 | 27 | 6.1 × 3.0 × 2.45 |
+| [su_t34_43.bbmodel](art/blockbench/vehicles/su_t34_43.bbmodel) | 630 | 27 | 6.1 × 3.0 × 2.6 |
+| [su_t34_85.bbmodel](art/blockbench/vehicles/su_t34_85.bbmodel) | 633 | 27 | 6.1 × 3.0 × 2.72 |
+| [su_t44.bbmodel](art/blockbench/vehicles/su_t44.bbmodel) | 630 | 27 | 6.07 × 3.18 × 2.46 |
+| [su_t54_47.bbmodel](art/blockbench/vehicles/su_t54_47.bbmodel) | 630 | 27 | 6.04 × 3.27 × 2.4 |
+| [su_t54_49.bbmodel](art/blockbench/vehicles/su_t54_49.bbmodel) | 630 | 27 | 6.04 × 3.27 × 2.4 |
+| [su_t35.bbmodel](art/blockbench/vehicles/su_t35.bbmodel) | 873 | 33 | 9.72 × 3.2 × 3.43 |
+| [su_kv1.bbmodel](art/blockbench/vehicles/su_kv1.bbmodel) | 681 | 29 | 6.75 × 3.32 × 2.71 |
+| [su_kv1s.bbmodel](art/blockbench/vehicles/su_kv1s.bbmodel) | 681 | 29 | 6.75 × 3.25 × 2.64 |
+| [su_kv2.bbmodel](art/blockbench/vehicles/su_kv2.bbmodel) | 693 | 29 | 6.8 × 3.32 × 3.65 |
+| [su_kv85.bbmodel](art/blockbench/vehicles/su_kv85.bbmodel) | 686 | 29 | 6.9 × 3.25 × 2.78 |
+| [su_is1.bbmodel](art/blockbench/vehicles/su_is1.bbmodel) | 678 | 29 | 6.77 × 3.07 × 2.74 |
+| [su_is2.bbmodel](art/blockbench/vehicles/su_is2.bbmodel) | 682 | 29 | 6.77 × 3.07 × 2.73 |
+| [su_is3.bbmodel](art/blockbench/vehicles/su_is3.bbmodel) | 690 | 29 | 6.9 × 3.2 × 2.45 |
+| [su_is4.bbmodel](art/blockbench/vehicles/su_is4.bbmodel) | 706 | 31 | 6.6 × 3.26 × 2.48 |
+| [su_su76.bbmodel](art/blockbench/vehicles/su_su76.bbmodel) | 600 | 28 | 4.88 × 2.74 × 2.2 |
+| [su_su76m.bbmodel](art/blockbench/vehicles/su_su76m.bbmodel) | 591 | 26 | 4.88 × 2.74 × 2.2 |
+| [su_su85.bbmodel](art/blockbench/vehicles/su_su85.bbmodel) | 630 | 26 | 6.1 × 3.0 × 2.45 |
+| [su_su100.bbmodel](art/blockbench/vehicles/su_su100.bbmodel) | 630 | 26 | 6.1 × 3.0 × 2.25 |
+| [su_su122.bbmodel](art/blockbench/vehicles/su_su122.bbmodel) | 633 | 26 | 6.1 × 3.0 × 2.32 |
+| [su_su152.bbmodel](art/blockbench/vehicles/su_su152.bbmodel) | 685 | 28 | 6.75 × 3.25 × 2.45 |
+| [su_isu122.bbmodel](art/blockbench/vehicles/su_isu122.bbmodel) | 681 | 28 | 6.77 × 3.07 × 2.48 |
+| [su_isu152.bbmodel](art/blockbench/vehicles/su_isu152.bbmodel) | 685 | 28 | 6.77 × 3.07 × 2.48 |
+| [su_ba6.bbmodel](art/blockbench/vehicles/su_ba6.bbmodel) | 151 | 15 | 4.9 × 2.07 × 2.36 |
+| [su_ba10.bbmodel](art/blockbench/vehicles/su_ba10.bbmodel) | 151 | 15 | 4.65 × 2.07 × 2.21 |
+| [su_ba20.bbmodel](art/blockbench/vehicles/su_ba20.bbmodel) | 116 | 12 | 4.31 × 1.75 × 2.13 |
+| [su_ba64.bbmodel](art/blockbench/vehicles/su_ba64.bbmodel) | 116 | 12 | 3.66 × 1.69 × 1.9 |
+| [su_btr40.bbmodel](art/blockbench/vehicles/su_btr40.bbmodel) | 124 | 7 | 5.0 × 1.9 × 2.04 |
+| [su_btr152.bbmodel](art/blockbench/vehicles/su_btr152.bbmodel) | 179 | 9 | 6.83 × 2.32 × 2.36 |
+| [su_smk.bbmodel](art/blockbench/vehicles/su_smk.bbmodel) | 812 | 33 | 8.75 × 3.36 × 3.35 |
+| [su_t100.bbmodel](art/blockbench/vehicles/su_t100.bbmodel) | 807 | 33 | 8.5 × 3.4 × 3.43 |
+| [su_t43.bbmodel](art/blockbench/vehicles/su_t43.bbmodel) | 630 | 27 | 6.03 × 3.05 × 2.58 |
+| [su_is7.bbmodel](art/blockbench/vehicles/su_is7.bbmodel) | 733 | 31 | 7.38 × 3.4 × 2.49 |
+
+<!-- end of Soviet armour -->
+
 ## 0.12.0 — Soviet ground vehicles (Blockbench MCP)
 
 Every model was built in a live Blockbench 5.2.4 through Blockbench MCP from a generated spec (`vehicles/specs_su/gen_su_*.py`) by `tools/soviet_vehicles/bb_runner.mjs`, at 1:1 scale (16 px = 1 m). The runner ran fix_z_fighting, pack_uv, create_texture, detail_cubes and check_model; `tools/soviet_vehicles/issues_su.py` reports 0 floating parts and 0 coplanar overlaps for all 49 vehicle models. The 13 wheel models still report coplanar faces inside their hubs. Sources: `art/blockbench/vehicles/su_*.bbmodel`; review renders were written to `build/su_vehicle_reviews/` (not shipped).

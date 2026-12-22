@@ -1,0 +1,318 @@
+{
+  "su_t26": {
+    "floating_part": 63,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_bt5": {
+    "hidden_cube": 4,
+    "floating_part": 61,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_bt7": {
+    "hidden_cube": 4,
+    "floating_part": 61,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_bt7m": {
+    "hidden_cube": 4,
+    "floating_part": 61,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t37a": {
+    "floating_part": 32,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t38": {
+    "floating_part": 32,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t40": {
+    "floating_part": 40,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t50": {
+    "hidden_cube": 4,
+    "floating_part": 62,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t60": {
+    "floating_part": 38,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t70": {
+    "floating_part": 48,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t80": {
+    "floating_part": 49,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t28": {
+    "hidden_cube": 4,
+    "floating_part": 80,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t34_40": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t34_41": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t34_42": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t34_43": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t34_85": {
+    "hidden_cube": 4,
+    "floating_part": 65,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t44": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t54_47": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t54_49": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t35": {
+    "hidden_cube": 4,
+    "floating_part": 77,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_kv1": {
+    "hidden_cube": 4,
+    "floating_part": 67,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_kv1s": {
+    "hidden_cube": 4,
+    "floating_part": 67,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_kv2": {
+    "hidden_cube": 4,
+    "floating_part": 69,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_kv85": {
+    "hidden_cube": 4,
+    "floating_part": 66,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_is1": {
+    "hidden_cube": 4,
+    "floating_part": 66,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_is2": {
+    "hidden_cube": 4,
+    "floating_part": 66,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_is3": {
+    "hidden_cube": 4,
+    "floating_part": 66,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_is4": {
+    "hidden_cube": 4,
+    "floating_part": 68,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_su76": {
+    "hidden_cube": 14,
+    "floating_part": 49,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_su76m": {
+    "hidden_cube": 14,
+    "floating_part": 44,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_su85": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_su100": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_su122": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_su152": {
+    "hidden_cube": 4,
+    "floating_part": 66,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_isu122": {
+    "hidden_cube": 4,
+    "floating_part": 68,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_isu152": {
+    "hidden_cube": 4,
+    "floating_part": 68,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_ba6": {
+    "floating_part": 30,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_ba10": {
+    "floating_part": 28,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_ba20": {
+    "floating_part": 26,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_ba64": {
+    "floating_part": 24,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_btr40": {
+    "floating_part": 17,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_btr152": {
+    "floating_part": 15,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_smk": {
+    "hidden_cube": 4,
+    "floating_part": 73,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t100": {
+    "hidden_cube": 4,
+    "floating_part": 74,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_t43": {
+    "hidden_cube": 4,
+    "floating_part": 64,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  },
+  "su_is7": {
+    "hidden_cube": 4,
+    "floating_part": 69,
+    "texel_density_mismatch": 1,
+    "side_name_on_centred_part": 2,
+    "overlap": []
+  }
+}

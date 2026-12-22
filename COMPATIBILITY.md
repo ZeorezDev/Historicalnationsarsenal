@@ -1,5 +1,39 @@
 # Arsenal compatibility
 
+## 0.12.0 — Soviet Union Phase V: naval and maritime · 22 December 2026
+
+Replace all four Arsenal JARs together on the server and every client. Older 0.12.0 builds have the same file names but different content, so a mixed set will not work. The naval part needs no other mod. Forge 47.4.28, Java 17, Create 6.0.8 and HNC 14.2.1 are unchanged.
+
+- German ships keep their IDs, kits, ownership and cargo. They gain the two crew posts, the improved wakes and the dry-compartment fix.
+- Ordinary ships now stop at surface ice. A route through a frozen sea needs an icebreaker, or `iceStopsShips = false` in the `ice` section of the naval server config. `iceBreaking` and `maxThickness` are in the same section.
+- Icebreaking fires the normal block-break event, so protection mods can refuse each block.
+- `effectsQuality`, `effectDistance`, `screenShake`, `shakeIntensity` and `navalVolume` stay in the naval client config.
+- On a loopback server a client sometimes stalls at "Connecting" and is dropped after 30 seconds. Logs and thread dumps from one case show the server waiting and the client never handling the first Forge login packet, with no Arsenal code running on either side. A new attempt connects. The root cause below the mod layer was not proven, and it was not checked on a remote server.
+
+<!-- end of Soviet navy -->
+
+## 0.12.0 — Soviet Union Phase IV: aviation · 22 December 2026
+
+Replace the main and aviation JARs together on the server and every client. Both contain Phase IV content, and older 0.12.0 builds have the same file names. Immersive Aircraft 1.4.1 is still required for `hna_aviation` and is not bundled. Forge 47.4.28, Java 17, Create 6.0.8 and HNC 14.2.1 are unchanged. No new dependency.
+
+- The 28 German aircraft keep their IDs, tab and saved ownership. Soviet kits use new IDs starting with `su_`.
+- Keep an unobstructed water runway free of ships. A flying boat needs at least two blocks of water under it.
+- The addon changes the passenger order inside vanilla `Entity` through Forge's reflection helper when a player boards an aircraft that an NPC is flying. Another mod that rewrites passenger order may conflict.
+- In one local run a client stopped answering during the Forge login handshake, before entering the world, and was dropped after 30 seconds. The same files connected on the next attempt. The cause is unknown.
+
+<!-- end of Soviet aviation -->
+
+## 0.12.0 — Soviet Union Phase III · 22 December 2026
+
+Run Java 17 and Forge 1.20.1 with Immersive Vehicles 23.0.0. Replace both the Arsenal and Soviet MTS jars together, even if the installed filenames already say 0.12.0. Keep the existing German and aviation packs. The Soviet pack now includes all 49 earlier vehicles and 47 armoured vehicles. Never install two versions of the same pack. All clients and the server need matching versions.
+
+- Driver controls are those of MTS. In the gunner seat use V and, when available, B. The two BTR carriers have passenger seats only behind the driver. Use the original vehicle register, Recruits personnel, calendar, licences and Create factory.
+- `historical_nations_arsenal-armour-client.toml` has `shakeIntensity` from 0 to 1.5 and `effectQuality` from 0 to 3. Zero disables camera shake or additional local particles respectively. Existing server particles still apply.
+- Test clients logged intermittent MTS builder NBT restore errors, including one on the integrated server during reload. All 47 requested vehicles and ownership records were located on the reload check. The source of the messages is unresolved. Test on a staging copy before deploying to Hearts of Steel II.
+- No new dependencies, world download, autonomous targeting or manpower creation. The amphibious scouts represent land operation only. There is no dedicated water propulsion simulation.
+
+<!-- end of Soviet armour -->
+
 ## 0.12.0 · Soviet vehicle pack
 
 Install `hna_soviet_vehicles-0.12.0.jar` beside `historical_nations_arsenal-0.12.0.jar` on both client and server, with Immersive Vehicles (MTS) 23.0.0. It is a code-free MTS content pack (modId `hna_su`, one empty entry point) and can sit next to the German pack. Without it the Soviet assembly kits still exist, but no Soviet MTS vehicle can be built. Forge 47.4.28, Java 17, Create 6.0.8 (the recipes use Create 6 items such as seats, chain conveyor and mechanical plough), HNC 14.2.1, Workers 2.1.0 and Recruits 1.15.2 are unchanged from 0.11.0. NPC crews can drive `hna_su` vehicles through the existing road adapter. Remove any `-dev` vehicle pack from an instance before adding the release jars: two jars with the same modId stop Forge.

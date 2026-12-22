@@ -20,7 +20,7 @@ public final class NavalFleet {
     /** Ship types in display order. Lang keys: hn.panel.navy_<lowercase name>. */
     public enum ShipType {
         BATTLESHIP, BATTLECRUISER, HEAVY_CRUISER, LIGHT_CRUISER, DESTROYER, TORPEDO_BOAT, FAST_ATTACK, MINESWEEPER, PATROL,
-        SUBMARINE, LINER, CARGO, TANKER, TRANSPORT, FERRY, TUG, FISHING, OTHER
+        SUBMARINE, LINER, CARGO, TANKER, TRANSPORT, FERRY, TUG, FISHING, RIVER, RESCUE, ICEBREAKER, OTHER
     }
 
     private static final Map<String, ShipType> TYPES = Map.ofEntries(
@@ -37,8 +37,29 @@ public final class NavalFleet {
             Map.entry("de_tanker", ShipType.TANKER), Map.entry("de_transport", ShipType.TRANSPORT), Map.entry("de_ferry", ShipType.FERRY),
             Map.entry("de_harbour_tug", ShipType.TUG), Map.entry("de_trawler", ShipType.FISHING));
 
+    private static final Map<String, ShipType> SOVIET = new java.util.HashMap<>();
+    private static void soviet(ShipType t, String... ids) { for (String id : ids) SOVIET.put("su_" + id, t); }
+    static {
+        soviet(ShipType.BATTLESHIP, "marat", "oktyabrskaya_revolyutsiya", "parizhskaya_kommuna", "arkhangelsk", "sovetsky_soyuz");
+        soviet(ShipType.BATTLECRUISER, "kronshtadt");
+        soviet(ShipType.LIGHT_CRUISER, "kirov", "voroshilov", "maxim_gorky", "molotov", "kalinin", "kaganovich", "krasny_kavkaz", "krasny_krym", "chervona_ukraina", "admiral_makarov");
+        soviet(ShipType.DESTROYER, "novik", "leningrad", "minsk", "tashkent", "gnevny", "storozhevoy", "ognevoy", "skoryy");
+        soviet(ShipType.FAST_ATTACK, "g5", "d3");
+        soviet(ShipType.PATROL, "uragan", "mo4", "pr122");
+        soviet(ShipType.MINESWEEPER, "fugas", "marti");
+        soviet(ShipType.RIVER, "bka1124", "bka1125", "zheleznyakov");
+        soviet(ShipType.RESCUE, "kommuna", "epron_rescue");
+        soviet(ShipType.FISHING, "motobot", "seiner", "trawler_rt");
+        soviet(ShipType.TUG, "harbour_tug");
+        soviet(ShipType.FERRY, "moskvitch", "moscow_canal");
+        soviet(ShipType.CARGO, "river_barge", "lesovoz", "liberty");
+        soviet(ShipType.TANKER, "sovetskaya_neft");
+        soviet(ShipType.LINER, "kooperatsiya", "krim", "abkhaziya", "iosif_stalin");
+        soviet(ShipType.ICEBREAKER, "ib_stalin", "ib_kaganovich", "ib_mikoyan", "ib_lenin");
+    }
+
     public static ShipType type(String hullId) {
-        ShipType t = TYPES.get(hullId);
+        ShipType t = TYPES.getOrDefault(hullId, SOVIET.get(hullId));
         if (t != null) return t;
         HullSpec s = HullSpec.get(hullId);
         return s != null && "submarine".equals(s.category()) ? ShipType.SUBMARINE : ShipType.OTHER;

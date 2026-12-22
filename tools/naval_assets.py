@@ -290,6 +290,56 @@ def sounds():
     save('creak', reverb(creak * env(len(t), .2, .6), .8, .3), .5)
 
 
+def fleet_sounds():
+    """0.12.0: steam, diesel, screw, interior, winch, ice, wave and capital-gun voices. Loops are 12 s with whole-cycle modulation, so they close seamlessly."""
+    n = RATE * 12; t = np.arange(n) / RATE; tau = 2 * np.pi
+    def beat(f, sharp, ph=0): return np.maximum(0, np.sin(tau * f * t + ph)) ** sharp
+    vary = 1 + .10 * np.sin(tau * t / 12) + .06 * np.sin(tau * 3 * t / 12 + 1)
+    # triple-expansion engine: three unequal crank thumps, valve hiss, a soft bearing knock
+    f = 1.25
+    thump = beat(f, 9) + .7 * beat(f, 9, 2.2) + .85 * beat(f, 9, 4.1)
+    low = np.sin(tau * 41 * t) * .8 + np.sin(tau * 82 * t) * .3 + loop_noise(n, 25, 180, 21) * .9
+    hiss = loop_noise(n, 1800, 7000, 22) * (beat(f * 2, 5, .8) * .8 + .12)
+    knock = np.sin(tau * 311 * t) * beat(f, 60, 1.1) * .22
+    save('engine_steam', (low * (.28 + .72 * thump) + hiss * .16 + knock) * vary, .8)
+    # slow marine diesel: firing pulses of six slightly uneven cylinders
+    fire = sum(w * beat(1.5, 26, k * tau / 6) for k, w in enumerate((1, .82, .95, .88, 1.05, .8)))
+    clat = loop_noise(n, 700, 3200, 23) * fire * .22
+    save('engine_diesel', ((np.sin(tau * 54 * t) * .7 + np.sin(tau * 108 * t) * .35 + loop_noise(n, 35, 330, 24)) * (.25 + .75 * fire) + clat) * vary, .8)
+    screw = beat(2.0, 4) + .5 * beat(4.0, 3, .7)
+    save('propeller', loop_noise(n, 40, 520, 25) * (.35 + .65 * screw) * vary + loop_noise(n, 900, 2600, 26) * .10 * screw, .72)
+    vent = loop_noise(n, 120, 900, 27) * .35 + loop_noise(n, 18, 90, 28)
+    hum = np.sin(tau * 50 * t) * .10 + np.sin(tau * 100 * t) * .05
+    room = vent * vary + hum
+    for k in range(9):                                       # distant plating ticks
+        at = int((k + .5 * rng.random()) * n / 9); tt = np.arange(min(5000, n - at)) / RATE
+        room[at:at + len(tt)] += np.sin(tau * (240 + 260 * rng.random()) * tt) * np.exp(-tt * 34) * .30
+    save('interior', room, .6)
+    t = t_axis(3.4); ph = np.cumsum(9 * (1 - t / 3.4) ** 1.4 + .3) / RATE
+    save('engine_stop', (lowpass(rng.standard_normal(len(t)), 700) * np.maximum(0, np.sin(tau * ph)) ** 4 + np.sin(tau * np.cumsum(52 * (1 - .6 * t / 3.4)) / RATE) * .35) * env(len(t), .03, 1.6)
+         + rng.standard_normal(len(t)) * .06 * np.exp(-((t - 2.1) / .5) ** 2), .75)
+    t = t_axis(2.4); pawl = np.zeros(len(t))
+    for k in range(26):
+        at = int((.05 + k * .086) * RATE); tt = np.arange(min(2600, len(t) - at)) / RATE
+        pawl[at:at + len(tt)] += sum(np.sin(tau * q * tt) for q in (640 + 40 * rng.random(), 1490, 2370)) * np.exp(-tt * 85) * (.7 + .3 * rng.random())
+    drum = (np.sin(tau * 92 * t) + .5 * np.sin(tau * 187 * t) + lowpass(rng.standard_normal(len(t)), 420) * .8) * .55
+    save('winch', reverb((pawl * .5 + drum) * env(len(t), .06, .35), .5, .2), .8)
+    t = t_axis(2.6); y = rng.standard_normal(len(t)) * np.exp(-t * 70) + lowpass(rng.standard_normal(len(t)), 260) * np.exp(-t * 5) * 1.2
+    for k in range(34):                                      # splintering, then floes grinding on the plates
+        at = int(rng.random() ** 1.7 * 1.7 * RATE); tt = np.arange(min(1500, len(t) - at)) / RATE
+        y[at:at + len(tt)] += np.sin(tau * (900 + 2600 * rng.random()) * tt * (1 - tt * 4)) * np.exp(-tt * 120) * .55 * rng.random()
+    y += lowpass(rng.standard_normal(len(t)), 1500) * .16 * np.exp(-((t - 1.0) / .6) ** 2)
+    save('ice_crack', reverb(y, 1.1, .3, 31), .85)
+    t = t_axis(2.2)
+    save('wave_slap', lowpass(rng.standard_normal(len(t)), 420) * np.exp(-((t - .12) / .09) ** 2) * 1.5 + lowpass(rng.standard_normal(len(t)), 2600) * np.clip(t - .1, 0, None) * np.exp(-t * 3.4) * 2.2, .7)
+    t = t_axis(7.0)                                          # capital ship salvo: crack, two pressure waves, rolling echo off the sea
+    crack = rng.standard_normal(len(t)) * np.exp(-t * 60)
+    boom = np.sin(tau * np.cumsum(31 - 9 * np.minimum(1, t / 2)) / RATE) * np.exp(-t * 1.15)
+    second = np.where(t > .11, np.sin(tau * 46 * (t - .11)) * np.exp(-(t - .11) * 3.2), 0)
+    roll = lowpass(rng.standard_normal(len(t)), 110) * np.exp(-t * .55) * (1 + .5 * np.sin(tau * .8 * t))
+    save('cannon_battleship', reverb(np.tanh((crack * .8 + boom * 1.9 + second * .9 + roll * .85 + lowpass(rng.standard_normal(len(t)), 220) * np.exp(-t * 3) * 1.1) * 1.5) * env(len(t), .001, 1.2), 3.6, .45, 33))
+
+
 def sounds_json():
     p = A / 'sounds.json'
     data = json.loads(p.read_text(encoding='utf8'))
@@ -301,7 +351,10 @@ def sounds_json():
         'naval.cannon_large': ('cannon_large', 'cannon', False), 'naval.cannon_medium': ('cannon_medium', 'cannon', False),
         'naval.cannon_distant': ('cannon_distant', 'cannon_distant', False), 'naval.shell_splash': ('shell_splash', 'splash', False),
         'naval.shell_impact': ('shell_impact', 'impact', False), 'naval.turret_traverse': ('turret_traverse', 'turret', True),
-        'naval.underwater': ('underwater', 'underwater', True), 'naval.creak': ('creak', 'creak', False)}
+        'naval.underwater': ('underwater', 'underwater', True), 'naval.creak': ('creak', 'creak', False),
+        'naval.engine_steam': ('engine_steam', 'engine', True), 'naval.engine_diesel': ('engine_diesel', 'engine', True), 'naval.engine_stop': ('engine_stop', 'engine_stop', False),
+        'naval.propeller': ('propeller', 'propeller', True), 'naval.interior': ('interior', 'interior', True), 'naval.winch': ('winch', 'winch', False),
+        'naval.ice_crack': ('ice_crack', 'ice', False), 'naval.wave_slap': ('wave_slap', 'wave', False), 'naval.cannon_battleship': ('cannon_battleship', 'cannon', False)}
     for key, (file, sub, stream) in entries.items():
         data[key] = {'sounds': [{'name': f'historical_nations_arsenal:naval/{file}', 'stream': stream}],
                      'subtitle': f'subtitles.historical_nations_arsenal.naval.{sub}'}

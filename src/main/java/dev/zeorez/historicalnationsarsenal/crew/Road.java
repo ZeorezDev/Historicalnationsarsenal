@@ -36,7 +36,7 @@ final class Road implements Vehicle {
     }
     public Entity body(){return body;}
     public UUID id(){return car.uniqueUUID;}
-    public boolean military(){return car.definition.systemName.matches("de_(pz_.*|tiger.*|panther.*|stug.*|251_.*|vw_type82|horch_901|bmw_r75)"
+    public boolean military(){return dev.zeorez.historicalnationsarsenal.compat.mts.TankMount.supports(car) || car.definition.systemName.matches("de_(pz_.*|tiger.*|panther.*|stug.*|251_.*|vw_type82|horch_901|bmw_r75)"
         +"|su_(gaz_m1_nkvd|gaz_61|gaz_aa|gaz_mm|gaz_aaa|gaz_55|gaz_aaa_prm|gaz_63|zis_5|zis_6|zis_6_bz35|yag_10|zis_151|studebaker_us6"
         +"|gaz_64|gaz_67|gaz_67b|kommunar|s_60|s_65|pmz_a750_sidecar|tiz_am600_sidecar|m72|m72_sidecar)");}
     public List<String> roles(){
@@ -48,7 +48,7 @@ final class Road implements Vehicle {
                 if(tank.gunner()!=null&&tank.gunner().at(p.x,p.z))return "gunner";
                 if(tank.commander()!=null&&tank.commander().at(p.x,p.z))return "commander";
                 if(tank.loader()!=null&&tank.loader().at(p.x,p.z))return "loader";
-                return "sailor";
+                return tank.gunner()==null?"passenger":tank.id().startsWith("su_")?"crewman":"sailor";
             }
             return "passenger";
         }).toList();

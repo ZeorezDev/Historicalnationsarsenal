@@ -1,5 +1,198 @@
 # Content catalog
 
+## 0.12.0 — Soviet Union Phase V: naval and maritime · 22 December 2026
+
+61 vessels in six new creative tabs, 51 with a Create production pair. A kit is made in an authorised factory by a powered Deployer and laid down at a registered shipyard, exactly like the German ships: see [the naval guide](docs/NAVAL.md). Ships built abroad have no domestic recipe and need an import licence. Project 23 and Project 69 were never completed; they have no recipe, sit in their own tab and are labelled as alternate history. Dates are gameplay gates.
+
+| Kit | Vessel | Tab | Gate | Origin | Length × beam | Inputs |
+|---|---|---|---|---|---|---|
+| `su_marat_kit` | Battleship Marat | Battleships & cruisers | 1936–1941 | domestic | 72 × 10.4 | polished_andesite + propeller |
+| `su_oktyabrskaya_revolyutsiya_kit` | Battleship Oktyabrskaya Revolyutsiya | Battleships & cruisers | 1936 | domestic | 72 × 10.4 | polished_andesite + steam_engine |
+| `su_parizhskaya_kommuna_kit` | Battleship Parizhskaya Kommuna (Sevastopol) | Battleships & cruisers | 1936 | domestic | 72 × 11.3 | polished_andesite + fluid_tank |
+| `su_arkhangelsk_kit` | Battleship Arkhangelsk | Battleships & cruisers | 1944–1949 | leased (United Kingdom) | 74 × 11.5 | none |
+| `su_kirov_kit` | Cruiser Kirov (Project 26) | Battleships & cruisers | 1938 | domestic | 56 × 5.9 | polished_andesite + precision_mechanism |
+| `su_voroshilov_kit` | Cruiser Voroshilov (Project 26) | Battleships & cruisers | 1940 | domestic | 56 × 5.9 | polished_andesite + mechanical_arm |
+| `su_maxim_gorky_kit` | Cruiser Maxim Gorky (Project 26bis) | Battleships & cruisers | 1940 | domestic | 56 × 5.9 | polished_andesite + gearbox |
+| `su_molotov_kit` | Cruiser Molotov (Project 26bis) | Battleships & cruisers | 1941-06 | domestic | 56 × 5.9 | polished_andesite + brass_sheet |
+| `su_kalinin_kit` | Cruiser Kalinin (Project 26bis2) | Battleships & cruisers | 1942 | domestic | 56 × 5.9 | polished_andesite + sturdy_sheet |
+| `su_kaganovich_kit` | Cruiser Kaganovich (Project 26bis2) | Battleships & cruisers | 1944 | domestic | 56 × 5.9 | polished_andesite + iron_sheet |
+| `su_krasny_kavkaz_kit` | Cruiser Krasny Kavkaz | Battleships & cruisers | 1936–1947 | domestic | 50 × 5.5 | polished_andesite + copper_sheet |
+| `su_krasny_krym_kit` | Cruiser Krasny Krym | Battleships & cruisers | 1936 | domestic | 47 × 5.5 | polished_andesite + cogwheel |
+| `su_chervona_ukraina_kit` | Cruiser Chervona Ukraina | Battleships & cruisers | 1936–1941 | domestic | 49 × 5.5 | polished_andesite + shaft |
+| `su_admiral_makarov_kit` | Cruiser Admiral Makarov | Battleships & cruisers | 1946 | reparation (Germany) | 50 × 6 | none |
+| `su_novik_kit` | Novik-class destroyer | Destroyers & patrol | 1936 | domestic | 33 × 3.7 | polished_andesite + electron_tube |
+| `su_leningrad_kit` | Destroyer leader Leningrad (Project 1) | Destroyers & patrol | 1936 | domestic | 40.5 × 4.5 | polished_diorite + propeller |
+| `su_minsk_kit` | Destroyer leader Minsk (Project 38) | Destroyers & patrol | 1938 | domestic | 40.5 × 4.5 | polished_diorite + steam_engine |
+| `su_tashkent_kit` | Destroyer leader Tashkent | Destroyers & patrol | 1939–1942 | imported (Italy) | 44 × 5.1 | none |
+| `su_gnevny_kit` | Gnevny-class destroyer (Project 7) | Destroyers & patrol | 1938 | domestic | 36 × 3.96 | polished_diorite + fluid_tank |
+| `su_storozhevoy_kit` | Storozhevoy-class destroyer (Project 7U) | Destroyers & patrol | 1940 | domestic | 36 × 4.04 | polished_diorite + precision_mechanism |
+| `su_ognevoy_kit` | Ognevoy-class destroyer (Project 30) | Destroyers & patrol | 1945 | domestic | 37.4 × 4.36 | polished_diorite + mechanical_arm |
+| `su_skoryy_kit` | Skoryy-class destroyer (Project 30bis) | Destroyers & patrol | 1949 | domestic | 38.6 × 4.64 | polished_diorite + gearbox |
+| `su_uragan_kit` | Uragan-class patrol ship | Destroyers & patrol | 1936 | domestic | 23 × 3.5 | polished_diorite + brass_sheet |
+| `su_g5_kit` | G-5 torpedo cutter | Destroyers & patrol | 1936 | domestic | 10.4 × 2.24 | polished_diorite + sturdy_sheet |
+| `su_d3_kit` | D-3 torpedo cutter | Destroyers & patrol | 1940 | domestic | 12 × 2.76 | polished_diorite + iron_sheet |
+| `su_mo4_kit` | MO-4 submarine chaser | Destroyers & patrol | 1937 | domestic | 13.8 × 2.8 | polished_diorite + copper_sheet |
+| `su_fugas_kit` | Fugas-class minesweeper | Destroyers & patrol | 1937 | domestic | 21 × 3.6 | polished_diorite + cogwheel |
+| `su_pr122_kit` | Project 122 large submarine chaser | Destroyers & patrol | 1941-11 | domestic | 18 × 3 | polished_diorite + shaft |
+| `su_bka1124_kit` | Project 1124 armoured river boat | Destroyers & patrol | 1936 | domestic | 13.6 × 2.84 | polished_diorite + electron_tube |
+| `su_bka1125_kit` | Project 1125 armoured river boat | Destroyers & patrol | 1936 | domestic | 11.6 × 2.6 | polished_granite + propeller |
+| `su_zheleznyakov_kit` | River monitor Zheleznyakov | Destroyers & patrol | 1936 | domestic | 20 × 3.9 | polished_granite + steam_engine |
+| `su_marti_kit` | Minelayer Marti | Destroyers & patrol | 1936 | converted | 42 × 5.4 | polished_granite + fluid_tank |
+| `su_dekabrist_kit` | D-class submarine Dekabrist | Submarines | 1936 | domestic | 28 × 3.44 | polished_granite + mechanical_arm |
+| `su_leninets_kit` | L-class submarine Leninets | Submarines | 1936 | domestic | 29.5 × 3.92 | polished_granite + gearbox |
+| `su_shchuka_kit` | Shch-class submarine Shchuka | Submarines | 1936 | domestic | 21.6 × 3.6 | polished_granite + brass_sheet |
+| `su_srednyaya_kit` | S-class submarine Srednyaya | Submarines | 1937 | domestic | 28.4 × 3.76 | polished_granite + sturdy_sheet |
+| `su_malyutka_kit` | M-class submarine Malyutka | Submarines | 1936 | domestic | 19.2 × 2.8 | polished_granite + iron_sheet |
+| `su_kreyser_kit` | K-class submarine Kreyserskaya | Submarines | 1940 | domestic | 34.8 × 4.56 | polished_granite + copper_sheet |
+| `su_pravda_kit` | P-class submarine Pravda | Submarines | 1936 | domestic | 31.6 × 3.96 | polished_granite + cogwheel |
+| `su_kommuna_kit` | Salvage ship Kommuna | Civilian | 1936 | domestic | 35 × 7.2 | polished_granite + precision_mechanism |
+| `su_harbour_tug_kit` | Steam harbour tug | Civilian | 1936 | domestic | 12.8 × 3.9 | deepslate_tiles + steam_engine |
+| `su_epron_rescue_kit` | EPRON rescue tug | Civilian | 1936 | domestic | 22 × 4.7 | deepslate_tiles + fluid_tank |
+| `su_moskvitch_kit` | River ferry Moskvitch | Civilian | 1948 | domestic | 15.2 × 3.2 | deepslate_tiles + precision_mechanism |
+| `su_moscow_canal_kit` | Moscow Canal motor ship | Civilian | 1937 | domestic | 34 × 5.8 | deepslate_tiles + mechanical_arm |
+| `su_river_barge_kit` | Self-propelled river barge | Civilian | 1936 | domestic | 30 × 5.4 | deepslate_tiles + gearbox |
+| `su_lesovoz_kit` | Timber carrier Tovarishch Krasin | Civilian | 1936 | domestic | 46 × 7 | deepslate_tiles + brass_sheet |
+| `su_liberty_kit` | Liberty ship (Lend-Lease) | Civilian | 1943 | leased (United States) | 58 × 7.9 | none |
+| `su_sovetskaya_neft_kit` | Tanker Sovetskaya Neft | Civilian | 1936 | imported (France) | 60 × 8.2 | none |
+| `su_kooperatsiya_kit` | Passenger ship Kooperatsiya | Civilian | 1936 | domestic | 45 × 7 | deepslate_tiles + sturdy_sheet |
+| `su_krim_kit` | Cargo liner Krim | Civilian | 1936 | imported (Germany) | 51 × 7.2 | none |
+| `su_abkhaziya_kit` | Cargo liner Abkhaziya | Civilian | 1936–1942 | domestic | 51 × 7.2 | deepslate_tiles + iron_sheet |
+| `su_iosif_stalin_kit` | Passenger ship Iosif Stalin | Civilian | 1940–1941 | imported (Netherlands) | 60 × 8.4 | none |
+| `su_ib_stalin_kit` | Icebreaker Iosif Stalin (Project 51) | Civilian | 1938 | domestic | 41 × 8.8 | deepslate_tiles + copper_sheet |
+| `su_ib_kaganovich_kit` | Icebreaker Lazar Kaganovich (Project 51) | Civilian | 1939 | domestic | 41 × 8.8 | deepslate_tiles + cogwheel |
+| `su_ib_mikoyan_kit` | Icebreaker Anastas Mikoyan (Project 51) | Civilian | 1941-08 | domestic | 41 × 8.8 | deepslate_tiles + shaft |
+| `su_ib_lenin_kit` | Icebreaker Lenin (1917) | Civilian | 1936 | imported (United Kingdom) | 33 × 7.8 | none |
+| `su_motobot_kit` | Fishing motor boat | Fishing | 1936 | domestic | 9.4 × 2.5 | polished_granite + shaft |
+| `su_seiner_kit` | Black Sea seiner | Fishing | 1936 | domestic | 13.6 × 3.5 | polished_granite + electron_tube |
+| `su_trawler_rt_kit` | RT steam trawler | Fishing | 1936 | domestic | 18.4 × 4.4 | deepslate_tiles + propeller |
+| `su_sovetsky_soyuz_kit` | Project 23 Sovetsky Soyuz (alternate history) | Experimental | 1943 | **never completed** | 90 × 13.2 | none |
+| `su_kronshtadt_kit` | Project 69 Kronshtadt (alternate history) | Experimental | 1943 | **never completed** | 82 × 10.6 | none |
+
+<!-- end of Soviet navy -->
+
+## 0.12.0 — Soviet Union Phase IV: aviation · 22 December 2026
+
+54 aircraft kits in six new creative tabs. Production needs the HNC calendar date, the national equipment profile or licence, an authorised factory and a powered Create deployer that consumes both inputs. The three Lend-Lease types need an import licence even for the Soviet Union. The three prototypes have no recipe and no licence; they exist for creative use and exhibitions. Dates are gameplay gates.
+
+The hangar column gives floor width × floor depth × roof height. Seaplanes (Beriev MBR-2, Beriev Be-4, Consolidated PBY-5A Catalina (Soviet Navy), Beriev Be-6 (1949 Prototype)) can also be assembled at a quay: see [the flight guide](docs/AVIATION.md#soviet-aircraft).
+
+| Kit | Aircraft | Tab | Gate | Status | Seats | Inputs | Hangar |
+|---|---|---|---|---|---:|---|---|
+| `su_i15` | Polikarpov I-15 | Fighters | 1934 | production | 1 | light_gray_concrete + propeller | 19 × 15 × 6 |
+| `su_i15bis` | Polikarpov I-15bis | Fighters | 1937 | production | 1 | light_gray_concrete + iron_sheet | 19 × 15 × 6 |
+| `su_i16` | Polikarpov I-16 | Fighters | 1934 | production | 1 | light_gray_concrete + precision_mechanism | 19 × 15 × 6 |
+| `su_i153` | Polikarpov I-153 Chaika | Fighters | 1939 | production | 1 | light_gray_concrete + cogwheel | 19 × 15 × 6 |
+| `su_mig1` | Mikoyan-Gurevich MiG-1 | Fighters | 1940-12 | production | 1 | light_gray_concrete + large_cogwheel | 19 × 15 × 6 |
+| `su_mig3` | Mikoyan-Gurevich MiG-3 | Fighters | 1941-02 | production | 1 | light_gray_concrete + gearbox | 19 × 15 × 6 |
+| `su_yak1` | Yakovlev Yak-1 | Fighters | 1940-10 | production | 1 | light_gray_concrete + shaft | 19 × 15 × 6 |
+| `su_yak7` | Yakovlev Yak-7B | Fighters | 1942 | production | 1 | light_gray_concrete + clutch | 19 × 15 × 6 |
+| `su_yak9` | Yakovlev Yak-9 | Fighters | 1942-10 | production | 1 | light_gray_concrete + gearshift | 19 × 15 × 6 |
+| `su_yak3` | Yakovlev Yak-3 | Fighters | 1944-06 | production | 1 | light_gray_concrete + electron_tube | 19 × 15 × 6 |
+| `su_lagg3` | Lavochkin-Gorbunov-Gudkov LaGG-3 | Fighters | 1941-03 | production | 1 | light_gray_concrete + sturdy_sheet | 19 × 15 × 6 |
+| `su_la5` | Lavochkin La-5 | Fighters | 1942-09 | production | 1 | light_gray_concrete + brass_sheet | 19 × 15 × 6 |
+| `su_la5fn` | Lavochkin La-5FN | Fighters | 1943-05 | production | 1 | light_gray_concrete + copper_sheet | 19 × 15 × 6 |
+| `su_la7` | Lavochkin La-7 | Fighters | 1944-06 | production | 1 | light_gray_concrete + mechanical_arm | 19 × 15 × 6 |
+| `su_p39` | Bell P-39Q Airacobra (Lend-Lease) | Fighters | 1942-05 | Lend-Lease import | 1 | light_gray_concrete + mechanical_press | 19 × 15 × 6 |
+| `su_la9` | Lavochkin La-9 | Fighters | 1946-11 | postwar | 1 | light_gray_concrete + fluid_tank | 19 × 15 × 6 |
+| `su_la11` | Lavochkin La-11 | Fighters | 1947-08 | postwar | 1 | light_gray_concrete + steam_engine | 19 × 15 × 6 |
+| `su_il2` | Ilyushin Il-2 | Bombers & attack | 1941-05 | production | 1 | green_concrete + propeller | 21 × 17 × 7 |
+| `su_il2m` | Ilyushin Il-2M (Two-Seat) | Bombers & attack | 1942-09 | production | 2 | green_concrete + iron_sheet | 21 × 17 × 7 |
+| `su_il10` | Ilyushin Il-10 | Bombers & attack | 1944-10 | production | 2 | green_concrete + sturdy_sheet | 19 × 17 × 7 |
+| `su_su2` | Sukhoi Su-2 | Bombers & attack | 1940-01 | production | 2 | green_concrete + precision_mechanism | 21 × 17 × 6 |
+| `su_tb3` | Tupolev TB-3 | Bombers & attack | 1932 | production | 6 | green_concrete + cogwheel | 47 × 31 × 11 |
+| `su_sb` | Tupolev SB | Bombers & attack | 1936 | production | 3 | green_concrete + large_cogwheel | 27 × 19 × 6 |
+| `su_db3` | Ilyushin DB-3 | Bombers & attack | 1937 | production | 4 | green_concrete + gearbox | 27 × 21 × 7 |
+| `su_il4` | Ilyushin Il-4 | Bombers & attack | 1940-05 | production | 4 | green_concrete + shaft | 27 × 21 × 7 |
+| `su_pe2` | Petlyakov Pe-2 | Bombers & attack | 1941-01 | production | 3 | green_concrete + mechanical_arm | 23 × 19 × 6 |
+| `su_pe8` | Petlyakov Pe-8 | Bombers & attack | 1940-06 | production | 8 | green_concrete + steam_engine | 45 × 29 × 9 |
+| `su_tu2` | Tupolev Tu-2 | Bombers & attack | 1942-11 | production | 4 | green_concrete + electron_tube | 25 × 19 × 7 |
+| `su_tu4` | Tupolev Tu-4 | Bombers & attack | 1949 | postwar | 8 | green_concrete + fluid_tank | 49 × 37 × 11 |
+| `su_li2` | Lisunov Li-2 | Transport & civil | 1939-11 | production | 14 | cyan_concrete + propeller | 35 × 25 × 8 |
+| `su_c47` | Douglas C-47 Skytrain (Lend-Lease) | Transport & civil | 1942-10 | Lend-Lease import | 14 | cyan_concrete + precision_mechanism | 35 × 25 × 8 |
+| `su_il12` | Ilyushin Il-12 | Transport & civil | 1947-08-22 | postwar | 16 | cyan_concrete + mechanical_arm | 37 × 27 × 11 |
+| `su_an2` | Antonov An-2 | Transport & civil | 1948-08 | postwar | 10 | cyan_concrete + sturdy_sheet | 25 × 19 × 7 |
+| `su_il14` | Ilyushin Il-14 (1950 Prototype) | Transport & civil | 1950-07-15 | prototype | 16 | none | 37 × 27 × 10 |
+| `su_r5` | Polikarpov R-5 | Training & recon | 1931 | production | 2 | yellow_concrete + propeller | 21 × 17 × 6 |
+| `su_po2` | Polikarpov U-2 / Po-2 | Training & recon | 1929 | production | 2 | yellow_concrete + iron_sheet | 19 × 15 × 6 |
+| `su_ut1` | Yakovlev UT-1 | Training & recon | 1937 | production | 1 | yellow_concrete + precision_mechanism | 19 × 15 × 6 |
+| `su_ut2` | Yakovlev UT-2 | Training & recon | 1938 | production | 2 | yellow_concrete + cogwheel | 19 × 15 × 6 |
+| `su_pe3` | Petlyakov Pe-3 | Training & recon | 1941-08 | production | 2 | yellow_concrete + gearbox | 23 × 19 × 6 |
+| `su_yak11` | Yakovlev Yak-11 | Training & recon | 1947 | postwar | 2 | yellow_concrete + shaft | 19 × 15 × 6 |
+| `su_yak18` | Yakovlev Yak-18 | Training & recon | 1947 | postwar | 2 | yellow_concrete + sturdy_sheet | 19 × 15 × 6 |
+| `su_mbr2` | Beriev MBR-2 | Maritime | 1935 | production | 3 | blue_concrete + propeller | 25 × 19 × 7 |
+| `su_be4` | Beriev Be-4 | Maritime | 1942 | production | 2 | blue_concrete + precision_mechanism | 19 × 17 × 7 |
+| `su_pby5` | Consolidated PBY-5A Catalina (Soviet Navy) | Maritime | 1944-05 | Lend-Lease import | 6 | blue_concrete + mechanical_arm | 37 × 25 × 9 |
+| `su_be6` | Beriev Be-6 (1949 Prototype) | Maritime | 1949-06-02 | prototype | 6 | none | 39 × 29 × 10 |
+| `su_mig9` | Mikoyan-Gurevich MiG-9 | Jets | 1946-12 | postwar | 1 | polished_deepslate + precision_mechanism | 19 × 15 × 6 |
+| `su_su9_46` | Sukhoi Su-9 (1946 Prototype) | Jets | 1946-11-13 | prototype | 1 | none | 19 × 17 × 6 |
+| `su_yak15` | Yakovlev Yak-15 | Jets | 1947-05 | postwar | 1 | polished_deepslate + electron_tube | 19 × 15 × 6 |
+| `su_yak17` | Yakovlev Yak-17 | Jets | 1948-03 | postwar | 1 | polished_deepslate + sturdy_sheet | 19 × 15 × 6 |
+| `su_mig15` | Mikoyan-Gurevich MiG-15 | Jets | 1949 | postwar | 1 | polished_deepslate + mechanical_arm | 19 × 17 × 6 |
+| `su_la15` | Lavochkin La-15 | Jets | 1949 | postwar | 1 | polished_deepslate + gearbox | 19 × 15 × 6 |
+| `su_yak23` | Yakovlev Yak-23 | Jets | 1949-11 | postwar | 1 | polished_deepslate + shaft | 19 × 15 × 6 |
+| `su_mig15bis` | Mikoyan-Gurevich MiG-15bis | Jets | 1950 | postwar | 1 | polished_deepslate + steam_engine | 19 × 17 × 6 |
+| `su_il28` | Ilyushin Il-28 | Jets | 1950-03 | postwar | 3 | polished_deepslate + fluid_tank | 27 × 23 × 9 |
+
+<!-- end of Soviet aviation -->
+
+## 0.12.0 — Soviet Union Phase III · 22 December 2026
+
+47 new assemblies and 47 corresponding MTS items. Each finished item uses the identifier `mts:hna_su.<kit>`. Both BTRs are unarmed transports. The 43 production kits use the MILITARY sector with the existing general factory fallback. Add `create:` to each ingredient in the table. Four exhibition prototypes have no factory pair and cannot be licensed for production.
+
+Supply the rear rack with `su_tank_shell` (deployer pair mechanical_bearing + mechanical_pump) for a cannon or `su_rifle_ammo` for light and secondary fire. The gunner uses V for the primary and B for an available secondary. The driver uses the MTS bindings.
+
+| Kit | Vehicle | Tab | Gate | Status | Seats | Create pair |
+|---|---|---|---|---|---:|---|
+| `su_t26` | T-26 | light | 1933 | production | 3 | metal_girder + iron_sheet |
+| `su_bt5` | BT-5 | light | 1933 | production | 3 | metal_girder + sturdy_sheet |
+| `su_bt7` | BT-7 | light | 1935 | production | 3 | metal_girder + brass_sheet |
+| `su_bt7m` | BT-7M | light | 1939 | production | 3 | metal_girder + precision_mechanism |
+| `su_t37a` | T-37A | light | 1933 | production | 2 | metal_girder + mechanical_bearing |
+| `su_t38` | T-38 | light | 1936 | production | 2 | metal_girder + mechanical_press |
+| `su_t40` | T-40 | light | 1940 | production | 2 | metal_girder + steam_engine |
+| `su_t50` | T-50 | light | 1941 | production | 4 | metal_girder + mechanical_arm |
+| `su_t60` | T-60 | light | 1941 | production | 2 | metal_girder + fluid_tank |
+| `su_t70` | T-70 | light | 1942 | production | 2 | metal_girder + cogwheel |
+| `su_t80` | T-80 | light | 1943 | production | 3 | metal_girder + large_cogwheel |
+| `su_t28` | T-28 | medium | 1933 | production | 6 | metal_girder + gearbox |
+| `su_t34_40` | T-34/1940 | medium | 1940 | production | 4 | metal_girder + electron_tube |
+| `su_t34_41` | T-34/1941 | medium | 1941 | production | 4 | metal_girder + gearshift |
+| `su_t34_42` | T-34/1942 | medium | 1942 | production | 4 | metal_girder + shaft |
+| `su_t34_43` | T-34/1943 | medium | 1943 | production | 4 | metal_girder + clutch |
+| `su_t34_85` | T-34-85 | medium | 1944 | production | 5 | metal_girder + display_link |
+| `su_t44` | T-44 | medium | 1944-12 | production | 4 | metal_girder + fluid_pipe |
+| `su_t54_47` | T-54-1/1947 | medium | 1948 | postwar | 4 | metal_girder + encased_fan |
+| `su_t54_49` | T-54-2/1949 | medium | 1949 | postwar | 4 | metal_girder + redstone_link |
+| `su_t35` | T-35 | heavy | 1935 | production | 11 | metal_girder + depot |
+| `su_kv1` | KV-1 | heavy | 1940 | production | 5 | metal_girder + mechanical_pump |
+| `su_kv1s` | KV-1S | heavy | 1942-08 | production | 5 | mechanical_bearing + iron_sheet |
+| `su_kv2` | KV-2 | heavy | 1940 | production | 6 | mechanical_bearing + sturdy_sheet |
+| `su_kv85` | KV-85 | heavy | 1943-09 | production | 4 | mechanical_bearing + brass_sheet |
+| `su_is1` | IS-1 | heavy | 1943-10 | production | 4 | mechanical_bearing + precision_mechanism |
+| `su_is2` | IS-2 | heavy | 1944 | production | 4 | mechanical_press + mechanical_bearing |
+| `su_is3` | IS-3 | heavy | 1945-05 | production | 4 | mechanical_bearing + mechanical_press |
+| `su_is4` | IS-4 | heavy | 1947 | postwar | 4 | mechanical_bearing + steam_engine |
+| `su_su76` | SU-76 | spg | 1943 | production | 4 | mechanical_bearing + mechanical_arm |
+| `su_su76m` | SU-76M | spg | 1943-06 | production | 4 | mechanical_bearing + fluid_tank |
+| `su_su85` | SU-85 | spg | 1943-08 | production | 4 | mechanical_bearing + cogwheel |
+| `su_su100` | SU-100 | spg | 1944-09 | production | 4 | mechanical_bearing + large_cogwheel |
+| `su_su122` | SU-122 | spg | 1942-12 | production | 5 | mechanical_bearing + gearbox |
+| `su_su152` | SU-152 | spg | 1943-02 | production | 5 | mechanical_bearing + electron_tube |
+| `su_isu122` | ISU-122 | spg | 1944-04 | production | 5 | mechanical_bearing + gearshift |
+| `su_isu152` | ISU-152 | spg | 1943-12 | production | 5 | mechanical_bearing + shaft |
+| `su_ba6` | BA-6 | cars | 1936 | production | 4 | mechanical_bearing + clutch |
+| `su_ba10` | BA-10 | cars | 1938 | production | 4 | mechanical_bearing + display_link |
+| `su_ba20` | BA-20 | cars | 1936 | production | 2 | mechanical_bearing + fluid_pipe |
+| `su_ba64` | BA-64 | cars | 1942 | production | 2 | mechanical_bearing + encased_fan |
+| `su_btr40` | BTR-40 | cars | 1950 | postwar | 10 | mechanical_bearing + redstone_link |
+| `su_btr152` | BTR-152 | cars | 1950 | postwar | 19 | mechanical_bearing + depot |
+| `su_smk` | SMK | experimental | 1939 | prototype | 7 | Creative only |
+| `su_t100` | T-100 | experimental | 1939 | prototype | 8 | Creative only |
+| `su_t43` | T-43 | experimental | 1943 | prototype | 4 | Creative only |
+| `su_is7` | IS-7/Object 260 | experimental | 1948 | prototype | 5 | Creative only |
+
+<!-- end of Soviet armour -->
+
 ## 0.12.0 — Soviet Union, Phase II: ground vehicles
 
 49 Immersive Vehicles (MTS) definitions in the separate `hna_soviet_vehicles` pack, each with an Arsenal assembly kit. Kits appear in three creative tabs together with the finished MTS item. Recipes are Create deployer pairs (casing + fitting) in a factory of the listed sector. The Lend-Lease Studebaker US6 has no recipe and no domestic producer.

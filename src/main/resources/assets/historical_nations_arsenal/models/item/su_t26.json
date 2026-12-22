@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "historical_nations_arsenal:item/su_t26"
+ }
+}

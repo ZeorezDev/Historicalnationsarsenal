@@ -1,0 +1,2034 @@
+{
+ "items": [
+  {
+   "id": "su_t26",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-26",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1933",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t26",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 4.62,
+    "width_m": 2.44,
+    "height_m": 2.33,
+    "seats": 3,
+    "role": "rivet",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t26.json",
+    "texture": "textures/item/su_t26.png",
+    "blockbench": "art/blockbench/vehicles/su_t26.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_bt5",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BT-5",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1933",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_bt5",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 5.58,
+    "width_m": 2.23,
+    "height_m": 2.25,
+    "seats": 3,
+    "role": "fast",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_bt5.json",
+    "texture": "textures/item/su_bt5.png",
+    "blockbench": "art/blockbench/vehicles/su_bt5.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_bt7",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BT-7",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_bt7",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 5.66,
+    "width_m": 2.29,
+    "height_m": 2.42,
+    "seats": 3,
+    "role": "cone",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_bt7.json",
+    "texture": "textures/item/su_bt7.png",
+    "blockbench": "art/blockbench/vehicles/su_bt7.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_bt7m",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BT-7M",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_bt7m",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 5.66,
+    "width_m": 2.29,
+    "height_m": 2.42,
+    "seats": 3,
+    "role": "cone",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_bt7m.json",
+    "texture": "textures/item/su_bt7m.png",
+    "blockbench": "art/blockbench/vehicles/su_bt7m.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t37a",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-37A",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1933",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t37a",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 3.73,
+    "width_m": 1.94,
+    "height_m": 1.84,
+    "seats": 2,
+    "role": "float",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t37a.json",
+    "texture": "textures/item/su_t37a.png",
+    "blockbench": "art/blockbench/vehicles/su_t37a.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t38",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-38",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t38",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 3.78,
+    "width_m": 2.33,
+    "height_m": 1.63,
+    "seats": 2,
+    "role": "float",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t38.json",
+    "texture": "textures/item/su_t38.png",
+    "blockbench": "art/blockbench/vehicles/su_t38.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t40",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-40",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t40",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 4.11,
+    "width_m": 2.33,
+    "height_m": 1.91,
+    "seats": 2,
+    "role": "float",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t40.json",
+    "texture": "textures/item/su_t40.png",
+    "blockbench": "art/blockbench/vehicles/su_t40.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t50",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-50",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t50",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 5.2,
+    "width_m": 2.47,
+    "height_m": 2.16,
+    "seats": 4,
+    "role": "hex",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t50.json",
+    "texture": "textures/item/su_t50.png",
+    "blockbench": "art/blockbench/vehicles/su_t50.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t60",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-60",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t60",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 4.1,
+    "width_m": 2.3,
+    "height_m": 1.75,
+    "seats": 2,
+    "role": "scout",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t60.json",
+    "texture": "textures/item/su_t60.png",
+    "blockbench": "art/blockbench/vehicles/su_t60.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t70",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-70",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t70",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 4.29,
+    "width_m": 2.32,
+    "height_m": 2.04,
+    "seats": 2,
+    "role": "scout",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t70.json",
+    "texture": "textures/item/su_t70.png",
+    "blockbench": "art/blockbench/vehicles/su_t70.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t80",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-80",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t80",
+    "sector": "MILITARY",
+    "subtab": "light",
+    "length_m": 4.29,
+    "width_m": 2.42,
+    "height_m": 2.18,
+    "seats": 3,
+    "role": "scout",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t80.json",
+    "texture": "textures/item/su_t80.png",
+    "blockbench": "art/blockbench/vehicles/su_t80.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t28",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-28",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1933",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t28",
+    "sector": "MILITARY",
+    "subtab": "medium",
+    "length_m": 7.44,
+    "width_m": 2.87,
+    "height_m": 2.82,
+    "seats": 6,
+    "role": "multi",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t28.json",
+    "texture": "textures/item/su_t28.png",
+    "blockbench": "art/blockbench/vehicles/su_t28.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t34_40",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-34/1940",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t34_40",
+    "sector": "MILITARY",
+    "subtab": "medium",
+    "length_m": 5.92,
+    "width_m": 3.0,
+    "height_m": 2.41,
+    "seats": 4,
+    "role": "wedge",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    },
+    {
+     "title": "T-34",
+     "institution": "The Tank Museum",
+     "url": "https://tankmuseum.org/tank-nuts/tank-collection/t-34-76"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t34_40.json",
+    "texture": "textures/item/su_t34_40.png",
+    "blockbench": "art/blockbench/vehicles/su_t34_40.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t34_41",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-34/1941",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t34_41",
+    "sector": "MILITARY",
+    "subtab": "medium",
+    "length_m": 5.92,
+    "width_m": 3.0,
+    "height_m": 2.43,
+    "seats": 4,
+    "role": "wedge",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    },
+    {
+     "title": "T-34",
+     "institution": "The Tank Museum",
+     "url": "https://tankmuseum.org/tank-nuts/tank-collection/t-34-76"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t34_41.json",
+    "texture": "textures/item/su_t34_41.png",
+    "blockbench": "art/blockbench/vehicles/su_t34_41.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t34_42",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-34/1942",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t34_42",
+    "sector": "MILITARY",
+    "subtab": "medium",
+    "length_m": 6.1,
+    "width_m": 3.0,
+    "height_m": 2.45,
+    "seats": 4,
+    "role": "cast",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    },
+    {
+     "title": "T-34",
+     "institution": "The Tank Museum",
+     "url": "https://tankmuseum.org/tank-nuts/tank-collection/t-34-76"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t34_42.json",
+    "texture": "textures/item/su_t34_42.png",
+    "blockbench": "art/blockbench/vehicles/su_t34_42.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t34_43",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-34/1943",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t34_43",
+    "sector": "MILITARY",
+    "subtab": "medium",
+    "length_m": 6.1,
+    "width_m": 3.0,
+    "height_m": 2.6,
+    "seats": 4,
+    "role": "hex",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    },
+    {
+     "title": "T-34",
+     "institution": "The Tank Museum",
+     "url": "https://tankmuseum.org/tank-nuts/tank-collection/t-34-76"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t34_43.json",
+    "texture": "textures/item/su_t34_43.png",
+    "blockbench": "art/blockbench/vehicles/su_t34_43.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t34_85",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-34-85",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1944",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t34_85",
+    "sector": "MILITARY",
+    "subtab": "medium",
+    "length_m": 6.1,
+    "width_m": 3.0,
+    "height_m": 2.72,
+    "seats": 5,
+    "role": "cast",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    },
+    {
+     "title": "T-34",
+     "institution": "The Tank Museum",
+     "url": "https://tankmuseum.org/tank-nuts/tank-collection/t-34-85"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t34_85.json",
+    "texture": "textures/item/su_t34_85.png",
+    "blockbench": "art/blockbench/vehicles/su_t34_85.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t44",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-44",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1944-12",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t44",
+    "sector": "MILITARY",
+    "subtab": "medium",
+    "length_m": 6.07,
+    "width_m": 3.18,
+    "height_m": 2.46,
+    "seats": 4,
+    "role": "cast",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t44.json",
+    "texture": "textures/item/su_t44.png",
+    "blockbench": "art/blockbench/vehicles/su_t44.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t54_47",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-54-1/1947",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "postwar"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t54_47",
+    "sector": "MILITARY",
+    "subtab": "medium",
+    "length_m": 6.04,
+    "width_m": 3.27,
+    "height_m": 2.4,
+    "seats": 4,
+    "role": "dome",
+    "production_status": "postwar"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/coldwar/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t54_47.json",
+    "texture": "textures/item/su_t54_47.png",
+    "blockbench": "art/blockbench/vehicles/su_t54_47.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t54_49",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-54-2/1949",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1949",
+    "periods": [
+     "postwar"
+    ],
+    "note": "postwar"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t54_49",
+    "sector": "MILITARY",
+    "subtab": "medium",
+    "length_m": 6.04,
+    "width_m": 3.27,
+    "height_m": 2.4,
+    "seats": 4,
+    "role": "round",
+    "production_status": "postwar"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/coldwar/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t54_49.json",
+    "texture": "textures/item/su_t54_49.png",
+    "blockbench": "art/blockbench/vehicles/su_t54_49.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t35",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-35",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1935",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t35",
+    "sector": "MILITARY",
+    "subtab": "heavy",
+    "length_m": 9.72,
+    "width_m": 3.2,
+    "height_m": 3.43,
+    "seats": 11,
+    "role": "five",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t35.json",
+    "texture": "textures/item/su_t35.png",
+    "blockbench": "art/blockbench/vehicles/su_t35.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_kv1",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "KV-1",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_kv1",
+    "sector": "MILITARY",
+    "subtab": "heavy",
+    "length_m": 6.75,
+    "width_m": 3.32,
+    "height_m": 2.71,
+    "seats": 5,
+    "role": "slab",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_kv1.json",
+    "texture": "textures/item/su_kv1.png",
+    "blockbench": "art/blockbench/vehicles/su_kv1.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_kv1s",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "KV-1S",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1942-08",
+    "periods": [
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_kv1s",
+    "sector": "MILITARY",
+    "subtab": "heavy",
+    "length_m": 6.75,
+    "width_m": 3.25,
+    "height_m": 2.64,
+    "seats": 5,
+    "role": "cast",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_kv1s.json",
+    "texture": "textures/item/su_kv1s.png",
+    "blockbench": "art/blockbench/vehicles/su_kv1s.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_kv2",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "KV-2",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_kv2",
+    "sector": "MILITARY",
+    "subtab": "heavy",
+    "length_m": 6.8,
+    "width_m": 3.32,
+    "height_m": 3.65,
+    "seats": 6,
+    "role": "tower",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_kv2.json",
+    "texture": "textures/item/su_kv2.png",
+    "blockbench": "art/blockbench/vehicles/su_kv2.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_kv85",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "KV-85",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943-09",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_kv85",
+    "sector": "MILITARY",
+    "subtab": "heavy",
+    "length_m": 6.9,
+    "width_m": 3.25,
+    "height_m": 2.78,
+    "seats": 4,
+    "role": "cast",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_kv85.json",
+    "texture": "textures/item/su_kv85.png",
+    "blockbench": "art/blockbench/vehicles/su_kv85.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_is1",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "IS-1",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943-10",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_is1",
+    "sector": "MILITARY",
+    "subtab": "heavy",
+    "length_m": 6.77,
+    "width_m": 3.07,
+    "height_m": 2.74,
+    "seats": 4,
+    "role": "cast",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_is1.json",
+    "texture": "textures/item/su_is1.png",
+    "blockbench": "art/blockbench/vehicles/su_is1.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_is2",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "IS-2",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1944",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_is2",
+    "sector": "MILITARY",
+    "subtab": "heavy",
+    "length_m": 6.77,
+    "width_m": 3.07,
+    "height_m": 2.73,
+    "seats": 4,
+    "role": "cast",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_is2.json",
+    "texture": "textures/item/su_is2.png",
+    "blockbench": "art/blockbench/vehicles/su_is2.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_is3",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "IS-3",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1945-05",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_is3",
+    "sector": "MILITARY",
+    "subtab": "heavy",
+    "length_m": 6.9,
+    "width_m": 3.2,
+    "height_m": 2.45,
+    "seats": 4,
+    "role": "pike",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_is3.json",
+    "texture": "textures/item/su_is3.png",
+    "blockbench": "art/blockbench/vehicles/su_is3.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_is4",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "IS-4",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1947",
+    "periods": [
+     "postwar"
+    ],
+    "note": "postwar"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_is4",
+    "sector": "MILITARY",
+    "subtab": "heavy",
+    "length_m": 6.6,
+    "width_m": 3.26,
+    "height_m": 2.48,
+    "seats": 4,
+    "role": "round",
+    "production_status": "postwar"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/coldwar/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_is4.json",
+    "texture": "textures/item/su_is4.png",
+    "blockbench": "art/blockbench/vehicles/su_is4.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_su76",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "SU-76",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_su76",
+    "sector": "MILITARY",
+    "subtab": "spg",
+    "length_m": 4.88,
+    "width_m": 2.74,
+    "height_m": 2.2,
+    "seats": 4,
+    "role": "rear",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_su76.json",
+    "texture": "textures/item/su_su76.png",
+    "blockbench": "art/blockbench/vehicles/su_su76.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_su76m",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "SU-76M",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943-06",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_su76m",
+    "sector": "MILITARY",
+    "subtab": "spg",
+    "length_m": 4.88,
+    "width_m": 2.74,
+    "height_m": 2.2,
+    "seats": 4,
+    "role": "open",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_su76m.json",
+    "texture": "textures/item/su_su76m.png",
+    "blockbench": "art/blockbench/vehicles/su_su76m.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_su85",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "SU-85",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943-08",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_su85",
+    "sector": "MILITARY",
+    "subtab": "spg",
+    "length_m": 6.1,
+    "width_m": 3.0,
+    "height_m": 2.45,
+    "seats": 4,
+    "role": "box",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_su85.json",
+    "texture": "textures/item/su_su85.png",
+    "blockbench": "art/blockbench/vehicles/su_su85.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_su100",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "SU-100",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1944-09",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_su100",
+    "sector": "MILITARY",
+    "subtab": "spg",
+    "length_m": 6.1,
+    "width_m": 3.0,
+    "height_m": 2.25,
+    "seats": 4,
+    "role": "box",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_su100.json",
+    "texture": "textures/item/su_su100.png",
+    "blockbench": "art/blockbench/vehicles/su_su100.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_su122",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "SU-122",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1942-12",
+    "periods": [
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_su122",
+    "sector": "MILITARY",
+    "subtab": "spg",
+    "length_m": 6.1,
+    "width_m": 3.0,
+    "height_m": 2.32,
+    "seats": 5,
+    "role": "box",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_su122.json",
+    "texture": "textures/item/su_su122.png",
+    "blockbench": "art/blockbench/vehicles/su_su122.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_su152",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "SU-152",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943-02",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_su152",
+    "sector": "MILITARY",
+    "subtab": "spg",
+    "length_m": 6.75,
+    "width_m": 3.25,
+    "height_m": 2.45,
+    "seats": 5,
+    "role": "bunker",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_su152.json",
+    "texture": "textures/item/su_su152.png",
+    "blockbench": "art/blockbench/vehicles/su_su152.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_isu122",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ISU-122",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1944-04",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_isu122",
+    "sector": "MILITARY",
+    "subtab": "spg",
+    "length_m": 6.77,
+    "width_m": 3.07,
+    "height_m": 2.48,
+    "seats": 5,
+    "role": "bunker",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_isu122.json",
+    "texture": "textures/item/su_isu122.png",
+    "blockbench": "art/blockbench/vehicles/su_isu122.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_isu152",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "ISU-152",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943-12",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_isu152",
+    "sector": "MILITARY",
+    "subtab": "spg",
+    "length_m": 6.77,
+    "width_m": 3.07,
+    "height_m": 2.48,
+    "seats": 5,
+    "role": "bunker",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_isu152.json",
+    "texture": "textures/item/su_isu152.png",
+    "blockbench": "art/blockbench/vehicles/su_isu152.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_ba6",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BA-6",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_ba6",
+    "sector": "MILITARY",
+    "subtab": "cars",
+    "length_m": 4.9,
+    "width_m": 2.07,
+    "height_m": 2.36,
+    "seats": 4,
+    "role": "bonnet",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_ba6.json",
+    "texture": "textures/item/su_ba6.png",
+    "blockbench": "art/blockbench/vehicles/su_ba6.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_ba10",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BA-10",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_ba10",
+    "sector": "MILITARY",
+    "subtab": "cars",
+    "length_m": 4.65,
+    "width_m": 2.07,
+    "height_m": 2.21,
+    "seats": 4,
+    "role": "bonnet",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_ba10.json",
+    "texture": "textures/item/su_ba10.png",
+    "blockbench": "art/blockbench/vehicles/su_ba10.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_ba20",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BA-20",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_ba20",
+    "sector": "MILITARY",
+    "subtab": "cars",
+    "length_m": 4.31,
+    "width_m": 1.75,
+    "height_m": 2.13,
+    "seats": 2,
+    "role": "bonnet",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_ba20.json",
+    "texture": "textures/item/su_ba20.png",
+    "blockbench": "art/blockbench/vehicles/su_ba20.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_ba64",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BA-64",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime"
+    ],
+    "note": "production"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_ba64",
+    "sector": "MILITARY",
+    "subtab": "cars",
+    "length_m": 3.66,
+    "width_m": 1.69,
+    "height_m": 1.9,
+    "seats": 2,
+    "role": "diamond",
+    "production_status": "production"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_ba64.json",
+    "texture": "textures/item/su_ba64.png",
+    "blockbench": "art/blockbench/vehicles/su_ba64.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_btr40",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BTR-40",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1950",
+    "periods": [
+     "postwar"
+    ],
+    "note": "postwar"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_btr40",
+    "sector": "MILITARY",
+    "subtab": "cars",
+    "length_m": 5.0,
+    "width_m": 1.9,
+    "height_m": 2.04,
+    "seats": 10,
+    "role": "carrier",
+    "production_status": "postwar"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/coldwar/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_btr40.json",
+    "texture": "textures/item/su_btr40.png",
+    "blockbench": "art/blockbench/vehicles/su_btr40.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_btr152",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BTR-152",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1950",
+    "periods": [
+     "postwar"
+    ],
+    "note": "postwar"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_btr152",
+    "sector": "MILITARY",
+    "subtab": "cars",
+    "length_m": 6.83,
+    "width_m": 2.32,
+    "height_m": 2.36,
+    "seats": 19,
+    "role": "carrier",
+    "production_status": "postwar"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/coldwar/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_btr152.json",
+    "texture": "textures/item/su_btr152.png",
+    "blockbench": "art/blockbench/vehicles/su_btr152.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_smk",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "SMK",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "prototype"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_smk",
+    "sector": "MILITARY",
+    "subtab": "experimental",
+    "length_m": 8.75,
+    "width_m": 3.36,
+    "height_m": 3.35,
+    "seats": 7,
+    "role": "dual",
+    "production_status": "prototype"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_smk.json",
+    "texture": "textures/item/su_smk.png",
+    "blockbench": "art/blockbench/vehicles/su_smk.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t100",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-100",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "prototype"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t100",
+    "sector": "MILITARY",
+    "subtab": "experimental",
+    "length_m": 8.5,
+    "width_m": 3.4,
+    "height_m": 3.43,
+    "seats": 8,
+    "role": "dual",
+    "production_status": "prototype"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t100.json",
+    "texture": "textures/item/su_t100.png",
+    "blockbench": "art/blockbench/vehicles/su_t100.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_t43",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "T-43",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime",
+     "postwar"
+    ],
+    "note": "prototype"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_t43",
+    "sector": "MILITARY",
+    "subtab": "experimental",
+    "length_m": 6.03,
+    "width_m": 3.05,
+    "height_m": 2.58,
+    "seats": 4,
+    "role": "hex",
+    "production_status": "prototype"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/ww2/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_t43.json",
+    "texture": "textures/item/su_t43.png",
+    "blockbench": "art/blockbench/vehicles/su_t43.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_is7",
+   "category": "armored_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "IS-7/Object 260",
+   "country": "soviet_union",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "prototype"
+   },
+   "gameplay": {
+    "mts_item": "hna_su.su_is7",
+    "sector": "MILITARY",
+    "subtab": "experimental",
+    "length_m": 7.38,
+    "width_m": 3.4,
+    "height_m": 2.49,
+    "seats": 5,
+    "role": "pike",
+    "production_status": "prototype"
+   },
+   "references": [
+    {
+     "title": "Soviet vehicles",
+     "institution": "Tank Encyclopedia",
+     "url": "https://tanks-encyclopedia.com/coldwar/ussr/"
+    }
+   ],
+   "model": {
+    "model": "models/item/su_is7.json",
+    "texture": "textures/item/su_is7.png",
+    "blockbench": "art/blockbench/vehicles/su_is7.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ]
+  },
+  {
+   "id": "su_tank_shell",
+   "country": "soviet_union",
+   "category": "equipment",
+   "behavior": "equipment",
+   "historical_name": "Soviet vehicle supply crate",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "postwar"
+    ],
+    "note": "Abstract ammunition for Soviet equipment."
+   },
+   "gameplay": {
+    "function": "ammunition",
+    "stack": 16
+   },
+   "references": [
+    {
+     "title": "Original Uniforms and Gear - Soviet Reenacting",
+     "institution": "istochnik.us",
+     "url": "https://istochnik.us/original-kit-setups/"
+    },
+    {
+     "title": "70th Guards Impression Guide, RKKA 1943-1945",
+     "institution": "istochnik.us",
+     "url": "https://istochnik.us/wp-content/uploads/2022/11/Copy-of-70th-Guards-RKKA-Impression-Guide-1943-1945-1.pdf#page=13"
+    }
+   ],
+   "integrations": [
+    "hnc_calendar",
+    "recruits"
+   ],
+   "model": {
+    "model": "geo/item/su_rifle_ammo.geo.json",
+    "texture": "textures/item/model/su_rifle_ammo.png",
+    "blockbench": "art/blockbench/soviet/su_rifle_ammo.bbmodel",
+    "animation": "animations/item/su_rifle_ammo.animation.json"
+   }
+  }
+ ]
+}

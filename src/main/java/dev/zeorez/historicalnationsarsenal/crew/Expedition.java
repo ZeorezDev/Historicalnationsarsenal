@@ -8,7 +8,7 @@ import static dev.zeorez.historicalnationsarsenal.crew.Fleet.*;
 final class Expedition {
     static String tick(Fleet fleet,Trip t,Sea ship,Mob captain,ServerPlayer player){
         NavalVessel v=ship.body();
-        if(!v.specId().equals("de_trawler")||!t.fishing())return "invalid";
+        if(!v.spec().fishing()||!t.fishing())return "invalid";
         if(t.manual&&(player==null||player.getVehicle()!=v||!v.seatKind(player).equals("helm")))return "needcrew";
         if(t.mode==Mode.FISH){
             if(ship.distance(t.stops.get(t.stops.size()-1).pos().getCenter())>ship.radius()+1||!Fishery.water(v))return "water";

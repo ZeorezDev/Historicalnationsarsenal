@@ -1,5 +1,155 @@
 # Historical availability evidence
 
+## 0.12.0 — Soviet Union Phase V: naval and maritime · 22 December 2026
+
+The gates are gameplay dates taken from commissioning, transfer or the first production year. Ships older than 1936 open at scenario start. Losses close a gate for Marat, Chervona Ukraina, Tashkent, Abkhaziya and the liner Iosif Stalin. Sources are mostly encyclopaedic; dates were not checked against archive documents. Armament is represented only by fictional gameplay classes.
+
+- Project 23 and Project 69 were laid down and scrapped. Their completed appearance is alternate history.
+- Arkhangelsk (Royal Sovereign), Admiral Makarov (Nürnberg), Tashkent, the liner Iosif Stalin, Krim, Sovetskaya Neft, the Lend-Lease Liberty and the icebreaker Lenin were built abroad and are recorded that way. Abkhaziya is the Leningrad-built sister of Krim.
+- Marti is the Danish-built yacht Shtandart. The kit stands for the conversion at Leningrad.
+- The fishing motor boat, seiner, harbour tug, river barge and EPRON tug are representative types, not single named ships. Links marked "general context" describe the trade or the yard, not that vessel.
+
+- Battleship Marat · Марат (Петропавловск) (1936–1941, domestic): [source](https://en.wikipedia.org/wiki/Russian_battleship_Petropavlovsk_(1911))
+- Battleship Oktyabrskaya Revolyutsiya · Октябрьская Революция (Гангут) (1936, domestic): [source](https://en.wikipedia.org/wiki/Russian_battleship_Gangut_(1911))
+- Battleship Parizhskaya Kommuna (Sevastopol) · Парижская Коммуна (Севастополь) (1936, domestic): [source](https://en.wikipedia.org/wiki/Russian_battleship_Sevastopol_(1911))
+- Battleship Arkhangelsk · Архангельск (HMS Royal Sovereign) (1944–1949, leased (United Kingdom)): [source](https://en.wikipedia.org/wiki/HMS_Royal_Sovereign_(05))
+- Cruiser Kirov (Project 26) · Киров, проект 26 (1938, domestic): [source](https://en.wikipedia.org/wiki/Kirov-class_cruiser)
+- Cruiser Voroshilov (Project 26) · Ворошилов, проект 26 (1940, domestic): [source](https://en.wikipedia.org/wiki/Kirov-class_cruiser)
+- Cruiser Maxim Gorky (Project 26bis) · Максим Горький, проект 26-бис (1940, domestic): [source](https://en.wikipedia.org/wiki/Kirov-class_cruiser)
+- Cruiser Molotov (Project 26bis) · Молотов, проект 26-бис (1941-06, domestic): [source](https://en.wikipedia.org/wiki/Kirov-class_cruiser)
+- Cruiser Kalinin (Project 26bis2) · Калинин, проект 26-бис-2 (1942, domestic): [source](https://en.wikipedia.org/wiki/Kirov-class_cruiser)
+- Cruiser Kaganovich (Project 26bis2) · Каганович, проект 26-бис-2 (1944, domestic): [source](https://en.wikipedia.org/wiki/Kirov-class_cruiser)
+- Cruiser Krasny Kavkaz · Красный Кавказ (1936–1947, domestic): [source](https://en.wikipedia.org/wiki/Soviet_cruiser_Krasny_Kavkaz)
+- Cruiser Krasny Krym · Красный Крым (Светлана) (1936, domestic): [source](https://en.wikipedia.org/wiki/Soviet_cruiser_Krasny_Krym)
+- Cruiser Chervona Ukraina · Червона Украина (1936–1941, domestic): [source](https://en.wikipedia.org/wiki/Soviet_cruiser_Chervona_Ukraina)
+- Cruiser Admiral Makarov · Адмирал Макаров (Nürnberg) (1946, reparation (Germany)): [source](https://en.wikipedia.org/wiki/German_cruiser_N%C3%BCrnberg)
+- Novik-class destroyer · Эсминец типа «Новик» (1936, domestic): [source](https://en.wikipedia.org/wiki/Russian_destroyer_Novik_(1911))
+- Destroyer leader Leningrad (Project 1) · Ленинград, проект 1 (1936, domestic): [source](https://en.wikipedia.org/wiki/Leningrad-class_destroyer)
+- Destroyer leader Minsk (Project 38) · Минск, проект 38 (1938, domestic): [source](https://en.wikipedia.org/wiki/Leningrad-class_destroyer)
+- Destroyer leader Tashkent · Ташкент (1939–1942, imported (Italy)): [source](https://en.wikipedia.org/wiki/Tashkent-class_destroyer)
+- Gnevny-class destroyer (Project 7) · Гневный, проект 7 (1938, domestic): [source](https://en.wikipedia.org/wiki/Gnevny-class_destroyer)
+- Storozhevoy-class destroyer (Project 7U) · Сторожевой, проект 7-У (1940, domestic): [source](https://en.wikipedia.org/wiki/Storozhevoy-class_destroyer)
+- Ognevoy-class destroyer (Project 30) · Огневой, проект 30 (1945, domestic): [source](https://en.wikipedia.org/wiki/Ognevoy-class_destroyer)
+- Skoryy-class destroyer (Project 30bis) · Скорый, проект 30-бис (1949, domestic): [source](https://en.wikipedia.org/wiki/Skoryy-class_destroyer)
+- Uragan-class patrol ship · Ураган, проект 2 (1936, domestic): [source](https://en.wikipedia.org/wiki/Uragan-class_guard_ship)
+- G-5 torpedo cutter · Г-5 (1936, domestic): [source](https://en.wikipedia.org/wiki/G-5-class_motor_torpedo_boat)
+- D-3 torpedo cutter · Д-3 (1940, domestic): [source](http://www.wio.ru/fleet/ww2torpb.htm)
+- MO-4 submarine chaser · МО-4 (1937, domestic): [source](https://en.wikipedia.org/wiki/MO-class_small_guard_ship)
+- Fugas-class minesweeper · Фугас, проект 3/53 (1937, domestic): [source](https://en.wikipedia.org/wiki/Fugas-class_minesweeper)
+- Project 122 large submarine chaser · Артиллерист, проект 122 (1941-11, domestic): [source](http://russianships.info/eng/warships/project_122a.htm)
+- Project 1124 armoured river boat · БКА пр. 1124 (1936, domestic): [source](http://wio.ru/fleet/ww2armorb.htm)
+- Project 1125 armoured river boat · БКА пр. 1125 (1936, domestic): [source](http://wio.ru/fleet/ww2armorb.htm)
+- River monitor Zheleznyakov · Железняков, проект СБ-37 (1936, domestic): [source](https://en.wikipedia.org/wiki/Soviet_monitor_Zhelezniakov)
+- Minelayer Marti · Марти (Штандарт) (1936, converted): [source](https://en.wikipedia.org/wiki/Russian_yacht_Standart)
+- D-class submarine Dekabrist · Декабрист, серия I (1936, domestic): [source](https://en.wikipedia.org/wiki/Dekabrist-class_submarine)
+- L-class submarine Leninets · Ленинец, серия II (1936, domestic): [source](https://en.wikipedia.org/wiki/Leninets-class_submarine)
+- Shch-class submarine Shchuka · Щука, серия X (1936, domestic): [source](https://en.wikipedia.org/wiki/Shchuka-class_submarine)
+- S-class submarine Srednyaya · Средняя, серия IX (1937, domestic): [source](https://en.wikipedia.org/wiki/Soviet_S-class_submarine)
+- M-class submarine Malyutka · Малютка, серия XII (1936, domestic): [source](https://en.wikipedia.org/wiki/Soviet_M-class_submarine)
+- K-class submarine Kreyserskaya · Крейсерская, серия XIV (1940, domestic): [source](https://en.wikipedia.org/wiki/Soviet_K-class_submarine)
+- P-class submarine Pravda · Правда, серия IV (1936, domestic): [source](https://en.wikipedia.org/wiki/Pravda-class_submarine)
+- Salvage ship Kommuna · Коммуна (Волхов) (1936, domestic): [source](https://en.wikipedia.org/wiki/Russian_rescue_ship_Kommuna)
+- Steam harbour tug · Портовый буксир (1936, domestic): [general context](https://en.wikipedia.org/wiki/Tugboat)
+- EPRON rescue tug · Спасательный буксир ЭПРОН (1936, domestic): [general context](https://en.wikipedia.org/wiki/EPRON)
+- River ferry Moskvitch · Москвич, проект 544 (1948, domestic): [source](https://en.wikipedia.org/wiki/Moskvitch-class_motorship)
+- Moscow Canal motor ship · Иосиф Сталин, теплоход канала Москва–Волга (1937, domestic): [general context](https://en.wikipedia.org/wiki/Moscow_Canal)
+- Self-propelled river barge · Самоходная баржа (1936, domestic): [general context](https://en.wikipedia.org/wiki/Barge)
+- Timber carrier Tovarishch Krasin · Лесовоз «Товарищ Красин» (1936, domestic): [general context](https://en.wikipedia.org/wiki/Baltic_Shipyard)
+- Liberty ship (Lend-Lease) · Пароход типа «Либерти» (1943, leased (United States)): [source](https://en.wikipedia.org/wiki/Liberty_ship) · [source](https://www.themoscowtimes.com/archive/odessa-last-breath-of-soviet-liberty)
+- Tanker Sovetskaya Neft · Советская нефть (1936, imported (France)): [source](https://www.cia.gov/readingroom/node/1537913)
+- Passenger ship Kooperatsiya · Кооперация (1936, domestic): [general context](https://en.wikipedia.org/wiki/Baltic_Shipyard)
+- Cargo liner Krim · Крым (1936, imported (Germany)): [source](https://en.wikipedia.org/wiki/Krim-class_cargo_liner)
+- Cargo liner Abkhaziya · Абхазия (1936–1942, domestic): [source](https://en.wikipedia.org/wiki/Krim-class_cargo_liner)
+- Passenger ship Iosif Stalin · Иосиф Сталин, турбоэлектроход (1940–1941, imported (Netherlands)): [source](https://en.wikipedia.org/wiki/Iosif_Stalin-class_passenger_ship)
+- Icebreaker Iosif Stalin (Project 51) · И. Сталин, проект 51 (1938, domestic): [source](https://en.wikipedia.org/wiki/Sibir_(1937_icebreaker))
+- Icebreaker Lazar Kaganovich (Project 51) · Л. Каганович, проект 51 (1939, domestic): [source](https://en.wikipedia.org/wiki/Sibir_(1937_icebreaker))
+- Icebreaker Anastas Mikoyan (Project 51) · А. Микоян, проект 51 (1941-08, domestic): [source](https://en.wikipedia.org/wiki/Sibir_(1937_icebreaker))
+- Icebreaker Lenin (1917) · Ленин (Св. Александр Невский) (1936, imported (United Kingdom)): [source](https://en.wikipedia.org/wiki/Lenin_(1916_icebreaker))
+- Fishing motor boat · Рыболовный мотобот (1936, domestic): [general context](https://en.wikipedia.org/wiki/Fishing_vessel)
+- Black Sea seiner · Черноморский сейнер (1936, domestic): [general context](https://en.wikipedia.org/wiki/Seine_fishing)
+- RT steam trawler · Рыболовный траулер РТ (1936, domestic): [source](https://en.wikipedia.org/wiki/Soviet_patrol_boat_Tuman)
+- Project 23 Sovetsky Soyuz (alternate history) · Советский Союз, проект 23 (1943, never completed): [source](https://en.wikipedia.org/wiki/Sovetsky_Soyuz-class_battleship)
+- Project 69 Kronshtadt (alternate history) · Кронштадт, проект 69 (1943, never completed): [source](https://en.wikipedia.org/wiki/Kronshtadt-class_battlecruiser)
+
+<!-- end of Soviet navy -->
+
+## 0.12.0 — Soviet Union Phase IV: aviation · 22 December 2026
+
+The gates are gameplay dates chosen from service entry, first deliveries or series production. Year-only entries open on 1 January. Sources differ on several types, and the dates were not checked against archive documents. No performance or weapon data is used.
+
+- Il-14 (first flight 1950), Be-6 and Su-9 of 1946 are marked as prototypes because their airline or fleet service lies outside the 1936–1950 calendar or never happened.
+- P-39, C-47 and PBY are recorded as United States designs delivered under Lend-Lease. The Li-2 is a Soviet licence-built version and counts as domestic.
+- The Su-9 here is the 1946 twin-jet, not the later interceptor with the same name.
+
+- Polikarpov I-15 (1934): [en.wikipedia.org](https://en.wikipedia.org/wiki/Polikarpov_I-15) · [airpages.ru](https://airpages.ru/eng/ru/i15_1.shtml)
+- Polikarpov I-15bis (1937): [en.wikipedia.org](https://en.wikipedia.org/wiki/Polikarpov_I-15bis) · [airpages.ru](https://airpages.ru/eng/ru/i15bis.shtml)
+- Polikarpov I-16 (1934): [en.wikipedia.org](https://en.wikipedia.org/wiki/Polikarpov_I-16) · [airpages.ru](https://airpages.ru/eng/ru/i16_24.shtml)
+- Polikarpov I-153 Chaika (1939): [en.wikipedia.org](https://en.wikipedia.org/wiki/Polikarpov_I-153) · [airpages.ru](https://airpages.ru/eng/ru/i15_3.shtml)
+- Mikoyan-Gurevich MiG-1 (1940-12): [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-1)
+- Mikoyan-Gurevich MiG-3 (1941-02): [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-3) · [airpages.ru](https://airpages.ru/eng/ru/mig3.shtml)
+- Yakovlev Yak-1 (1940-10): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_Yak-1) · [airpages.ru](https://airpages.ru/eng/ru/yak1.shtml)
+- Yakovlev Yak-7B (1942): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_Yak-7) · [airpages.ru](https://airpages.ru/eng/ru/yak7.shtml)
+- Yakovlev Yak-9 (1942-10): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_Yak-9) · [airpages.ru](https://airpages.ru/eng/ru/yak9.shtml)
+- Yakovlev Yak-3 (1944-06): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_Yak-3) · [airpages.ru](https://airpages.ru/eng/ru/yak3.shtml)
+- Lavochkin-Gorbunov-Gudkov LaGG-3 (1941-03): [en.wikipedia.org](https://en.wikipedia.org/wiki/Lavochkin-Gorbunov-Gudkov_LaGG-3) · [airpages.ru](https://airpages.ru/eng/ru/la3.shtml)
+- Lavochkin La-5 (1942-09): [en.wikipedia.org](https://en.wikipedia.org/wiki/Lavochkin_La-5) · [airpages.ru](https://airpages.ru/eng/ru/la5.shtml)
+- Lavochkin La-5FN (1943-05): [en.wikipedia.org](https://en.wikipedia.org/wiki/Lavochkin_La-5) · [airpages.ru](https://airpages.ru/eng/ru/la5fn.shtml)
+- Lavochkin La-7 (1944-06): [en.wikipedia.org](https://en.wikipedia.org/wiki/Lavochkin_La-7) · [airpages.ru](https://airpages.ru/eng/ru/la7.shtml)
+- Bell P-39Q Airacobra (Lend-Lease) (1942-05): [en.wikipedia.org](https://en.wikipedia.org/wiki/Bell_P-39_Airacobra) · [airpages.ru](https://airpages.ru/eng/us/p39.shtml)
+- Lavochkin La-9 (1946-11): [en.wikipedia.org](https://en.wikipedia.org/wiki/Lavochkin_La-9) · [airpages.ru](https://airpages.ru/eng/ru/la9.shtml)
+- Lavochkin La-11 (1947-08): [en.wikipedia.org](https://en.wikipedia.org/wiki/Lavochkin_La-11) · [airpages.ru](https://airpages.ru/eng/ru/la11.shtml)
+- Ilyushin Il-2 (1941-05): [en.wikipedia.org](https://en.wikipedia.org/wiki/Ilyushin_Il-2) · [airpages.ru](https://airpages.ru/eng/ru/il2.shtml)
+- Ilyushin Il-2M (Two-Seat) (1942-09): [en.wikipedia.org](https://en.wikipedia.org/wiki/Ilyushin_Il-2) · [airpages.ru](https://airpages.ru/eng/ru/il2_24.shtml)
+- Ilyushin Il-10 (1944-10): [en.wikipedia.org](https://en.wikipedia.org/wiki/Ilyushin_Il-10) · [airpages.ru](https://airpages.ru/eng/ru/il10.shtml)
+- Sukhoi Su-2 (1940-01): [en.wikipedia.org](https://en.wikipedia.org/wiki/Sukhoi_Su-2) · [airpages.ru](https://airpages.ru/eng/ru/su2.shtml)
+- Tupolev TB-3 (1932): [en.wikipedia.org](https://en.wikipedia.org/wiki/Tupolev_TB-3) · [airpages.ru](https://airpages.ru/eng/ru/tb3.shtml)
+- Tupolev SB (1936): [en.wikipedia.org](https://en.wikipedia.org/wiki/Tupolev_SB) · [airpages.ru](https://airpages.ru/eng/ru/tusb.shtml)
+- Ilyushin DB-3 (1937): [en.wikipedia.org](https://en.wikipedia.org/wiki/Ilyushin_DB-3) · [airpages.ru](https://airpages.ru/eng/ru/il3.shtml)
+- Ilyushin Il-4 (1940-05): [en.wikipedia.org](https://en.wikipedia.org/wiki/Ilyushin_Il-4) · [airpages.ru](https://airpages.ru/eng/ru/il4.shtml)
+- Petlyakov Pe-2 (1941-01): [en.wikipedia.org](https://en.wikipedia.org/wiki/Petlyakov_Pe-2) · [airpages.ru](https://airpages.ru/eng/ru/pe2.shtml)
+- Petlyakov Pe-8 (1940-06): [en.wikipedia.org](https://en.wikipedia.org/wiki/Petlyakov_Pe-8) · [airpages.ru](https://airpages.ru/eng/ru/pe8.shtml)
+- Tupolev Tu-2 (1942-11): [en.wikipedia.org](https://en.wikipedia.org/wiki/Tupolev_Tu-2) · [airpages.ru](https://airpages.ru/eng/ru/tu2.shtml)
+- Tupolev Tu-4 (1949): [en.wikipedia.org](https://en.wikipedia.org/wiki/Tupolev_Tu-4)
+- Lisunov Li-2 (1939-11): [en.wikipedia.org](https://en.wikipedia.org/wiki/Lisunov_Li-2) · [airpages.ru](https://airpages.ru/eng/ru/li2.shtml)
+- Douglas C-47 Skytrain (Lend-Lease) (1942-10): [en.wikipedia.org](https://en.wikipedia.org/wiki/Douglas_C-47_Skytrain) · [airpages.ru](https://airpages.ru/eng/us/c47.shtml)
+- Ilyushin Il-12 (1947-08-22): [en.wikipedia.org](https://en.wikipedia.org/wiki/Ilyushin_Il-12)
+- Antonov An-2 (1948-08): [en.wikipedia.org](https://en.wikipedia.org/wiki/Antonov_An-2)
+- Ilyushin Il-14 (1950 Prototype) (1950-07-15): [en.wikipedia.org](https://en.wikipedia.org/wiki/Ilyushin_Il-14)
+- Polikarpov R-5 (1931): [en.wikipedia.org](https://en.wikipedia.org/wiki/Polikarpov_R-5) · [airpages.ru](https://airpages.ru/eng/ru/r5.shtml)
+- Polikarpov U-2 / Po-2 (1929): [en.wikipedia.org](https://en.wikipedia.org/wiki/Polikarpov_Po-2) · [airpages.ru](https://airpages.ru/eng/ru/u-2.shtml)
+- Yakovlev UT-1 (1937): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_UT-1) · [airpages.ru](https://airpages.ru/eng/ru/ut1.shtml)
+- Yakovlev UT-2 (1938): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_UT-2) · [airpages.ru](https://airpages.ru/eng/ru/ut2m.shtml)
+- Petlyakov Pe-3 (1941-08): [en.wikipedia.org](https://en.wikipedia.org/wiki/Petlyakov_Pe-3) · [airpages.ru](https://airpages.ru/eng/ru/pe3.shtml)
+- Yakovlev Yak-11 (1947): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_Yak-11)
+- Yakovlev Yak-18 (1947): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_Yak-18)
+- Beriev MBR-2 (1935): [en.wikipedia.org](https://en.wikipedia.org/wiki/Beriev_MBR-2) · [airpages.ru](https://airpages.ru/eng/ru/mbr2.shtml)
+- Beriev Be-4 (1942): [en.wikipedia.org](https://en.wikipedia.org/wiki/Beriev_Be-4) · [airpages.ru](https://airpages.ru/eng/ru/kor2.shtml)
+- Consolidated PBY-5A Catalina (Soviet Navy) (1944-05): [en.wikipedia.org](https://en.wikipedia.org/wiki/Consolidated_PBY_Catalina) · [airpages.ru](https://airpages.ru/eng/us/pby.shtml)
+- Beriev Be-6 (1949 Prototype) (1949-06-02): [en.wikipedia.org](https://en.wikipedia.org/wiki/Beriev_Be-6)
+- Mikoyan-Gurevich MiG-9 (1946-12): [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-9) · [airpages.ru](https://airpages.ru/eng/ru/mig9.shtml)
+- Sukhoi Su-9 (1946 Prototype) (1946-11-13): [en.wikipedia.org](https://en.wikipedia.org/wiki/Sukhoi_Su-9_(1946)) · [airpages.ru](https://airpages.ru/eng/ru/su9.shtml)
+- Yakovlev Yak-15 (1947-05): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_Yak-15) · [airpages.ru](https://airpages.ru/eng/ru/yak15.shtml)
+- Yakovlev Yak-17 (1948-03): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_Yak-17)
+- Mikoyan-Gurevich MiG-15 (1949): [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15)
+- Lavochkin La-15 (1949): [en.wikipedia.org](https://en.wikipedia.org/wiki/Lavochkin_La-15)
+- Yakovlev Yak-23 (1949-11): [en.wikipedia.org](https://en.wikipedia.org/wiki/Yakovlev_Yak-23)
+- Mikoyan-Gurevich MiG-15bis (1950): [en.wikipedia.org](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15)
+- Ilyushin Il-28 (1950-03): [en.wikipedia.org](https://en.wikipedia.org/wiki/Ilyushin_Il-28)
+
+<!-- end of Soviet aviation -->
+
+## 0.12.0 — Soviet Union Phase III · 22 December 2026
+
+Treat the gates in [the catalogue](CONTENT_CATALOG.md) as gameplay dates. Year-only entries use the existing January convention. Variant names, adoption, factory production and field deployment can differ. No claim is made that every vehicle was issued on the exact gate date.
+
+- [Tank Encyclopedia, USSR in WWII](https://tanks-encyclopedia.com/ww2/ussr/) covers the light and heavy families, wheeled armour and self-propelled guns. [The Tank Museum, T-34/76](https://tankmuseum.org/tank-nuts/tank-collection/t-34-76) and [T-34/85](https://tankmuseum.org/tank-nuts/tank-collection/t-34-85) inform the silhouettes. The T-34 year labels are identification conventions.
+- [Tank Archives on the SU-100](https://www.tankarchives.com/2019/11/long-awaited-tank-destroyer.html) and [IS-4 acceptance](https://www.tankarchives.com/2021/10/is-4-acceptance.html) distinguish factory and acceptance milestones. The IS-4 production gate is 1947.
+- [Tank Encyclopedia, early Cold War](https://tanks-encyclopedia.com/coldwar/ussr/) distinguishes the early T-54 families. The 1947 pattern is gated to 1948, the revised turret to 1949. Both carriers are conservatively gated to 1950.
+- The experimental collection uses [Factory 185](https://www.tankarchives.com/2014/02/factory-185-experiments-in-1939.html), [T-43](https://www.tankarchives.com/2016/11/end-of-t-43.html) and [IS-7](https://www.tankarchives.com/2015/10/is-7.html). The IS-7 represents the later experimental form. Neither a calendar advance nor a licence enables serial manufacture.
+- Dimensions and colour palettes are approximations. No historical firing data is used. Independent date and appearance verification remains open for individual production subvariants.
+
+<!-- end of Soviet armour -->
+
 ## 0.12.0 · Soviet ground vehicles
 
 Secondary sources (Wikipedia, English or Russian). Dimensions, masses, engines and production years are rounded period figures; the model sizes follow them. Every link was checked to resolve (HTTP 200) on 21 December 2026.

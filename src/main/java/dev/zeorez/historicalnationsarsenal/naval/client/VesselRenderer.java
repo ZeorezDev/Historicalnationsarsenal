@@ -102,6 +102,7 @@ public final class VesselRenderer extends EntityRenderer<NavalVessel> {
         pose.mulPose(Axis.YP.rotation((float) -p.yaw));
         pose.mulPose(Axis.XP.rotation((float) -p.pitch));
         pose.mulPose(Axis.ZP.rotation((float) p.roll));
+        dryRooms(v, spec, p, partial, pose, buffers);
         VertexConsumer solid = buffers.getBuffer(RenderType.entityCutoutNoCull(m.texture()));
         float prop = Mth.lerp(partial, v.prevPropAngle, v.propAngle);
         float anchor = Mth.lerp(partial, v.prevAnchorDrop, v.anchorDrop);
@@ -113,10 +114,14 @@ public final class VesselRenderer extends EntityRenderer<NavalVessel> {
             emit(pose, solid, g.data(), light, 255);
             pose.popPose();
         }
-        if (v.specId().equals("de_trawler")) {
+        if (spec.fishing()) {
             var rig=model("trawl_rig");
             var rigBuffer=buffers.getBuffer(RenderType.entityCutoutNoCull(rig.texture()));
             float drop=Mth.lerp(partial,v.netPrevious,v.netRender);
+            pose.pushPose();
+            pose.translate(0,spec.rig().y(),spec.rig().z());
+            float rs=(float)spec.rig().scale();
+            pose.scale(rs,rs,rs);
             for(Group g:rig.groups()){
                 pose.pushPose();
                 if(g.name().equals("net")){
@@ -131,6 +136,7 @@ public final class VesselRenderer extends EntityRenderer<NavalVessel> {
                 emit(pose,rigBuffer,g.data(),light,255);
                 pose.popPose();
             }
+            pose.popPose();
         }
         if (glass != null) {
             VertexConsumer clear = buffers.getBuffer(RenderType.entityTranslucent(m.texture()));
@@ -138,6 +144,29 @@ public final class VesselRenderer extends EntityRenderer<NavalVessel> {
         }
         pose.popPose();
         super.render(v, yaw, partial, pose, buffers, light);
+    }
+
+    /**
+     * Compartments that reach below the waterline stay dry to the eye: a depth-only sheet just above the sea surface (below it when the
+     * camera is lower) covers the room floor plan, so the water surface behind it is not drawn. Same principle as the vanilla boat.
+     */
+    private static void dryRooms(NavalVessel v, HullSpec spec, dev.zeorez.historicalnationsarsenal.naval.VesselPose p, float partial, PoseStack pose, MultiBufferSource buffers) {
+        if (v.flag(NavalVessel.SINKING)) return;
+        double y = Mth.lerp(partial, v.yo, v.getY()), sea = Math.round(y + v.depth() - .889) + .889 - y;
+        if (Math.abs(sea) > spec.height()) return;
+        double eye = Minecraft.getInstance().gameRenderer.getMainCamera().getPosition().y - y;
+        VertexConsumer mask = null;
+        for (HullSpec.Box r : spec.rooms()) {
+            if (r.y0() >= sea || r.y1() <= sea) continue;
+            if (mask == null) mask = buffers.getBuffer(RenderType.waterMask());
+            double lift = eye > sea ? .07 : -.03;
+            float[][] c = {{(float) r.x0(), (float) r.z0()}, {(float) r.x1(), (float) r.z0()}, {(float) r.x1(), (float) r.z1()}, {(float) r.x0(), (float) r.z1()}};
+            float[] h = new float[4];
+            for (int i = 0; i < 4; i++) h[i] = (float) (sea + lift - (p.toWorld(c[i][0], 0, c[i][1]).y - p.y));   // level with the sea although the deck is pitched
+            var m = pose.last().pose();
+            for (int i = 0; i < 4; i++) mask.vertex(m, c[i][0], h[i], c[i][1]).endVertex();
+            for (int i = 3; i >= 0; i--) mask.vertex(m, c[i][0], h[i], c[i][1]).endVertex();
+        }
     }
 
     private static void animate(NavalVessel v, HullSpec spec, String name, PoseStack pose, float prop, float anchor, float partial) {

@@ -27,8 +27,15 @@ public final class AircraftKit extends Item implements HistoricalItem {
     @Override public void appendHoverText(ItemStack stack,Level level,List<Component> tip,TooltipFlag flag) {
         HistoricalItem.appendHistoricalTooltip(definition,tip);
         var g=definition.gameplay();
+        String status=g.getString("production_status","");
+        if("prototype".equals(status)) tip.add(Component.translatable("hna.flight.status.prototype").withStyle(net.minecraft.ChatFormatting.GOLD));
+        else if(g.getBoolean("imported",false)) tip.add(Component.translatable("hna.flight.status.imported").withStyle(net.minecraft.ChatFormatting.AQUA));
+        else if("postwar".equals(status)) tip.add(Component.translatable("hna.flight.status.postwar").withStyle(net.minecraft.ChatFormatting.GRAY));
+        String spaceKey=g.getBoolean("seaplane",false)?"hna.flight.seaplane_space":"hna.flight.space";
         tip.add(definition.id().equals("de_fi156")?Component.translatable("hna.flight.hangar"):
-                Component.translatable("hna.flight.space",Math.max(19,5+2*(int)Math.ceil(g.getDouble("width_m",0)/2)),
+                Component.translatable(spaceKey,Math.max(19,5+2*(int)Math.ceil(g.getDouble("width_m",0)/2)),
                 Math.max(15,5+2*(int)Math.ceil(g.getDouble("length_m",0)/2)),Math.max(6,2+(int)Math.ceil(g.getDouble("height_m",0)))));
+        if(definition.country().equals("soviet_union"))
+            tip.add(Component.translatable("hna.flight.controls_tip").withStyle(net.minecraft.ChatFormatting.DARK_GRAY));
     }
 }

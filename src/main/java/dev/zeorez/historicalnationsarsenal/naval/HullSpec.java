@@ -22,7 +22,19 @@ public record HullSpec(String id, String category, int year, int retired,
                        double mass, double maxSpeed, double reverseSpeed, double accel, double turnRate,
                        double fuelCapacity, double burn, String fuelKind, double health, int cargoRows,
                        double wake, boolean submarine, double maxDepth, double oxygen,
-                       List<Box> solids, List<Station> stations, List<Pivot> pivots, List<Box> rooms, List<Gun> guns) {
+                       List<Box> solids, List<Station> stations, List<Pivot> pivots, List<Box> rooms, List<Gun> guns,
+                       boolean fishing, Rig rig, int icebreaker) {
+
+    /** Where the shared trawl gear sits on this hull: model offset (blocks) and scale. */
+    public record Rig(double y, double z, double scale) {}
+
+    /** Engine sound family: steam reciprocating, diesel, petrol launch or turbine. */
+    public String engine() {
+        if (fuelKind.equals("coal")) return "engine_steam";
+        if (submarine) return "engine_diesel";
+        if (length < 13) return "engine_small";
+        return category.equals("civilian") || length < 28 ? "engine_diesel" : "engine_large";
+    }
 
     /** A solid local box: floors, walls, bulkheads and the hull itself. Players collide with these. */
     public record Box(double x0, double y0, double z0, double x1, double y1, double z1) {
@@ -47,7 +59,11 @@ public record HullSpec(String id, String category, int year, int retired,
      * bow (0) to port (+); e.g. [-145, 145] for a bow mount or [35, 325] for a stern mount centred on 180.
      */
     public record Gun(String kind, double x, double y, double z, int barrels, double spacing, double length, double axis,
-                      double arcMin, double arcMax, double elevMin, double elevMax) {
+                      double arcMin, double arcMax, double elevMin, double elevMax, double blind) {
+        /** Inside the sector masked by the ship's own superstructure (blind degrees either side of the stowed bearing)? */
+        public boolean masked(double bearing) {
+            return blind > 0 && Math.abs(net.minecraft.util.Mth.wrapDegrees(bearing - stow())) < blind;
+        }
         public double arcMid() { return (arcMin + arcMax) * 0.5; }
         public double arcHalf() { return Math.abs(arcMax - arcMin) * 0.5; }
         public float stow() { return arcHalf() >= 180 ? 0f : net.minecraft.util.Mth.wrapDegrees((float) arcMid()); }
@@ -116,13 +132,14 @@ public record HullSpec(String id, String category, int year, int retired,
             guns.add(new Gun(g.get("kind").getAsString(), at.get(0).getAsDouble(), at.get(1).getAsDouble(), at.get(2).getAsDouble(),
                     g.has("barrels") ? g.get("barrels").getAsInt() : 1, d(g, "spacing", .4), d(g, "length", 2), d(g, "axis", .5),
                     arc == null ? -150 : arc.get(0).getAsDouble(), arc == null ? 150 : arc.get(1).getAsDouble(),
-                    elev == null ? -5 : elev.get(0).getAsDouble(), elev == null ? 30 : elev.get(1).getAsDouble()));
+                    elev == null ? -5 : elev.get(0).getAsDouble(), elev == null ? 30 : elev.get(1).getAsDouble(), d(g, "blind", 0)));
         }
         var pivots = new ArrayList<Pivot>();
         if (o.has("pivots")) for (var e : o.getAsJsonObject("pivots").entrySet()) {
             JsonArray p = e.getValue().getAsJsonArray();
             pivots.add(new Pivot(e.getKey(), p.get(0).getAsDouble(), p.get(1).getAsDouble(), p.get(2).getAsDouble()));
         }
+        JsonArray r = o.has("rig") ? o.getAsJsonArray("rig") : null;
         return new HullSpec(o.get("id").getAsString(), o.get("category").getAsString(),
                 o.get("year").getAsInt(), o.has("retired") ? o.get("retired").getAsInt() : 9999,
                 d(o, "length", 10), d(o, "beam", 3), d(o, "draft", 1), d(o, "height", 4),
@@ -130,6 +147,9 @@ public record HullSpec(String id, String category, int year, int retired,
                 d(o, "fuel", 10000), d(o, "burn", 1), o.has("fuelKind") ? o.get("fuelKind").getAsString() : "coal",
                 d(o, "health", 100), o.has("cargoRows") ? o.get("cargoRows").getAsInt() : 0,
                 d(o, "wake", 1), o.has("submarine") && o.get("submarine").getAsBoolean(), d(o, "maxDepth", 0), d(o, "oxygen", 0),
-                boxes(o, "solids"), List.copyOf(stations), List.copyOf(pivots), boxes(o, "rooms"), List.copyOf(guns));
+                boxes(o, "solids"), List.copyOf(stations), List.copyOf(pivots), boxes(o, "rooms"), List.copyOf(guns),
+                o.has("fishing") && o.get("fishing").getAsBoolean(),
+                r == null ? new Rig(0, 0, 1) : new Rig(r.get(0).getAsDouble(), r.get(1).getAsDouble(), r.get(2).getAsDouble()),
+                o.has("icebreaker") ? o.get("icebreaker").getAsInt() : 0);
     }
 }

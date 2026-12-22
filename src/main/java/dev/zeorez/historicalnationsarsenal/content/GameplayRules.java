@@ -25,11 +25,64 @@ public final class GameplayRules {
         else if (BehaviorIds.EQUIPMENT.equals(behavior)) equipment(g, where, r);
         else if (BehaviorIds.LOADOUT.equals(behavior)) loadout(g, where, r);
         else if (BehaviorIds.MTS_VEHICLE.equals(behavior)) vehicle(g, where, r);
+        else if (BehaviorIds.IA_AIRCRAFT.equals(behavior)) aircraft(g, where, r);
+        else if (BehaviorIds.NAVAL.equals(behavior)) naval(g, where, r);
     }
 
     public static final Set<String> VEHICLE_SECTORS = Set.of("TRANSPORT", "MILITARY");
-    /** Soviet vehicle creative tabs (0.12.0): civilian, military transport, industrial and agricultural. */
-    public static final Set<String> VEHICLE_SUBTABS = Set.of("civilian", "military", "industrial");
+    /** Soviet vehicle creative tabs including the six armour groups. */
+    public static final Set<String> VEHICLE_SUBTABS = Set.of("civilian", "military", "industrial", "light", "medium", "heavy", "spg", "cars", "experimental");
+    /** Soviet aviation creative tabs (0.12.0 Phase IV). */
+    public static final Set<String> AIRCRAFT_SUBTABS = Set.of("fighters", "bombers", "transport", "training", "maritime", "jets");
+
+    /** Soviet fleet creative tabs (0.12.0 Phase V). */
+    public static final Set<String> NAVAL_SUBTABS = Set.of("capital", "destroyers", "submarines", "civilian", "fishing", "experimental");
+    public static final Set<String> NAVAL_ORIGINS = Set.of("domestic", "imported", "leased", "transferred", "converted", "unfinished");
+
+    /** Unfinished designs stay prototypes in their own tab; ships of foreign build name their origin country. */
+    private static void naval(JsonObject g, String where, ValidationReport r) {
+        String sector = str(g, "sector"), subtab = str(g, "subtab"), origin = str(g, "origin"), status = str(g, "production_status");
+        if (sector == null || !VEHICLE_SECTORS.contains(sector)) r.error(where, "gameplay.sector must be one of " + VEHICLE_SECTORS);
+        if (subtab != null && !NAVAL_SUBTABS.contains(subtab)) r.error(where, "gameplay.subtab must be one of " + NAVAL_SUBTABS);
+        if (origin != null) {
+            if (!NAVAL_ORIGINS.contains(origin)) r.error(where, "gameplay.origin must be one of " + NAVAL_ORIGINS);
+            if (origin.equals("unfinished") != "prototype".equals(status) || origin.equals("unfinished") != "experimental".equals(subtab))
+                r.error(where, "unfinished ships, and only they, are prototypes in the experimental tab");
+            boolean foreign = Set.of("imported", "leased", "transferred").contains(origin);
+            if (foreign != bool(g, "imported") || foreign != (str(g, "origin_country") != null))
+                r.error(where, "foreign-built ships need gameplay.imported and gameplay.origin_country");
+        }
+        for (String k : g.keySet())
+            if (!Set.of("sector", "subtab", "origin", "production_status", "imported", "origin_country").contains(k))
+                r.error(where, "unknown naval key gameplay." + k);
+    }
+
+    private static void aircraft(JsonObject g, String where, ValidationReport r) {
+        String sector = str(g, "sector");
+        if (sector == null || !VEHICLE_SECTORS.contains(sector)) r.error(where, "gameplay.sector must be one of " + VEHICLE_SECTORS);
+        for (String k : new String[]{"length_m", "width_m", "height_m"}) {
+            if (!g.has(k)) { r.error(where, "gameplay." + k + " (real 1:1 size in metres) is required"); continue; }
+            double v = g.get(k).getAsDouble();
+            if (v < 1.0 || v > 70.0) r.error(where, "gameplay." + k + " = " + v + " is outside 1.0-70.0 m");
+        }
+        range(g, "seats", 1, 40, where, r);
+        range(g, "air_damage", 1, 30, where, r);
+        range(g, "air_reload", 2, 200, where, r);
+        String subtab = str(g, "subtab");
+        if (g.has("subtab") && (subtab == null || !AIRCRAFT_SUBTABS.contains(subtab)))
+            r.error(where, "gameplay.subtab must be one of " + AIRCRAFT_SUBTABS);
+        if (g.has("production_status")) {
+            String status = str(g, "production_status");
+            if (status == null || !Set.of("prototype", "production", "postwar").contains(status))
+                r.error(where, "invalid aircraft production_status");
+        }
+        if (g.has("imported") && str(g, "origin_country") == null)
+            r.error(where, "an imported aircraft needs gameplay.origin_country");
+        for (String k : g.keySet())
+            if (!Set.of("sector", "length_m", "width_m", "height_m", "seats", "subtab", "role", "imported",
+                    "origin_country", "production_status", "air_damage", "air_reload", "seaplane").contains(k))
+                r.error(where, "unknown aircraft key gameplay." + k);
+    }
 
     /** An assembly kit names the Immersive Vehicles item it builds and the HNC factory sector that makes it. */
     private static void vehicle(JsonObject g, String where, ValidationReport r) {
@@ -44,11 +97,17 @@ public final class GameplayRules {
         }
         String subtab = str(g, "subtab");
         if (g.has("subtab") && !VEHICLE_SUBTABS.contains(subtab)) r.error(where, "gameplay.subtab must be one of " + VEHICLE_SUBTABS);
+        if (g.has("production_status")) {
+            String status = str(g, "production_status");
+            if (status == null || !Set.of("prototype", "production", "postwar").contains(status)
+                    || "prototype".equals(status) != "experimental".equals(subtab))
+                r.error(where, "invalid vehicle production status for creative group");
+        }
         if (g.has("imported") && str(g, "origin_country") == null)
             r.error(where, "an imported vehicle needs gameplay.origin_country");
         for (String k : g.keySet())
             if (!Set.of("mts_item", "sector", "length_m", "width_m", "height_m", "seats", "subtab", "role", "imported",
-                    "origin_country").contains(k))
+                    "origin_country", "production_status").contains(k))
                 r.error(where, "unknown vehicle key gameplay." + k);
     }
 
@@ -121,7 +180,7 @@ public final class GameplayRules {
         if (e == null) return;
         if (!e.isJsonPrimitive() || !e.getAsJsonPrimitive().isNumber()) { r.error(where, "gameplay." + key + " must be a number"); return; }
         double v = e.getAsDouble();
-        if (v < lo || v > hi) r.error(where, "gameplay." + key + " = " + v + " is outside " + lo + "–" + hi);
+        if (v < lo || v > hi) r.error(where, "gameplay." + key + " = " + v + " is outside " + lo + "-" + hi);
     }
 
     private static String str(JsonObject g, String k) {

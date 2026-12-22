@@ -106,7 +106,7 @@ public final class Wakes {
                 Vec3 st = p.toWorld((mc.level.random.nextDouble() - .5) * s.beam() * .35, -.35, -s.length() / 2 - .3);
                 mc.level.addParticle(ParticleTypes.BUBBLE, st.x, st.y, st.z, 0, .03, 0);
                 if (Math.abs(v.depth() - v.depthOrder()) > .25f) {
-                    Vec3 vent = p.toWorld((mc.level.random.nextDouble() - .5) * s.beam() * .6, .35, (mc.level.random.nextDouble() - .5) * s.length() * .4);
+                    Vec3 vent = p.toWorld((mc.level.random.nextBoolean() ? 1 : -1) * (s.beam() * .5 + .15), .35, (mc.level.random.nextDouble() - .5) * s.length() * .4);
                     mc.level.addParticle(ParticleTypes.BUBBLE_COLUMN_UP, vent.x, vent.y, vent.z, 0, .06, 0);
                 }
             }
@@ -168,6 +168,28 @@ public final class Wakes {
         out.vertex(m, (float) x3, (float) y3, (float) z3).color(255, 255, 255, al).uv(u3, v3).overlayCoords(OverlayTexture.NO_OVERLAY).uv2(light).normal(n, 0, 1, 0).endVertex();
     }
 
+    private static final double[] LANES = {-1, -.62, .62, 1};
+
+    /** One length of a wake strip, solid in the middle and feathered to nothing along both edges. */
+    private static void band(VertexConsumer out, Matrix4f m, Matrix3f n, int light, float a0, float a1,
+                             Point p0, double y0, double sx0, double sz0, double w0, float v0,
+                             Point p1, double y1, double sx1, double sz1, double w1, float v1, double tile) {
+        if (a0 < .012f && a1 < .012f) return;
+        for (int k = 0; k < 3; k++) {
+            double l = LANES[k], r = LANES[k + 1];
+            float el = k == 0 ? 0 : 1, er = k == 2 ? 0 : 1;
+            corner(out, m, n, light, a0 * el, p0.x + sx0 * w0 * l, y0, p0.z + sz0 * w0 * l, (float) (.5 + w0 * l * tile), v0);
+            corner(out, m, n, light, a0 * er, p0.x + sx0 * w0 * r, y0, p0.z + sz0 * w0 * r, (float) (.5 + w0 * r * tile), v0);
+            corner(out, m, n, light, a1 * er, p1.x + sx1 * w1 * r, y1, p1.z + sz1 * w1 * r, (float) (.5 + w1 * r * tile), v1);
+            corner(out, m, n, light, a1 * el, p1.x + sx1 * w1 * l, y1, p1.z + sz1 * w1 * l, (float) (.5 + w1 * l * tile), v1);
+        }
+    }
+
+    private static void corner(VertexConsumer out, Matrix4f m, Matrix3f n, int light, float a, double x, double y, double z, float u, float v) {
+        out.vertex(m, (float) x, (float) y, (float) z).color(255, 255, 255, Mth.clamp((int) (a * 255), 0, 255)).uv(u, v)
+                .overlayCoords(OverlayTexture.NO_OVERLAY).uv2(light).normal(n, 0, 1, 0).endVertex();
+    }
+
     /** The central turbulent strip: widens and fades with age, texture drifts so it never looks painted on. */
     private static void trail(Minecraft mc, Trail t, Matrix4f m, Matrix3f n, VertexConsumer out, double time) {
         Point prev = null;
@@ -182,12 +204,7 @@ public final class Wakes {
                 float v1 = v + (float) (Math.hypot(p.x - prev.x, p.z - prev.z) / 3.5);
                 float drift = (float) (time * .04);
                 // world-scaled UVs (one texture tile per ~3.5 blocks) keep the lace crisp on every hull size
-                float u0 = (float) (w0 / 1.75), u1 = (float) (w1 / 1.75);
-                quad(out, m, n, light(mc, p.x, p.y, p.z), Math.min(.95f, (a0 + a1) * .5f),
-                        prev.x + sx0 * w0, y0, prev.z + sz0 * w0, .5f - u0, v + drift,
-                        prev.x - sx0 * w0, y0, prev.z - sz0 * w0, .5f + u0, v + drift,
-                        p.x - sx1 * w1, y1, p.z - sz1 * w1, .5f + u1, v1 + drift,
-                        p.x + sx1 * w1, y1, p.z + sz1 * w1, .5f - u1, v1 + drift);
+                band(out, m, n, light(mc, p.x, p.y, p.z), Math.min(.95f, a0), Math.min(.95f, a1), prev, y0, sx0, sz0, w0, v + drift, p, y1, sx1, sz1, w1, v1 + drift, 1 / 3.5);
                 v = v1;
             }
             prev = p;
@@ -207,11 +224,7 @@ public final class Wakes {
                 double sx0 = prev.dirZ, sz0 = -prev.dirX, sx1 = p.dirZ, sz1 = -p.dirX;
                 float v1 = v + (float) (Math.hypot(p.x - prev.x, p.z - prev.z) / 2.5);
                 float boil = (float) (time * .11);
-                quad(out, m, n, light(mc, p.x, p.y, p.z), Math.min(.97f, (a0 + a1) * .5f),
-                        prev.x + sx0 * w0, prev.y + .036, prev.z + sz0 * w0, 0, v - boil,
-                        prev.x - sx0 * w0, prev.y + .036, prev.z - sz0 * w0, (float) (w0 / 1.2), v - boil,
-                        p.x - sx1 * w1, p.y + .036, p.z - sz1 * w1, (float) (w1 / 1.2), v1 - boil,
-                        p.x + sx1 * w1, p.y + .036, p.z + sz1 * w1, 0, v1 - boil);
+                band(out, m, n, light(mc, p.x, p.y, p.z), Math.min(.97f, a0), Math.min(.97f, a1), prev, prev.y + .036, sx0, sz0, w0, v - boil, p, p.y + .036, sx1, sz1, w1, v1 - boil, 1 / 2.4);
                 v = v1;
             }
             prev = p;
@@ -294,15 +307,25 @@ public final class Wakes {
         double half = s.length() / 2, hb = s.beam() / 2;
         double wy = v.getY() + .05 - (v.getY() - Mth.lerp(partial, v.yo, v.getY()));
         int light = light(mc, p.x, p.y, p.z);
-        for (int k = 0; k < 2; k++) {
-            double r = hb * (.75 + churn * .8) * (k == 0 ? 1 : .6);
-            Vec3 c = p.toWorld(0, 0, -half - r * (.5 + k * .3));
-            double rot = time * (k == 0 ? 2.3 : -3.1);
-            double cs = Math.cos(rot) * r, sn = Math.sin(rot) * r;
-            quad(out, m, n, light, (float) ((.45 + churn * .5) * (k == 0 ? 1 : .8)),
-                    c.x - cs, wy + k * .005, c.z - sn, 0, 0, c.x - sn, wy + k * .005, c.z + cs, 1, 0,
-                    c.x + cs, wy + k * .005, c.z + sn, 1, 1, c.x + sn, wy + k * .005, c.z - cs, 0, 1);
+        // one patch of boiling foam: round, stretched astern, fading to nothing at the rim (overlapping sheets would cut each other out)
+        int sides = 18;
+        double r = hb * (.85 + churn * .8), cz = -half - r * .6, drift = time * .55;
+        float a = (float) (.55 + churn * .42);
+        for (int i = 0; i < sides; i++) {
+            double t0 = Math.PI * 2 * i / sides, t1 = Math.PI * 2 * (i + 1) / sides;
+            for (int ring = 0; ring < 2; ring++) {
+                double in = ring * .5, ou = ring == 0 ? .5 : 1;
+                float ao = ring == 0 ? a : 0;
+                wash(out, m, n, light, p, wy, cz, r, in, t0, a, drift); wash(out, m, n, light, p, wy, cz, r, ou, t0, ao, drift);
+                wash(out, m, n, light, p, wy, cz, r, ou, t1, ao, drift); wash(out, m, n, light, p, wy, cz, r, in, t1, a, drift);
+            }
         }
+    }
+
+    private static void wash(VertexConsumer out, Matrix4f m, Matrix3f n, int light, VesselPose p, double y, double cz, double r, double k, double t, float a, double drift) {
+        double lx = Math.cos(t) * r * k * .85, lz = Math.sin(t) * r * k * 1.25;
+        Vec3 w = p.toWorld(lx, 0, cz + lz);
+        corner(out, m, n, light, a, w.x, y, w.z, (float) (lx / 2.4 + drift * .3), (float) (lz / 2.4 + drift));
     }
 
     static double halfWidth(double z, double half, double hb, double bowLen) {

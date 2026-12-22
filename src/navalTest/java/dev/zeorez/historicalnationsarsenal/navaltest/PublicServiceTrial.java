@@ -123,8 +123,8 @@ final class PublicServiceTrial {
             for (int z = -4; z <= 6; z++) l.setBlock(new BlockPos(-4, 60, z), Blocks.STONE_BRICKS.defaultBlockState(), 3);
             l.setBlock(new BlockPos(-4, 60, 0), Blocks.BARREL.defaultBlockState(), 3);
             // Spawn Fi 156 at tick 30 so it settles onto the runway (onGround == true) before tick 95!
-            stPlane = ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.parse("hna_aviation:de_fi156")).create(l);
-            stPlane.moveTo(-14.5, 60.05, 16.5, 0, -10.6f);
+            stPlane = ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.parse("hna_aviation:"+TransportTrial.PLANE)).create(l);
+            stPlane.moveTo(-14.5, 60.05, 16.5, 0, TransportTrial.SMALL ? -10.6f : 0);
             l.addFreshEntity(stPlane);
             playerA.connection.teleport(-6, 61, 2, 0, 10);
         }
@@ -166,7 +166,7 @@ final class PublicServiceTrial {
 
             // 2. Town B's Municipal Ferry (MUNICIPAL -> townB, managed by mayorB, fare = 15)
             ferry = NavalRegistry.VESSEL.get().create(l);
-            ferry.setup(HullSpec.get("de_ferry"), 0);
+            ferry.setup(HullSpec.get(NavalTest.hull("de_ferry")), 0);
             ferry.setPos(1.5, 59.89, 1.0);
             l.addFreshEntity(ferry);
             vessel = ferry;
@@ -243,7 +243,7 @@ final class PublicServiceTrial {
 
             // 4. Paid State Civilian Aircraft (de_fi156, STATE -> nationB, fare = 20) with NPC pilot in seat 0
             plane = Vehicle.Adapters.find(stPlane);
-            VehicleOwnership.get(s).registerPlaced(plane.id(), mayorBId, "de_fi156", l.getGameTime());
+            VehicleOwnership.get(s).registerPlaced(plane.id(), mayorBId, TransportTrial.PLANE, l.getGameTime());
             VehicleOwnership.get(s).put(plane.id(),
                     VehicleOwnership.get(s).entry(plane.id()).get().withOwner(VehicleOwnership.Kind.STATE, nationB));
             airTrip = new Fleet.Trip();
@@ -261,6 +261,7 @@ final class PublicServiceTrial {
             log("AIR pre-buy airCur {} cur {} canManageActor {} canManagePlayer {} isPass {}",
                     Fares.currency(s, airOwner), cur, VehicleOwnership.canManage(s, airOwner, mayorBId),
                     VehicleOwnership.canManage(s, airOwner, playerA.getUUID()), playerA.isPassenger());
+            log("AIR state speed {} ground {} range {} within {} distance {} seats {}", plane.speed(), stPlane.onGround(), plane.range(), plane.within(playerA.position(), 10), playerA.position().subtract(stPlane.position()), plane.hasPassengers());
             consoleProcess(playerA, 105, new Console.Input("buy", plane.id(), 20, ""));
             long walletAfterAir = w.playerWalletBalance(playerA.getUUID(), cur);
             long nationBAfterAir = w.nationTreasuryBalance(nationB, cur);
@@ -288,7 +289,7 @@ final class PublicServiceTrial {
 
             // 6. Manual player-helm trawler fishing & HNC Political World Map click-planning
             trawler = NavalRegistry.VESSEL.get().create(l);
-            trawler.setup(HullSpec.get("de_trawler"), 0);
+            trawler.setup(HullSpec.get(NavalTest.hull("de_trawler")), 0);
             trawler.setPos(8.5, 59.89, 30.5);
             l.addFreshEntity(trawler);
             VehicleOwnership.get(s).registerPlaced(trawler.getUUID(), playerA.getUUID(), "naval:de_trawler", l.getGameTime());

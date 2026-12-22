@@ -4,6 +4,14 @@
 
 [79 saniyelik oyun kaydı](crew/HNA-0.11.0-gameplay.mp4) · [Türkçe panel](crew/naval_crew_panel.png) · [Trol ağı](crew/naval_crew_net.png) · [Kara ve hava taşımacılığı](crew/naval_transport_320.png) · [Seçili test satırları](crew/acceptance.txt)
 
+## 0.12.0 · Sovyet gemileri ve yeni görevler
+
+Sovyet balıkçı gemileri, vapurları ve savaş gemileri aynı K panelini kullanır. Panelde iki yeni koltuk görünür: **makinist** ve **yük görevlisi**. Bu görevler zorunlu değildir. Balıkçılık seferi için kaptan ve en az bir balıkçı yeter. Rıhtım, teknenin yanına bir bloktan yakın olmalıdır. Aksi halde rota "dock" uyarısıyla bekler.
+
+**In English.** Soviet vessels use the same K panel. The engineer and cargo operator posts are optional. Keep the quay within one block of the hull, or the route pauses with a dock warning.
+
+<!-- end of Soviet navy -->
+
 ## Kurulum
 
 Minecraft 1.20.1, Java 17 ve Forge 47.4.28 kullanan ayrı bir test profilinde, paketteki üç JAR dosyasını hem istemci hem sunucu tarafındaki mods klasörüne koyun. Önceki HNA sürümlerinin kopyalarını aynı profilde tutmayın. Protokol 10 her iki tarafta eşleşmeli. Canlı dünyaya geçiş doğrulanmadı.

@@ -28,6 +28,7 @@ public final class HistoricalNationsArsenal {
     public HistoricalNationsArsenal() {
         IEventBus modBus = FMLJavaModLoadingContext.get().getModEventBus();
         ModLoadingContext.get().registerConfig(ModConfig.Type.SERVER, HnaConfig.SERVER_SPEC);
+        ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT, HnaConfig.ARMOUR_CLIENT, "historical_nations_arsenal-armour-client.toml");
 
         ContentRegistry.loadBundled();
         ItemBehaviors.bootstrap();

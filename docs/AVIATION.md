@@ -1,4 +1,4 @@
-# German aviation · Forge 1.20.1 · Java 17
+# German and Soviet aviation · Forge 1.20.1 · Java 17
 
 Install three JARs of the same version on every client and server: `historical_nations_arsenal`, `hna_aviation` and, for the ground vehicles, `hna_german_vehicles`. The aviation addon needs **Immersive Aircraft 1.4.1** (tested with 1.4.1). Immersive Aircraft is GPL-3.0 and is never bundled. The main mod keeps working without it; the kit then reports that the addon is missing.
 
@@ -37,6 +37,28 @@ Open the throttle and let the aircraft roll at its tail-down attitude. At speed 
 
 The Storch uses the same HNC register as the ground vehicles. Only the owner, named drivers, the town mayor or nation leadership and high command (after `/hna vehicle transfer town|nation`), state military commanders and, when `warSeizure` is enabled, enemies in an active war may fly it or open its hold. Anyone may take the passenger seat behind a pilot unless `openPassengerSeats` is off. A sneak-click by a stranger cannot eject the pilot. If the pilot leaves and an unauthorized passenger moves into the pilot seat, they are lifted out. Sit in the aircraft to use `/hna vehicle info | transfer | driver add/remove`. Operators bypass the checks when `operatorBypass` is on. Authorized hits use Immersive Aircraft damage and health.
 
+## Soviet aircraft
+
+![Soviet fleet](soviet/aviation/gallery.jpg)
+
+54 kits in six creative tabs: fighters, bombers and attack, transport and civil, training and liaison, maritime, jets. The [catalogue](../CONTENT_CATALOG.md) lists dates, Create inputs, seats and hangar sizes. Hangars, controls, ground services and ownership work as described above.
+
+**Production.** The HNC date, the Soviet equipment profile or a licence, and an authorised transport or military factory are checked at the deployer. The P-39, C-47 and PBY-5A are Lend-Lease imports, so even the Soviet Union needs a licence to build them. The Il-14, Be-6 and Su-9 are prototypes without a recipe or licence. They are available in Creative mode for exhibitions.
+
+**Guns.** Armed types use HNA rifle ammunition from the hold and the fire key (V). The same war, permission and territory checks apply as for the German aircraft. Bombs, torpedoes and turrets are visual only. NPC crews never fire.
+
+**Flying boats** (MBR-2, Be-4, PBY-5A, Be-6)
+
+1. Place an iron block at the edge of a quay, level with the water surface block. The kit tooltip gives the size of the clear water area it must face, which starts two blocks from the iron block. The water must be at least two blocks deep. You need building rights over the whole area. An ordinary hangar also works.
+2. Use the kit on the top of the iron block. The aircraft appears on the water, pointing away from the quay.
+3. Hold Space for full power. Once the hull is planing, pull back gently with S. The larger types need a long run, so leave well over 100 blocks clear.
+4. To land, close the throttle, hold a shallow descent and let the hull settle. Idle taxi with W, S, A and D works on water too.
+5. Only the PBY-5A has wheels. The others should not land on a runway: the hull slides to a stop.
+
+A service barrel on the quay works as at an airfield. Its runway may be water: 7 × 36 blocks, two deep, four blocks of clear air, starting two blocks from the barrel at the level of the block under it or one lower.
+
+**Civil routes.** Unarmed types can be flown by an NPC pilot through the crew panel. Assign the pilot, add airport stops and set a fare if you want paying passengers. Buyers get a cabin seat and the fare goes to the owner, town or nation. See [crew](CREW.md). NPC routes were tested between land strips only.
+
 ## Türkçe
 
 Yaratıcı modda envanteri açın. Üstteki oklarla sayfaları değiştirerek **Cephanelik: Havacılık** sekmesini bulun. Montaj kitini buradan alın veya aramada `Me 262` gibi bir uçak adı yazın. Uçağı kurmak için uygun boyutta hangar gerekir. Tarih kısıtlamaları geçerliliğini korur.
@@ -59,3 +81,13 @@ Hangar: 19 × 15 sağlam zemin, altı blok yukarıda sağlam çatı, dört köş
 Kumanda: Boşluk / Shift gaz artır / azalt, W / S burun aşağı / yukarı, A / D sola / sağa yatış ve dönüş. Yerde eğilip sağ tıklayarak yakıt ve yük bölmesini açın. Gazı açın, uçak kısa bir kalkış koşusundan sonra kendiliğinden havalanır; tırmanmak için S tuşuyla hafifçe çekin.
 
 Sahiplik kara araçlarıyla aynıdır: yalnızca sahip, yetkili sürücüler, belediye başkanı veya devlet yönetimi ve savaşta (açıksa) düşman uçağı kullanabilir. Pilotun arkasındaki yolcu koltuğu herkese açıktır. Yabancı biri pilotu uçaktan atamaz. Komutlar için uçakta oturup `/hna vehicle info | transfer | driver` kullanın.
+
+### Sovyet uçakları
+
+Altı yaratıcı sekmede 54 montaj kiti var: avcı, bombardıman ve taarruz, nakliye ve sivil, eğitim ve irtibat, deniz, jet. Tarihler, malzemeler ve hangar ölçüleri [katalogda](../CONTENT_CATALOG.md). Kumandalar, yer hizmetleri ve sahiplik Alman uçaklarıyla aynıdır.
+
+P-39, C-47 ve PBY-5A Ödünç Verme-Kiralama uçaklarıdır. Sovyetler Birliği de bunları ancak lisansla üretebilir. Il-14, Be-6 ve Su-9 prototiptir, tarifleri ve lisansları yoktur. Bombalar, torpidolar ve taretler yalnızca görseldir.
+
+**Deniz uçakları** (MBR-2, Be-4, PBY-5A, Be-6). Rıhtım kenarına, su yüzeyiyle aynı seviyeye bir demir blok koyun. Önünde kit açıklamasında yazan ölçüde, en az iki blok derinliğinde açık su olsun. Bu alanın tamamında yapı izniniz bulunmalı. Kiti demir bloğun üstüne kullanın. Boşluk tuşuyla tam gaz verin, gövde su üstünde kaymaya başlayınca S ile hafifçe çekin. Büyük tiplere 100 bloktan uzun, boş bir su pisti bırakın. İnişte gazı kesip hafifçe alçalın. Yalnızca PBY-5A tekerlekle piste inebilir. İkmal varili rıhtımda da çalışır.
+
+**Sivil hatlar.** Silahsız uçakları ekip panelinden atanan bir NPC pilot uçurabilir. Bilet alan oyuncu kabine oturur, ücret sahibine, belediyeye veya devlete gider. NPC uçuşları yalnızca kara pistleri arasında sınandı.

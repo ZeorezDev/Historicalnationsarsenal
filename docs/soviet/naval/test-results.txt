@@ -1,0 +1,68 @@
+Phase V selected results, 22 December 2026
+
+Every ship, Forge client
+  All 61 Soviet and 32 German ships: launch, waterline, helm, every gun mount manned and fired, steaming, rudder, standing on the moving deck, passenger, fuel, save and load. The full run gave 1,276 passes and 6 failures. The affected ships and all other submarines and icebreakers were run again after the fixes without a failure. The three Gangut battleships ran once more after three empty collision boxes were removed from each.
+
+Submarines
+  Seven Soviet and five German boats dived, moved submerged, used oxygen, surfaced and stayed dry inside.
+
+Icebreakers
+  All four opened a channel, stopped at protected ice without breaking a block, and a destroyer was held by ice without damage.
+
+Engine phases 1–4
+  184 checks on carrying, walking, ladders, collision, sinking, restart, gunnery, docking and port accounts, including yard bills for all 93 hulls. Some first failed on test timing or a flying test player and passed when repeated.
+
+Fishing fleet
+  Six Soviet vessels with 18 NPCs completed two trips each: 42 checks. Mean server tick 4.12 ms, worst 37.52 ms over 2,435 ticks in a single test client.
+
+Crews
+  Soviet and German fishing routes (21 checks each), Recruits on MO-4 and Shchuka (9), Moskvitch ferry with paid tickets and town permissions (18 for each nation).
+
+Two clients, dedicated server
+  Moskvitch and the German ferry: both stations, speed and order agreed, and a passenger's helm input was refused.
+
+Release JARs, dedicated server
+  All 93 ships with cargo, fuel and dive depth survived a restart. Soviet and German fishing routes were restarted twice on copies of the trial worlds. When the port belonged to another mayor, the route stopped as the permission rules require.
+
+Phase I regression
+  99 personal items, three crew outfits and 292 Soviet recipes looked up in a running Create factory with HNC, including all 51 ship recipes.
+
+Phase II and III regression
+  47 armoured vehicles kept owner, roles and racks after a reload. All 45 armed ones fired and respected ownership. The 49 other vehicles were checked by the pack verifier only.
+
+Phase IV regression
+  Ten aircraft flew again: seven Soviet and three German, 141 checks. All 82 passed the package check.
+
+Creative tabs
+  30 tabs, 485 items, 93 ship kits in the right nation's tab, no untranslated name and no Soviet item without a tab.
+
+Content
+  451 unique recipes, technology and licence checks for 484 items, 521 definitions, 1,761 keys in each language. The older German reference warnings remain.
+
+== raw lines
+trial-f1-0 PASS 258 FAIL 1
+trial-f1-1 PASS 259 FAIL 1
+trial-f1-2 PASS 267 FAIL 1
+trial-f1-3 PASS 248 FAIL 2
+trial-f1-4 PASS 244 FAIL 1
+trial-g1-0 PASS 32 FAIL 0
+trial-g1-1 PASS 32 FAIL 0
+trial-g1-2 PASS 19 FAIL 0
+trial-g1-3 PASS 20 FAIL 0
+trial-g2-0 PASS 70 FAIL 0
+trial-g2-1 PASS 77 FAIL 0
+trial-g2-2 PASS 78 FAIL 0
+trial-h1-0 PASS 40 FAIL 0
+trial-h1-1 PASS 33 FAIL 0
+trial-k1-0 PASS 13 FAIL 0
+trial-k1-1 PASS 13 FAIL 0
+trial-k1-2 PASS 13 FAIL 0
+trial-k1-3 PASS 17 FAIL 0
+[18:11:29] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [naval] FLEET BENCH ships 6 npcs 18 mspt mean 4.12 worst 37.52 ticks 2435
+navsea5 PASS 21
+navseade5 PASS 21
+SU-CLIENT PASS 99 items / SU-FACTORY PASS 292 / SU-SERVER PASS
+trial-pic-0 PASS 100 FAIL 0
+trial-pic-1 PASS 100 FAIL 0
+trial-pic-2 PASS 107 FAIL 0
+trial-pic-3 PASS 100 FAIL 0

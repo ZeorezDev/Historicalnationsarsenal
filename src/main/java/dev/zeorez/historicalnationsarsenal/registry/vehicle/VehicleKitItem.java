@@ -30,8 +30,9 @@ public final class VehicleKitItem extends Item implements HistoricalItem {
     public void appendHoverText(ItemStack stack, Level level, List<Component> tooltip, TooltipFlag flag) {
         HistoricalItem.appendHistoricalTooltip(definition, tooltip);
         String mts = definition.gameplay().getString("mts_item", "");
-        tooltip.add(Component.translatable("hna.tooltip.vehicle_kit").withStyle(ChatFormatting.GOLD));
+        boolean prototype = "prototype".equals(definition.gameplay().getString("production_status", ""));
+        tooltip.add(Component.translatable(prototype ? "hna.tooltip.vehicle_kit.experimental" : "hna.tooltip.vehicle_kit").withStyle(ChatFormatting.GOLD));
         if (!mts.isEmpty())
-            tooltip.add(Component.translatable("hna.tooltip.vehicle_kit.pack").withStyle(ChatFormatting.DARK_GRAY));
+            tooltip.add(Component.translatable(mts.startsWith("hna_su.") ? "hna.tooltip.vehicle_kit.soviet" : "hna.tooltip.vehicle_kit.pack").withStyle(ChatFormatting.DARK_GRAY));
     }
 }

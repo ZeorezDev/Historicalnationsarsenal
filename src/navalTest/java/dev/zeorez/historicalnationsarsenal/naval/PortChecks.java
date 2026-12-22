@@ -51,6 +51,19 @@ public class PortChecks {
         l.setBlock(new BlockPos(7,-42,31),Blocks.STONE.defaultBlockState(),18);
         test.accept("obstructed".equals(NavalKitItem.launchProblem(l,s,centre,0)),"side overhang clearance");
         l.setBlock(new BlockPos(7,-42,31),Blocks.AIR.defaultBlockState(),18);
+        // every hull in the register can be paid for from the single registered dock barrel and has its kit item
+        for(HullSpec h:HullSpec.all().values()) {
+            int slots=(Shipyard.steel(h)+63)/64+(Shipyard.timber(h)+63)/64;
+            store.clearContent();
+            int k=0;
+            for(int n=Shipyard.steel(h);n>0;n-=64) store.setItem(k++,new ItemStack(Items.IRON_BLOCK,Math.min(64,n)));
+            for(int n=Shipyard.timber(h);n>0;n-=64) store.setItem(k++,new ItemStack(Items.OAK_LOG,Math.min(64,n)));
+            boolean paid=slots<=27&&Shipyard.materials(store,h);
+            store.removeItem(k-1,1);
+            if(!paid||Shipyard.materials(store,h)||NavalRegistry.KITS.get(h.id())==null) test.accept(false,"yard bill "+h.id());
+        }
+        store.clearContent();
+        test.accept(HullSpec.all().size()==93,"yard bills of all hulls");
         l.blockEvent(crane,NavalRegistry.CRANE.get(),1,0);
     }
 }

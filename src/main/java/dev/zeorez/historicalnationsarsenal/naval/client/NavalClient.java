@@ -106,6 +106,7 @@ public final class NavalClient {
             VesselPose pose = v.pose();
             for (int i = 0; i < s.stations().size(); i++) {
                 HullSpec.Station st = s.stations().get(i);
+                if (st.kind().equals("engineer") || st.kind().equals("cargohand")) continue;   // crew posts, filled from the crew console
                 if ((st.kind().equals("helm") || st.kind().equals("gun")) && p.getVehicle() == v) continue;
                 Vec3 w = pose.toWorld(st.x(), st.y(), st.z());
                 Vec3 d = w.subtract(eye);

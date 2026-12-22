@@ -1,0 +1,2709 @@
+{
+ "tanks": [
+  {
+   "id": "su_t26",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.549,
+    "z": 0.26,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.89686,
+    "z": 0.93706,
+    "muzzle": 1.55,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.38
+    ],
+    "loader": [
+     -0.32,
+     0.38
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.18717,
+    "step": 0.1607,
+    "half": 1.005
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_bt5",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.496,
+    "z": 0.44,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.82939,
+    "z": 1.12634,
+    "muzzle": 1.57,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.56
+    ],
+    "loader": [
+     -0.32,
+     0.56
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.419,
+    "step": 0.15943,
+    "half": 0.919
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_bt7",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.609,
+    "z": 0.48,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.97294,
+    "z": 1.1988,
+    "muzzle": 1.59,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.6
+    ],
+    "loader": [
+     -0.32,
+     0.6
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.451,
+    "step": 0.16171,
+    "half": 0.943
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_bt7m",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.609,
+    "z": 0.46,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.97294,
+    "z": 1.18807,
+    "muzzle": 1.59,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.58
+    ],
+    "loader": [
+     -0.32,
+     0.58
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.451,
+    "step": 0.16171,
+    "half": 0.943
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t37a",
+   "health": 66,
+   "turret": {
+    "x": -0.25,
+    "y": 1.224,
+    "z": -0.23,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.48342,
+    "z": 0.192,
+    "muzzle": 0.48,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.12,
+    "penetration": 6,
+    "damage": 2,
+    "round": "rifle",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     -0.25,
+     -0.11
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.30136,
+    "step": 0.16578,
+    "half": 0.799
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_t38",
+   "health": 66,
+   "turret": {
+    "x": 0.27,
+    "y": 1.084,
+    "z": -0.27,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.3059,
+    "z": 0.17519,
+    "muzzle": 0.52,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.12,
+    "penetration": 6,
+    "damage": 2,
+    "round": "rifle",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.27,
+     -0.15
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.304,
+    "step": 0.15916,
+    "half": 0.96
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_t40",
+   "health": 66,
+   "turret": {
+    "x": 0.27,
+    "y": 1.27,
+    "z": -0.24,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.54229,
+    "z": 0.28403,
+    "muzzle": 0.82,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.12,
+    "penetration": 6,
+    "damage": 2,
+    "round": "rifle",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.27,
+     -0.12
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.33252,
+    "step": 0.1644,
+    "half": 0.96
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_t50",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.436,
+    "z": 0.36,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.75331,
+    "z": 1.09271,
+    "muzzle": 1.67,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.48
+    ],
+    "loader": [
+     -0.32,
+     0.48
+    ],
+    "commander": [
+     0.23,
+     -0.17
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.28127,
+    "step": 0.16,
+    "half": 1.018
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t60",
+   "health": 66,
+   "turret": {
+    "x": 0.27,
+    "y": 1.164,
+    "z": -0.28,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.40734,
+    "z": 0.26721,
+    "muzzle": 1.32,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.27,
+     -0.16
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.326,
+    "step": 0.164,
+    "half": 0.948
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t70",
+   "health": 66,
+   "turret": {
+    "x": 0.27,
+    "y": 1.357,
+    "z": -0.23,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.65234,
+    "z": 0.34968,
+    "muzzle": 1.56,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.27,
+     -0.11
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.27782,
+    "step": 0.16343,
+    "half": 0.956
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t80",
+   "health": 66,
+   "turret": {
+    "x": 0.27,
+    "y": 1.45,
+    "z": -0.18,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.77053,
+    "z": 0.49706,
+    "muzzle": 1.66,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.59,
+     -0.06
+    ],
+    "loader": [
+     -0.05,
+     -0.06
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.27782,
+    "step": 0.16343,
+    "half": 0.997
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t28",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.875,
+    "z": 0.08,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.31077,
+    "z": 1.04458,
+    "muzzle": 1.34,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.2
+    ],
+    "loader": [
+     -0.32,
+     0.2
+    ],
+    "commander": [
+     0.23,
+     -0.45
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.20275,
+    "step": 0.16086,
+    "half": 1.182
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t34_40",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.603,
+    "z": 0.51,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.9648,
+    "z": 1.36328,
+    "muzzle": 2.15,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.63
+    ],
+    "loader": [
+     -0.32,
+     0.63
+    ],
+    "commander": [
+     0.23,
+     -0.02
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.38475,
+    "step": 0.16331,
+    "half": 1.236
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t34_41",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.616,
+    "z": 0.52,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.98155,
+    "z": 1.39647,
+    "muzzle": 2.82,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.64
+    ],
+    "loader": [
+     -0.32,
+     0.64
+    ],
+    "commander": [
+     0.23,
+     -0.01
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.38475,
+    "step": 0.16331,
+    "half": 1.236
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t34_42",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.629,
+    "z": 0.5,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.9983,
+    "z": 1.40893,
+    "muzzle": 2.86,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.62
+    ],
+    "loader": [
+     -0.32,
+     0.62
+    ],
+    "commander": [
+     0.23,
+     -0.03
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.39656,
+    "step": 0.16267,
+    "half": 1.236
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t34_43",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.729,
+    "z": 0.51,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.1251,
+    "z": 1.43748,
+    "muzzle": 2.86,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.63
+    ],
+    "loader": [
+     -0.32,
+     0.63
+    ],
+    "commander": [
+     0.23,
+     -0.02
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.39656,
+    "step": 0.16267,
+    "half": 1.236
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t34_85",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.809,
+    "z": 0.44,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.22654,
+    "z": 1.48341,
+    "muzzle": 4.02,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.56
+    ],
+    "loader": [
+     -0.32,
+     0.56
+    ],
+    "commander": [
+     0.23,
+     -0.09
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.39656,
+    "step": 0.16267,
+    "half": 1.236
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t44",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.636,
+    "z": 0.08,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.00691,
+    "z": 1.1466,
+    "muzzle": 4.04,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.2
+    ],
+    "loader": [
+     -0.32,
+     0.2
+    ],
+    "commander": [
+     0.23,
+     -0.45
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.39459,
+    "step": 0.16187,
+    "half": 1.31
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t54_47",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.596,
+    "z": 0.02,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.95619,
+    "z": 1.18863,
+    "muzzle": 5.05,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.14
+    ],
+    "loader": [
+     -0.32,
+     0.14
+    ],
+    "commander": [
+     0.23,
+     -0.51
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.39262,
+    "step": 0.16107,
+    "half": 1.347
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t54_49",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.596,
+    "z": 0.02,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.95619,
+    "z": 1.23036,
+    "muzzle": 5.08,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.14
+    ],
+    "loader": [
+     -0.32,
+     0.14
+    ],
+    "commander": [
+     0.23,
+     -0.51
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.39262,
+    "step": 0.16107,
+    "half": 1.347
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t35",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 2.092,
+    "z": 0.0,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.73842,
+    "z": 0.97385,
+    "muzzle": 1.36,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.12
+    ],
+    "loader": [
+     -0.32,
+     0.12
+    ],
+    "commander": [
+     0.23,
+     -0.53
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.41053,
+    "step": 0.162,
+    "half": 1.318
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_kv1",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.802,
+    "z": 0.41,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.21794,
+    "z": 1.4395,
+    "muzzle": 2.82,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.53
+    ],
+    "loader": [
+     -0.32,
+     0.53
+    ],
+    "commander": [
+     0.23,
+     -0.12
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.366,
+    "step": 0.16364,
+    "half": 1.368
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_kv1s",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.756,
+    "z": 0.4,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.15907,
+    "z": 1.41095,
+    "muzzle": 2.93,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.52
+    ],
+    "loader": [
+     -0.32,
+     0.52
+    ],
+    "commander": [
+     0.23,
+     -0.13
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.366,
+    "step": 0.16364,
+    "half": 1.339
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_kv2",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.788,
+    "z": 0.21,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.71528,
+    "z": 1.60226,
+    "muzzle": 2.04,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.33
+    ],
+    "loader": [
+     -0.32,
+     0.33
+    ],
+    "commander": [
+     0.23,
+     -0.32
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.36873,
+    "step": 0.16,
+    "half": 1.368
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_kv85",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.849,
+    "z": 0.3,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.27726,
+    "z": 1.4408,
+    "muzzle": 4.11,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.42
+    ],
+    "loader": [
+     -0.32,
+     0.42
+    ],
+    "commander": [
+     0.23,
+     -0.23
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.3742,
+    "step": 0.16235,
+    "half": 1.339
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_is1",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.822,
+    "z": 0.31,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.2433,
+    "z": 1.44153,
+    "muzzle": 4.14,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.43
+    ],
+    "loader": [
+     -0.32,
+     0.43
+    ],
+    "commander": [
+     0.23,
+     -0.22
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.36709,
+    "step": 0.16412,
+    "half": 1.265
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_is2",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.815,
+    "z": 0.31,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.23469,
+    "z": 1.46471,
+    "muzzle": 5.15,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.43
+    ],
+    "loader": [
+     -0.32,
+     0.43
+    ],
+    "commander": [
+     0.23,
+     -0.22
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.36709,
+    "step": 0.16412,
+    "half": 1.265
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_is3",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.544,
+    "z": 0.23,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.95886,
+    "z": 1.5192,
+    "muzzle": 5.14,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.35
+    ],
+    "loader": [
+     -0.32,
+     0.35
+    ],
+    "commander": [
+     0.23,
+     -0.3
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.38495,
+    "step": 0.16235,
+    "half": 1.318
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_is4",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.649,
+    "z": 0.04,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.02366,
+    "z": 1.28282,
+    "muzzle": 5.21,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.16
+    ],
+    "loader": [
+     -0.32,
+     0.16
+    ],
+    "commander": [
+     0.23,
+     -0.49
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.30861,
+    "step": 0.16,
+    "half": 1.343
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_su76",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.386,
+    "z": 0.20555,
+    "traverse": 2.3,
+    "limit": 9
+   },
+   "gun": {
+    "y": 1.75155,
+    "z": 0.20555,
+    "muzzle": 3.23,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     -0.87
+    ],
+    "loader": [
+     -0.32,
+     -0.87
+    ],
+    "commander": [
+     0.23,
+     -1.52
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.26377,
+    "step": 0.16267,
+    "half": 1.129
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_su76m",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.386,
+    "z": 0.20555,
+    "traverse": 2.3,
+    "limit": 9
+   },
+   "gun": {
+    "y": 1.75155,
+    "z": 0.20555,
+    "muzzle": 3.23,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     -0.87
+    ],
+    "loader": [
+     -0.32,
+     -0.87
+    ],
+    "commander": [
+     0.23,
+     -1.52
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.26377,
+    "step": 0.16267,
+    "half": 1.129
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_su85",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.544,
+    "z": 2.11661,
+    "traverse": 1.63,
+    "limit": 9
+   },
+   "gun": {
+    "y": 1.95886,
+    "z": 2.11661,
+    "muzzle": 3.91,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.92
+    ],
+    "loader": [
+     -0.32,
+     0.92
+    ],
+    "commander": [
+     0.23,
+     0.27
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.39794,
+    "step": 0.16267,
+    "half": 1.236
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_su100",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.417,
+    "z": 2.12175,
+    "traverse": 1.63,
+    "limit": 9
+   },
+   "gun": {
+    "y": 1.79274,
+    "z": 2.12175,
+    "muzzle": 5.02,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.91
+    ],
+    "loader": [
+     -0.32,
+     0.91
+    ],
+    "commander": [
+     0.23,
+     0.26
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.397,
+    "step": 0.16267,
+    "half": 1.236
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_su122",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.462,
+    "z": 2.10166,
+    "traverse": 1.63,
+    "limit": 9
+   },
+   "gun": {
+    "y": 1.85114,
+    "z": 2.10166,
+    "muzzle": 1.86,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.9
+    ],
+    "loader": [
+     -0.32,
+     0.9
+    ],
+    "commander": [
+     0.23,
+     0.25
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.40253,
+    "step": 0.16267,
+    "half": 1.236
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_su152",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.544,
+    "z": 2.28264,
+    "traverse": 1.14,
+    "limit": 9
+   },
+   "gun": {
+    "y": 1.95886,
+    "z": 2.28264,
+    "muzzle": 3.58,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.97
+    ],
+    "loader": [
+     -0.32,
+     0.97
+    ],
+    "commander": [
+     0.23,
+     0.32
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.37495,
+    "step": 0.16364,
+    "half": 1.339
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_isu122",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.562,
+    "z": 2.18724,
+    "traverse": 1.14,
+    "limit": 9
+   },
+   "gun": {
+    "y": 1.9833,
+    "z": 2.18724,
+    "muzzle": 5.25,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.92
+    ],
+    "loader": [
+     -0.32,
+     0.92
+    ],
+    "commander": [
+     0.23,
+     0.27
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.37544,
+    "step": 0.16412,
+    "half": 1.265
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_isu152",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.562,
+    "z": 2.18724,
+    "traverse": 1.14,
+    "limit": 9
+   },
+   "gun": {
+    "y": 1.9833,
+    "z": 2.18724,
+    "muzzle": 3.65,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.92
+    ],
+    "loader": [
+     -0.32,
+     0.92
+    ],
+    "commander": [
+     0.23,
+     0.27
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.37544,
+    "step": 0.16412,
+    "half": 1.265
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_ba6",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.569,
+    "z": -0.57,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.92222,
+    "z": 0.08387,
+    "muzzle": 1.56,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     -0.45
+    ],
+    "loader": [
+     -0.32,
+     -0.45
+    ],
+    "commander": [
+     0.23,
+     -1.1
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.44,
+    "step": 0.16333,
+    "half": 0.853
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_ba10",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.47,
+    "z": -0.57,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.79589,
+    "z": 0.10706,
+    "muzzle": 1.56,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.72,
+    "penetration": 54,
+    "damage": 13,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     -0.45
+    ],
+    "loader": [
+     -0.32,
+     -0.45
+    ],
+    "commander": [
+     0.23,
+     -1.1
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.44,
+    "step": 0.16174,
+    "half": 0.853
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_ba20",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.416,
+    "z": -0.52,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.72795,
+    "z": -0.03771,
+    "muzzle": 0.53,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.12,
+    "penetration": 6,
+    "damage": 2,
+    "round": "rifle",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0,
+     -0.4
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.44,
+    "step": 0.16419,
+    "half": 0.721
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_ba64",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.264,
+    "z": -0.38,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.53414,
+    "z": 0.042,
+    "muzzle": 0.58,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.12,
+    "penetration": 6,
+    "damage": 2,
+    "round": "rifle",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0,
+     -0.26
+    ]
+   },
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.44,
+    "step": 0.16267,
+    "half": 0.696
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_btr40",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 1.856,
+    "z": -0.75,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.856,
+    "z": 0,
+    "muzzle": 0.0,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.12,
+    "penetration": 6,
+    "damage": 2,
+    "round": "rifle",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {},
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.44,
+    "step": 0.16,
+    "half": 0.783
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_btr152",
+   "health": 66,
+   "turret": {
+    "x": 0,
+    "y": 2.148,
+    "z": -1.0,
+    "traverse": 2.3,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.148,
+    "z": 0,
+    "muzzle": 0.0,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.12,
+    "penetration": 6,
+    "damage": 2,
+    "round": "rifle",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {},
+   "armour": {
+    "front": 34,
+    "frontSlope": 26,
+    "side": 20,
+    "sideSlope": 9,
+    "rear": 12,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.44,
+    "step": 0.16071,
+    "half": 0.956
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   }
+  },
+  {
+   "id": "su_smk",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 2.077,
+    "z": -0.86,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.68858,
+    "z": 0.12777,
+    "muzzle": 2.08,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     -0.74
+    ],
+    "loader": [
+     -0.32,
+     -0.74
+    ],
+    "commander": [
+     0.23,
+     -1.39
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.36255,
+    "step": 0.16279,
+    "half": 1.384
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t100",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 2.127,
+    "z": -1.12,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.75466,
+    "z": -0.05804,
+    "muzzle": 2.11,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     -1.0
+    ],
+    "loader": [
+     -0.32,
+     -1.0
+    ],
+    "commander": [
+     0.23,
+     -1.65
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.3483,
+    "step": 0.1619,
+    "half": 1.401
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_t43",
+   "health": 98,
+   "turret": {
+    "x": 0,
+    "y": 1.716,
+    "z": 0.2,
+    "traverse": 1.63,
+    "limit": 180
+   },
+   "gun": {
+    "y": 2.10835,
+    "z": 1.1924,
+    "muzzle": 2.96,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 0.97,
+    "penetration": 97,
+    "damage": 20,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.32
+    ],
+    "loader": [
+     -0.32,
+     0.32
+    ],
+    "commander": [
+     0.23,
+     -0.33
+    ]
+   },
+   "armour": {
+    "front": 71,
+    "frontSlope": 26,
+    "side": 49,
+    "sideSlope": 9,
+    "rear": 34,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.39197,
+    "step": 0.1608,
+    "half": 1.257
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  },
+  {
+   "id": "su_is7",
+   "health": 127,
+   "turret": {
+    "x": 0,
+    "y": 1.569,
+    "z": 0.05,
+    "traverse": 1.14,
+    "limit": 180
+   },
+   "gun": {
+    "y": 1.9919,
+    "z": 1.42731,
+    "muzzle": 5.92,
+    "elevation": [
+     -17,
+     6
+    ],
+    "reloadScale": 1.28,
+    "penetration": 117,
+    "damage": 26,
+    "round": "shell",
+    "speedScale": 1,
+    "kick": 0.038
+   },
+   "seats": {
+    "gunner": [
+     0.32,
+     0.17
+    ],
+    "loader": [
+     -0.32,
+     0.17
+    ],
+    "commander": [
+     0.23,
+     -0.48
+    ]
+   },
+   "armour": {
+    "front": 97,
+    "frontSlope": 26,
+    "side": 72,
+    "sideSlope": 9,
+    "rear": 57,
+    "roof": 16
+   },
+   "tracks": {
+    "radius": 0.35638,
+    "step": 0.164,
+    "half": 1.401
+   },
+   "optic": {
+    "forward": 0.52,
+    "up": 0.29
+   },
+   "coax": {
+    "x": -0.223,
+    "length": 0.434
+   }
+  }
+ ]
+}
