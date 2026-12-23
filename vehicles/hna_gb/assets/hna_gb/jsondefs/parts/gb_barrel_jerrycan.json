@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Jerrycan (4 B)",
+  "description": "Spare fuel can.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "create:fluid_tank:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_barrel",
+  "width": 0.4,
+  "height": 0.5
+ },
+ "interactable": {
+  "interactionType": "barrel",
+  "inventoryUnits": 0.4
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

@@ -41,7 +41,7 @@ def W(z):
 
 S.group("$door_l", [0.68, 0.70, DOOR[1]])
 S.group("$door_r", [-0.68, 0.70, DOOR[1]])
-S.group("$steering_wheel", [0.35, 1.00, 0.40], [-30, 0, 0])
+S.group("$steering_wheel", [0.35, 1.00, 0.40], [30, 0, 0])
 for s, x in (("l", trk + 0.02), ("r", -trk - 0.02)):
     S.group(f"&headlight_{s}", [x, 2 * r + 0.07, FA + 0.36])
     S.group(f"&taillight_{s}", [x * 1.03, 2 * r + 0.02, RA - 0.42])
@@ -154,7 +154,7 @@ b("rear_bench", -0.60, 0.60, FL, FL + 0.32, -0.95, -0.50)
 b("rear_bench_back", -0.60, 0.60, FL + 0.32, BELT + 0.04, -1.04, -0.94)
 b("dash", -0.62, 0.62, BELT - 0.18, BELT, 0.70, 0.80)
 b("instrument_panel", 0.20, 0.44, BELT - 0.16, BELT - 0.04, 0.69, 0.70)
-b("steering_column", 0.33, 0.37, FL + 0.20, 1.00, 0.40, 0.70, rot=[30, 0, 0], origin=[0.35, 0.70, 0.55])
+b("steering_column", 0.33, 0.37, 0.98, 1.02, 0.40, 0.77, rot=[30, 0, 0], origin=[0.35, 1.00, 0.40])
 b("gear_lever", -0.015, 0.015, FL + 0.12, FL + 0.50, 0.25, 0.28)
 S.cylinder("steering_rim", [0.35, 1.00, 0.40], 0.19, 0.03, "z", 16, "$steering_wheel", inner=0.165)
 S.cylinder("steering_hub", [0.35, 1.00, 0.40], 0.04, 0.05, "z", 8, "$steering_wheel")

@@ -31,7 +31,8 @@
    1.6,
    1.0
   ],
-  "clutchTime": 8
+  "clutchTime": 8,
+  "coolingCoefficient": 6.0
  },
  "rendering": {
   "modelType": "none"

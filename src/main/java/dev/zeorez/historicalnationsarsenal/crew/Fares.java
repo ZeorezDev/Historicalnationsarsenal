@@ -65,7 +65,12 @@ public final class Fares {
             var w = dev.zeorez.historicalnations.core.WorldRegistry.get(server);
             String c = switch (owner.kind()) {
                 case MUNICIPAL -> w.officialTownCurrency(owner.owner());
-                case STATE -> w.officialNationCurrency(owner.owner());
+                case STATE -> {
+                    String nc = w.officialNationCurrency(owner.owner());
+                    if (nc != null && !nc.isBlank()) yield nc;
+                    yield w.getNationTowns(owner.owner()).stream().map(t -> w.officialTownCurrency(t.id()))
+                            .filter(s -> s != null && !s.isBlank()).findFirst().orElse(null);
+                }
                 case PRIVATE -> HncBridge.playerNation(server, owner.owner()).map(n -> w.officialNationCurrency(n.id()))
                         .or(() -> HncBridge.playerTown(server, owner.owner()).map(t -> w.officialTownCurrency(t.id())))
                         .orElse(w.resolveCurrencyCode(null));

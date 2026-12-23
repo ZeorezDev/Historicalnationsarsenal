@@ -1,16 +1,17 @@
 from pathlib import Path
 import subprocess,os,shutil,time
 root=Path.cwd()
-d=root/'build/naval-dedicated'
+d=root/f'build/naval-dedicated-{int(time.time())}'
 (d/'mods').mkdir(exist_ok=True,parents=True)
 shutil.copy(root/'run-server/eula.txt',d)
-for f in [*root.glob('build/libs/*-0.10.0.jar'),root/'libs/mts-23.0.0.jar',root/'libs/immersive_aircraft-1.4.1.jar',*root.glob('build/recheck06/all/mods/*.jar')]:
+for f in [*root.glob('build/libs/*-0.12.0.jar'),root/'libs/mts-23.0.0.jar',root/'libs/immersive_aircraft-1.4.1.jar',*root.glob('build/recheck06/all/mods/*.jar')]:
+    if 'arsenal' in f.name and '0.12.0' not in f.name:continue
     if '0.6.0-dev' not in f.name:shutil.copy(f,d/'mods')
 if not (d/'libraries').exists():shutil.copytree(root/'run-server/libraries',d/'libraries')
-(d/'server.properties').write_text('server-ip=127.0.0.1\nserver-port=25839\nonline-mode=false\nenforce-secure-profile=false\nlevel-type=minecraft:flat\ngenerator-settings={"layers":[{"block":"minecraft:bedrock","height":1},{"block":"minecraft:dirt","height":2},{"block":"minecraft:water","height":32}],"biome":"minecraft:plains"}\nlevel-name=fleet\nview-distance=5\nsimulation-distance=6\n')
+(d/'server.properties').write_text('server-ip=127.0.0.1\nserver-port=25839\nonline-mode=false\ngenerate-structures=false\nenforce-secure-profile=false\nlevel-type=minecraft:flat\ngenerator-settings={"layers":[{"block":"minecraft:bedrock","height":1},{"block":"minecraft:dirt","height":2},{"block":"minecraft:water","height":32}],"biome":"minecraft:plains"}\nlevel-name=fleet\nview-distance=5\nsimulation-distance=6\n')
 import json
-hulls=json.loads((root/'src/main/resources/hna/naval/hulls.json').read_text())['hulls']
-assert len(hulls)==32
+hulls=json.loads((root/'src/main/resources/hna/naval/hulls.json').read_text(encoding='utf8'))['hulls']
+assert len(hulls)==93
 import re
 identity=None
 for run in (1,2):
@@ -27,14 +28,13 @@ for run in (1,2):
                 time.sleep(1)
             else:raise RuntimeError('timeout')
             send('hna compat')
-            send('forceload add -96 -192 95 -1')
-            send('forceload add -96 0 95 191')
+            for z in range(-384,384,192): send(f'forceload add -144 {z} 143 {z+191}')
             time.sleep(7)
             if run==1:
                 send('kill @e[type=historical_nations_arsenal:naval_vessel,tag=navaltest]')
                 time.sleep(1)
                 for i,h in enumerate(hulls):
-                    x,z=(i%8)*23-81,(i//8)*92-138
+                    x,z=(i%12)*23-127,(i//12)*92-330
                     deep=h.get('submarine',False)
                     y=-37.11 if deep else -29.11
                     nbt='{Tags:["navaltest","'+h['id']+'"],Hull:"'+h['id']+'",Fuel:1234f,Anchored:1b,Cargo:[{Slot:1b,id:"minecraft:diamond",Count:7b}]'
@@ -66,4 +66,4 @@ for run in (1,2):
     match=re.search(r'UUID: (\[I;[^\]]+\])',next(line for line in text.splitlines() if 'Hull: "de_uboot_viic"' in line))
     assert match and (identity is None or identity==match[1])
     identity=match[1]
-    print('Verified all 32 hulls, sample cargo, depth and submarine UUID',identity)
+    print('Verified all 93 hulls, sample cargo, depth and submarine UUID',identity)

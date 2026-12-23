@@ -1,0 +1,272 @@
+{
+ "id": "gb_rolls_phantom_iii",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$door_fl",
+  "$window_door_fl",
+  "$door_rl",
+  "$window_door_rl",
+  "window",
+  "$door_fr",
+  "$window_door_fr",
+  "$door_rr",
+  "$window_door_rr",
+  "$steering_wheel",
+  "&headlight_l",
+  "&taillight_l",
+  "&brakelight_l",
+  "&headlight_r",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "exhaust": [
+   0.22,
+   0.29,
+   -2.9365
+  ],
+  "doors": [
+   {
+    "obj": "$door_fl",
+    "hinge": [
+     0.744,
+     0.44,
+     0.2885
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_rl",
+    "hinge": [
+     0.744,
+     0.44,
+     -0.5375
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_fr",
+    "hinge": [
+     -0.744,
+     0.44,
+     0.2885
+    ],
+    "sign": -1
+   },
+   {
+    "obj": "$door_rr",
+    "hinge": [
+     -0.744,
+     0.44,
+     -0.5375
+    ],
+    "sign": -1
+   }
+  ],
+  "steering": {
+   "center": [
+    -0.37,
+    1.055,
+    0.0435
+   ],
+   "tilt": 34
+  },
+  "seats": [
+   {
+    "pos": [
+     -0.37,
+     0.755,
+     -0.4065
+    ],
+    "controller": true,
+    "dismount": [
+     -1.725,
+     0.3,
+     -0.407
+    ],
+    "scale": 0.786
+   },
+   {
+    "pos": [
+     0.37,
+     0.755,
+     -0.4065
+    ],
+    "controller": false,
+    "dismount": [
+     1.725,
+     0.3,
+     -0.407
+    ],
+    "scale": 0.786
+   },
+   {
+    "pos": [
+     0.3404,
+     0.785,
+     -1.9135
+    ],
+    "controller": false,
+    "dismount": [
+     1.725,
+     0.3,
+     -1.913
+    ],
+    "scale": 0.746
+   },
+   {
+    "pos": [
+     -0.3404,
+     0.785,
+     -1.9135
+    ],
+    "controller": false,
+    "dismount": [
+     -1.725,
+     0.3,
+     -1.913
+    ],
+    "scale": 0.746
+   },
+   {
+    "pos": [
+     0.32,
+     0.805,
+     -1.19
+    ],
+    "controller": false,
+    "dismount": [
+     1.725,
+     0.3,
+     -1.19
+    ],
+    "scale": 0.746
+   },
+   {
+    "pos": [
+     -0.32,
+     0.805,
+     -1.19
+    ],
+    "controller": false,
+    "dismount": [
+     -1.725,
+     0.3,
+     -1.19
+    ],
+    "scale": 0.746
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     0,
+     0.755,
+     -2.477
+    ],
+    "part": "boot"
+   }
+  ],
+  "headlights": [
+   [
+    "l",
+    0.5,
+    0.9808,
+    2.0435
+   ],
+   [
+    "r",
+    -0.5,
+    0.9808,
+    2.0435
+   ]
+  ],
+  "kind": "car",
+  "wheel": "gb_wheel_rolls18",
+  "wheels": [
+   {
+    "pos": [
+     0.865,
+     0.4,
+     1.8035
+    ],
+    "steer": true,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.865,
+     0.4,
+     1.8035
+    ],
+    "steer": true,
+    "mirror": true
+   },
+   {
+    "pos": [
+     0.865,
+     0.4,
+     -1.8035
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.865,
+     0.4,
+     -1.8035
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "engine": [
+   0,
+   0.65,
+   1.554
+  ],
+  "barrels": [],
+  "body": [
+   [
+    0,
+    0.72,
+    -2.356,
+    1.794,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    -0.422,
+    1.794,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    1.514,
+    1.794,
+    0.85
+   ],
+   [
+    0,
+    1.48,
+    -1.168,
+    1.258,
+    0.6
+   ]
+  ],
+  "closed": [
+   0,
+   1.28,
+   -0.407
+  ],
+  "size": [
+   5.495,
+   1.95,
+   1.818
+  ]
+ }
+}

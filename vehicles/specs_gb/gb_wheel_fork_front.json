@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_fork_front",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   0.56,
+   0.18,
+   0.28
+  ]
+ }
+}

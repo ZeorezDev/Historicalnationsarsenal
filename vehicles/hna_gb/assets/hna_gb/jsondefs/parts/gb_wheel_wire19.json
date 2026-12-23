@@ -1,0 +1,96 @@
+{
+ "general": {
+  "name": "19-inch wire wheel",
+  "description": "Pneumatic tyre on a steel wheel. Diameter 0.67 m.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "create:iron_sheet:0:2",
+    "minecraft:black_dye:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.141,
+  "height": 0.665,
+  "climbHeight": 0.788,
+  "motiveFriction": 0.87,
+  "lateralFriction": 0.82,
+  "frictionModifiers": {
+   "dirt": 0.9,
+   "dirt_wet": 0.62,
+   "grass": 0.84,
+   "gravel": 0.86,
+   "sand": 0.58,
+   "sand_wet": 0.52,
+   "snow": 0.55,
+   "ice": 0.3,
+   "clay": 0.65
+  },
+  "flatHeight": 0.579
+ },
+ "rendering": {
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     0,
+     -0.28250000000000003,
+     0
+    ],
+    "initialVelocity": [
+     0,
+     0.02,
+     0
+    ],
+    "spreadRandomness": [
+     0.05,
+     0.01,
+     0.05
+    ],
+    "scale": 0.12,
+    "toScale": 0.5,
+    "transparency": 0.16,
+    "toTransparency": 0.01,
+    "duration": 16,
+    "quantity": 1,
+    "color": "#b4b2ac",
+    "toColor": "#a8a6a0",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "ground_slipping",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ]
+ }
+}

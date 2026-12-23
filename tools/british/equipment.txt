@@ -1,0 +1,13 @@
+pack 1938 tornister web1 Pattern 1937 large pack|1937 tipi büyük sırt çantası
+webbing 1938 bread_bag web5 Pattern 1937 belt and braces|1937 tipi palaska ve askılar
+pouches 1938 cartridge_pouches web0 Pattern 1937 basic pouches|1937 tipi mühimmat keseleri
+flask 1936 canteen vgo0 Mk VII water bottle|Mk VII matara
+binoculars 1936 binoculars vick4 Field binoculars|Sahra dürbünü
+radio 1943 field_telephone wt0 Wireless Set No. 38|No. 38 sahra telsizi
+medical 1936 medical_bag web1 Field dressing satchel|Sahra ilk yardım çantası
+spade 1941 field_spade web1 Entrenching tool|Siper kazma aleti
+bayonet07 1936 bayonet long5 Pattern 1907 bayonet|1907 tipi süngü
+spike 1941-12 bayonet bay3 No. 4 Mk II spike bayonet|No. 4 Mk II çivi süngü
+rifle_ammo 1936 ammo long0 Rifle supply carton|Tüfek mühimmat kutusu
+light_ammo 1936 ammo hand0 Light supply carton|Hafif mühimmat kutusu
+support_ammo 1938 ammo boys0 Support supply case|Destek mühimmatı sandığı

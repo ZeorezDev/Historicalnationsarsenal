@@ -120,6 +120,8 @@ final class NavalHud {
         int pip = bx + bw / 2 - (int) Math.round(rel * (bw / 2.0 - 2));
         g.fill(pip - 2, by - 2, pip + 2, by + 7, TEXT);
 
+        if (gun.masked(b)) g.drawCenteredString(font, Component.translatable("naval.historical_nations_arsenal.gun_masked"), width / 2, height / 2 + 24, 0xFFE07050);
+
         // Reload bar & ready state
         int left = v.gunReloadLeft(gunIdx);
         int total = Math.max(1, kind.reload);

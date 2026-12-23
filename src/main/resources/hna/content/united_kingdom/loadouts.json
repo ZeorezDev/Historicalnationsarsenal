@@ -1,0 +1,1460 @@
+{
+  "items": [
+    {
+      "id": "gb_line36",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Service Dress infantry",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_service_cap",
+        "chest": "gb_service",
+        "legs": "gb_trousers",
+        "feet": "gb_boots",
+        "mainhand": "gb_smle",
+        "supplies": [
+          {
+            "id": "gb_flask",
+            "count": 1
+          },
+          {
+            "id": "gb_bayonet07",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_line39",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Battle Order infantry",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_mk2",
+        "chest": "gb_battle",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_smle",
+        "supplies": [
+          {
+            "id": "gb_pack",
+            "count": 1
+          },
+          {
+            "id": "gb_pouches",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, universal pattern, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1982-06-41-3"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_line44",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "1944 infantry",
+      "availability": {
+        "introduced": "1944-06",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_mk3",
+        "chest": "gb_austerity",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_no4",
+        "supplies": [
+          {
+            "id": "gb_spike",
+            "count": 1
+          },
+          {
+            "id": "gb_pouches",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, 1940 Pattern, worn by Sergeant Max Kahn, Pioneer Corps, 1944 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-02-19-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_line49",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Postwar infantry",
+      "availability": {
+        "introduced": "1949-12",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_mk3",
+        "chest": "gb_battle49",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_no4",
+        "supplies": [
+          {
+            "id": "gb_spike",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, Captain Alfred Rowe, Royal Corps of Signals and Middlesex Regiment (Duke of Cambridge's Own), 1949 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=2000-09-103-2"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_observer",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Observer",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_mk2",
+        "chest": "gb_battle",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_no4t",
+        "supplies": [
+          {
+            "id": "gb_binoculars",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, universal pattern, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1982-06-41-3"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_support",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Bren section",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "machine_gunner",
+        "head": "gb_mk2",
+        "chest": "gb_battle",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_bren1",
+        "supplies": [
+          {
+            "id": "gb_webbing",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 64
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, universal pattern, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1982-06-41-3"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_anti_tank",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "PIAT section",
+      "availability": {
+        "introduced": "1943-07",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_mk2",
+        "chest": "gb_austerity",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_piat",
+        "supplies": [
+          {
+            "id": "gb_flask",
+            "count": 1
+          },
+          {
+            "id": "gb_support_ammo",
+            "count": 2
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, 1940 Pattern, worn by Sergeant Max Kahn, Pioneer Corps, 1944 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-02-19-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_captain",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Company officer",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "officer",
+        "head": "gb_officer_cap",
+        "chest": "gb_officer",
+        "legs": "gb_trousers",
+        "feet": "gb_shoes",
+        "mainhand": "gb_enfield2",
+        "supplies": [
+          {
+            "id": "gb_binoculars",
+            "count": 1
+          },
+          {
+            "id": "gb_light_ammo",
+            "count": 14
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_command",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "General officer",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "officer",
+        "head": "gb_general_cap",
+        "chest": "gb_general",
+        "legs": "gb_trousers",
+        "feet": "gb_shoes",
+        "mainhand": "gb_webley6",
+        "supplies": [
+          {
+            "id": "gb_binoculars",
+            "count": 1
+          },
+          {
+            "id": "gb_light_ammo",
+            "count": 14
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_tank_crew",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Tank crew",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "gb_tank_beret",
+        "chest": "gb_tank",
+        "legs": "gb_crew_legs",
+        "feet": "gb_boots",
+        "supplies": [],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_air_crew",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Flight crew",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "gb_flight_helmet",
+        "chest": "gb_flight",
+        "legs": "gb_crew_legs",
+        "feet": "gb_flying_boots",
+        "supplies": [],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "RAF Stories – Introduction and Meet the RAF",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/documents/LargePrintGuides/Introduction%20and%20Meet%20the%20RAF.pdf#page=21"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_sea_crew",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Naval crew",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "gb_navy_cap",
+        "chest": "gb_sailor",
+        "legs": "gb_navy_legs",
+        "feet": "gb_shoes",
+        "supplies": [],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "Colours on naval uniform",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/stories/maritime-history/colours-on-naval-uniform"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_navy",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Naval officer",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "officer",
+        "head": "gb_naval_peak",
+        "chest": "gb_naval_officer",
+        "legs": "gb_navy_legs",
+        "feet": "gb_shoes",
+        "mainhand": "gb_webley4",
+        "supplies": [
+          {
+            "id": "gb_binoculars",
+            "count": 1
+          },
+          {
+            "id": "gb_light_ammo",
+            "count": 14
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Royal Naval Volunteer Reserve uniform: pattern 1921",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-72294"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_marines",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Royal Marines",
+      "availability": {
+        "introduced": "1941-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_marine_cap",
+        "chest": "gb_marine",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_lanchester",
+        "supplies": [
+          {
+            "id": "gb_pouches",
+            "count": 1
+          },
+          {
+            "id": "gb_light_ammo",
+            "count": 48
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_raid",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Commando",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_commando_cap",
+        "chest": "gb_commando",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_sten2",
+        "supplies": [
+          {
+            "id": "gb_flask",
+            "count": 1
+          },
+          {
+            "id": "gb_light_ammo",
+            "count": 48
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Denison smock worn by Sergeant S W Scott, No 3 Commando, 1944",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-06-204-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_para",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Parachute Regiment",
+      "availability": {
+        "introduced": "1944-06",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_airborne",
+        "chest": "gb_denison",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_sten5",
+        "supplies": [
+          {
+            "id": "gb_pouches",
+            "count": 1
+          },
+          {
+            "id": "gb_light_ammo",
+            "count": 48
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Denison smock, Lieutenant Sydney Jary, 4th Battalion, Somerset Light Infantry (Prince Albert's), 1944-1945",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1995-12-136-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_sapper",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Royal Engineers",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_mk2",
+        "chest": "gb_engineer",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_smle",
+        "supplies": [
+          {
+            "id": "gb_spade",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "1937 pattern brace attachment",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-02-256-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_gunner",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Royal Artillery",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "gb_mk2",
+        "chest": "gb_artillery",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_enfield2",
+        "supplies": [
+          {
+            "id": "gb_radio",
+            "count": 1
+          },
+          {
+            "id": "gb_light_ammo",
+            "count": 14
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_med",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Medical orderly",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "medic",
+        "head": "gb_service_cap",
+        "chest": "gb_medic",
+        "legs": "gb_trousers",
+        "feet": "gb_boots",
+        "supplies": [
+          {
+            "id": "gb_medical",
+            "count": 1
+          },
+          {
+            "id": "gb_flask",
+            "count": 1
+          }
+        ],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_home_guard",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Home Guard",
+      "availability": {
+        "introduced": "1940-07",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Supplied from inventory.",
+        "retired": "1944-12-03"
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_service_cap",
+        "chest": "gb_home",
+        "legs": "gb_trousers",
+        "feet": "gb_boots",
+        "mainhand": "gb_smle",
+        "supplies": [
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Civilian soldiers",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/explore/civilian-soldiers"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_winter",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Winter infantry",
+      "availability": {
+        "introduced": "1941-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_mk2",
+        "chest": "gb_greatcoat",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_no4",
+        "supplies": [
+          {
+            "id": "gb_pack",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "Great coat",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-75071"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_desert_patrol",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Desert patrol",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_mk2",
+        "chest": "gb_desert",
+        "legs": "gb_shorts",
+        "feet": "gb_boots",
+        "mainhand": "gb_smle",
+        "supplies": [
+          {
+            "id": "gb_flask",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ],
+        "shared_issue": true
+      },
+      "references": [
+        {
+          "title": "World War Two: East African Campaign. South African Troops of the 1st South African Brigade in Bush Warfare uniform and polo helmets cheer the British Governor of Kenya, Sir Henry Moore, at the King's Parade at Gil Gil in Kenya, 1940.",
+          "institution": "www.nationalarchives.gov.za",
+          "url": "https://www.nationalarchives.gov.za/node/3799594"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_territorial",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Auxiliary Territorial Service",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory.",
+        "retired": "1949-01-31"
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "gb_ats_cap",
+        "chest": "gb_ats",
+        "legs": "gb_ats_skirt",
+        "feet": "gb_shoes",
+        "supplies": []
+      },
+      "references": [
+        {
+          "title": "Service dress tunic, Major Pelly, Auxiliary Territorial Service, 1941 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1994-04-166-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_waaf_service",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Women’s Auxiliary Air Force",
+      "availability": {
+        "introduced": "1939-09",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory.",
+        "retired": "1949-01-31"
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "gb_raf_cap",
+        "chest": "gb_waaf",
+        "legs": "gb_waaf_skirt",
+        "feet": "gb_shoes",
+        "supplies": []
+      },
+      "references": [
+        {
+          "title": "WAAF WW2",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/womens-auxiliary-air-force-waaf-1939-1949/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_wrns_service",
+      "country": "united_kingdom",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Women’s Royal Naval Service",
+      "availability": {
+        "introduced": "1939-09",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "crew",
+        "head": "gb_wrns_hat",
+        "chest": "gb_wrns",
+        "legs": "gb_wrns_skirt",
+        "feet": "gb_shoes",
+        "supplies": []
+      },
+      "references": [
+        {
+          "title": "SS Aguila WRNS",
+          "institution": "memorials.iwm.org.uk",
+          "url": "https://memorials.iwm.org.uk/memorial/63245"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_canadian",
+      "country": "canada",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Canadian infantry",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_ca_wedge",
+        "chest": "gb_ca_battle",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_long_branch",
+        "supplies": [
+          {
+            "id": "gb_webbing",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "AB8.1 Battle Dress Jacket",
+          "institution": "www.warmuseum.ca",
+          "url": "https://www.warmuseum.ca/wp-content/uploads/2023/08/AB8.1-Eng-BattleDressJacket.pdf#page=1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_canadian_support",
+      "country": "canada",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Canadian support",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "machine_gunner",
+        "head": "gb_mk2",
+        "chest": "gb_ca_battle",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_inglis_bren",
+        "supplies": [
+          {
+            "id": "gb_pack",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 64
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "AB8.1 Battle Dress Jacket",
+          "institution": "www.warmuseum.ca",
+          "url": "https://www.warmuseum.ca/wp-content/uploads/2023/08/AB8.1-Eng-BattleDressJacket.pdf#page=1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_australian",
+      "country": "australia",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Australian infantry",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_slouch",
+        "chest": "gb_au_jacket",
+        "legs": "gb_trousers",
+        "feet": "gb_boots",
+        "mainhand": "gb_lithgow",
+        "supplies": [
+          {
+            "id": "gb_flask",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Service dress tunic : Sergeant H W Mills, Headquarters 9 Australian Division",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/collection/C1068572"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_pacific",
+      "country": "australia",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "Australian jungle patrol",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_slouch",
+        "chest": "gb_drill",
+        "legs": "gb_shorts",
+        "feet": "gb_boots",
+        "mainhand": "gb_owen",
+        "supplies": [
+          {
+            "id": "gb_pouches",
+            "count": 1
+          },
+          {
+            "id": "gb_light_ammo",
+            "count": 48
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "# Army and Empire",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/sites/default/files/learning-resource-files/2023-10/army-empire-gallery-trail_final.pdf#page=1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_new_zealand",
+      "country": "new_zealand",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "New Zealand infantry",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_lemon",
+        "chest": "gb_nz_jacket",
+        "legs": "gb_trousers",
+        "feet": "gb_boots",
+        "mainhand": "gb_smle",
+        "supplies": [
+          {
+            "id": "gb_flask",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Photograph Album: 28 Maori Battalion - WWII",
+          "institution": "nam.recollect.co.nz",
+          "url": "https://nam.recollect.co.nz/nodes/view/15112"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_indian",
+      "country": "india",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "British Indian Army infantry",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar"
+        ],
+        "note": "Supplied from inventory.",
+        "retired": "1947-08-14"
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_pugri",
+        "chest": "gb_in_drill",
+        "legs": "gb_shorts",
+        "feet": "gb_boots",
+        "mainhand": "gb_ishapore",
+        "supplies": [
+          {
+            "id": "gb_flask",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "# Army and Empire",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/sites/default/files/learning-resource-files/2023-10/army-empire-gallery-trail_final.pdf#page=1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_south_african",
+      "country": "south_africa",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "South African infantry",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_sa_mk1",
+        "chest": "gb_za_drill",
+        "legs": "gb_shorts",
+        "feet": "gb_boots",
+        "mainhand": "gb_smle",
+        "supplies": [
+          {
+            "id": "gb_flask",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "World War Two: East African Campaign. South African Troops of the 1st South African Brigade in Bush Warfare uniform and polo helmets cheer the British Governor of Kenya, Sir Henry Moore, at the King's Parade at Gil Gil in Kenya, 1940.",
+          "institution": "www.nationalarchives.gov.za",
+          "url": "https://www.nationalarchives.gov.za/node/3799594"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    },
+    {
+      "id": "gb_west_african",
+      "country": "british_west_africa",
+      "category": "military_loadout",
+      "behavior": "loadout",
+      "historical_name": "West African infantry",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Supplied from inventory."
+      },
+      "gameplay": {
+        "role": "rifleman",
+        "head": "gb_mk2",
+        "chest": "gb_wa_bush",
+        "legs": "gb_battle_legs",
+        "feet": "gb_gaiters",
+        "mainhand": "gb_smle",
+        "supplies": [
+          {
+            "id": "gb_pack",
+            "count": 1
+          },
+          {
+            "id": "gb_rifle_ammo",
+            "count": 16
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Troops of the Royal West African Frontier Force in the Arakan, Burma, 1944",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/explore/royal-west-african-frontier-force-burma-1944"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_trailer",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   0.74,
+   0.17,
+   0.37
+  ]
+ }
+}

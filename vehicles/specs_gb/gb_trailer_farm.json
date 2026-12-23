@@ -1,0 +1,81 @@
+{
+ "id": "gb_trailer_farm",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$jack",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [],
+  "crates": [
+   {
+    "pos": [
+     0,
+     1.32,
+     0
+    ],
+    "part": "farm"
+   }
+  ],
+  "barrels": [],
+  "kind": "trailer",
+  "wheel": "gb_wheel_farm_trailer",
+  "hookup": [
+   0,
+   0.62,
+   2.98
+  ],
+  "wheels": [
+   {
+    "pos": [
+     0.825,
+     0.4,
+     -0.06
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.825,
+     0.4,
+     -0.06
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "body": [
+   [
+    0,
+    1.075,
+    -1.05,
+    1.95,
+    0.79
+   ],
+   [
+    0,
+    1.075,
+    0.0,
+    1.95,
+    0.79
+   ],
+   [
+    0,
+    1.075,
+    1.05,
+    1.95,
+    0.79
+   ]
+  ],
+  "size": [
+   4.876,
+   1.986,
+   1.758
+  ]
+ }
+}

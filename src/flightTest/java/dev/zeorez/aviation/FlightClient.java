@@ -28,14 +28,20 @@ public class FlightClient {
                 mc.options.setCameraType(elapsed>=66 && elapsed<=82?CameraType.FIRST_PERSON:CameraType.THIRD_PERSON_BACK);
                 mc.options.keyUp.setDown(elapsed>=1 && elapsed<18);
                 mc.options.keyDown.setDown(elapsed>=18 && elapsed<49);
+                if(Boolean.getBoolean("hna.film") && mc.player.isPassenger() && t%2==0){
+                    mc.options.hideGui=false;
+                    Screenshot.grab(mc.gameDirectory,"film_"+next+"_"+(10000+t)+".png",mc.getMainRenderTarget(),msg->{});
+                }
                 if(mc.player.getVehicle() instanceof Aviation.Storch plane && elapsed>=52){
-                    boolean power=elapsed<170;
+                    int cut=FlightTest.cut();
+                    boolean power=elapsed<cut;
                     plane.setEngineTarget(power?1:0);
                     mc.options.keyJump.setDown(power);
                     mc.options.keyDown.setDown(elapsed>92 && power && plane.getXRot()>-13);
                     mc.options.keyUp.setDown(!power && plane.getY()>-59 && plane.getXRot()<10);
-                    mc.options.keyLeft.setDown(elapsed>141 && elapsed<154);
-                    if(FlightTest.LAND && (elapsed==154 || elapsed==155)) Screenshot.grab(mc.gameDirectory,"bank_"+plane.frame().id()+".png",mc.getMainRenderTarget(),msg->{});
+                    mc.options.keyLeft.setDown(elapsed>cut-29 && elapsed<cut-16);
+                    if((FlightTest.LAND || FlightTest.SHARD) && (elapsed==cut-16 || elapsed==cut-15)) Screenshot.grab(mc.gameDirectory,(FlightTest.water?"water_bank_":"bank_")+plane.frame().id()+".png",mc.getMainRenderTarget(),msg->{});
+                    if(FlightTest.SHARD && (elapsed==60 || elapsed==cut-58)) Screenshot.grab(mc.gameDirectory,(FlightTest.water?"water_":"")+(elapsed==60?"run_":"fire_")+plane.frame().id()+".png",mc.getMainRenderTarget(),msg->{});
                     if(elapsed==80)mc.options.setCameraType(CameraType.FIRST_PERSON);
                     if(elapsed==80 || elapsed==81)Screenshot.grab(mc.gameDirectory,"seat_"+plane.frame().id()+".png",mc.getMainRenderTarget(),msg->{});
                 }

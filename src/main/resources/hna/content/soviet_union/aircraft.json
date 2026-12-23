@@ -1,0 +1,2388 @@
+{
+  "items": [
+    {
+      "id": "su_i15",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Поликарпов И-15",
+      "availability": {
+        "introduced": "1934",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 6.1,
+        "width_m": 9.75,
+        "height_m": 2.2,
+        "seats": 1,
+        "air_damage": 3,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Polikarpov I-15",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Polikarpov_I-15"
+        },
+        {
+          "title": "Polikarpov I-15",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/i15_1.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_i15.json",
+        "texture": "textures/item/su_i15.png",
+        "blockbench": "art/blockbench/vehicles/su_i15.bbmodel"
+      }
+    },
+    {
+      "id": "su_i15bis",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Поликарпов И-15бис",
+      "availability": {
+        "introduced": "1937",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 6.28,
+        "width_m": 10.2,
+        "height_m": 3.0,
+        "seats": 1,
+        "air_damage": 3,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Polikarpov I-15bis",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Polikarpov_I-15bis"
+        },
+        {
+          "title": "Polikarpov I-15bis",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/i15bis.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_i15bis.json",
+        "texture": "textures/item/su_i15bis.png",
+        "blockbench": "art/blockbench/vehicles/su_i15bis.bbmodel"
+      }
+    },
+    {
+      "id": "su_i16",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Поликарпов И-16 тип 24",
+      "availability": {
+        "introduced": "1934",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 6.13,
+        "width_m": 9.0,
+        "height_m": 3.25,
+        "seats": 1,
+        "air_damage": 4,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Polikarpov I-16",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Polikarpov_I-16"
+        },
+        {
+          "title": "Polikarpov I-16",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/i16_24.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_i16.json",
+        "texture": "textures/item/su_i16.png",
+        "blockbench": "art/blockbench/vehicles/su_i16.bbmodel"
+      }
+    },
+    {
+      "id": "su_i153",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Поликарпов И-153 «Чайка»",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 6.17,
+        "width_m": 10.0,
+        "height_m": 2.8,
+        "seats": 1,
+        "air_damage": 4,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Polikarpov I-153 Chaika",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Polikarpov_I-153"
+        },
+        {
+          "title": "Polikarpov I-153 Chaika",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/i15_3.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_i153.json",
+        "texture": "textures/item/su_i153.png",
+        "blockbench": "art/blockbench/vehicles/su_i153.bbmodel"
+      }
+    },
+    {
+      "id": "su_mig1",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Микоян-Гуревич МиГ-1",
+      "availability": {
+        "introduced": "1940-12",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.16,
+        "width_m": 10.2,
+        "height_m": 2.62,
+        "seats": 1,
+        "air_damage": 4,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Mikoyan-Gurevich MiG-1",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-1"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_mig1.json",
+        "texture": "textures/item/su_mig1.png",
+        "blockbench": "art/blockbench/vehicles/su_mig1.bbmodel"
+      }
+    },
+    {
+      "id": "su_mig3",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Микоян-Гуревич МиГ-3",
+      "availability": {
+        "introduced": "1941-02",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.25,
+        "width_m": 10.2,
+        "height_m": 3.3,
+        "seats": 1,
+        "air_damage": 4,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Mikoyan-Gurevich MiG-3",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-3"
+        },
+        {
+          "title": "Mikoyan-Gurevich MiG-3",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/mig3.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_mig3.json",
+        "texture": "textures/item/su_mig3.png",
+        "blockbench": "art/blockbench/vehicles/su_mig3.bbmodel"
+      }
+    },
+    {
+      "id": "su_yak1",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев Як-1",
+      "availability": {
+        "introduced": "1940-10",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.48,
+        "width_m": 10.0,
+        "height_m": 2.64,
+        "seats": 1,
+        "air_damage": 4,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev Yak-1",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-1"
+        },
+        {
+          "title": "Yakovlev Yak-1",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/yak1.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_yak1.json",
+        "texture": "textures/item/su_yak1.png",
+        "blockbench": "art/blockbench/vehicles/su_yak1.bbmodel"
+      }
+    },
+    {
+      "id": "su_yak7",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев Як-7Б",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.5,
+        "width_m": 10.0,
+        "height_m": 2.75,
+        "seats": 1,
+        "air_damage": 5,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev Yak-7B",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-7"
+        },
+        {
+          "title": "Yakovlev Yak-7B",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/yak7.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_yak7.json",
+        "texture": "textures/item/su_yak7.png",
+        "blockbench": "art/blockbench/vehicles/su_yak7.bbmodel"
+      }
+    },
+    {
+      "id": "su_yak9",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев Як-9",
+      "availability": {
+        "introduced": "1942-10",
+        "periods": [
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.55,
+        "width_m": 9.74,
+        "height_m": 3.0,
+        "seats": 1,
+        "air_damage": 5,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev Yak-9",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-9"
+        },
+        {
+          "title": "Yakovlev Yak-9",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/yak9.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_yak9.json",
+        "texture": "textures/item/su_yak9.png",
+        "blockbench": "art/blockbench/vehicles/su_yak9.bbmodel"
+      }
+    },
+    {
+      "id": "su_yak3",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев Як-3",
+      "availability": {
+        "introduced": "1944-06",
+        "periods": [
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.5,
+        "width_m": 9.2,
+        "height_m": 2.42,
+        "seats": 1,
+        "air_damage": 5,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev Yak-3",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-3"
+        },
+        {
+          "title": "Yakovlev Yak-3",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/yak3.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_yak3.json",
+        "texture": "textures/item/su_yak3.png",
+        "blockbench": "art/blockbench/vehicles/su_yak3.bbmodel"
+      }
+    },
+    {
+      "id": "su_lagg3",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Лавочкин-Горбунов-Гудков ЛаГГ-3",
+      "availability": {
+        "introduced": "1941-03",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.81,
+        "width_m": 9.8,
+        "height_m": 2.54,
+        "seats": 1,
+        "air_damage": 4,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Lavochkin-Gorbunov-Gudkov LaGG-3",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Lavochkin-Gorbunov-Gudkov_LaGG-3"
+        },
+        {
+          "title": "Lavochkin-Gorbunov-Gudkov LaGG-3",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/la3.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_lagg3.json",
+        "texture": "textures/item/su_lagg3.png",
+        "blockbench": "art/blockbench/vehicles/su_lagg3.bbmodel"
+      }
+    },
+    {
+      "id": "su_la5",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Лавочкин Ла-5",
+      "availability": {
+        "introduced": "1942-09",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.67,
+        "width_m": 9.8,
+        "height_m": 2.54,
+        "seats": 1,
+        "air_damage": 5,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Lavochkin La-5",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Lavochkin_La-5"
+        },
+        {
+          "title": "Lavochkin La-5",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/la5.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_la5.json",
+        "texture": "textures/item/su_la5.png",
+        "blockbench": "art/blockbench/vehicles/su_la5.bbmodel"
+      }
+    },
+    {
+      "id": "su_la5fn",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Лавочкин Ла-5ФН",
+      "availability": {
+        "introduced": "1943-05",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.67,
+        "width_m": 9.8,
+        "height_m": 2.54,
+        "seats": 1,
+        "air_damage": 5,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Lavochkin La-5FN",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Lavochkin_La-5"
+        },
+        {
+          "title": "Lavochkin La-5FN",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/la5fn.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_la5fn.json",
+        "texture": "textures/item/su_la5fn.png",
+        "blockbench": "art/blockbench/vehicles/su_la5fn.bbmodel"
+      }
+    },
+    {
+      "id": "su_la7",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Лавочкин Ла-7",
+      "availability": {
+        "introduced": "1944-06",
+        "periods": [
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 8.6,
+        "width_m": 9.8,
+        "height_m": 2.54,
+        "seats": 1,
+        "air_damage": 6,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Lavochkin La-7",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Lavochkin_La-7"
+        },
+        {
+          "title": "Lavochkin La-7",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/la7.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_la7.json",
+        "texture": "textures/item/su_la7.png",
+        "blockbench": "art/blockbench/vehicles/su_la7.bbmodel"
+      }
+    },
+    {
+      "id": "su_p39",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Bell P-39Q Airacobra (Ленд-лиз ВВС)",
+      "availability": {
+        "introduced": "1942-05",
+        "periods": [
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "production",
+        "length_m": 9.19,
+        "width_m": 10.36,
+        "height_m": 3.78,
+        "seats": 1,
+        "air_damage": 6,
+        "air_reload": 5,
+        "imported": true,
+        "origin_country": "united_states"
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Bell P-39Q Airacobra (Lend-Lease)",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Bell_P-39_Airacobra"
+        },
+        {
+          "title": "Bell P-39Q Airacobra (Lend-Lease)",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/us/p39.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_p39.json",
+        "texture": "textures/item/su_p39.png",
+        "blockbench": "art/blockbench/vehicles/su_p39.bbmodel"
+      }
+    },
+    {
+      "id": "su_la9",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Лавочкин Ла-9",
+      "availability": {
+        "introduced": "1946-11",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "postwar",
+        "length_m": 8.63,
+        "width_m": 9.8,
+        "height_m": 3.56,
+        "seats": 1,
+        "air_damage": 6,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Lavochkin La-9",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Lavochkin_La-9"
+        },
+        {
+          "title": "Lavochkin La-9",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/la9.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_la9.json",
+        "texture": "textures/item/su_la9.png",
+        "blockbench": "art/blockbench/vehicles/su_la9.bbmodel"
+      }
+    },
+    {
+      "id": "su_la11",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Лавочкин Ла-11",
+      "availability": {
+        "introduced": "1947-08",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "fighters",
+        "production_status": "postwar",
+        "length_m": 8.62,
+        "width_m": 9.8,
+        "height_m": 3.47,
+        "seats": 1,
+        "air_damage": 6,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Lavochkin La-11",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Lavochkin_La-11"
+        },
+        {
+          "title": "Lavochkin La-11",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/la11.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_la11.json",
+        "texture": "textures/item/su_la11.png",
+        "blockbench": "art/blockbench/vehicles/su_la11.bbmodel"
+      }
+    },
+    {
+      "id": "su_il2",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Ильюшин Ил-2",
+      "availability": {
+        "introduced": "1941-05",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 11.65,
+        "width_m": 14.6,
+        "height_m": 4.17,
+        "seats": 1,
+        "air_damage": 6,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Ilyushin Il-2",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2"
+        },
+        {
+          "title": "Ilyushin Il-2",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/il2.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_il2.json",
+        "texture": "textures/item/su_il2.png",
+        "blockbench": "art/blockbench/vehicles/su_il2.bbmodel"
+      }
+    },
+    {
+      "id": "su_il2m",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Ильюшин Ил-2М (двухместный)",
+      "availability": {
+        "introduced": "1942-09",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 11.65,
+        "width_m": 14.6,
+        "height_m": 4.17,
+        "seats": 2,
+        "air_damage": 6,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Ilyushin Il-2M (Two-Seat)",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2"
+        },
+        {
+          "title": "Ilyushin Il-2M (Two-Seat)",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/il2_24.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_il2m.json",
+        "texture": "textures/item/su_il2m.png",
+        "blockbench": "art/blockbench/vehicles/su_il2m.bbmodel"
+      }
+    },
+    {
+      "id": "su_il10",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Ильюшин Ил-10",
+      "availability": {
+        "introduced": "1944-10",
+        "periods": [
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 11.12,
+        "width_m": 13.4,
+        "height_m": 4.18,
+        "seats": 2,
+        "air_damage": 7,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Ilyushin Il-10",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-10"
+        },
+        {
+          "title": "Ilyushin Il-10",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/il10.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_il10.json",
+        "texture": "textures/item/su_il10.png",
+        "blockbench": "art/blockbench/vehicles/su_il10.bbmodel"
+      }
+    },
+    {
+      "id": "su_su2",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Сухой Су-2",
+      "availability": {
+        "introduced": "1940-01",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 10.46,
+        "width_m": 14.3,
+        "height_m": 3.75,
+        "seats": 2,
+        "air_damage": 4,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Sukhoi Su-2",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-2"
+        },
+        {
+          "title": "Sukhoi Su-2",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/su2.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_su2.json",
+        "texture": "textures/item/su_su2.png",
+        "blockbench": "art/blockbench/vehicles/su_su2.bbmodel"
+      }
+    },
+    {
+      "id": "su_tb3",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Туполев ТБ-3 (АНТ-6)",
+      "availability": {
+        "introduced": "1932",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 25.1,
+        "width_m": 41.8,
+        "height_m": 8.5,
+        "seats": 6,
+        "air_damage": 4,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Tupolev TB-3",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Tupolev_TB-3"
+        },
+        {
+          "title": "Tupolev TB-3",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/tb3.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_tb3.json",
+        "texture": "textures/item/su_tb3.png",
+        "blockbench": "art/blockbench/vehicles/su_tb3.bbmodel"
+      }
+    },
+    {
+      "id": "su_sb",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Туполев СБ 2М-100А",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 12.27,
+        "width_m": 20.33,
+        "height_m": 3.25,
+        "seats": 3,
+        "air_damage": 4,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Tupolev SB",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Tupolev_SB"
+        },
+        {
+          "title": "Tupolev SB",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/tusb.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_sb.json",
+        "texture": "textures/item/su_sb.png",
+        "blockbench": "art/blockbench/vehicles/su_sb.bbmodel"
+      }
+    },
+    {
+      "id": "su_db3",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Ильюшин ДБ-3",
+      "availability": {
+        "introduced": "1937",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 14.22,
+        "width_m": 21.44,
+        "height_m": 4.19,
+        "seats": 4,
+        "air_damage": 4,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Ilyushin DB-3",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Ilyushin_DB-3"
+        },
+        {
+          "title": "Ilyushin DB-3",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/il3.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_db3.json",
+        "texture": "textures/item/su_db3.png",
+        "blockbench": "art/blockbench/vehicles/su_db3.bbmodel"
+      }
+    },
+    {
+      "id": "su_il4",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Ильюшин Ил-4 (ДБ-3Ф)",
+      "availability": {
+        "introduced": "1940-05",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 14.8,
+        "width_m": 21.44,
+        "height_m": 4.1,
+        "seats": 4,
+        "air_damage": 5,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Ilyushin Il-4",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-4"
+        },
+        {
+          "title": "Ilyushin Il-4",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/il4.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_il4.json",
+        "texture": "textures/item/su_il4.png",
+        "blockbench": "art/blockbench/vehicles/su_il4.bbmodel"
+      }
+    },
+    {
+      "id": "su_pe2",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Петляков Пе-2",
+      "availability": {
+        "introduced": "1941-01",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 12.66,
+        "width_m": 17.16,
+        "height_m": 3.42,
+        "seats": 3,
+        "air_damage": 5,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Petlyakov Pe-2",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Petlyakov_Pe-2"
+        },
+        {
+          "title": "Petlyakov Pe-2",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/pe2.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_pe2.json",
+        "texture": "textures/item/su_pe2.png",
+        "blockbench": "art/blockbench/vehicles/su_pe2.bbmodel"
+      }
+    },
+    {
+      "id": "su_pe8",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Петляков Пе-8 (ТБ-7)",
+      "availability": {
+        "introduced": "1940-06",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 23.59,
+        "width_m": 39.13,
+        "height_m": 6.2,
+        "seats": 8,
+        "air_damage": 6,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Petlyakov Pe-8",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Petlyakov_Pe-8"
+        },
+        {
+          "title": "Petlyakov Pe-8",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/pe8.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_pe8.json",
+        "texture": "textures/item/su_pe8.png",
+        "blockbench": "art/blockbench/vehicles/su_pe8.bbmodel"
+      }
+    },
+    {
+      "id": "su_tu2",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Туполев Ту-2",
+      "availability": {
+        "introduced": "1942-11",
+        "periods": [
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "production",
+        "length_m": 13.8,
+        "width_m": 18.86,
+        "height_m": 4.55,
+        "seats": 4,
+        "air_damage": 6,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Tupolev Tu-2",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-2"
+        },
+        {
+          "title": "Tupolev Tu-2",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/tu2.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_tu2.json",
+        "texture": "textures/item/su_tu2.png",
+        "blockbench": "art/blockbench/vehicles/su_tu2.bbmodel"
+      }
+    },
+    {
+      "id": "su_tu4",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Туполев Ту-4",
+      "availability": {
+        "introduced": "1949",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "bombers",
+        "production_status": "postwar",
+        "length_m": 30.18,
+        "width_m": 43.05,
+        "height_m": 8.46,
+        "seats": 8,
+        "air_damage": 7,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Tupolev Tu-4",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-4"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_tu4.json",
+        "texture": "textures/item/su_tu4.png",
+        "blockbench": "art/blockbench/vehicles/su_tu4.bbmodel"
+      }
+    },
+    {
+      "id": "su_li2",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Лисунов Ли-2 (ПС-84)",
+      "availability": {
+        "introduced": "1939-11",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "transport",
+        "production_status": "production",
+        "length_m": 19.65,
+        "width_m": 28.81,
+        "height_m": 5.15,
+        "seats": 14
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Lisunov Li-2",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Lisunov_Li-2"
+        },
+        {
+          "title": "Lisunov Li-2",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/li2.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_li2.json",
+        "texture": "textures/item/su_li2.png",
+        "blockbench": "art/blockbench/vehicles/su_li2.bbmodel"
+      }
+    },
+    {
+      "id": "su_c47",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Douglas C-47A Skytrain (Ленд-лиз)",
+      "availability": {
+        "introduced": "1942-10",
+        "periods": [
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "transport",
+        "production_status": "production",
+        "length_m": 19.43,
+        "width_m": 29.11,
+        "height_m": 5.18,
+        "seats": 14,
+        "imported": true,
+        "origin_country": "united_states"
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Douglas C-47 Skytrain (Lend-Lease)",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Douglas_C-47_Skytrain"
+        },
+        {
+          "title": "Douglas C-47 Skytrain (Lend-Lease)",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/us/c47.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_c47.json",
+        "texture": "textures/item/su_c47.png",
+        "blockbench": "art/blockbench/vehicles/su_c47.bbmodel"
+      }
+    },
+    {
+      "id": "su_il12",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Ильюшин Ил-12",
+      "availability": {
+        "introduced": "1947-08-22",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "transport",
+        "production_status": "postwar",
+        "length_m": 21.31,
+        "width_m": 31.7,
+        "height_m": 8.07,
+        "seats": 16
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Ilyushin Il-12",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-12"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_il12.json",
+        "texture": "textures/item/su_il12.png",
+        "blockbench": "art/blockbench/vehicles/su_il12.bbmodel"
+      }
+    },
+    {
+      "id": "su_an2",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Антонов Ан-2",
+      "availability": {
+        "introduced": "1948-08",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "transport",
+        "production_status": "postwar",
+        "length_m": 12.74,
+        "width_m": 18.18,
+        "height_m": 4.13,
+        "seats": 10
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Antonov An-2",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Antonov_An-2"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_an2.json",
+        "texture": "textures/item/su_an2.png",
+        "blockbench": "art/blockbench/vehicles/su_an2.bbmodel"
+      }
+    },
+    {
+      "id": "su_il14",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Ильюшин Ил-14 (опытный 1950 г.)",
+      "availability": {
+        "introduced": "1950-07-15",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "transport",
+        "production_status": "prototype",
+        "length_m": 21.31,
+        "width_m": 31.7,
+        "height_m": 7.8,
+        "seats": 16
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Ilyushin Il-14 (1950 Prototype)",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-14"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_il14.json",
+        "texture": "textures/item/su_il14.png",
+        "blockbench": "art/blockbench/vehicles/su_il14.bbmodel"
+      }
+    },
+    {
+      "id": "su_r5",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Поликарпов Р-5",
+      "availability": {
+        "introduced": "1931",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "training",
+        "production_status": "production",
+        "length_m": 10.56,
+        "width_m": 15.5,
+        "height_m": 3.25,
+        "seats": 2,
+        "air_damage": 3,
+        "air_reload": 5
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Polikarpov R-5",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Polikarpov_R-5"
+        },
+        {
+          "title": "Polikarpov R-5",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/r5.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_r5.json",
+        "texture": "textures/item/su_r5.png",
+        "blockbench": "art/blockbench/vehicles/su_r5.bbmodel"
+      }
+    },
+    {
+      "id": "su_po2",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Поликарпов У-2 (По-2)",
+      "availability": {
+        "introduced": "1929",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "training",
+        "production_status": "production",
+        "length_m": 8.17,
+        "width_m": 11.4,
+        "height_m": 3.1,
+        "seats": 2
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Polikarpov U-2 / Po-2",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Polikarpov_Po-2"
+        },
+        {
+          "title": "Polikarpov U-2 / Po-2",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/u-2.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_po2.json",
+        "texture": "textures/item/su_po2.png",
+        "blockbench": "art/blockbench/vehicles/su_po2.bbmodel"
+      }
+    },
+    {
+      "id": "su_ut1",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев УТ-1 (АИР-14)",
+      "availability": {
+        "introduced": "1937",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "training",
+        "production_status": "production",
+        "length_m": 5.75,
+        "width_m": 7.3,
+        "height_m": 2.34,
+        "seats": 1
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev UT-1",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_UT-1"
+        },
+        {
+          "title": "Yakovlev UT-1",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/ut1.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_ut1.json",
+        "texture": "textures/item/su_ut1.png",
+        "blockbench": "art/blockbench/vehicles/su_ut1.bbmodel"
+      }
+    },
+    {
+      "id": "su_ut2",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев УТ-2 (АИР-10)",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "training",
+        "production_status": "production",
+        "length_m": 7.0,
+        "width_m": 10.2,
+        "height_m": 2.99,
+        "seats": 2
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev UT-2",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_UT-2"
+        },
+        {
+          "title": "Yakovlev UT-2",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/ut2m.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_ut2.json",
+        "texture": "textures/item/su_ut2.png",
+        "blockbench": "art/blockbench/vehicles/su_ut2.bbmodel"
+      }
+    },
+    {
+      "id": "su_pe3",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Петляков Пе-3",
+      "availability": {
+        "introduced": "1941-08",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "training",
+        "production_status": "production",
+        "length_m": 12.66,
+        "width_m": 17.16,
+        "height_m": 3.42,
+        "seats": 2,
+        "air_damage": 6,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Petlyakov Pe-3",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Petlyakov_Pe-3"
+        },
+        {
+          "title": "Petlyakov Pe-3",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/pe3.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_pe3.json",
+        "texture": "textures/item/su_pe3.png",
+        "blockbench": "art/blockbench/vehicles/su_pe3.bbmodel"
+      }
+    },
+    {
+      "id": "su_yak11",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев Як-11",
+      "availability": {
+        "introduced": "1947",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "training",
+        "production_status": "postwar",
+        "length_m": 8.5,
+        "width_m": 9.4,
+        "height_m": 3.28,
+        "seats": 2
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev Yak-11",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-11"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_yak11.json",
+        "texture": "textures/item/su_yak11.png",
+        "blockbench": "art/blockbench/vehicles/su_yak11.bbmodel"
+      }
+    },
+    {
+      "id": "su_yak18",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев Як-18",
+      "availability": {
+        "introduced": "1947",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "training",
+        "production_status": "postwar",
+        "length_m": 8.07,
+        "width_m": 10.6,
+        "height_m": 3.1,
+        "seats": 2
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev Yak-18",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-18"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_yak18.json",
+        "texture": "textures/item/su_yak18.png",
+        "blockbench": "art/blockbench/vehicles/su_yak18.bbmodel"
+      }
+    },
+    {
+      "id": "su_mbr2",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Бериев МБР-2",
+      "availability": {
+        "introduced": "1935",
+        "periods": [
+          "prewar",
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "maritime",
+        "production_status": "production",
+        "length_m": 13.5,
+        "width_m": 19.0,
+        "height_m": 4.4,
+        "seats": 3,
+        "air_damage": 4,
+        "air_reload": 5,
+        "seaplane": true
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Beriev MBR-2",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Beriev_MBR-2"
+        },
+        {
+          "title": "Beriev MBR-2",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/mbr2.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_mbr2.json",
+        "texture": "textures/item/su_mbr2.png",
+        "blockbench": "art/blockbench/vehicles/su_mbr2.bbmodel"
+      }
+    },
+    {
+      "id": "su_be4",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Бериев Бе-4 (КОР-2)",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "maritime",
+        "production_status": "production",
+        "length_m": 10.5,
+        "width_m": 12.0,
+        "height_m": 4.05,
+        "seats": 2,
+        "air_damage": 4,
+        "air_reload": 5,
+        "seaplane": true
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Beriev Be-4",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Beriev_Be-4"
+        },
+        {
+          "title": "Beriev Be-4",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/kor2.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_be4.json",
+        "texture": "textures/item/su_be4.png",
+        "blockbench": "art/blockbench/vehicles/su_be4.bbmodel"
+      }
+    },
+    {
+      "id": "su_pby5",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Consolidated PBY-5A Catalina (ВВС ВМФ)",
+      "availability": {
+        "introduced": "1944-05",
+        "periods": [
+          "wartime",
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "maritime",
+        "production_status": "production",
+        "length_m": 19.46,
+        "width_m": 31.7,
+        "height_m": 6.15,
+        "seats": 6,
+        "air_damage": 5,
+        "air_reload": 5,
+        "seaplane": true,
+        "imported": true,
+        "origin_country": "united_states"
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Consolidated PBY-5A Catalina (Soviet Navy)",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Consolidated_PBY_Catalina"
+        },
+        {
+          "title": "Consolidated PBY-5A Catalina (Soviet Navy)",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/us/pby.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_pby5.json",
+        "texture": "textures/item/su_pby5.png",
+        "blockbench": "art/blockbench/vehicles/su_pby5.bbmodel"
+      }
+    },
+    {
+      "id": "su_be6",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Бериев Бе-6 (опытный 1949 г.)",
+      "availability": {
+        "introduced": "1949-06-02",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "maritime",
+        "production_status": "prototype",
+        "length_m": 23.5,
+        "width_m": 33.0,
+        "height_m": 7.64,
+        "seats": 6,
+        "air_damage": 6,
+        "air_reload": 4,
+        "seaplane": true
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Beriev Be-6 (1949 Prototype)",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Beriev_Be-6"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_be6.json",
+        "texture": "textures/item/su_be6.png",
+        "blockbench": "art/blockbench/vehicles/su_be6.bbmodel"
+      }
+    },
+    {
+      "id": "su_mig9",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Микоян-Гуревич МиГ-9",
+      "availability": {
+        "introduced": "1946-12",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "jets",
+        "production_status": "postwar",
+        "length_m": 9.75,
+        "width_m": 10.0,
+        "height_m": 3.22,
+        "seats": 1,
+        "air_damage": 7,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Mikoyan-Gurevich MiG-9",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-9"
+        },
+        {
+          "title": "Mikoyan-Gurevich MiG-9",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/mig9.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_mig9.json",
+        "texture": "textures/item/su_mig9.png",
+        "blockbench": "art/blockbench/vehicles/su_mig9.bbmodel"
+      }
+    },
+    {
+      "id": "su_su9_46",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Сухой Су-9 («Самолёт К», 1946 г.)",
+      "availability": {
+        "introduced": "1946-11-13",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "jets",
+        "production_status": "prototype",
+        "length_m": 10.55,
+        "width_m": 11.2,
+        "height_m": 3.73,
+        "seats": 1,
+        "air_damage": 7,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Sukhoi Su-9 (1946 Prototype)",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-9_(1946)"
+        },
+        {
+          "title": "Sukhoi Su-9 (1946 Prototype)",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/su9.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_su9_46.json",
+        "texture": "textures/item/su_su9_46.png",
+        "blockbench": "art/blockbench/vehicles/su_su9_46.bbmodel"
+      }
+    },
+    {
+      "id": "su_yak15",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев Як-15",
+      "availability": {
+        "introduced": "1947-05",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "jets",
+        "production_status": "postwar",
+        "length_m": 8.7,
+        "width_m": 9.2,
+        "height_m": 2.27,
+        "seats": 1,
+        "air_damage": 6,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev Yak-15",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-15"
+        },
+        {
+          "title": "Yakovlev Yak-15",
+          "institution": "airpages.ru",
+          "url": "https://airpages.ru/eng/ru/yak15.shtml"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_yak15.json",
+        "texture": "textures/item/su_yak15.png",
+        "blockbench": "art/blockbench/vehicles/su_yak15.bbmodel"
+      }
+    },
+    {
+      "id": "su_yak17",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев Як-17",
+      "availability": {
+        "introduced": "1948-03",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "jets",
+        "production_status": "postwar",
+        "length_m": 8.7,
+        "width_m": 9.2,
+        "height_m": 2.3,
+        "seats": 1,
+        "air_damage": 6,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev Yak-17",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-17"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_yak17.json",
+        "texture": "textures/item/su_yak17.png",
+        "blockbench": "art/blockbench/vehicles/su_yak17.bbmodel"
+      }
+    },
+    {
+      "id": "su_mig15",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Микоян-Гуревич МиГ-15",
+      "availability": {
+        "introduced": "1949",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "jets",
+        "production_status": "postwar",
+        "length_m": 10.1,
+        "width_m": 10.08,
+        "height_m": 3.7,
+        "seats": 1,
+        "air_damage": 8,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Mikoyan-Gurevich MiG-15",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_mig15.json",
+        "texture": "textures/item/su_mig15.png",
+        "blockbench": "art/blockbench/vehicles/su_mig15.bbmodel"
+      }
+    },
+    {
+      "id": "su_la15",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Лавочкин Ла-15",
+      "availability": {
+        "introduced": "1949",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "jets",
+        "production_status": "postwar",
+        "length_m": 9.56,
+        "width_m": 8.83,
+        "height_m": 3.8,
+        "seats": 1,
+        "air_damage": 7,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Lavochkin La-15",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Lavochkin_La-15"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_la15.json",
+        "texture": "textures/item/su_la15.png",
+        "blockbench": "art/blockbench/vehicles/su_la15.bbmodel"
+      }
+    },
+    {
+      "id": "su_yak23",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Яковлев Як-23",
+      "availability": {
+        "introduced": "1949-11",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "jets",
+        "production_status": "postwar",
+        "length_m": 8.12,
+        "width_m": 8.73,
+        "height_m": 3.31,
+        "seats": 1,
+        "air_damage": 7,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Yakovlev Yak-23",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-23"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_yak23.json",
+        "texture": "textures/item/su_yak23.png",
+        "blockbench": "art/blockbench/vehicles/su_yak23.bbmodel"
+      }
+    },
+    {
+      "id": "su_mig15bis",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Микоян-Гуревич МиГ-15бис",
+      "availability": {
+        "introduced": "1950",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "jets",
+        "production_status": "postwar",
+        "length_m": 10.11,
+        "width_m": 10.08,
+        "height_m": 3.7,
+        "seats": 1,
+        "air_damage": 8,
+        "air_reload": 3
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Mikoyan-Gurevich MiG-15bis",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_mig15bis.json",
+        "texture": "textures/item/su_mig15bis.png",
+        "blockbench": "art/blockbench/vehicles/su_mig15bis.bbmodel"
+      }
+    },
+    {
+      "id": "su_il28",
+      "country": "soviet_union",
+      "category": "aircraft",
+      "behavior": "ia_aircraft",
+      "historical_name": "Ильюшин Ил-28",
+      "availability": {
+        "introduced": "1950-03",
+        "periods": [
+          "postwar"
+        ]
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "jets",
+        "production_status": "postwar",
+        "length_m": 17.65,
+        "width_m": 21.45,
+        "height_m": 6.7,
+        "seats": 3,
+        "air_damage": 8,
+        "air_reload": 4
+      },
+      "integrations": [
+        "immersive_aircraft",
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Ilyushin Il-28",
+          "institution": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-28"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_il28.json",
+        "texture": "textures/item/su_il28.png",
+        "blockbench": "art/blockbench/vehicles/su_il28.bbmodel"
+      }
+    }
+  ]
+}

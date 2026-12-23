@@ -30,6 +30,7 @@ public final class MtsVehicles {
     public static void install() {
         MinecraftForge.EVENT_BUS.addListener(MtsVehicles::onPlayerTick);
         TankMount.install();
+        dev.zeorez.historicalnationsarsenal.crew.VehicleServices.install();
     }
 
     static String definitionId(EntityVehicleF_Physics v) {

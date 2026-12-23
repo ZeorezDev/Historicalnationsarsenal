@@ -8,6 +8,7 @@ import net.minecraft.client.renderer.culling.Frustum;
 import net.minecraft.client.renderer.entity.*;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.Mth;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.EntityRenderersEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -27,7 +28,7 @@ public final class StorchRenderer extends EntityRenderer<Aviation.Storch> {
     private StorchRenderer(EntityRendererProvider.Context ctx,String model) {
         super(ctx);
         TEXTURE=ResourceLocation.fromNamespaceAndPath(Aviation.ID,"textures/entity/"+model+".png");
-        shadowRadius=Math.min(5,Airframe.ALL.get(model).span()*.14f);
+        shadowRadius=Math.min(6,Airframe.ALL.get(model).span()*.14f);
         var v=new ArrayList<float[]>();
         var n=new ArrayList<float[]>();
         var uv=new ArrayList<float[]>();
@@ -68,24 +69,36 @@ public final class StorchRenderer extends EntityRenderer<Aviation.Storch> {
         var out=buffers.getBuffer(RenderType.entityTranslucent(TEXTURE));
         float turn=p.remoteControls()?p.remoteTurn:p.pressingInterpolatedX.getSmooth(delta);
         float pitch=p.remoteControls()?p.remotePitch:p.pressingInterpolatedZ.getSmooth(delta);
+        float power=p.enginePower.getSmooth(delta);
+        float propRot=p.engineRotation.getSmooth(delta);
+        float wheelDeg=Mth.lerp(delta,p.oldWheelSpin,p.wheelSpin);
         for(var pair:groups.entrySet()) {
             pose.pushPose();
             String key=pair.getKey();
             float[] v=p.frame().pivots().get(key);
             if(v!=null) {
                 pose.translate(v[0],v[1],v[2]);
-                if(key.startsWith("prop")) pose.mulPose(Axis.ZP.rotation(p.engineRotation.getSmooth(delta)));
+                if(key.startsWith("prop")) {
+                    int idx=key.length()>4 && Character.isDigit(key.charAt(4))?key.charAt(4)-'0':0;
+                    pose.mulPose(Axis.ZP.rotation(propRot*(1+.03f*(idx%2))+.78f*idx));
+                }
                 if(key.startsWith("rudder")) pose.mulPose(Axis.YP.rotationDegrees(-turn*21));
                 if(key.equals("elevator")) pose.mulPose(Axis.XP.rotationDegrees(-pitch*19));
                 if(key.startsWith("aileron")) pose.mulPose(Axis.XP.rotationDegrees(turn*(key.endsWith("L")?16:-16)));
-                if(key.startsWith("gear") && !p.frame().fixed()){
+                if(key.equals("stick")) {
+                    pose.mulPose(Axis.XP.rotationDegrees(pitch*14));
+                    pose.mulPose(Axis.ZP.rotationDegrees(-turn*14));
+                }
+                if(key.equals("throttle")) pose.mulPose(Axis.XP.rotationDegrees(power*36-14));
+                if(key.startsWith("wheel") && p.frame().fixed()) pose.mulPose(Axis.XP.rotationDegrees(wheelDeg));
+                if(key.startsWith("gear") && p.frame().retractable()){
                     float fraction=p.oldGear+(p.gear-p.oldGear)*delta;
                     if(fraction>=1){pose.popPose();continue;}
-                    pose.mulPose((key.equals("gearC")?Axis.XP:Axis.ZP).rotationDegrees(fraction*(key.equals("gearL")?-90:90)));
+                    pose.mulPose((key.equals("gearC")?Axis.XP:Axis.ZP).rotationDegrees(fraction*(key.equals("gearL")?-88:88)));
                 }
                 pose.translate(-v[0],-v[1],-v[2]);
             } else switch(key) {
-                case "propeller" -> rotate(pose,Axis.ZP,p.engineRotation.getSmooth(delta)*57.296f,2.017,1.972);
+                case "propeller" -> rotate(pose,Axis.ZP,propRot*57.296f,2.017,1.972);
                 case "left","right" -> rotate(pose,Axis.XP,p.walkDist*300,.314,0);
                 // IA inputs: X is +1 for a left turn, Z is +1 when pushing the nose down. The nose points to +z and the
                 // pilot's left is +x, so a left turn swings the rudder trailing edge to +x and a pull raises the elevator.

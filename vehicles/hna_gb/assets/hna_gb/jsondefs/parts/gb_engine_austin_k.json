@@ -1,0 +1,220 @@
+{
+ "general": {
+  "name": "Austin overhead-valve six engine (3.5 l, 60 bhp)",
+  "description": "British vehicle power unit. Full power at 3000 rpm; runs on petrol.",
+  "type": "engine_car",
+  "stackSize": 1,
+  "materialLists": [
+   [
+    "minecraft:iron_ingot:0:10",
+    "create:precision_mechanism:0:2"
+   ]
+  ]
+ },
+ "engine": {
+  "type": "normal",
+  "isAutomatic": true,
+  "starterPower": 52,
+  "shiftSpeed": 24,
+  "maxRPM": 3360,
+  "maxSafeRPM": 3000,
+  "idleRPM": 540,
+  "startRPM": 389,
+  "stallRPM": 297,
+  "fuelConsumption": 1.19,
+  "fuelType": "gasoline",
+  "gearRatios": [
+   -6.4,
+   0,
+   6.2,
+   3.2,
+   1.7,
+   1.0
+  ],
+  "clutchTime": 12,
+  "coolingCoefficient": 6.0
+ },
+ "rendering": {
+  "modelType": "none",
+  "sounds": [
+   {
+    "name": "hna_gb:six_start",
+    "maxDistance": 40,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_starter",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_starter",
+      "axis": [
+       0,
+       0.9,
+       0
+      ],
+      "offset": 0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:six_idle",
+    "maxDistance": 32,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent",
+      "axis": [
+       0,
+       -1.35,
+       0
+      ],
+      "offset": 1.017,
+      "clampMin": 0,
+      "clampMax": 0.8
+     }
+    ],
+    "looping": true,
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent",
+      "axis": [
+       0,
+       3.422,
+       0
+      ],
+      "offset": 0.45,
+      "clampMin": 0.6,
+      "clampMax": 1.7
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:six_rev",
+    "maxDistance": 54,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent",
+      "axis": [
+       0,
+       1.25,
+       0
+      ],
+      "offset": -0.161,
+      "clampMin": 0,
+      "clampMax": 1
+     }
+    ],
+    "looping": true,
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent",
+      "axis": [
+       0,
+       1.3,
+       0
+      ],
+      "offset": 0.22,
+      "clampMin": 0.4,
+      "clampMax": 1.6
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:six_stop",
+    "maxDistance": 36,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running",
+      "clampMin": 0,
+      "clampMax": 0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent",
+      "axis": [
+       0,
+       0,
+       0
+      ],
+      "offset": 0.8
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:gear_heavy",
+    "maxDistance": 16,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_clutch_upshift",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent",
+      "axis": [
+       0,
+       0,
+       0
+      ],
+      "offset": 0.6
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:gear_heavy",
+    "maxDistance": 16,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_clutch_downshift",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent",
+      "axis": [
+       0,
+       0,
+       0
+      ],
+      "offset": 0.6
+     }
+    ]
+   }
+  ]
+ }
+}

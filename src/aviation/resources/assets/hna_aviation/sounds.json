@@ -166,5 +166,401 @@
       "hna_aviation:de_bu131"
     ],
     "subtitle": "entity.hna_aviation.de_bu131"
+  },
+  "engine_start_piston": {
+    "sounds": [
+      "hna_aviation:engine_start_piston"
+    ],
+    "subtitle": "hna.flight.sub.start"
+  },
+  "engine_stop_piston": {
+    "sounds": [
+      "hna_aviation:engine_stop_piston"
+    ],
+    "subtitle": "hna.flight.sub.stop"
+  },
+  "engine_start_jet": {
+    "sounds": [
+      "hna_aviation:engine_start_jet"
+    ],
+    "subtitle": "hna.flight.sub.start"
+  },
+  "engine_stop_jet": {
+    "sounds": [
+      "hna_aviation:engine_stop_jet"
+    ],
+    "subtitle": "hna.flight.sub.stop"
+  },
+  "gear_move": {
+    "sounds": [
+      "hna_aviation:gear_move"
+    ],
+    "subtitle": "hna.flight.sub.gear"
+  },
+  "cockpit_control": {
+    "sounds": [
+      "hna_aviation:cockpit_control"
+    ],
+    "subtitle": "hna.flight.sub.cockpit"
+  },
+  "flight_wind": {
+    "sounds": [
+      "hna_aviation:flight_wind"
+    ],
+    "subtitle": "hna.flight.sub.wind"
+  },
+  "touchdown": {
+    "sounds": [
+      "hna_aviation:touchdown"
+    ],
+    "subtitle": "hna.flight.sub.touchdown"
+  },
+  "water_splash": {
+    "sounds": [
+      "hna_aviation:water_splash"
+    ],
+    "subtitle": "hna.flight.sub.splash"
+  },
+  "air_mg_su": {
+    "sounds": [
+      "hna_aviation:air_mg_su"
+    ],
+    "subtitle": "hna.flight.sub.fire"
+  },
+  "air_cannon_su": {
+    "sounds": [
+      "hna_aviation:air_cannon_su"
+    ],
+    "subtitle": "hna.flight.sub.fire"
+  },
+  "air_heavy_su": {
+    "sounds": [
+      "hna_aviation:air_heavy_su"
+    ],
+    "subtitle": "hna.flight.sub.fire"
+  },
+  "su_i15": {
+    "sounds": [
+      "hna_aviation:su_i15"
+    ],
+    "subtitle": "entity.hna_aviation.su_i15"
+  },
+  "su_i15bis": {
+    "sounds": [
+      "hna_aviation:su_i15bis"
+    ],
+    "subtitle": "entity.hna_aviation.su_i15bis"
+  },
+  "su_i16": {
+    "sounds": [
+      "hna_aviation:su_i16"
+    ],
+    "subtitle": "entity.hna_aviation.su_i16"
+  },
+  "su_i153": {
+    "sounds": [
+      "hna_aviation:su_i153"
+    ],
+    "subtitle": "entity.hna_aviation.su_i153"
+  },
+  "su_mig1": {
+    "sounds": [
+      "hna_aviation:su_mig1"
+    ],
+    "subtitle": "entity.hna_aviation.su_mig1"
+  },
+  "su_mig3": {
+    "sounds": [
+      "hna_aviation:su_mig3"
+    ],
+    "subtitle": "entity.hna_aviation.su_mig3"
+  },
+  "su_yak1": {
+    "sounds": [
+      "hna_aviation:su_yak1"
+    ],
+    "subtitle": "entity.hna_aviation.su_yak1"
+  },
+  "su_yak7": {
+    "sounds": [
+      "hna_aviation:su_yak7"
+    ],
+    "subtitle": "entity.hna_aviation.su_yak7"
+  },
+  "su_yak9": {
+    "sounds": [
+      "hna_aviation:su_yak9"
+    ],
+    "subtitle": "entity.hna_aviation.su_yak9"
+  },
+  "su_yak3": {
+    "sounds": [
+      "hna_aviation:su_yak3"
+    ],
+    "subtitle": "entity.hna_aviation.su_yak3"
+  },
+  "su_lagg3": {
+    "sounds": [
+      "hna_aviation:su_lagg3"
+    ],
+    "subtitle": "entity.hna_aviation.su_lagg3"
+  },
+  "su_la5": {
+    "sounds": [
+      "hna_aviation:su_la5"
+    ],
+    "subtitle": "entity.hna_aviation.su_la5"
+  },
+  "su_la5fn": {
+    "sounds": [
+      "hna_aviation:su_la5fn"
+    ],
+    "subtitle": "entity.hna_aviation.su_la5fn"
+  },
+  "su_la7": {
+    "sounds": [
+      "hna_aviation:su_la7"
+    ],
+    "subtitle": "entity.hna_aviation.su_la7"
+  },
+  "su_p39": {
+    "sounds": [
+      "hna_aviation:su_p39"
+    ],
+    "subtitle": "entity.hna_aviation.su_p39"
+  },
+  "su_la9": {
+    "sounds": [
+      "hna_aviation:su_la9"
+    ],
+    "subtitle": "entity.hna_aviation.su_la9"
+  },
+  "su_la11": {
+    "sounds": [
+      "hna_aviation:su_la11"
+    ],
+    "subtitle": "entity.hna_aviation.su_la11"
+  },
+  "su_il2": {
+    "sounds": [
+      "hna_aviation:su_il2"
+    ],
+    "subtitle": "entity.hna_aviation.su_il2"
+  },
+  "su_il2m": {
+    "sounds": [
+      "hna_aviation:su_il2m"
+    ],
+    "subtitle": "entity.hna_aviation.su_il2m"
+  },
+  "su_il10": {
+    "sounds": [
+      "hna_aviation:su_il10"
+    ],
+    "subtitle": "entity.hna_aviation.su_il10"
+  },
+  "su_su2": {
+    "sounds": [
+      "hna_aviation:su_su2"
+    ],
+    "subtitle": "entity.hna_aviation.su_su2"
+  },
+  "su_tb3": {
+    "sounds": [
+      "hna_aviation:su_tb3"
+    ],
+    "subtitle": "entity.hna_aviation.su_tb3"
+  },
+  "su_sb": {
+    "sounds": [
+      "hna_aviation:su_sb"
+    ],
+    "subtitle": "entity.hna_aviation.su_sb"
+  },
+  "su_db3": {
+    "sounds": [
+      "hna_aviation:su_db3"
+    ],
+    "subtitle": "entity.hna_aviation.su_db3"
+  },
+  "su_il4": {
+    "sounds": [
+      "hna_aviation:su_il4"
+    ],
+    "subtitle": "entity.hna_aviation.su_il4"
+  },
+  "su_pe2": {
+    "sounds": [
+      "hna_aviation:su_pe2"
+    ],
+    "subtitle": "entity.hna_aviation.su_pe2"
+  },
+  "su_pe8": {
+    "sounds": [
+      "hna_aviation:su_pe8"
+    ],
+    "subtitle": "entity.hna_aviation.su_pe8"
+  },
+  "su_tu2": {
+    "sounds": [
+      "hna_aviation:su_tu2"
+    ],
+    "subtitle": "entity.hna_aviation.su_tu2"
+  },
+  "su_tu4": {
+    "sounds": [
+      "hna_aviation:su_tu4"
+    ],
+    "subtitle": "entity.hna_aviation.su_tu4"
+  },
+  "su_li2": {
+    "sounds": [
+      "hna_aviation:su_li2"
+    ],
+    "subtitle": "entity.hna_aviation.su_li2"
+  },
+  "su_c47": {
+    "sounds": [
+      "hna_aviation:su_c47"
+    ],
+    "subtitle": "entity.hna_aviation.su_c47"
+  },
+  "su_il12": {
+    "sounds": [
+      "hna_aviation:su_il12"
+    ],
+    "subtitle": "entity.hna_aviation.su_il12"
+  },
+  "su_an2": {
+    "sounds": [
+      "hna_aviation:su_an2"
+    ],
+    "subtitle": "entity.hna_aviation.su_an2"
+  },
+  "su_il14": {
+    "sounds": [
+      "hna_aviation:su_il14"
+    ],
+    "subtitle": "entity.hna_aviation.su_il14"
+  },
+  "su_r5": {
+    "sounds": [
+      "hna_aviation:su_r5"
+    ],
+    "subtitle": "entity.hna_aviation.su_r5"
+  },
+  "su_po2": {
+    "sounds": [
+      "hna_aviation:su_po2"
+    ],
+    "subtitle": "entity.hna_aviation.su_po2"
+  },
+  "su_ut1": {
+    "sounds": [
+      "hna_aviation:su_ut1"
+    ],
+    "subtitle": "entity.hna_aviation.su_ut1"
+  },
+  "su_ut2": {
+    "sounds": [
+      "hna_aviation:su_ut2"
+    ],
+    "subtitle": "entity.hna_aviation.su_ut2"
+  },
+  "su_pe3": {
+    "sounds": [
+      "hna_aviation:su_pe3"
+    ],
+    "subtitle": "entity.hna_aviation.su_pe3"
+  },
+  "su_yak11": {
+    "sounds": [
+      "hna_aviation:su_yak11"
+    ],
+    "subtitle": "entity.hna_aviation.su_yak11"
+  },
+  "su_yak18": {
+    "sounds": [
+      "hna_aviation:su_yak18"
+    ],
+    "subtitle": "entity.hna_aviation.su_yak18"
+  },
+  "su_mbr2": {
+    "sounds": [
+      "hna_aviation:su_mbr2"
+    ],
+    "subtitle": "entity.hna_aviation.su_mbr2"
+  },
+  "su_be4": {
+    "sounds": [
+      "hna_aviation:su_be4"
+    ],
+    "subtitle": "entity.hna_aviation.su_be4"
+  },
+  "su_pby5": {
+    "sounds": [
+      "hna_aviation:su_pby5"
+    ],
+    "subtitle": "entity.hna_aviation.su_pby5"
+  },
+  "su_be6": {
+    "sounds": [
+      "hna_aviation:su_be6"
+    ],
+    "subtitle": "entity.hna_aviation.su_be6"
+  },
+  "su_mig9": {
+    "sounds": [
+      "hna_aviation:su_mig9"
+    ],
+    "subtitle": "entity.hna_aviation.su_mig9"
+  },
+  "su_su9_46": {
+    "sounds": [
+      "hna_aviation:su_su9_46"
+    ],
+    "subtitle": "entity.hna_aviation.su_su9_46"
+  },
+  "su_yak15": {
+    "sounds": [
+      "hna_aviation:su_yak15"
+    ],
+    "subtitle": "entity.hna_aviation.su_yak15"
+  },
+  "su_yak17": {
+    "sounds": [
+      "hna_aviation:su_yak17"
+    ],
+    "subtitle": "entity.hna_aviation.su_yak17"
+  },
+  "su_mig15": {
+    "sounds": [
+      "hna_aviation:su_mig15"
+    ],
+    "subtitle": "entity.hna_aviation.su_mig15"
+  },
+  "su_la15": {
+    "sounds": [
+      "hna_aviation:su_la15"
+    ],
+    "subtitle": "entity.hna_aviation.su_la15"
+  },
+  "su_yak23": {
+    "sounds": [
+      "hna_aviation:su_yak23"
+    ],
+    "subtitle": "entity.hna_aviation.su_yak23"
+  },
+  "su_mig15bis": {
+    "sounds": [
+      "hna_aviation:su_mig15bis"
+    ],
+    "subtitle": "entity.hna_aviation.su_mig15bis"
+  },
+  "su_il28": {
+    "sounds": [
+      "hna_aviation:su_il28"
+    ],
+    "subtitle": "entity.hna_aviation.su_il28"
   }
 }

@@ -13,8 +13,14 @@ with zipfile.ZipFile(root/f'build/libs/historical_nations_arsenal-{version}.jar'
     assert not any('/navaltest/' in f or 'PortChecks.class' in f for f in z.namelist())
     assert len(data('historical_nations_arsenal.refmap.json')['mappings'])>=3
     hulls=data('hna/naval/hulls.json')['hulls']
-    catalog=data('hna/content/germany/naval.json')['items']
-    assert len(hulls)==len(catalog)==32
+    german=data('hna/content/germany/naval.json')['items']
+    soviet=data('hna/content/soviet_union/naval.json')['items']
+    catalog=german+soviet
+    assert len(german)==32 and len(soviet)==61 and len(hulls)==len(catalog)
+    for i in soviet:
+        g=i['gameplay']; src=g['origin']
+        assert (src=='unfinished')==(g['production_status']=='prototype')==(g['subtab']=='experimental'),i['id']
+        assert (src in ('imported','leased','transferred'))==bool(g.get('origin_country'))==bool(g.get('imported')),i['id']
     assert {h['id']+'_kit' for h in hulls}=={i['id'] for i in catalog}
     lang=[data(assets+'lang/'+l+'.json') for l in ('en_us','tr_tr')]
     mounts=0
@@ -36,7 +42,7 @@ with zipfile.ZipFile(root/f'build/libs/historical_nations_arsenal-{version}.jar'
         for texture in ('naval/'+k,'item/'+k+'_kit'):
             assert z.read(assets+'textures/'+texture+'.png').startswith(b'\x89PNG')
         assert (root/f'art/blockbench/naval/{k}.bbmodel').is_file()
-        assert (root/f'docs/naval/naval_fleet_{k}.png').is_file()
+        assert (root/f'docs/naval/naval_fleet_{k}.png').is_file() or (root/f'docs/soviet/naval/{k}.jpg').is_file(),k
     for key,text in lang[0].items():
         if key.startswith(('naval.','vessel.')): assert lang[1].get(key) and text.count('%s')==lang[1][key].count('%s'),key
     assert {'hook','cable'}<=set(re.findall(r'^o (.+)$',read(assets+'models/naval/harbour_crane.obj'),re.M))

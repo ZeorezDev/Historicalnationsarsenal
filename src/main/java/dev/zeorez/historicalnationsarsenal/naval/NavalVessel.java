@@ -349,7 +349,7 @@ public class NavalVessel extends Entity {
         if (Math.abs(yawRate) < 1e-4) yawRate = 0;
 
         if (fuelOk && order != 0 && NavalConfig.server(NavalConfig.REQUIRE_FUEL, true)) {
-            double use = spec.burn() * (.15 + .85 * Math.abs(target) / Math.max(1e-4, order > 0 ? max : spec.reverseSpeed()));
+            double use = (engineerAboard() ? .9 : 1) * spec.burn() * (.15 + .85 * Math.abs(target) / Math.max(1e-4, order > 0 ? max : spec.reverseSpeed()));
             entityData.set(FUEL, (float) Math.max(0, fuel() - use * NavalConfig.server(NavalConfig.FUEL_USE, 1)));
         }
 
@@ -378,8 +378,20 @@ public class NavalVessel extends Entity {
         double nx = getX() + fwd.x * speed, nz = getZ() + fwd.z * speed, ny = getY() + vy;
         if (speed != 0 || yawRate != 0 || (spec.submarine() && !sinking && Math.abs(vy) > .0001)) {
             VesselPose next = new VesselPose(nx, ny, nz, Math.toRadians(nextYaw), 0, 0);
-            Blocker hit = blocked(level, next, speed);
-            if (hit != null) {
+            Icebreaking.Result ice = spec.icebreaker() > 0 && !sinking ? Icebreaking.open(level, this, next, speed) : Icebreaking.Result.CLEAR;
+            Blocker hit = ice == Icebreaking.Result.WORKING ? null : blocked(level, next, speed);
+            if (ice == Icebreaking.Result.WORKING || hit != null && hit.ice) {
+                // ice never damages the plating: an icebreaker leans on it until it gives way, any other ship simply stops
+                speed *= ice == Icebreaking.Result.WORKING ? .82 : 0;
+                yawRate = 0;
+                nextYaw = yawDeg;
+                nx = getX(); nz = getZ();
+                if (hit != null && order() != 0 && tickCount - lastIceNote > 100) {
+                    lastIceNote = tickCount;
+                    for (Entity e : getPassengers()) if (e instanceof ServerPlayer sp && seatKind(sp).equals("helm"))
+                        sp.displayClientMessage(Component.translatable("naval.historical_nations_arsenal." + (spec.icebreaker() > 0 ? "ice_held" : "ice_blocked")), true);
+                }
+            } else if (hit != null) {
                 double impact = Math.abs(speed);
                 if (impact > .05 && !sinking) {
                     float dmg = (float) (impact * spec.mass() * .08 * NavalConfig.server(NavalConfig.COLLISION_DAMAGE, 1));
@@ -410,6 +422,7 @@ public class NavalVessel extends Entity {
 
         if (tickCount % 10 == 0) setFlag(DOCKED, Math.abs(speed) < .01 && nearQuay(level));
         tickGuns(level);
+        tickEngineer();
         if (spec.submarine()) tickSubmarine(level);
         if (sinking && ++sinkTicks > 400) founder(level);
     }
@@ -420,11 +433,11 @@ public class NavalVessel extends Entity {
     public float netRender,netPrevious;
     public boolean powerWinch(){
         float cost=(float)(spec.burn()*1.5*NavalConfig.server(NavalConfig.FUEL_USE,1));
-        if(level().isClientSide || fuel()<cost || !specId().equals("de_trawler"))return false;
+        if(level().isClientSide || fuel()<cost || !spec.fishing())return false;
         entityData.set(FUEL,fuel()-cost);
         return true;
     }
-    private int lastCrewInput = -100;
+    private int lastCrewInput = -100, lastIceNote = -100;
     public boolean boardCrew(net.minecraft.world.entity.Mob npc,int station) {
         if(level().isClientSide || spec==null || station<0 || station>=spec.stations().size()
                 || seatTaken(station) || npc.isPassenger() || flag(SINKING))return false;
@@ -443,6 +456,30 @@ public class NavalVessel extends Entity {
         rudderInput=Mth.clamp(turn,-1,1);
         entityData.set(ORDER,Mth.clamp(step,MIN_TELEGRAPH,MAX_TELEGRAPH));
         setFlag(ANCHORED,step==0);
+    }
+    /** Surface ice here that stops an ordinary ship? */
+    public boolean frozen(BlockPos p) { return NavalConfig.server(NavalConfig.ICE_STOPS_SHIPS, true) && ice(p); }
+    public boolean ice(BlockPos p) { return Icebreaking.isIce(level().getBlockState(p)); }
+    private int crackAt;
+    void crackIce(ServerLevel level, Vec3 at) {
+        if (tickCount < crackAt) return;
+        crackAt = tickCount + 9 + random.nextInt(8);
+        level.playSound(null, at.x, at.y, at.z, NavalRegistry.sound("ice_crack"), SoundSource.NEUTRAL, 2.4f, .85f + random.nextFloat() * .3f);
+    }
+
+    /** An engineer at the engine post saves a tenth of the fuel and patches the hull from iron ingots in the hold. */
+    public boolean engineerAboard() {
+        for (Entity e : getPassengers()) if (seatKind(e).equals("engineer")) return true;
+        return false;
+    }
+    private void tickEngineer() {
+        if (tickCount % 100 != 0 || health() >= spec.health() || flag(SINKING) || Math.abs(speed()) > .02 || !engineerAboard()) return;
+        for (int i = 0; i < cargo.getContainerSize(); i++) if (cargo.getItem(i).is(Items.IRON_INGOT)) {
+            cargo.removeItem(i, 1);
+            entityData.set(HEALTH, (float) Math.min(spec.health(), health() + spec.health() * .05));
+            level().playSound(null, getX(), getY(), getZ(), SoundEvents.ANVIL_USE, SoundSource.NEUTRAL, .4f, 1.3f);
+            return;
+        }
     }
     private boolean hasCaptainAboard() {
         if(tickCount-lastCrewInput<=12 && getPassengers().stream().anyMatch(e->e instanceof net.minecraft.world.entity.Mob && seatKind(e).equals("helm")))return true;
@@ -463,6 +500,9 @@ public class NavalVessel extends Entity {
                 // continue up through a full water column to the real surface
                 int s = y;
                 while (s < y + 64 && level.getFluidState(p.setY(s + 1)).is(FluidTags.WATER)) s++;
+                int w = s;
+                while (s < w + 4 && Icebreaking.isIce(level.getBlockState(p.setY(s + 1)))) s++;   // ice formed over the water keeps the sea level
+                if (s > w) return s + 8 / 9.0;
                 p.setY(s);
                 return s + level.getFluidState(p).getHeight(level, p);
             }
@@ -470,7 +510,7 @@ public class NavalVessel extends Entity {
         return Double.NaN;
     }
 
-    private record Blocker(Vec3 at, NavalVessel other, boolean below) {}
+    private record Blocker(Vec3 at, NavalVessel other, boolean below, boolean ice) {}
 
     /** Samples the hull outline at keel, waterline and freeboard heights. Unloaded chunks count as solid. */
     private Blocker blocked(ServerLevel level, VesselPose next, double speed) {
@@ -478,6 +518,9 @@ public class NavalVessel extends Entity {
         double bowLen = Math.min(spec.beam() * 1.6, spec.length() * .3);
         double[] heights = spec.submarine() ? new double[]{-spec.draft()+.04, -.6, .3, 1.2}
                                             : new double[]{-spec.draft()+.35, .3, 1.2};
+        boolean iceStops = spec.icebreaker() > 0 || NavalConfig.server(NavalConfig.ICE_STOPS_SHIPS, true);
+        // compared with a level pose like the next one: pitch from the swell must not count as already being in the ice
+        VesselPose here = new VesselPose(getX(), getY(), getZ(), Math.toRadians(entityData.get(YAW)), 0, 0);
         BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos();
         int n = Math.max(2, (int) Math.ceil(spec.length() / .9));
         for (int i = 0; i <= n; i++) {
@@ -487,13 +530,23 @@ public class NavalVessel extends Entity {
                 for (int hi = 0; hi < heights.length; hi++) {
                     Vec3 at = next.toWorld(side * (w - .15), heights[hi], t);
                     p.set(Mth.floor(at.x), Mth.floor(at.y), Mth.floor(at.z));
-                    if (!level.isLoaded(p)) return new Blocker(at, null, false);
+                    if (!level.isLoaded(p)) return new Blocker(at, null, false, false);
                     BlockState st = level.getBlockState(p);
+                    if (hi == 1 && iceStops && !Icebreaking.isIce(st)) {              // the ice sheet lies one block under this sample
+                        p.move(0, -1, 0);
+                        BlockState low = level.getBlockState(p);
+                        if (Icebreaking.isIce(low)) st = low; else p.move(0, 1, 0);
+                    }
+                    if (Icebreaking.isIce(st)) {
+                        // a hull that is already frozen in keeps the ice it overlaps
+                        if (Icebreaking.isIce(level.getBlockState(BlockPos.containing(here.toWorld(side * (w - .15), p.getY() + .5 - getY(), t))))) continue;
+                        return new Blocker(at, null, false, true);
+                    }
                     if (!st.getCollisionShape(level, p).isEmpty() && st.getFluidState().isEmpty()) {
                         // an old position that is already overlapping must not trap the ship: only new contact counts
                         Vec3 now = pose().toWorld(side * (w - .15), heights[hi], t);
                         if (p.equals(BlockPos.containing(now)) && Math.abs(speed) < .02) continue;
-                        return new Blocker(at, null, hi == 0);
+                        return new Blocker(at, null, hi == 0, false);
                     }
                 }
             }
@@ -501,7 +554,7 @@ public class NavalVessel extends Entity {
         for (NavalVessel o : DeckPhysics.vessels(level)) {
             if (o == this || o.spec == null || o.isRemoved()) continue;
             if (o.position().distanceToSqr(next.x, o.getY(), next.z) > Math.pow(spec.halfDiagonal() + o.spec.halfDiagonal(), 2)) continue;
-            if (overlaps(next, spec, o.pose(), o.spec) && !overlaps(pose(), spec, o.pose(), o.spec)) return new Blocker(o.position(), o, false);
+            if (overlaps(next, spec, o.pose(), o.spec) && !overlaps(pose(), spec, o.pose(), o.spec)) return new Blocker(o.position(), o, false, false);
         }
         return null;
     }
@@ -823,6 +876,10 @@ public class NavalVessel extends Entity {
         if (g < 0 || flag(SINKING) || gunReloadLeft(g) > 0 || !NavalGunnery.canFire(p, this)) return;
         ServerLevel level = (ServerLevel) level();
         HullSpec.Gun gun = spec.guns().get(g);
+        if (gun.masked(gunBearing[g])) {
+            p.displayClientMessage(Component.translatable("naval.historical_nations_arsenal.gun_masked"), true);
+            return;
+        }
         NavalGunnery.Kind k = NavalGunnery.Kind.of(gun.kind());
         VesselPose pose = pose();
         double spread = switch (k) { case HEAVY -> .0035; case MEDIUM -> .005; case SECONDARY -> .007; case LIGHT -> .012; };

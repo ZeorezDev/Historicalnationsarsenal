@@ -1,0 +1,799 @@
+{
+ "definitions": [
+  {
+   "subName": "",
+   "name": "Aveling-Barford diesel road roller",
+   "extraMaterialLists": [
+    []
+   ]
+  }
+ ],
+ "general": {
+  "description": "Three-roll road roller with canopy and water tank. It rolls coarse dirt and gravel into a firm path. Switch on 'roll' to compact dirt and gravel into a path while driving.",
+  "materialLists": [
+   [
+    "historical_nations_arsenal:gb_aveling_roller:0:1"
+   ]
+  ],
+  "stackSize": 1,
+  "health": 170
+ },
+ "motorized": {
+  "emptyMass": 8100,
+  "climbSpeed": 0.09,
+  "brakingFactor": 1.4,
+  "hasRunningLights": true,
+  "axleRatio": 17.65,
+  "fuelCapacity": 60000,
+  "defaultFuelQty": 0,
+  "hasHeadlights": true,
+  "steeringForceFactor": 0.5,
+  "dragCoefficient": 2.6,
+  "isRearWheelDrive": true,
+  "hasOpenTop": true,
+  "crashSpeedMin": 22,
+  "crashSpeedMax": 70,
+  "crashSpeedDestroyed": 1000
+ },
+ "parts": [
+  {
+   "pos": [
+    0.305,
+    0.52,
+    1.36
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_roll_front",
+   "minValue": 0.936,
+   "maxValue": 1.144,
+   "turnsWithSteer": true,
+   "animations": [
+    {
+     "animationType": "rotation",
+     "variable": "rudder",
+     "axis": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "centerPoint": [
+      0.0,
+      1.16,
+      1.36
+     ]
+    }
+   ]
+  },
+  {
+   "pos": [
+    -0.305,
+    0.52,
+    1.36
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_roll_front",
+   "minValue": 0.936,
+   "maxValue": 1.144,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "turnsWithSteer": true,
+   "animations": [
+    {
+     "animationType": "rotation",
+     "variable": "rudder",
+     "axis": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "centerPoint": [
+      0.0,
+      1.16,
+      1.36
+     ]
+    }
+   ]
+  },
+  {
+   "pos": [
+    0.68,
+    0.66,
+    -1.1
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_roll_rear",
+   "minValue": 1.188,
+   "maxValue": 1.452
+  },
+  {
+   "pos": [
+    -0.68,
+    0.66,
+    -1.1
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_roll_rear",
+   "minValue": 1.188,
+   "maxValue": 1.452,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true
+  },
+  {
+   "pos": [
+    0.0,
+    1.2,
+    0.1
+   ],
+   "types": [
+    "engine_car"
+   ],
+   "defaultPart": "hna_gb:gb_engine_roller",
+   "minValue": 0.42,
+   "maxValue": 1.19,
+   "linkedParts": [
+    3,
+    4
+   ]
+  },
+  {
+   "pos": [
+    -0.12,
+    1.55,
+    -1.2
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat",
+   "isPermanent": true,
+   "dismountPos": [
+    -1.75,
+    0.3,
+    -1.2
+   ],
+   "isController": true
+  },
+  {
+   "pos": [
+    0.0,
+    1.22,
+    -1.2
+   ],
+   "types": [
+    "interactable_crate"
+   ],
+   "defaultPart": "hna_gb:gb_storage_toolbox",
+   "isPermanent": true,
+   "minValue": 0,
+   "maxValue": 64
+  },
+  {
+   "pos": [
+    0.0,
+    1.22,
+    -1.74
+   ],
+   "types": [
+    "interactable_barrel"
+   ],
+   "defaultPart": "hna_gb:gb_barrel_water",
+   "isPermanent": true,
+   "minValue": 0,
+   "maxValue": 256
+  }
+ ],
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "entity",
+    "attack",
+    "click"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.0,
+      1.2,
+      -0.2
+     ],
+     "width": 1.0,
+     "height": 1.3
+    },
+    {
+     "pos": [
+      0.0,
+      1.2,
+      0.6
+     ],
+     "width": 1.0,
+     "height": 1.3
+    },
+    {
+     "pos": [
+      0.0,
+      1.0,
+      1.4
+     ],
+     "width": 0.9,
+     "height": 1.1
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "entity",
+    "attack"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.0,
+      1.2,
+      -1.1
+     ],
+     "width": 1.0,
+     "height": 1.3
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.0,
+      1.45,
+      -0.2
+     ],
+     "width": 1.0,
+     "height": 0.8
+    },
+    {
+     "pos": [
+      0.0,
+      1.45,
+      0.6
+     ],
+     "width": 1.0,
+     "height": 0.8
+    },
+    {
+     "pos": [
+      0.0,
+      1.3,
+      1.4
+     ],
+     "width": 0.9,
+     "height": 0.5
+    },
+    {
+     "pos": [
+      0.0,
+      1.45,
+      -1.1
+     ],
+     "width": 1.0,
+     "height": 0.8
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "animatedObjects": [
+   {
+    "objectName": "body",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_heave",
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_pitch",
+      "axis": [
+       0.3,
+       0.0,
+       0.0
+      ],
+      "centerPoint": [
+       0.0,
+       0.45,
+       0.0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_roll",
+      "axis": [
+       0.0,
+       0.0,
+       0.25
+      ],
+      "centerPoint": [
+       0.0,
+       0.45,
+       0.0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$front_fork",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "rudder",
+      "axis": [
+       0.0,
+       -1.0,
+       0.0
+      ],
+      "centerPoint": [
+       0.0,
+       1.16,
+       1.36
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&headlight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&headlight_r",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "$steering_wheel",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "rudder",
+      "axis": [
+       0.0,
+       -4.5963,
+       3.8567
+      ],
+      "centerPoint": [
+       -0.12,
+       1.76,
+       -0.68
+      ]
+     }
+    ],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&taillight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&brakelight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&taillight_r",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&brakelight_r",
+    "animations": [],
+    "applyAfter": "body"
+   }
+  ],
+  "lightObjects": [
+   {
+    "objectName": "&headlight_l",
+    "color": "#ffeebb",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       0.47,
+       1.4,
+       0.78
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 12.0
+     }
+    ]
+   },
+   {
+    "objectName": "&headlight_r",
+    "color": "#ffeebb",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       -0.47,
+       1.4,
+       0.78
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 12.0
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_l",
+    "color": "#b82018",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&brakelight_l",
+    "color": "#ff2a1a",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "brake",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "clampMin": 0.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_r",
+    "color": "#b82018",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&brakelight_r",
+    "color": "#ff2a1a",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "brake",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "clampMin": 0.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ],
+  "sounds": [
+   {
+    "name": "hna_gb:tracks",
+    "looping": true,
+    "maxDistance": 32,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_road",
+      "clampMin": 0.03,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_road",
+      "axis": [
+       0,
+       0.6,
+       0
+      ],
+      "offset": 0
+     }
+    ],
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_road",
+      "axis": [
+       0,
+       0.5,
+       0
+      ],
+      "offset": 0.45
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:wet",
+    "looping": true,
+    "maxDistance": 28,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_wet",
+      "clampMin": 0.03,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_wet",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "offset": 0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:spring",
+    "maxDistance": 20,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_bump",
+      "clampMin": 0.5,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "tick",
+      "axis": [
+       0,
+       0,
+       0.0001
+      ],
+      "offset": 0.7,
+      "clampMin": 0.7,
+      "clampMax": 0.7
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:horn_tractor",
+    "looping": true,
+    "maxDistance": 96,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "horn",
+      "clampMin": 1.0,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "horn",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "offset": 0
+     }
+    ]
+   }
+  ],
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     -0.22,
+     2.94,
+     0.1
+    ],
+    "initialVelocity": [
+     0,
+     0.16,
+     0
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.16,
+    "toScale": 0.48,
+    "transparency": 0.34,
+    "toTransparency": 0.01,
+    "duration": 22,
+    "quantity": 1,
+    "color": "#5a5a58",
+    "toColor": "#9a9a98",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0,
+      "clampMax": 0.3
+     },
+     {
+      "animationType": "visibility",
+      "variable": "7_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "type": "smoke",
+    "pos": [
+     -0.22,
+     2.94,
+     0.1
+    ],
+    "initialVelocity": [
+     0,
+     0.16,
+     0
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.24,
+    "toScale": 0.72,
+    "transparency": 0.55,
+    "toTransparency": 0.01,
+    "duration": 28,
+    "quantity": 1,
+    "color": "#262624",
+    "toColor": "#9a9a98",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0.3,
+      "clampMax": 1
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ],
+  "customVariables": [
+   "roll"
+  ]
+ },
+ "connectionGroups": [
+  {
+   "groupName": "Tow hitch",
+   "isHitch": true,
+   "canInitiateConnections": true,
+   "connections": [
+    {
+     "type": "tow",
+     "pos": [
+      0.0,
+      0.81,
+      -1.81
+     ],
+     "distance": 2.5
+    }
+   ]
+  },
+  {
+   "groupName": "Front towing eye",
+   "isHookup": true,
+   "connections": [
+    {
+     "type": "hna_recovery",
+     "pos": [
+      0.0,
+      0.55,
+      1.9
+     ],
+     "distance": 4.0
+    }
+   ]
+  }
+ ]
+}

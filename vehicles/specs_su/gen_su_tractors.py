@@ -80,7 +80,8 @@ def build_wheeled(tid, C):
     sw = [0.0, seat[1] + 0.34, RA + 0.10]
     S.cabin_cam = [[0.0, seat[1] + 0.95, RA - 0.90], [0.0, hy, FA]]
 
-    S.group("$steering_wheel", [sw[0], sw[1], sw[2]], [55, 0, 0])
+    tilt = 75 if TRI else 55                # the wheel of the Farmall pattern stands almost upright on its long shaft
+    S.group("$steering_wheel", [sw[0], sw[1], sw[2]], [-tilt, 0, 0])
     hl = [("l", hw + 0.10, C["rad_h"] - 0.30, FRONT - 0.05), ("r", -(hw + 0.10), C["rad_h"] - 0.30, FRONT - 0.05)]
     for s, x, y, z in hl:
         S.group(f"&headlight_{s}", [x, y, z])
@@ -162,17 +163,15 @@ def build_wheeled(tid, C):
     b("carburettor", -0.32, -0.24, fy1 - 0.04, fy1 + 0.10, zd + 0.30, zd + 0.46)
     S.ribs("hood_louvre", hw, hw + 0.01, fy1 + 0.04, hy - 0.04, zd + 0.10, zr - 0.10, 6, axis="z", mirror=True)
     # steering: column from the dash to the steering box over the front axle
-    zc0 = sw[2] + 0.06
     if TRI:
-        L = math.hypot(FA - zc0, (sw[1] - 0.05) - (hy + 0.06))
-        ang = math.degrees(math.atan2((sw[1] - 0.05) - (hy + 0.06), FA - zc0))
-        b("steering_shaft", -0.02, 0.02, (sw[1] + hy) / 2 - 0.02, (sw[1] + hy) / 2 + 0.02,
-          (FA + zc0) / 2 - L / 2, (FA + zc0) / 2 + L / 2, rot=[ang, 0, 0], origin=[0, (sw[1] + hy) / 2, (FA + zc0) / 2])
+        L = math.hypot(FA - sw[2], sw[1] - (hy + 0.06))
+        ang = math.degrees(math.atan2(sw[1] - (hy + 0.06), FA - sw[2]))
+        b("steering_shaft", -0.02, 0.02, sw[1] - 0.02, sw[1] + 0.02, sw[2], sw[2] + L, rot=[ang, 0, 0], origin=sw)
         b("steering_gearbox", -0.08, 0.08, hy - 0.04, hy + 0.10, FA - 0.10, FA + 0.06)
         b("shaft_support", -0.03, 0.03, hy, hy + 0.24, zd + 0.30, zd + 0.36)
     else:
-        b("steering_column", 0.0 - 0.025, 0.025, hy - 0.10, sw[1], sw[2] - 0.02, sw[2] + 0.30,
-          rot=[-55, 0, 0], origin=[0, (hy + sw[1]) / 2 - 0.05, sw[2] + 0.14])
+        b("steering_column", -0.025, 0.025, sw[1] - 0.025, sw[1] + 0.025, sw[2], sw[2] + 0.42,
+          rot=[90 - tilt, 0, 0], origin=sw)
         b("steering_rod_l", 0.18, 0.22, fy0 + 0.04, fy0 + 0.08, zd, FA - 0.04, mirror=False)
         b("steering_box", 0.14, 0.26, fy0 + 0.02, fy1, zd + 0.02, zd + 0.16)
     S.cylinder("steering_rim", sw, 0.21, 0.03, "y", 16, "$steering_wheel", inner=0.185)
@@ -199,7 +198,7 @@ def build_wheeled(tid, C):
         crates=[dict(pos=[-(fx0 - 0.17), py + 0.10, REAR + 0.27], part="su_storage_agri")], barrels=[],
         engine=[0, (fy0 + hy) / 2, round((zd + zr) / 2, 3)], exhaust=[-0.12, round(hy + 0.70, 3), round(zr - 0.26, 3)],
         exhaust_up=True, hitch=[0, rr - 0.30, round(REAR + 0.06, 3)],
-        steering=dict(center=sw, tilt=55, axis_y=True), doors=[],
+        steering=dict(center=sw, tilt=tilt, axis_y=True), doors=[],
         headlights=[[s, x, y, z] for s, x, y, z in hl],
         body=[[0, 0.95, round((zd + FRONT) / 2, 3), 2 * hw + 0.2, 1.0], [0, 1.0, round(RA - 0.20, 3), 2 * fx0, 1.1]],
         size=[round(FRONT - REAR, 3), round(2 * (tr + 0.15), 3), round(max(hy + 0.70, sw[1] + 0.1), 3)],
@@ -251,7 +250,7 @@ def build_crawler(tid, C):
         S.group(f"$track_{s}", [x, yt, 0])
         S.group(f"$lower_{s}", [x, 0, 0])
     if COMMUNAR:
-        S.group("$steering_wheel", [0.0, swh, zd - 0.30], [50, 0, 0])
+        S.group("$steering_wheel", [0.0, swh, zd - 0.30], [-50, 0, 0])
     hl = [("l", bw + 0.08, by - 0.30, FRONT - 0.04), ("r", -(bw + 0.08), by - 0.30, FRONT - 0.04)]
     for s_, x_, y_, z_ in hl:
         S.group(f"&headlight_{s_}", [x_, y_, z_])
@@ -424,7 +423,8 @@ def build_crawler(tid, C):
         S.cylinder("steering_hub", sw_, 0.045, 0.05, "y", 10, "$steering_wheel")
         b("steering_spoke", sw_[0] - 0.18, sw_[0] + 0.18, sw_[1] - 0.012, sw_[1] + 0.012, sw_[2] - 0.012,
           sw_[2] + 0.012, parent="$steering_wheel")
-        b("steering_column", sw_[0] - 0.025, sw_[0] + 0.025, ft, sw_[1] - 0.02, sw_[2] - 0.025, sw_[2] + 0.025)
+        b("steering_column", -0.025, 0.025, sw_[1] - 0.025, sw_[1] + 0.025, sw_[2], sw_[2] + 0.80,
+          rot=[40, 0, 0], origin=sw_)
         steer = dict(center=sw_, tilt=50, axis_y=True)
     else:
         # steering clutch levers: each pivots at the floor and swings back when that track is braked

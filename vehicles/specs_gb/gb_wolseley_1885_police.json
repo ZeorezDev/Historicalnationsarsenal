@@ -1,0 +1,249 @@
+{
+ "id": "gb_wolseley_1885_police",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$door_fl",
+  "$window_door_fl",
+  "$door_rl",
+  "$window_door_rl",
+  "window",
+  "$door_fr",
+  "$window_door_fr",
+  "$door_rr",
+  "$window_door_rr",
+  "$steering_wheel",
+  "&headlight_l",
+  "&taillight_l",
+  "&brakelight_l",
+  "&headlight_r",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "exhaust": [
+   0.22,
+   0.29,
+   -2.463
+  ],
+  "doors": [
+   {
+    "obj": "$door_fl",
+    "hinge": [
+     0.704,
+     0.33,
+     0.172
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_rl",
+    "hinge": [
+     0.704,
+     0.33,
+     -0.608
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_fr",
+    "hinge": [
+     -0.704,
+     0.33,
+     0.172
+    ],
+    "sign": -1
+   },
+   {
+    "obj": "$door_rr",
+    "hinge": [
+     -0.704,
+     0.33,
+     -0.608
+    ],
+    "sign": -1
+   }
+  ],
+  "steering": {
+   "center": [
+    -0.35,
+    1.005,
+    -0.073
+   ],
+   "tilt": 38
+  },
+  "seats": [
+   {
+    "pos": [
+     -0.35,
+     0.705,
+     -0.523
+    ],
+    "controller": true,
+    "dismount": [
+     -1.6,
+     0.3,
+     -0.523
+    ],
+    "scale": 0.72
+   },
+   {
+    "pos": [
+     0.35,
+     0.705,
+     -0.523
+    ],
+    "controller": false,
+    "dismount": [
+     1.6,
+     0.3,
+     -0.523
+    ],
+    "scale": 0.72
+   },
+   {
+    "pos": [
+     0.322,
+     0.735,
+     -1.437
+    ],
+    "controller": false,
+    "dismount": [
+     1.6,
+     0.3,
+     -1.437
+    ],
+    "scale": 0.72
+   },
+   {
+    "pos": [
+     -0.322,
+     0.735,
+     -1.437
+    ],
+    "controller": false,
+    "dismount": [
+     -1.6,
+     0.3,
+     -1.437
+    ],
+    "scale": 0.72
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     0,
+     0.755,
+     -2.003
+    ],
+    "part": "boot"
+   }
+  ],
+  "headlights": [
+   [
+    "l",
+    0.4441,
+    0.876,
+    1.527
+   ],
+   [
+    "r",
+    -0.4441,
+    0.876,
+    1.527
+   ]
+  ],
+  "siren": [
+   0,
+   1.768,
+   -0.247
+  ],
+  "kind": "car",
+  "wheel": "gb_wheel_large16",
+  "wheels": [
+   {
+    "pos": [
+     0.74,
+     0.36,
+     1.327
+    ],
+    "steer": true,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.74,
+     0.36,
+     1.327
+    ],
+    "steer": true,
+    "mirror": true
+   },
+   {
+    "pos": [
+     0.74,
+     0.36,
+     -1.327
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.74,
+     0.36,
+     -1.327
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "engine": [
+   0,
+   0.65,
+   1.077
+  ],
+  "barrels": [],
+  "body": [
+   [
+    0,
+    0.72,
+    -1.883,
+    1.564,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    -0.443,
+    1.564,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    0.997,
+    1.564,
+    0.85
+   ],
+   [
+    0,
+    1.33,
+    -1.019,
+    1.19,
+    0.6
+   ]
+  ],
+  "closed": [
+   0,
+   1.19,
+   -0.523
+  ],
+  "size": [
+   4.425,
+   1.719,
+   1.798
+  ]
+ }
+}

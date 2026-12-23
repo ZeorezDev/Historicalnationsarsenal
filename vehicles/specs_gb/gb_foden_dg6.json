@@ -1,0 +1,285 @@
+{
+ "id": "gb_foden_dg6",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$door_fl",
+  "$window_door_fl",
+  "$door_fr",
+  "$window_door_fr",
+  "window",
+  "&headlight_l",
+  "&headlight_r",
+  "$steering_wheel",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "crates": [
+   {
+    "pos": [
+     0,
+     1.64,
+     -3.94
+    ],
+    "part": "truck"
+   },
+   {
+    "pos": [
+     0,
+     1.64,
+     -2.64
+    ],
+    "part": "truck"
+   }
+  ],
+  "barrels": [],
+  "seats": [
+   {
+    "pos": [
+     -0.6425,
+     1.5,
+     2.6
+    ],
+    "controller": true,
+    "dismount": [
+     -1.895,
+     0.3,
+     2.6
+    ],
+    "scale": 0.742
+   },
+   {
+    "pos": [
+     0.6425,
+     1.5,
+     2.6
+    ],
+    "controller": false,
+    "dismount": [
+     1.895,
+     0.3,
+     2.6
+    ],
+    "scale": 0.742
+   }
+  ],
+  "exhaust": [
+   0.935,
+   0.65,
+   -0.36
+  ],
+  "doors": [
+   {
+    "obj": "$door_fl",
+    "hinge": [
+     1.084,
+     0.91,
+     3.28
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_fr",
+    "hinge": [
+     -1.084,
+     0.91,
+     3.28
+    ],
+    "sign": -1
+   }
+  ],
+  "headlights": [
+   [
+    "l",
+    0.74,
+    1.0208,
+    3.5539
+   ],
+   [
+    "r",
+    -0.74,
+    1.0208,
+    3.5539
+   ]
+  ],
+  "steering": {
+   "center": [
+    -0.5616,
+    1.78,
+    3.04
+   ],
+   "tilt": 60
+  },
+  "closed": [
+   0,
+   1.98,
+   2.64
+  ],
+  "hitch": [
+   0,
+   0.77,
+   -4.76
+  ],
+  "kind": "truck",
+  "wheel": "gb_wheel_heavy20_civ",
+  "wheels": [
+   {
+    "pos": [
+     0.92,
+     0.53,
+     2.44
+    ],
+    "steer": true,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.92,
+     0.53,
+     2.44
+    ],
+    "steer": true,
+    "mirror": true
+   },
+   {
+    "pos": [
+     0.85,
+     0.53,
+     -1.76
+    ],
+    "steer": false,
+    "mirror": false,
+    "part": "gb_wheel_heavy20_civ_dual"
+   },
+   {
+    "pos": [
+     -0.85,
+     0.53,
+     -1.76
+    ],
+    "steer": false,
+    "mirror": true,
+    "part": "gb_wheel_heavy20_civ_dual"
+   },
+   {
+    "pos": [
+     0.85,
+     0.53,
+     -3.12
+    ],
+    "steer": false,
+    "mirror": false,
+    "part": "gb_wheel_heavy20_civ_dual"
+   },
+   {
+    "pos": [
+     -0.85,
+     0.53,
+     -3.12
+    ],
+    "steer": false,
+    "mirror": true,
+    "part": "gb_wheel_heavy20_civ_dual"
+   }
+  ],
+  "engine": [
+   0,
+   1.12,
+   2.34
+  ],
+  "body": [
+   [
+    0.55,
+    1.265,
+    -4.24,
+    1.1,
+    0.99
+   ],
+   [
+    -0.55,
+    1.265,
+    -4.24,
+    1.1,
+    0.99
+   ],
+   [
+    0.55,
+    1.265,
+    -2.826,
+    1.1,
+    0.99
+   ],
+   [
+    -0.55,
+    1.265,
+    -2.826,
+    1.1,
+    0.99
+   ],
+   [
+    0.55,
+    1.265,
+    -1.412,
+    1.1,
+    0.99
+   ],
+   [
+    -0.55,
+    1.265,
+    -1.412,
+    1.1,
+    0.99
+   ],
+   [
+    0.55,
+    1.265,
+    0.002,
+    1.1,
+    0.99
+   ],
+   [
+    -0.55,
+    1.265,
+    0.002,
+    1.1,
+    0.99
+   ],
+   [
+    0.55,
+    1.265,
+    1.416,
+    1.1,
+    0.99
+   ],
+   [
+    -0.55,
+    1.265,
+    1.416,
+    1.1,
+    0.99
+   ],
+   [
+    0.55,
+    1.565,
+    2.83,
+    1.1,
+    1.59
+   ],
+   [
+    -0.55,
+    1.565,
+    2.83,
+    1.1,
+    1.59
+   ]
+  ],
+  "size": [
+   8.326,
+   2.689,
+   2.52
+  ]
+ }
+}

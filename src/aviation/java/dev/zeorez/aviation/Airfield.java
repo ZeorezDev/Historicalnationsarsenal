@@ -4,6 +4,7 @@ import dev.zeorez.historicalnationsarsenal.compat.hnc.HncBridge;
 import net.minecraft.core.*;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.*;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.world.*;
 import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.Blocks;
@@ -14,7 +15,7 @@ import net.minecraftforge.eventbus.api.*;
 import net.minecraftforge.fml.common.Mod;
 import java.util.Comparator;
 
-/** Physical apron with a clear runway in any cardinal direction. No polling or chunk loading. */
+/** Physical apron or seaplane dock with a clear 36-block land or water runway. No polling or chunk loading. */
 @Mod.EventBusSubscriber(modid=Aviation.ID)
 public final class Airfield {
     static boolean permitted(ServerPlayer p,BlockPos b){
@@ -31,13 +32,28 @@ public final class Airfield {
         }
         return true;
     }
+    static boolean waterStrip(ServerPlayer p,BlockPos c,Direction facing){
+        var w=p.serverLevel();
+        for(int i=0;i<36;i++) for(int j=-3;j<=3;j++){
+            var b=c.relative(facing,i).relative(facing.getClockWise(),j);
+            if(!permitted(p,b) || !w.getFluidState(b).is(FluidTags.WATER) || !w.getFluidState(b.below()).is(FluidTags.WATER))
+                return false;
+            for(int y=1;y<=4;y++) if(!w.getBlockState(b.above(y)).isAir()) return false;
+        }
+        return true;
+    }
     static boolean service(ServerPlayer p,BlockPos b,BarrelBlockEntity barrel,Aviation.Storch plane) {
         var w=p.serverLevel();
         if(!p.mayBuild() || p.isSpectator() || !barrel.stillValid(p) || !barrel.canOpen(p)
                 || !Aviation.mayFly(p,plane) || !permitted(p,b) || !permitted(p,b.below()) || !permitted(p,plane.blockPosition())
-                || !plane.onGround() || plane.getEnginePower()>.03 || plane.getDeltaMovement().horizontalDistance()>.05) return false;
+                || !plane.parkedSurface() || plane.getEnginePower()>.04 || plane.getDeltaMovement().horizontalDistance()>.06) return false;
         boolean ready=false;
-        for(var dir:Direction.Plane.HORIZONTAL) if(strip(p,b.below().relative(dir,2),dir)){ready=true;break;}
+        for(var dir:Direction.Plane.HORIZONTAL) {
+            if(strip(p,b.below().relative(dir,2),dir)
+                    || plane.frame().seaplane() && (waterStrip(p,b.below().relative(dir,2),dir) || waterStrip(p,b.below(2).relative(dir,2),dir))){
+                ready=true;break;
+            }
+        }
         if(!ready) return false;
         var base=w.getBlockState(b.below());
         boolean repair=base.is(Blocks.ANVIL), fuel=base.is(Blocks.BLAST_FURNACE);
@@ -71,7 +87,8 @@ public final class Airfield {
         e.setCancellationResult(InteractionResult.SUCCESS);
         e.setCanceled(true);
         if(e.getEntity() instanceof ServerPlayer p){
-            boolean ok=p.serverLevel().getEntitiesOfClass(Aviation.Storch.class,new AABB(b).inflate(12,4,12))
+            double radius=18;
+            boolean ok=p.serverLevel().getEntitiesOfClass(Aviation.Storch.class,new AABB(b).inflate(radius,6,radius))
                     .stream().min(Comparator.comparingDouble(v->v.distanceToSqr(p))).filter(v->service(p,b,barrel,v)).isPresent();
             p.displayClientMessage(Component.translatable(ok?"hna.flight.service":"hna.flight.service_missing"),true);
         }

@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Fuel tank (160 B)",
+  "description": "Bulk petrol or diesel. Refuels vehicles standing beside it.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "create:fluid_tank:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_barrel",
+  "width": 1.2,
+  "height": 0.9
+ },
+ "interactable": {
+  "interactionType": "barrel",
+  "inventoryUnits": 16.0
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Luggage boot",
+  "description": "Boot of a saloon car.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 0.6,
+  "height": 0.4
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 1
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

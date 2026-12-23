@@ -1,0 +1,254 @@
+Phase III · Forge integrated-server results · 22 December 2026
+Each section contains selected entries from the corresponding local run. The full logs remain in build/su_armor.
+
+Release and pack validation
+Validated 349 unique industrial recipes
+Technology checks passed for 369 definitions and license lifecycle
+  definitions: 406 (item-backed: 369)
+  lang keys:   en_us=1365 tr_tr=1365
+BUILD SUCCESSFUL in 58s
+Verified 47 Soviet armour models and 96 Soviet MTS entries. {'elements': 27355, 'seats': 216, 'light': 11, 'medium': 9, 'heavy': 9, 'spg': 8, 'cars': 6, 'experimental': 4}
+Unconnected groups: {}
+
+Gallery placement
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t26 at BlockPos{x=-36, y=-61, z=-42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_bt5 at BlockPos{x=-24, y=-61, z=-42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_bt7 at BlockPos{x=-12, y=-61, z=-42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_bt7m at BlockPos{x=0, y=-61, z=-42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t37a at BlockPos{x=12, y=-61, z=-42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t38 at BlockPos{x=24, y=-61, z=-42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t40 at BlockPos{x=36, y=-61, z=-42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t50 at BlockPos{x=-36, y=-61, z=-28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t60 at BlockPos{x=-24, y=-61, z=-28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t70 at BlockPos{x=-12, y=-61, z=-28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t80 at BlockPos{x=0, y=-61, z=-28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t28 at BlockPos{x=12, y=-61, z=-28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t34_40 at BlockPos{x=24, y=-61, z=-28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t34_41 at BlockPos{x=36, y=-61, z=-28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t34_42 at BlockPos{x=-36, y=-61, z=-14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t34_43 at BlockPos{x=-24, y=-61, z=-14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t34_85 at BlockPos{x=-12, y=-61, z=-14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t44 at BlockPos{x=0, y=-61, z=-14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t54_47 at BlockPos{x=12, y=-61, z=-14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t54_49 at BlockPos{x=24, y=-61, z=-14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t35 at BlockPos{x=36, y=-61, z=-14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_kv1 at BlockPos{x=-36, y=-61, z=0} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_kv1s at BlockPos{x=-24, y=-61, z=0} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_kv2 at BlockPos{x=-12, y=-61, z=0} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_kv85 at BlockPos{x=0, y=-61, z=0} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_is1 at BlockPos{x=12, y=-61, z=0} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_is2 at BlockPos{x=24, y=-61, z=0} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_is3 at BlockPos{x=36, y=-61, z=0} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_is4 at BlockPos{x=-36, y=-61, z=14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_su76 at BlockPos{x=-24, y=-61, z=14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_su76m at BlockPos{x=-12, y=-61, z=14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_su85 at BlockPos{x=0, y=-61, z=14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_su100 at BlockPos{x=12, y=-61, z=14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_su122 at BlockPos{x=24, y=-61, z=14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_su152 at BlockPos{x=36, y=-61, z=14} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_isu122 at BlockPos{x=-36, y=-61, z=28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_isu152 at BlockPos{x=-24, y=-61, z=28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_ba6 at BlockPos{x=-12, y=-61, z=28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_ba10 at BlockPos{x=0, y=-61, z=28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_ba20 at BlockPos{x=12, y=-61, z=28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_ba64 at BlockPos{x=24, y=-61, z=28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_btr40 at BlockPos{x=36, y=-61, z=28} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_btr152 at BlockPos{x=-36, y=-61, z=42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_smk at BlockPos{x=-24, y=-61, z=42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t100 at BlockPos{x=-12, y=-61, z=42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_t43 at BlockPos{x=0, y=-61, z=42} yaw 0.0 -> SUCCESS
+[13:24:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA vehicle test] placed mts:hna_su.su_is7 at BlockPos{x=12, y=-61, z=42} yaw 0.0 -> SUCCESS
+
+Reload, roles, ownership, inventory tabs, firing and cooldown
+[13:33:53] [modloading-worker-0/ERROR] [mts/]: MTSERROR: Welcome to MTS VERSION: 23.0.0
+[13:34:10] [Server thread/ERROR] [mts/]: MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+[13:34:10] [Server thread/ERROR] [mts/]: MTSERROR: Cannot invoke "minecrafttransportsimulator.items.components.IItemEntityProvider$IItemEntityFactory.restoreEntityFromData(minecrafttransportsimulator.mcinterface.AWrapperWorld, minecrafttransportsimulator.mcinterface.IWrapperNBT)" because the return value of "java.util.Map.get(Object)" is null
+[13:34:16] [Render thread/ERROR] [mts/]: MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+[13:34:16] [Render thread/ERROR] [mts/]: MTSERROR: Cannot invoke "minecrafttransportsimulator.items.components.IItemEntityProvider$IItemEntityFactory.restoreEntityFromData(minecrafttransportsimulator.mcinterface.AWrapperWorld, minecrafttransportsimulator.mcinterface.IWrapperNBT)" because the return value of "java.util.Map.get(Object)" is null
+[13:34:16] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] restored 47 distinct 47
+[13:34:17] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba10 OK roles=[driver, gunner, loader, commander] pos=[X:0.5, Y:-60.00000000238418, Z:28.5] rack=true
+[13:34:17] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba10 fire OK
+[13:34:17] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba10 cooldown OK
+[13:34:18] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba20 OK roles=[driver, gunner] pos=[X:12.5, Y:-60.00000000238418, Z:28.5] rack=true
+[13:34:18] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba20 fire OK
+[13:34:18] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba20 cooldown OK
+[13:34:19] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba6 OK roles=[driver, gunner, loader, commander] pos=[X:-11.5, Y:-60.00000000238418, Z:28.5] rack=true
+[13:34:19] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba6 fire OK
+[13:34:19] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba6 cooldown OK
+[13:34:19] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba64 OK roles=[driver, gunner] pos=[X:24.5, Y:-60.00000000238418, Z:28.5] rack=true
+[13:34:20] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba64 fire OK
+[13:34:20] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_ba64 cooldown OK
+[13:34:20] [Render thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [armour-tab] Soviet Light Tanks OK kits=11 vehicles=11
+[13:34:20] [Render thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [armour-tab] Soviet Medium Tanks OK kits=9 vehicles=9
+[13:34:20] [Render thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [armour-tab] Soviet Heavy Tanks OK kits=9 vehicles=9
+[13:34:20] [Render thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [armour-tab] Soviet Self-Propelled Vehicles OK kits=8 vehicles=8
+[13:34:20] [Render thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [armour-tab] Soviet Armored Cars OK kits=6 vehicles=6
+[13:34:20] [Render thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [armour-tab] Soviet Experimental Vehicles OK kits=4 vehicles=4
+[13:34:20] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_bt5 OK roles=[driver, gunner, loader] pos=[X:-23.5, Y:-60.00000000238418, Z:-41.5] rack=true
+[13:34:21] [Render thread/ERROR] [mts/]: MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+[13:34:21] [Render thread/ERROR] [mts/]: MTSERROR: null
+[13:34:21] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_bt5 fire OK
+[13:34:21] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_bt5 cooldown OK
+[13:34:21] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_bt7 OK roles=[driver, gunner, loader] pos=[X:-11.5, Y:-60.00000000238418, Z:-41.5] rack=true
+[13:34:22] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_bt7 fire OK
+[13:34:22] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_bt7 cooldown OK
+[13:34:22] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_bt7m OK roles=[driver, gunner, loader] pos=[X:0.5, Y:-60.00000000238418, Z:-41.5] rack=true
+[13:34:23] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_bt7m fire OK
+[13:34:23] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_bt7m cooldown OK
+[13:34:23] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_btr152 OK roles=[driver, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger] pos=[X:-35.5, Y:-60.00000000238418, Z:42.5] rack=true
+[13:34:23] [Render thread/ERROR] [mts/]: MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+[13:34:23] [Render thread/ERROR] [mts/]: MTSERROR: null
+[13:34:24] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_btr40 OK roles=[driver, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger, passenger] pos=[X:36.5, Y:-60.00000000238418, Z:28.5] rack=true
+[13:34:24] [Render thread/ERROR] [mts/]: MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+[13:34:24] [Render thread/ERROR] [mts/]: MTSERROR: null
+[13:34:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is1 OK roles=[driver, gunner, loader, commander] pos=[X:12.5, Y:-60.00000000238418, Z:0.5] rack=true
+[13:34:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is1 fire OK
+[13:34:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is1 cooldown OK
+[13:34:25] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is2 OK roles=[driver, gunner, loader, commander] pos=[X:24.5, Y:-60.00000000238418, Z:0.5] rack=true
+[13:34:26] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is2 fire OK
+[13:34:26] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is2 cooldown OK
+[13:34:26] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is3 OK roles=[driver, gunner, loader, commander] pos=[X:36.5, Y:-60.00000000238418, Z:0.5] rack=true
+[13:34:27] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is3 fire OK
+[13:34:27] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is3 cooldown OK
+[13:34:27] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is4 OK roles=[driver, gunner, loader, commander] pos=[X:-35.5, Y:-60.00000000238418, Z:14.5] rack=true
+[13:34:27] [Render thread/ERROR] [mts/]: MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+[13:34:27] [Render thread/ERROR] [mts/]: MTSERROR: null
+[13:34:28] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is4 fire OK
+[13:34:28] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is4 cooldown OK
+[13:34:28] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is7 OK roles=[driver, gunner, loader, commander, crewman] pos=[X:12.5, Y:-60.00000000238418, Z:42.5] rack=true
+[13:34:28] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is7 fire OK
+[13:34:29] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_is7 cooldown OK
+[13:34:29] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_isu122 OK roles=[driver, gunner, loader, commander, crewman] pos=[X:-35.5, Y:-60.00000000238418, Z:28.5] rack=true
+[13:34:29] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_isu122 fire OK
+[13:34:29] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_isu122 cooldown OK
+[13:34:30] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_isu152 OK roles=[driver, gunner, loader, commander, crewman] pos=[X:-23.5, Y:-60.00000000238418, Z:28.5] rack=true
+[13:34:30] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_isu152 fire OK
+[13:34:30] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_isu152 cooldown OK
+[13:34:31] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv1 OK roles=[driver, gunner, loader, commander, crewman] pos=[X:-35.5, Y:-60.00000000238418, Z:0.5] rack=true
+[13:34:31] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv1 fire OK
+[13:34:31] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv1 cooldown OK
+[13:34:31] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv1s OK roles=[driver, gunner, loader, commander, crewman] pos=[X:-23.5, Y:-60.00000000238418, Z:0.5] rack=true
+[13:34:32] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv1s fire OK
+[13:34:32] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv1s cooldown OK
+[13:34:32] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv2 OK roles=[driver, gunner, loader, commander, crewman, crewman] pos=[X:-11.5, Y:-60.00000000238418, Z:0.5] rack=true
+[13:34:33] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv2 fire OK
+[13:34:33] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv2 cooldown OK
+[13:34:33] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv85 OK roles=[driver, gunner, loader, commander] pos=[X:0.5, Y:-60.00000000238418, Z:0.5] rack=true
+[13:34:34] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv85 fire OK
+[13:34:34] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_kv85 cooldown OK
+[13:34:34] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_smk OK roles=[driver, gunner, loader, commander, crewman, crewman, crewman] pos=[X:-23.5, Y:-60.00000000238418, Z:42.5] rack=true
+[13:34:34] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_smk fire OK
+[13:34:34] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_smk cooldown OK
+[13:34:35] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su100 OK roles=[driver, gunner, loader, commander] pos=[X:12.5, Y:-60.00000000238418, Z:14.5] rack=true
+[13:34:35] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su100 fire OK
+[13:34:35] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su100 cooldown OK
+[13:34:36] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su122 OK roles=[driver, gunner, loader, commander, crewman] pos=[X:24.5, Y:-60.00000000238418, Z:14.5] rack=true
+[13:34:36] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su122 fire OK
+[13:34:36] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su122 cooldown OK
+[13:34:36] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su152 OK roles=[driver, gunner, loader, commander, crewman] pos=[X:36.5, Y:-60.00000000238418, Z:14.5] rack=true
+[13:34:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su152 fire OK
+[13:34:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su152 cooldown OK
+[13:34:37] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su76 OK roles=[driver, gunner, loader, commander] pos=[X:-23.5, Y:-60.00000000238418, Z:14.5] rack=true
+[13:34:38] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su76 fire OK
+[13:34:38] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su76 cooldown OK
+[13:34:38] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su76m OK roles=[driver, gunner, loader, commander] pos=[X:-11.5, Y:-60.00000000238418, Z:14.5] rack=true
+[13:34:39] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su76m fire OK
+[13:34:39] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su76m cooldown OK
+[13:34:39] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su85 OK roles=[driver, gunner, loader, commander] pos=[X:0.5, Y:-60.00000000238418, Z:14.5] rack=true
+[13:34:40] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su85 fire OK
+[13:34:40] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_su85 cooldown OK
+[13:34:40] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t100 OK roles=[driver, gunner, loader, commander, crewman, crewman, crewman, crewman] pos=[X:-11.5, Y:-60.00000000238418, Z:42.5] rack=true
+[13:34:40] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t100 fire OK
+[13:34:40] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t100 cooldown OK
+[13:34:41] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t26 OK roles=[driver, gunner, loader] pos=[X:-35.5, Y:-60.00000000238418, Z:-41.5] rack=true
+[13:34:41] [Render thread/ERROR] [mts/]: MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+[13:34:41] [Render thread/ERROR] [mts/]: MTSERROR: null
+[13:34:41] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t26 fire OK
+[13:34:41] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t26 cooldown OK
+[13:34:42] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t28 OK roles=[driver, gunner, loader, commander, crewman, crewman] pos=[X:12.5, Y:-60.00000000238418, Z:-27.5] rack=true
+[13:34:42] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t28 fire OK
+[13:34:42] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t28 cooldown OK
+[13:34:42] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_40 OK roles=[driver, gunner, loader, commander] pos=[X:24.5, Y:-60.00000000238418, Z:-27.5] rack=true
+[13:34:43] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_40 fire OK
+[13:34:43] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_40 cooldown OK
+[13:34:43] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_41 OK roles=[driver, gunner, loader, commander] pos=[X:36.5, Y:-60.00000000238418, Z:-27.5] rack=true
+[13:34:44] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_41 fire OK
+[13:34:44] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_41 cooldown OK
+[13:34:44] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_42 OK roles=[driver, gunner, loader, commander] pos=[X:-35.5, Y:-60.00000000238418, Z:-13.5] rack=true
+[13:34:44] [Render thread/ERROR] [mts/]: MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+[13:34:44] [Render thread/ERROR] [mts/]: MTSERROR: null
+[13:34:45] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_42 fire OK
+[13:34:45] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_42 cooldown OK
+[13:34:45] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_43 OK roles=[driver, gunner, loader, commander] pos=[X:-23.5, Y:-60.00000000238418, Z:-13.5] rack=true
+[13:34:45] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_43 fire OK
+[13:34:46] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_43 cooldown OK
+[13:34:46] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_85 OK roles=[driver, gunner, loader, commander, crewman] pos=[X:-11.5, Y:-60.00000000238418, Z:-13.5] rack=true
+[13:34:46] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_85 fire OK
+[13:34:46] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t34_85 cooldown OK
+[13:34:47] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t35 OK roles=[driver, gunner, loader, commander, crewman, crewman, crewman, crewman, crewman, crewman, crewman] pos=[X:36.5, Y:-60.00000000238418, Z:-13.5] rack=true
+[13:34:47] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t35 fire OK
+[13:34:47] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t35 cooldown OK
+[13:34:48] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t37a OK roles=[driver, gunner] pos=[X:12.5, Y:-60.00000000238418, Z:-41.5] rack=true
+[13:34:48] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t37a fire OK
+[13:34:48] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t37a cooldown OK
+[13:34:48] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t38 OK roles=[driver, gunner] pos=[X:24.5, Y:-60.00000000238418, Z:-41.5] rack=true
+[13:34:49] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t38 fire OK
+[13:34:49] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t38 cooldown OK
+[13:34:49] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t40 OK roles=[driver, gunner] pos=[X:36.5, Y:-60.00000000238418, Z:-41.5] rack=true
+[13:34:50] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t40 fire OK
+[13:34:50] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t40 cooldown OK
+[13:34:50] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t43 OK roles=[driver, gunner, loader, commander] pos=[X:0.5, Y:-60.00000000238418, Z:42.5] rack=true
+[13:34:50] [Render thread/ERROR] [mts/]: MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+[13:34:50] [Render thread/ERROR] [mts/]: MTSERROR: null
+[13:34:51] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t43 fire OK
+[13:34:51] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t43 cooldown OK
+[13:34:51] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t44 OK roles=[driver, gunner, loader, commander] pos=[X:0.5, Y:-60.00000000238418, Z:-13.5] rack=true
+[13:34:51] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t44 fire OK
+[13:34:51] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t44 cooldown OK
+[13:34:52] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t50 OK roles=[driver, gunner, loader, commander] pos=[X:-35.5, Y:-60.00000000238418, Z:-27.5] rack=true
+[13:34:52] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t50 fire OK
+[13:34:52] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t50 cooldown OK
+[13:34:53] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t54_47 OK roles=[driver, gunner, loader, commander] pos=[X:12.5, Y:-60.00000000238418, Z:-13.5] rack=true
+[13:34:53] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t54_47 fire OK
+[13:34:53] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t54_47 cooldown OK
+[13:34:53] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t54_49 OK roles=[driver, gunner, loader, commander] pos=[X:24.5, Y:-60.00000000238418, Z:-13.5] rack=true
+[13:34:54] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t54_49 fire OK
+[13:34:54] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t54_49 cooldown OK
+[13:34:54] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t60 OK roles=[driver, gunner] pos=[X:-23.5, Y:-60.00000000238418, Z:-27.5] rack=true
+[13:34:55] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t60 fire OK
+[13:34:55] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t60 cooldown OK
+[13:34:55] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t70 OK roles=[driver, gunner] pos=[X:-11.5, Y:-60.00000000238418, Z:-27.5] rack=true
+[13:34:56] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t70 fire OK
+[13:34:56] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t70 cooldown OK
+[13:34:56] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t80 OK roles=[driver, gunner, loader] pos=[X:0.5, Y:-60.00000000238418, Z:-27.5] rack=true
+[13:34:57] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t80 fire OK
+[13:34:57] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [inspection] su_t80 cooldown OK
+BUILD SUCCESSFUL in 1m 58s
+
+T-34-85 drive sample · terminated after tick 540 when the client stopped capturing frames
+[13:26:52] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] seated driver: true
+[13:26:53] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=60 pos=(0.50, -60.00, 8.50) moved=0.00 m speed=0.00 m/s indicated=0.0 engine running=true rpm=458 gear=0 throttle=0.00 rudder=0.0
+[13:26:54] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=80 pos=(0.50, -60.00, 8.50) moved=0.00 m speed=0.00 m/s indicated=0.0 engine running=true rpm=459 gear=0 throttle=0.00 rudder=0.0
+[13:26:55] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=100 pos=(0.50, -60.00, 8.50) moved=0.00 m speed=0.00 m/s indicated=0.0 engine running=true rpm=460 gear=0 throttle=0.00 rudder=0.0
+[13:26:56] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=120 pos=(0.50, -60.00, 8.50) moved=0.00 m speed=0.00 m/s indicated=0.0 engine running=true rpm=460 gear=0 throttle=0.00 rudder=0.0
+[13:26:57] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=140 pos=(0.50, -60.00, 8.50) moved=0.00 m speed=0.00 m/s indicated=0.0 engine running=true rpm=460 gear=1 throttle=0.00 rudder=0.0
+[13:26:58] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=160 pos=(0.50, -60.00, 6.50) moved=2.00 m speed=10.89 m/s indicated=3.8 engine running=true rpm=10923 gear=1 throttle=1.00 rudder=0.0
+[13:26:59] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=180 pos=(0.50, -60.00, 4.73) moved=3.77 m speed=4.58 m/s indicated=1.6 engine running=true rpm=5514 gear=2 throttle=1.00 rudder=0.0
+[13:27:00] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=200 pos=(0.50, -60.00, 3.13) moved=5.37 m speed=4.55 m/s indicated=1.6 engine running=true rpm=3533 gear=3 throttle=1.00 rudder=0.0
+[13:27:01] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=220 pos=(0.50, -60.00, 1.54) moved=6.96 m speed=4.51 m/s indicated=1.6 engine running=true rpm=2570 gear=4 throttle=1.00 rudder=0.0
+[13:27:02] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=240 pos=(0.50, -60.00, -0.60) moved=9.10 m speed=5.28 m/s indicated=1.8 engine running=true rpm=2581 gear=5 throttle=1.00 rudder=0.0
+[13:27:03] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=260 pos=(0.50, -60.00, -3.78) moved=12.28 m speed=9.11 m/s indicated=3.2 engine running=true rpm=2723 gear=5 throttle=1.00 rudder=0.0
+[13:27:04] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=280 pos=(0.50, -60.00, -7.36) moved=15.86 m speed=13.09 m/s indicated=4.6 engine running=true rpm=2550 gear=6 throttle=1.00 rudder=0.0
+[13:27:05] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=300 pos=(0.50, -60.00, -11.59) moved=20.09 m speed=11.89 m/s indicated=4.2 engine running=true rpm=2571 gear=6 throttle=1.00 rudder=20.0
+[13:27:06] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=320 pos=(3.05, -60.00, -14.41) moved=23.05 m speed=12.17 m/s indicated=4.2 engine running=true rpm=2634 gear=6 throttle=1.00 rudder=20.0
+[13:27:07] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=340 pos=(5.88, -60.00, -11.95) moved=21.14 m speed=11.89 m/s indicated=4.1 engine running=true rpm=2613 gear=6 throttle=1.00 rudder=20.0
+[13:27:08] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=360 pos=(3.49, -60.00, -9.04) moved=17.79 m speed=12.02 m/s indicated=4.2 engine running=true rpm=2611 gear=6 throttle=1.00 rudder=0.0
+[13:27:09] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=380 pos=(-0.68, -60.00, -8.74) moved=17.28 m speed=12.16 m/s indicated=4.3 engine running=true rpm=2615 gear=6 throttle=1.00 rudder=0.0
+[13:27:10] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=400 pos=(-4.83, -60.00, -8.44) moved=17.76 m speed=11.83 m/s indicated=4.1 engine running=true rpm=2607 gear=6 throttle=1.00 rudder=0.0
+[13:27:11] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=420 pos=(-8.99, -60.00, -8.15) moved=19.16 m speed=11.98 m/s indicated=4.2 engine running=true rpm=2617 gear=6 throttle=0.00 rudder=0.0
+[13:27:12] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=440 pos=(-9.35, -60.00, -8.12) moved=19.32 m speed=0.00 m/s indicated=0.0 engine running=true rpm=384 gear=5 throttle=0.00 rudder=0.0
+[13:27:13] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=460 pos=(-9.35, -60.00, -8.12) moved=19.32 m speed=0.00 m/s indicated=0.0 engine running=true rpm=355 gear=5 throttle=0.00 rudder=0.0
+[13:27:14] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=480 pos=(-9.35, -60.00, -8.12) moved=19.32 m speed=0.00 m/s indicated=0.0 engine running=true rpm=355 gear=4 throttle=0.00 rudder=0.0
+[13:27:15] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=500 pos=(-9.35, -60.00, -8.12) moved=19.32 m speed=0.00 m/s indicated=0.0 engine running=true rpm=355 gear=3 throttle=0.00 rudder=0.0
+[13:27:16] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=520 pos=(-9.35, -60.00, -8.12) moved=19.32 m speed=0.00 m/s indicated=0.0 engine running=true rpm=355 gear=2 throttle=0.00 rudder=0.0
+[13:27:17] [Server thread/INFO] [de.ze.hi.HistoricalNationsArsenal/]: [HNA drive] t=540 pos=(-9.35, -60.00, -8.12) moved=19.32 m speed=0.00 m/s indicated=0.0 engine running=true rpm=355 gear=1 throttle=0.00 rudder=0.0

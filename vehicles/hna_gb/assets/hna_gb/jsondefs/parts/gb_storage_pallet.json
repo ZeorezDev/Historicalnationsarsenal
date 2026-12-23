@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Pallet on the forks",
+  "description": "Loaded pallet carried by the forks.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 1.0,
+  "height": 0.8
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 3
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

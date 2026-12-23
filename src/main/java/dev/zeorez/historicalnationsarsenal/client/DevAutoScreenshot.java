@@ -54,7 +54,16 @@ public final class DevAutoScreenshot {
             if (ticks == INTERVAL + 50) mc.stop();
         }
         if (Boolean.getBoolean("hna.vehiclepreview")) {
-            if (ticks == 20) mc.options.setCameraType(net.minecraft.client.CameraType.THIRD_PERSON_BACK);
+            if (ticks == 20) {
+                boolean range = Boolean.getBoolean("hna.sovietRange");
+                mc.options.hideGui = range;
+                mc.options.setCameraType(range && !Boolean.getBoolean("hna.vehicledrive")
+                        ? net.minecraft.client.CameraType.FIRST_PERSON : net.minecraft.client.CameraType.THIRD_PERSON_BACK);
+            }
+            if (Boolean.getBoolean("hna.sovietRange") && Boolean.getBoolean("hna.vehicledrive")
+                    && ticks >= 180 && ticks < 520 && ticks % 2 == 0) {
+                Screenshot.grab(mc.gameDirectory, "range_" + ticks + ".png", mc.getMainRenderTarget(), msg -> {});
+            }
             int end = INTERVAL * Integer.getInteger("hna.vehicleshots", 4) + 40;
             if (ticks == end) mc.stop();
             // dev-only fallback: a client seated in an MTS vehicle has been seen to ignore stop()

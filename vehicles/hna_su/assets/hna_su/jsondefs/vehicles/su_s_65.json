@@ -28,7 +28,10 @@
   "hasRunningLights": true,
   "brakingFactor": 1.3,
   "isFrontWheelDrive": true,
-  "hasPermanentSkidSteer": true
+  "hasPermanentSkidSteer": true,
+  "crashSpeedMin": 22,
+  "crashSpeedMax": 70,
+  "crashSpeedDestroyed": 1000
  },
  "parts": [
   {
@@ -165,6 +168,11 @@
     1.89,
     0.3,
     -0.9
+   ],
+   "playerScale": [
+    1.0,
+    1.0,
+    1.0
    ]
   },
   {
@@ -185,7 +193,6 @@
  "collisionGroups": [
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack",
     "click"
@@ -204,7 +211,6 @@
   },
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack"
    ],
@@ -467,6 +473,31 @@
       "action": "toggle",
       "variable": "door_r"
      }
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.47,
+      0.95
+     ],
+     "width": 1.24,
+     "height": 0.84
+    },
+    {
+     "pos": [
+      0,
+      1.15,
+      0
+     ],
+     "width": 2.38,
+     "height": 0.2
     }
    ]
   }
@@ -1003,31 +1034,86 @@
      1.4
     ],
     "initialVelocity": [
-     0.0,
-     0.25,
-     0.0
+     0,
+     0.16,
+     0
     ],
-    "scale": 0.28,
-    "toScale": 0.728,
-    "transparency": 0.52,
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.16,
+    "toScale": 0.48,
+    "transparency": 0.306,
     "toTransparency": 0.01,
-    "duration": 26,
-    "quantity": 2,
-    "color": "#242422",
-    "toColor": "#4a4a48",
+    "duration": 22,
+    "quantity": 1,
+    "color": "#4a4a48",
+    "toColor": "#8a8a88",
     "activeAnimations": [
      {
       "animationType": "visibility",
       "variable": "engine_running_1",
       "clampMin": 1.0,
       "clampMax": 1.0
-     }
-    ],
-    "spawningAnimations": [
+     },
      {
       "animationType": "visibility",
       "variable": "throttle",
-      "clampMin": 0.0,
+      "clampMin": 0,
+      "clampMax": 0.3
+     },
+     {
+      "animationType": "visibility",
+      "variable": "7_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "type": "smoke",
+    "pos": [
+     -0.38,
+     2.6,
+     1.4
+    ],
+    "initialVelocity": [
+     0,
+     0.16,
+     0
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.2,
+    "toScale": 0.6000000000000001,
+    "transparency": 0.47600000000000003,
+    "toTransparency": 0.01,
+    "duration": 28,
+    "quantity": 1,
+    "color": "#4a4a48",
+    "toColor": "#8a8a88",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0.3,
+      "clampMax": 1
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
       "clampMax": 1.0
      }
     ]

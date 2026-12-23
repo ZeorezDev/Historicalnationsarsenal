@@ -25,6 +25,7 @@ public final class HnaSounds {
 
     public static final String[] KEYS = {
             "shot.tank", "shot.rifle", "shot.pistol", "shot.smg", "shot.mg", "shot.assault", "shot.launcher", "shot.su_rifle", "shot.su_pistol", "shot.su_smg", "shot.su_mg", "shot.su_assault",
+            "shot.gb_pistol", "shot.gb_rifle", "shot.gb_smg", "shot.gb_mg", "shot.gb_launcher",
             "reload.bolt", "reload.magazine", "reload.belt", "reload.pistol", "empty", "grenade.throw",
             "equipment.binoculars", "equipment.bandage", "equipment.telephone", "equipment.toolkit", "equipment.pack"
     };

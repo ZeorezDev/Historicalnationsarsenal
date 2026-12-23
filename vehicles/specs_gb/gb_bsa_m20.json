@@ -1,0 +1,117 @@
+{
+ "id": "gb_bsa_m20",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$front_fork",
+  "&headlight_c",
+  "&taillight_c"
+ ],
+ "layout": {
+  "seats": [
+   {
+    "pos": [
+     0,
+     0.76,
+     -0.356
+    ],
+    "controller": true,
+    "dismount": [
+     1.1,
+     0.3,
+     -0.356
+    ]
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     0,
+     0.785,
+     -0.746
+    ],
+    "part": "pannier"
+   }
+  ],
+  "barrels": [],
+  "exhaust": [
+   -0.14,
+   0.29,
+   -0.746
+  ],
+  "headlights": [
+   [
+    "c",
+    0.0,
+    0.7521,
+    0.7699
+   ]
+  ],
+  "steer_axis": [
+   0,
+   0.9514,
+   -0.3078
+  ],
+  "fork": [
+   0.0,
+   0.78,
+   0.471
+  ],
+  "kind": "motorcycle",
+  "wheel": "gb_wheel_moto19",
+  "wheels": [
+   {
+    "pos": [
+     0,
+     0.33,
+     0.686
+    ],
+    "steer": true,
+    "mirror": false
+   },
+   {
+    "pos": [
+     0,
+     0.33,
+     -0.686
+    ],
+    "steer": false,
+    "mirror": false
+   }
+  ],
+  "engine": [
+   0,
+   0.34,
+   0.1
+  ],
+  "body": [
+   [
+    0,
+    0.55,
+    0.586,
+    0.5,
+    0.7
+   ],
+   [
+    0,
+    0.55,
+    0,
+    0.5,
+    0.7
+   ],
+   [
+    0,
+    0.55,
+    -0.586,
+    0.5,
+    0.7
+   ]
+  ],
+  "compact": true,
+  "size": [
+   2.124,
+   0.77,
+   1.114
+  ]
+ }
+}

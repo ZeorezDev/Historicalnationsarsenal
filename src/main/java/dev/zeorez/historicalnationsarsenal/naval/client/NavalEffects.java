@@ -380,7 +380,7 @@ public final class NavalEffects {
         }
 
         // 8. Layered gunfire audio with speed-of-sound distance delay
-        playGunReport(centerMuzzle, k, eyeDist);
+        playGunReport(centerMuzzle, k, eyeDist, v.spec().length() > 60);
     }
 
     public static void onImpact(double x, double y, double z, byte type, byte kindOrd, float dx, float dy, float dz) {
@@ -579,17 +579,18 @@ public final class NavalEffects {
         peakRecordedShake = Math.max(peakRecordedShake, trauma + rumble);
     }
 
-    private static void playGunReport(Vec3 at, NavalGunnery.Kind k, double dist) {
+    private static void playGunReport(Vec3 at, NavalGunnery.Kind k, double dist, boolean capital) {
+        String report = capital && k == NavalGunnery.Kind.HEAVY ? "cannon_battleship" : k.sound;
         float jitter = (RNG.nextFloat() - 0.5f) * 0.06f;
         if (dist < 55) {
-            playSpatial(NavalRegistry.sound(k.sound), at.x, at.y, at.z, (float) (0.85 + 0.25 * k.scale), k.pitch + jitter, dist);
+            playSpatial(NavalRegistry.sound(report), at.x, at.y, at.z, (float) (0.85 + 0.25 * k.scale), k.pitch + jitter, dist);
             if (k.scale >= 1.5) {
                 DELAYED_SOUNDS.add(new DelayedSound(2, NavalRegistry.sound("cannon_distant"),
                         at.x, at.y, at.z, (float) (0.42 * (k.scale / 2.8)), 0.95f + jitter));
             }
         } else if (dist < 145) {
             float blend = (float) ((dist - 55) / 90.0);
-            queueSound(NavalRegistry.sound(k.sound), at.x, at.y, at.z, (1f - blend * 0.65f) * (float) (0.75 + 0.2 * k.scale), k.pitch * 0.95f + jitter, dist);
+            queueSound(NavalRegistry.sound(report), at.x, at.y, at.z, (1f - blend * 0.65f) * (float) (0.75 + 0.2 * k.scale), k.pitch * 0.95f + jitter, dist);
             if (k.scale >= 1.0) {
                 queueSound(NavalRegistry.sound("cannon_distant"), at.x, at.y, at.z, (0.35f + 0.65f * blend) * (float) (0.55 + 0.22 * k.scale), 0.92f + jitter, dist);
             }

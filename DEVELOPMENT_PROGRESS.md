@@ -1,4 +1,201 @@
-# Historical Nations Arsenal · 21 December 2026
+# Historical Nations Arsenal — 22 December 2026
+
+<!-- gb-phase2:begin -->
+## 0.13.0 — British Empire Phase II: ground vehicles · 23 December 2026
+
+**Local development build**, nothing deployed or pushed. British Empire Phase II adds ground vehicles only. Phase III, tanks and armoured vehicles, has not been started. [Catalogue](CONTENT_CATALOG.md) · [Models](MODEL_INVENTORY.md) · [References](HISTORICAL_REFERENCES.md) · [Compatibility](COMPATIBILITY.md)
+
+Pictures from the game: [cars](docs/british/vehicles/cars.jpg) · [light military](docs/british/vehicles/utility.jpg) · [lorries](docs/british/vehicles/trucks.jpg) · [Commonwealth](docs/british/vehicles/dominion.jpg) · [buses](docs/british/vehicles/buses.jpg) · [motorcycles](docs/british/vehicles/bikes.jpg) · [farm and industry](docs/british/vehicles/farm.jpg) · [emergency](docs/british/vehicles/emergency.jpg) · [trailers](docs/british/vehicles/trailers.jpg) · [tab in English](docs/british/vehicles/tab_en.png) · [tab in Turkish](docs/british/vehicles/tab_tr.png)
+
+Films from the game, silent: [Bedford OY with water trailer](docs/british/vehicles/bedford_oy_water_trailer.mp4) · [AEC Regent III RT](docs/british/vehicles/aec_regent_rt.mp4) · [Morris Minor](docs/british/vehicles/morris_minor.mp4) · [Norton Big Four](docs/british/vehicles/norton_big4.mp4) · [Ferguson ploughing](docs/british/vehicles/ferguson_plough.mp4) · [Fowler VF crawler ploughing](docs/british/vehicles/fowler_vf.mp4) · [tipper](docs/british/vehicles/bedford_tipper.mp4) · [fire engine](docs/british/vehicles/dennis_fire.mp4)
+
+### Local verification
+
+| Area | Result and scope |
+|---|---|
+| Driving | A dedicated server drove every powered British vehicle through engine start, acceleration, steps, braking, reversing, steering both ways and an NPC-driven leg. Together with trailers, implements, recovery and services this makes 149 lanes. All 149 lanes finished without errors, at about 4 ms per server tick with 37 lanes running. Every NPC leg came within the 3.5 m that counts as arrival. The driver of the Triumph Speed Twin reported being blocked for a moment on the way. An earlier round found two Triumphs hanging on a ledge, which led to the new motorcycle block boxes. |
+| German and Soviet | The same course for 117 older vehicles: 0 errors, all NPC legs finished. The Universal tractor (121 °C) and STZ-1 (103 °C) run hottest. Neither lost its engine. The M-72 and TIZ sidecar outfits pull about a metre to one side over 84 m. |
+| Restart | After a server restart all 168 vehicles were back with their owner, cargo, liquids, parts and couplings. The only difference was fuel in a road roller left idling. |
+| Two clients | One server, two clients and five trains: Bedford OY with trailer, Austin 10, Norton Big Four, Opel Blitz and ZIS-5. Clients follow the server within 0.02 to 0.12 m on average and 0.6 m in 95 of 100 samples. A passenger stayed aboard for the whole run. One of twelve checks stayed over its limit: in the hardest swerve the Norton pointed 15.3° away from the server for a moment (limit 15°). |
+| NPC transport | A Workers citizen drove a civilian Bedford O, unloaded 13 real items at the second store and kept the same citizen ID. The Opel Blitz and GAZ-51 runs passed as well. The AEC Regal passed the paid bus trial: ticket offer, fare, treasury credit and refusal without funds. A civilian worker is refused in a military lorry, as intended. |
+| Factory and ownership | All 127 pairs were tried on 1 January 1936: 15 allowed, 112 too early, imports refused without a licence. Private, municipal and state ownership passed against HNC. |
+| Tabs and language | All 127 kits and vehicles appear in their nine tabs in both languages. English and Turkish have the same keys. |
+| Appearance | All 127 vehicles were photographed in the game from three sides and from the driver's seat, and every picture was viewed. This led to new seats in the Austin A40, Morris Minor, Bedford OB and OWB, both Dodges and the open utility vehicles, which were then photographed again. Bus passengers were later moved up to 9 cm inwards, and the ten buses repeated the driving course on the final JAR. |
+| Geometry | A final audit of all 127 vehicles found no gaps, stray parts or flickering coplanar faces above its limits. It had first caught four flush edges on the Bedford OWB and Morris Minor, which were moved. The fleet trials predate that change of a few millimetres, which left every driving definition the same. The Bedford buses and the Minor were photographed again. Each export was compared face by face with its Blockbench project. |
+| Doors and steering | `door_check.py` turns the real vertices of all 343 doors in the three packs by their defined angle: every one moves outwards and stays on its hinge. The same check covers 55 forks and steered wheels, and that all 132 steering wheels face the driver and turn in their own plane. The six corrected ones were photographed in the game and drove the course again with 0 errors. Thirteen vehicles with open doors and ten motorcycles and armoured vehicles with turned steering were photographed in the game. Nine of the changed types repeated the driving course without errors. |
+| Riders | All 117 German and Soviet vehicles were photographed with every seat taken, and the 63 whose seats were adjusted were photographed again until no rider showed through the body, roof or floor. The 117 lanes were then repeated with 0 errors. The two carriers, the ambulances, the Type 82 and the Sd.Kfz. 251 changed once more afterwards and passed another run of six lanes. |
+| Phase I | The British Phase I trial was repeated and passed. It now looks up 270 pairs, 143 for equipment and 127 for vehicles. |
+
+### Limits
+
+- The engine, gear, horn and work sounds are original synthesised recordings. They load and play by definition, but nobody has listened to them in the game yet.
+- The two-client test ran on one computer. Remote connections, many players at once and long sessions were not tested.
+- Municipal bus lines and lorry routes were tested with one vehicle each. International trade settlement by lorry and routes across the 1:500 Earth map were not.
+- Riders are fitted to the bodywork while facing forward, and were photographed as villagers without armour. In the BTR-40 and BTR-152 the driver's place looks empty from above. Buses also leave room for a passenger who looks round, after an elbow showed through the side of a Bedford OWB. In the smallest cars a turning rider, or one in armour, may still touch the bodywork for a moment.
+- Dimensions and performance are rounded for play. Estimates are marked in the references.
+
+### Reproduction
+
+`tools/british_vehicles` holds the pipeline (`build.mjs`, `export.py`) and the trials: `fleet_trial.py NAME --shards 4`, the same with `--again` for the restart, `multi.py NAME`, `door_check.py`, `kit_trial.py NAME` and `gallery.py`. `python tools/crew_trial.py transport-gb NAME` and `public-gb NAME` need the test classes: run `gradlew -PhnaNavalTest classes` first and build the release jars again afterwards.
+
+<!-- gb-phase2:end -->
+
+## 0.13.0 — British Empire Phase I · 22 December 2026
+
+**Local development build** for Hearts of Steel II, Forge 1.20.1 and Java 17. The British expansion stops at Phase I. [Catalogue](CONTENT_CATALOG.md) · [Models](MODEL_INVENTORY.md) · [References](HISTORICAL_REFERENCES.md) · [Compatibility](COMPATIBILITY.md)
+
+Seven profiles reuse the existing HNC equipment selector, dates, licensing, trade, production and personnel records. The 146 item IDs cover 33 weapons including two grenades, 73 military wearables, 27 civilian pieces and 13 additional hand items. There are 33 personnel sets, including separate ground, air and sea crew clothing. The catalogue has 700 definitions, including 630 registered items, and 594 production pairs. The language packs each have 2,167 entries.
+
+### Local verification
+
+| Area | Result and scope |
+|---|---|
+| Gradle | Offline build, content validator, technology and licence checks and naval packaging passed. Eight German source verification warnings remain. Compared English and Turkish against the previous revision. All 1,761 previous entries per language remain unchanged. |
+| Geometry | Inspected the Blockbench MCP previews and Forge renders. The final static audit covered 146 projects, 5,350 cubes, all faces, UV bounds, animation targets, contact and unrotated coplanar overlaps. Adjusted the first-person transforms, sight line, wrists and sleeve coverage after visual review. |
+| Integrated Forge | Both English and Turkish clients resolved 146 items and five tab memberships. The trial rendered all 46 handhelds, ten armor pages, 33 equipped player sets and a live Worker and Recruit. It applied all 100 wearables to the server player in turn. |
+| Interactions | 31 magazine weapons fired with accelerated reload, ammunition delta and cooldown checks. Both throwable stacks consumed one on use and respected cooldown. The SMLE also fired twice and completed a live timed reload. Checked all 13 hand items including tool type, storage access, supplies, radio cooldown, optical use and consumables. |
+| HNC and NPCs | Temporary HNC records exercised the seven profiles, rejection of foreign sets, dated issue, identity and inventory conservation. All 27 civilian items were tried on a fisherman, with 25 exchanges and two date denials in 1936. A Recruit received real supplies. Three crew issue tests used a vessel adapter and two test doubles for road and air. These test issue logic separately from actual boarding. |
+| Create | Checked all 143 new pairs against the 1936 permissions using registered ingredients. One service cap completed the full depot and deployer cycle. The fixture verified sector, unauthorized operator, ownership, suspension, input conservation and output counter. |
+| Network | A local dedicated Forge server and two clients each reported the other player's SMLE with three supply units and Service Dress, then Sten Mk II with nine units and Austerity dress. The network run used the same gameplay code before the final sleeve, display and sound-level adjustments. HNC ran separately in the integrated trial. |
+| Regression | The previous Soviet Phase I trial passed against the upgraded classes with 99 items, 36 hand views, 292 recipe lookups, three crew checks and NPC synchronization. The German vehicle pack loaded in the integrated trial. German and Soviet content definitions have no source changes. |
+
+[Collection](docs/british/collection.png) · [Wearables](docs/british/clothing.jpg) · [Held items](docs/british/held.jpg) · [Player sets](docs/british/loadouts.jpg) · [NPCs](docs/british/personnel.mp4) · [Range](docs/british/range.mp4) · [Multiplayer](docs/british/multiplayer.png) · [Test extracts](docs/british/checks.txt)
+
+The range recording combines 405 Forge frames with the game's OpenAL Wave File Writer output. It starts with an aim and hold preview, followed by a server-controlled SMLE firing and reload sequence. Audio and frames were aligned by capture times. The silent personnel clip shows the two live NPCs in an in-game inspection view. All ten shot variants decoded successfully. The recorded sequence demonstrates the rifle and reload sounds.
+
+### Reproduction and limits
+
+The local fixtures in `tools/british` require the existing crew and naval launch descriptors, cached Forge dependencies, local server libraries and disposable level template. Run `trial.py` after building, with `HNA_TRIAL_WAVE=1` for an OpenAL wave recording where supported. Run `multiplayer.py` separately with the existing local server setup. The two-client test uses loopback only. The trial saves and QA classes remain under `build` and are excluded from the distributed JAR.
+
+Tests used disposable flat saves. No Earth download, production deployment, repository push or British vehicle development took place. The test does not establish universal fit for every player skin and pose, exact historical accuracy for every detail or complete coverage of diplomatic protections, large-server loads, trade settlement or vehicle saves. A missing MTS entity provider appeared on the test client. See [compatibility](COMPATIBILITY.md).
+
+## 0.12.0 — Soviet Union Phase V: naval and maritime · 22 December 2026
+
+**Development build, tested locally. Not published as a release. This was the last phase of the Soviet expansion.** [Inventory](MODEL_INVENTORY.md) · [Catalogue](CONTENT_CATALOG.md) · [References](HISTORICAL_REFERENCES.md) · [Naval guide](docs/NAVAL.md) · [Crew guide](docs/CREW.md) · [Compatibility](COMPATIBILITY.md)
+
+61 Soviet vessels use the 0.10.0 naval engine and the 0.11.0 crew, fishing and route systems. `tools/soviet_naval/roster.py` is the single source for names, dates, origins, recipes and translations. `tools/fleet/soviet_*.py` holds the hull descriptions.
+
+### Tests run on 22 December 2026
+
+Everything ran in disposable folders on D with loopback servers. No production world or `run-server` world was touched. [Selected results](docs/soviet/naval/test-results.txt)
+
+| Area | Result |
+|---|---|
+| Every ship, Forge client | All 61 Soviet and 32 German ships: launch, waterline, helm, every gun mount manned and fired, steaming, rudder, standing on the moving deck, passenger, fuel, save and load. The full run gave 1,276 passes and 6 failures. The affected ships and all other submarines and icebreakers were run again after the fixes without a failure. The three Gangut battleships ran once more after three empty collision boxes were removed from each. |
+| Submarines | Seven Soviet and five German boats dived, moved submerged, used oxygen, surfaced and stayed dry inside. |
+| Icebreakers | All four opened a channel, stopped at protected ice without breaking a block, and a destroyer was held by ice without damage. |
+| Engine phases 1–4 | 184 checks on carrying, walking, ladders, collision, sinking, restart, gunnery, docking and port accounts, including yard bills for all 93 hulls. Some first failed on test timing or a flying test player and passed when repeated. |
+| Fishing fleet | Six Soviet vessels with 18 NPCs completed two trips each: 42 checks. Mean server tick 4.12 ms, worst 37.52 ms over 2,435 ticks in a single test client. |
+| Crews | Soviet and German fishing routes (21 checks each), Recruits on MO-4 and Shchuka (9), Moskvitch ferry with paid tickets and town permissions (18 for each nation). |
+| Two clients, dedicated server | Moskvitch and the German ferry: both stations, speed and order agreed, and a passenger's helm input was refused. |
+| Release JARs, dedicated server | All 93 ships with cargo, fuel and dive depth survived a restart. Soviet and German fishing routes were restarted twice on copies of the trial worlds. When the port belonged to another mayor, the route stopped as the permission rules require. |
+| Phase I regression | 99 personal items, three crew outfits and 292 Soviet recipes looked up in a running Create factory with HNC, including all 51 ship recipes. |
+| Phase II and III regression | 47 armoured vehicles kept owner, roles and racks after a reload. All 45 armed ones fired and respected ownership. The 49 other vehicles were checked by the pack verifier only. |
+| Phase IV regression | Ten aircraft flew again: seven Soviet and three German, 141 checks. All 82 passed the package check. |
+| Creative tabs | 30 tabs, 485 items, 93 ship kits in the right nation's tab, no untranslated name and no Soviet item without a tab. |
+| Content | 451 unique recipes, technology and licence checks for 484 items, 521 definitions, 1,761 keys in each language. The older German reference warnings remain. |
+
+[Gallery](docs/soviet/naval/gallery.jpg) · [Interiors](docs/soviet/naval/interiors.jpg) · [At sea](docs/soviet/naval/sea.jpg) · [Marat](docs/soviet/naval/Marat.mp4) · [Shchuka](docs/soviet/naval/Shchuka.mp4) · [Icebreaker](docs/soviet/naval/Icebreaker.mp4). The clips are real frames captured by the test client, without sound.
+
+### Found and fixed during testing
+
+- The sea surface was visible inside surfaced submarines and in every hold below the waterline, on German ships too.
+- An icebreaker that had been stopped by protected ice could creep up to three blocks into it. No protected block was broken.
+- Crew posts of the Type XXIII were placed outside its pressure hull. That boat and the Type IIB have no room for an engineer post.
+- Several failures came from the test setup, not the game: a creative-flying test player is deliberately not carried by a deck, a flat test world generated a village in the shipping lane, and a leftover camera command pulled the test player out of tank seats.
+
+### Not tested or limited
+
+- Sounds were checked as files and events. Nobody has listened to them in the game, because test clients run without an audio device.
+- NPC routes ran over short distances in a test basin. Long voyages, narrow rivers and the real server map were not tried. Only the Moskvitch, MO-4, Shchuka and the three fishing vessels have been operated by NPCs.
+- No ship was built from start to finish at a survival shipyard in this phase. Recipe lookup, yard material counts and the launch checks were tested separately.
+- Performance was measured on one computer. The largest moving group was six ships. No test covered many players, high latency or a fleet battle.
+- Geometry was checked for loose parts, open hull edges and reachable rooms by script, and by eye in game pictures from outside and in three rooms per ship. Undersides were not photographed one by one.
+- Two-client synchronisation was checked with one Soviet ship.
+- Torpedo tubes, depth charge racks and mine rails are visual.
+
+### Reproduction
+
+1. Models: `python -I tools/naval_build.py soviet`, then with Blockbench and its MCP server running `node tools/soviet_naval/build_models.mjs [ids]`, `python tools/naval_export.py ID`, `audit.py`, `walk.py` and `crew_posts.py` in `tools/soviet_naval`.
+2. Ships: the header of `tools/soviet_naval/fleet_trial.py` explains the preparation. `tools/naval_phases.py RUN` runs the engine phases, `tools/crew_trial.py fleet|sea-su|recruit-su|public-su NAME` the crews and `tools/naval_multiplayer.py [su_moskvitch]` two clients.
+3. Release: `gradlew --offline build` without test properties, then `python tools/naval_validate.py`.
+
+<!-- end of Soviet navy -->
+
+## 0.12.0 — Soviet Union Phase IV: aviation · 22 December 2026
+
+**Development build, tested locally. Not published as a release. Phase V followed on the same day; see above.** [Inventory](MODEL_INVENTORY.md) · [Catalogue](CONTENT_CATALOG.md) · [References](HISTORICAL_REFERENCES.md) · [Flight guide](docs/AVIATION.md) · [Compatibility](COMPATIBILITY.md)
+
+54 aircraft extend the existing `hna_aviation` addon. They use the same entity, hangars, combat checks, crew panel, ownership register and factory path as the German fleet. `tools/soviet_aviation/roster.py` is the single source for models, content, recipes, sounds and translations.
+
+### Tests run on 22 December 2026
+
+Everything ran in disposable folders on D with loopback servers. No production world or `run-server` world was touched. [Selected results](docs/soviet/aviation/test-results.txt)
+
+| Area | Result |
+|---|---|
+| Fleet flight, Forge client | All 54 aircraft took off, flew a turn, fired where armed and landed. The run also checks crew stations, every seat, cargo, saved data, fuel, repair, gear and refusal of a stranger. |
+| German fleet | All 28 earlier aircraft passed the same flight run after the shared code changed. |
+| Water | The four flying boats taxied both ways, took off from and landed on a lake. Quay assembly, an obstructed quay, dock service and a blocked water runway were checked for each. |
+| HNC war rules, dedicated server | Yak-9 against Li-2: 11 checks on live fire, friendly and claimed territory, closed window, paused war and practice fire. Ownership and ammunition survived a server restart. |
+| Two clients, dedicated server | Pilot and observer agreed on position, climb, bank and gear of a Pe-2 from take-off to stop. |
+| NPC pilots | Li-2 and Po-2 completed a cargo route between land strips and returned the pilot with the same citizen ID. |
+| Paid passengers | An-2, Li-2 and the German Fi 156: a real player bought a ticket through the panel packet, sat behind the NPC pilot, and the fare reached the national treasury. |
+| Creative tabs | Seven aviation tabs, 82 kits, each kit in one tab, search and Turkish titles. |
+| Content | 400 unique recipes, technology and licence checks for 423 items, 460 definitions, 1,547 keys in each language. Eight older German reference warnings remain. |
+
+[Gallery](docs/soviet/aviation/gallery.jpg) · [Pilot views](docs/soviet/aviation/cockpits.jpg) · [Banking](docs/soviet/aviation/banking.jpg) · [Water](docs/soviet/aviation/water.jpg) · [Il-2M clip](docs/soviet/aviation/Il-2M.mp4) · [MBR-2 clip](docs/soviet/aviation/MBR-2.mp4). The clips are real frames captured every second tick by the test client, without sound.
+
+### Found and fixed during testing
+
+- Paid air tickets had failed since 0.11.0. Vanilla seats a boarding player in front of any mob, so the passenger became the pilot and was removed again. This also let a stranger take the controls of an NPC-flown aircraft until the next permission check.
+- Flying boats could not reach take-off speed because the server simulated drag for a hull the client was flying.
+- The pilot's view was blocked in several types. Seat heights are now set by `view.py`, and the An-2 has a taller canopy.
+- The water taxi check failed on two aircraft in one run. It read the position on a fixed server tick while the keys followed the client clock. It now measures from the furthest point and allows more time on water. The game code was not changed for this.
+
+### Not tested or limited
+
+- Sounds were checked as files and events. Nobody has listened to them in the game, because test clients run without an audio device.
+- NPC pilots were not tried on water routes, over long distances or around obstacles. Only Li-2, Po-2 and the Fi 156 have flown NPC routes. The paid passenger check covers boarding and payment, not a flight with the passenger aboard.
+- Two-client synchronisation was checked with one aircraft. No test ran with many players or high latency.
+- The factory path was checked by the recipe, date and licence tests. No Soviet kit was made on a running Create line in this phase.
+- One client stopped during the Forge login handshake and one attempt later worked. The cause is unknown.
+- Bombs, torpedoes and turrets are visual. Fourteen types have a single working reference, listed in the references file.
+- The flight, war and two-client runs used the same sources as the release JARs plus the test classes. The packaged JARs were checked by content and started on a dedicated server with HNC, Create, Recruits, Immersive Vehicles and Immersive Aircraft, but not flown again.
+
+### Reproduction
+
+1. Models: with Blockbench and its MCP server running, `node tools/soviet_aviation/build_models.mjs [ids]`, then `export.py`, `sounds.py`, `contact.py` and `audit_geometry.py` in `tools/soviet_aviation`.
+2. Flight tests: the headers of `flight_trial.py` and `server_trial.py` in the same folder list the preparation and arguments. `tools/crew_trial.py transport|public NAME PLANE` runs the NPC trials.
+3. Release: `gradlew --offline build` without test properties, then `python tools/verify_aviation.py --log` with every shard log.
+
+<!-- end of Soviet aviation -->
+
+## 0.12.0 — Soviet Union Phase III · 22 December 2026
+
+**Development build.** [Inventory](MODEL_INVENTORY.md) · [Catalogue](CONTENT_CATALOG.md) · [References](HISTORICAL_REFERENCES.md) · [Compatibility and controls](COMPATIBILITY.md)
+
+The Java 17 offline build passed with 349 unique industrial pairs, checks for 369 item definitions and the licence lifecycle, 406 definitions overall and 1,365 translation keys per locale. Eight existing German reference warnings remain. The pack verifier checked 47 models, 96 Soviet vehicle definitions in total, MTS groups and dependencies, seat positions, UV bounds, motion pivots and release assets.
+
+### Evidence from the disposable Forge client
+
+- [Gallery](docs/soviet/armor/gallery.jpg) · [T-34-85](docs/soviet/armor/T34-85.png) · [KV-2](docs/soviet/armor/KV-2.png) · [T-34-85 drive clip](docs/soviet/armor/T34-85.mp4). Screenshots show the first range build, before changes to lamp supports, casemate pivots and track clearances.
+- The first run placed nothing because the test camera switched to spectator mode early. After correcting the sequence, the MTS item placement path returned SUCCESS for all 47 vehicles. The saved test world was copied and restarted without placing another fleet. All 47 unique vehicles, owners, role lists and racks were present. All 45 armed vehicles passed a gunner mount, foreign owner denial, one-round consumption and immediate cooldown check. This tests the standalone range, not live HNC warfare.
+- The final reload repeated the role, ownership, consumption and cooldown checks after the geometry and pivot fixes. The client verified all six tabs with 47 kits and 47 finished items, including search visibility for the kits. Nine MTS builder NBT failures were still logged in this run. [Selected runtime logs](docs/soviet/armor/test-results.txt)
+- A T-34-85 was driven using the MTS seat, ignition, steering, throttle and brake inputs. Eight contact rollers remained grounded at the sampled start and stop. The server recorded a complete turn input and a stop by tick 440, with 19.32 blocks of net displacement. A transient RPM surge was logged. Frame capture stopped at tick 360. The clip contains 91 actual frames without sound. The client was interrupted after the server finished logging tick 540.
+- Remaining work includes diagnosing MTS NBT warnings and the drive capture stall. Full uneven terrain, reverse, audio, fuel and seat clipping checks on each model, Recruits boarding with persistent IDs, live HNC permissions and production, and two-client synchronisation have not been signed off. Visual review is incomplete on underside, cabin and moving-part seams. Suspension animation uses hull movement as an approximation of wheel travel.
+
+### Final geometry pass
+
+After the in-game checks, the straight track links, end joints, handrails, vision blocks and wheel arches received small clearance adjustments. Blockbench no longer reports coplanar overlaps on any of the 47 projects. Its cube-based check still flags potentially floating parts and inconsistent texel density. The separate per-element mesh and cube bounding-box pass found no isolated assemblies. Both measurements are recorded for review. The final clearance adjustments have only been checked offline.
+
+### Reproduction
+
+1. With Blockbench and its MCP server running, use `node tools/soviet_armor/build_models.mjs` from the project root. The optional arguments are individual vehicle IDs. Set PYTHON to a Python installation with Pillow, NumPy and soundfile.
+2. Run `tools/soviet_armor/export.py`, `sounds.py` and `pack.py` from that directory using Python with the repository as working directory. If rebuilding Phase II, run Phase III packaging last. Run Gradle build and then `tools/soviet_armor/verify.py`. Run `contact.py` against the per-part OBJ exports.
+3. For a disposable test, `range.py` copies the existing render-test fixture to `build/su_armor/gallery`. Use Gradle `-PhnaMts -PhnaSovietRange -x downloadAssets runClient`. The optional `su_t34_85` script argument selects the drive copy and needs `-PhnaVehicleDrive`. After a successful gallery run logged to `build/su_armor/gallery.log`, use `restart.py` and add `-PhnaSovietInspect` for the reload checks. Each test uses an isolated directory on D.
+
+<!-- end of Soviet armour -->
 
 ## 0.12.0 — Soviet Union, Phase II: ground vehicles · 21 December 2026 · development build
 

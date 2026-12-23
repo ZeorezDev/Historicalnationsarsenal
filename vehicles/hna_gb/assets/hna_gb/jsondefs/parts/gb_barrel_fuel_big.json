@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Aviation fuel tank (480 B)",
+  "description": "Bulk fuel for aircraft and vehicles.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "create:fluid_tank:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_barrel",
+  "width": 1.4,
+  "height": 1.1
+ },
+ "interactable": {
+  "interactionType": "barrel",
+  "inventoryUnits": 48.0
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

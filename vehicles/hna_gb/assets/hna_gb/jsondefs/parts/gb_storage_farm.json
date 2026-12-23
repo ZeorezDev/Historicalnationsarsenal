@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Farm trailer bed",
+  "description": "Bed for hay, roots and grain.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 1.2,
+  "height": 0.8
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 4
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

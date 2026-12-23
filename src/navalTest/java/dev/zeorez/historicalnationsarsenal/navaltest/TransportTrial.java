@@ -14,11 +14,15 @@ import net.minecraftforge.registries.ForgeRegistries;
 import static dev.zeorez.historicalnationsarsenal.navaltest.NavalTest.*;
 
 final class TransportTrial {
+    /** Aircraft of the cargo route. Large types load from a barrel sunk into the apron beside the tail, clear of the wing. */
+    static final String PLANE=System.getProperty("hna.trialPlane","de_fi156");
+    static final boolean SMALL=PLANE.equals("de_fi156");
+    static BlockPos airBarrel(int z){return SMALL?new BlockPos(12,60,z):new BlockPos(13,59,z-6);}
     static Vehicle car,air;
     static Fleet.Trip road,flight;
     static double peakY;
     static int carId,airId;
-    static Fleet.Trip configure(ServerPlayer p,ServerLevel l,Vehicle v,int x,int end)throws Exception{
+    static Fleet.Trip configure(ServerPlayer p,ServerLevel l,Vehicle v,int x,int end,BlockPos from,BlockPos to)throws Exception{
         var data=Fleet.get(p.server);
         var r=new Fleet.Trip();r.vehicle=v.id();r.body=v.body().getUUID();r.actor=p.getUUID();
         r.dim=l.dimension().location().toString();r.name="Cargo test";
@@ -26,7 +30,6 @@ final class TransportTrial {
         data.trips.put(v.id(),r);CrewTrial.trip=r;
         CrewTrial.seed(p,l,data,0);
         r.mode=Fleet.Mode.BOARD;
-        var from=new BlockPos(x+3,60,0);var to=new BlockPos(x+3,60,end);
         l.setBlock(from,Blocks.BARREL.defaultBlockState(),3);l.setBlock(to,Blocks.BARREL.defaultBlockState(),3);
         ((Container)l.getBlockEntity(from)).setItem(0,new ItemStack(Items.APPLE,13));
         r.stops.add(new Fleet.Stop(new BlockPos(x,60,0),from,Fleet.Policy.LOAD));
@@ -49,16 +52,16 @@ final class TransportTrial {
                     var field=mcinterface1201.BuilderEntityExisting.class.getDeclaredField("entity");field.setAccessible(true);
                     var mts=(minecrafttransportsimulator.entities.instances.EntityVehicleF_Physics)field.get(e);
                     mts.fuelTank.fill("lava","minecraft",20000,true);
-                    road=configure(p,l,v,-12,34);
+                    road=configure(p,l,v,-12,34,new BlockPos(-9,60,0),new BlockPos(-9,60,34));
                     log("TRUCK at {} fuel {} heading {} hold {}",e.position(),v.fuel(),mts.headingVector,v.hold());
                     break;
                 }
             }
-            var plane=ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.parse("hna_aviation:de_fi156")).create(l);
-            plane.moveTo(9.5,60.1,.5,0,-10.6f);l.addFreshEntity(plane);airId=plane.getId();
+            var plane=ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.parse("hna_aviation:"+PLANE)).create(l);
+            plane.moveTo(9.5,60.1,.5,0,SMALL?-10.6f:0);l.addFreshEntity(plane);airId=plane.getId();
             var engine=(immersive_aircraft.entity.EngineVehicle)plane;
             for(var slot:engine.getInventoryDescription().getSlots("boiler"))engine.setItem(slot.index(),new ItemStack(Items.COAL,64));
-            air=Vehicle.Adapters.find(plane);flight=configure(p,l,air,9,132);
+            air=Vehicle.Adapters.find(plane);flight=configure(p,l,air,9,132,airBarrel(0),airBarrel(132));
         }
         if(t==145){
             check(road!=null&&car.body()!=null&&road.mode==Fleet.Mode.IDLE,"MTS board");
@@ -76,8 +79,8 @@ final class TransportTrial {
                 var src=(Container)l.getBlockEntity(new BlockPos(-9,60,0));
                 check(road!=null&&road.deliveries==1&&car.body().getZ()>30&&dst.getItem(0).getCount()==13&&src.isEmpty(),"truck delivery",dst.getItem(0));
                 check(peakY>64&&flight.runs==1&&air.body().onGround(),"air return to ground");
-                var airDst=(Container)l.getBlockEntity(new BlockPos(12,60,132));
-                var airSrc=(Container)l.getBlockEntity(new BlockPos(12,60,0));
+                var airDst=(Container)l.getBlockEntity(airBarrel(132));
+                var airSrc=(Container)l.getBlockEntity(airBarrel(0));
                 check(flight.deliveries==1&&airSrc.isEmpty()&&airDst.getItem(0).getCount()==13,"air cargo conservation",airDst.getItem(0));
                 var pilot=(net.minecraft.world.entity.Mob)l.getEntity(flight.crew.get(0).entity());
                 air.leave(pilot,0);
@@ -94,7 +97,7 @@ final class TransportTrial {
         int id=t<230||t>540?carId:airId;
         var e=mc.level.getEntity(id);
         if(e==null)return;
-        var eye=e.position().add(-9,5,-11);
+        var eye=e.position().add(SMALL||id==carId?new net.minecraft.world.phys.Vec3(-9,5,-11):new net.minecraft.world.phys.Vec3(-18,9,-22));
         if(NavalTestClient.camera==null)NavalTestClient.camera=new net.minecraft.world.entity.decoration.ArmorStand(mc.level,eye.x,eye.y,eye.z);
         var camera=NavalTestClient.camera;
         camera.moveTo(eye.x,eye.y,eye.z,-39,18);camera.setYHeadRot(-39);camera.setOldPosAndRot();

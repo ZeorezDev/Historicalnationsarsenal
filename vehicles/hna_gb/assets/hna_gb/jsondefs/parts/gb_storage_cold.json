@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Insulated hold",
+  "description": "Insulated hold for meat, fish and produce.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 1.2,
+  "height": 0.9
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 5
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

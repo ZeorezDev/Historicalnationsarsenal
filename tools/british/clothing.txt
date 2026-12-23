@@ -1,0 +1,108 @@
+head
+service_cap uk 1936 khaki tan side dress1 Field service cap|Sahra kayık kepi
+officer_cap uk 1936 khaki brown peak dress1 Officer’s service cap|Subay vizörlü şapkası
+general_cap uk 1936 khaki scarlet oak dress1 General’s peaked cap|General şapkası
+mk2 uk 1938-12 drab rim dish steel2 Mk II steel helmet|Mk II çelik miğfer
+mk3 uk 1944-06 darkolive rim turtle steel0 Mk III steel helmet|Mk III çelik miğfer
+airborne uk 1943 olive web para den1 Airborne steel helmet|Paraşütçü çelik miğferi
+tank_beret uk 1936 ink steel beret dress1 Black tank beret|Siyah tankçı beresi
+marine_cap uk 1936 navy scarlet side nav0 Royal Marines field cap|Kraliyet Deniz Piyadeleri kepi
+commando_cap uk 1942-12 green brass beret den1 Commando green beret|Komando yeşil beresi
+para_cap uk 1942-12 maroon brass beret den0 Airborne maroon beret|Hava indirme bordo beresi
+raf_cap uk 1936 blue slate side dress0 RAF field service cap|RAF kayık kepi
+navy_cap uk 1936 white navy tally nav41 Royal Navy sailor’s cap|Kraliyet Donanması denizci şapkası
+naval_peak uk 1936 white navy peak nav0 Naval officer’s cap|Donanma subay şapkası
+ats_cap uk 1939 khaki khaki peak gov5 ATS service cap|ATS hizmet şapkası
+wrns_hat uk 1939 navy ink tricorn navy4 WRNS tricorne|WRNS üç köşeli şapkası
+flight_helmet uk 1936 brown fleece flying raf2 Leather flying helmet|Deri uçuş başlığı
+type_c uk 1942 brown ink phones raf0 RAF Type C flying helmet|RAF C tipi uçuş başlığı
+goggles uk 1941 brass brown goggles raf2 Flying goggles|Uçuş gözlüğü
+mask uk 1944 rubber olive mask gas0 Lightweight respirator|Hafif gaz maskesi
+ca_wedge ca 1940 moss red side regions2 Canadian field service wedge|Kanada kayık kepi
+slouch au 1936 khaki sand slouch regions0 Australian slouch hat|Avustralya kıvrık kenarlı şapkası
+lemon nz 1936 moss red lemon nz20 New Zealand lemon squeezer|Yeni Zelanda sivri tepeli şapkası
+pugri in 1936 sand scarlet turban in0 British Indian Army pugri|Britanya Hindistanı ordusu sarığı
+sa_mk1 za 1941 sand rim dish sa0 South African Mk I* helmet|Güney Afrika Mk I* miğferi
+wa_fez wa 1936 scarlet ink fez afr5 RWAFF dress fez|Batı Afrika tören fesi
+chest
+service uk 1936 khaki brown service dress1 Service Dress tunic|Hizmet ceketi
+officer uk 1936 moss brown officer dress1 Captain’s Service Dress|Yüzbaşı hizmet ceketi
+general uk 1936 khaki scarlet general dress1 General officer’s Service Dress|General hizmet ceketi
+parade uk 1936 scarlet navy parade africa0 Guards full dress|Muhafız tören ceketi
+battle uk 1939 moss web battle dress6 Battledress blouse with 1937 webbing|1937 palaskalı muharebe ceketi
+austerity uk 1942-10 drab tan austerity post3 Austerity Battledress blouse|Tasarruf tipi muharebe ceketi
+battle49 uk 1949-12 moss khaki open post0 1949 Pattern Battledress|1949 tipi muharebe ceketi
+drill uk 1936 sand brown tropical in4 Khaki Drill bush jacket|Haki tropik sahra ceketi
+desert uk 1940 camel web desert sa1 Desert field shirt and webbing|Çöl gömleği ve palaskası
+denison uk 1942-12 brush moss smock den0 Parachute Regiment Denison smock|Paraşüt Alayı Denison kamuflajı
+commando uk 1942-12 darkolive green commando den1 Commando Battledress|Komando muharebe ceketi
+tank uk 1936 ink steel suit dress1 Tank crew coverall|Tankçı tulumu
+pixie uk 1944 olive fleece pixie dress1 Winter tank suit|Kışlık tankçı tulumu
+raf uk 1936 blue slate raf raf2 RAF service jacket|RAF hizmet ceketi
+flight uk 1936 brown fleece irvin raf2 Sheepskin flying jacket|Koyun postlu uçuş ceketi
+sailor uk 1936 navy blue sailor nav41 Royal Navy square rig|Kraliyet Donanması bahriye gömleği
+naval_officer uk 1936 navy gold commander nav0 Royal Navy commander’s jacket|Donanma yarbay ceketi
+marine uk 1939 moss red marine dress1 Royal Marines Battledress|Kraliyet Deniz Piyadeleri muharebe ceketi
+engineer uk 1939 drab blue engineer web2 Royal Engineers blouse|Kraliyet İstihkâm Birliği ceketi
+artillery uk 1939 moss navy artillery dress1 Royal Artillery blouse|Kraliyet Topçu Birliği ceketi
+medic uk 1936 khaki white medic dress1 Army medical orderly tunic|Ordu sıhhiye ceketi
+home uk 1940-07 denim khaki guard sw30 Home Guard denim blouse|Yurt Muhafızları kot ceketi
+ats uk 1939 khaki brown ats gov4 ATS service tunic|Yardımcı Bölge Hizmeti ceketi
+waaf uk 1939-09 blue ink waaf sw20 WAAF service jacket|Kadın Yardımcı Hava Kuvvetleri ceketi
+wrns uk 1939-09 navy sky wrns navy4 WRNS officer’s jacket|Kadın Kraliyet Donanması subay ceketi
+greatcoat uk 1936 drab khaki coat nav3 Wool greatcoat|Yün kaput
+navy_vest uk 1939 cork web cork nav0 Naval flotation belt and vest|Denizci can yeleği
+mae_west uk 1941 yellow web west raf2 RAF Mae West life preserver|RAF Mae West can yeleği
+chute uk 1942 moss white harness chute2 Airborne harness and pack|Paraşüt askısı ve çantası
+ca_battle ca 1940 moss scarlet canada regions2 Canadian Battledress|Kanada muharebe ceketi
+au_jacket au 1936 tan moss australia regions9 Australian Service Dress|Avustralya hizmet ceketi
+nz_jacket nz 1936 khaki wine nz nz4 New Zealand service tunic|Yeni Zelanda hizmet ceketi
+in_drill in 1936 camel moss indian in4 British Indian Army drill kurta|Britanya Hindistanı ordusu kurta gömleği
+za_drill za 1940 sand orange south sa1 South African desert jacket|Güney Afrika çöl ceketi
+wa_bush wa 1944 green moss jungle afr2 West African bush shirt, Burma|Batı Afrika birlikleri Burma gömleği
+legs
+trousers uk 1936 khaki tan wool dress1 Service trousers|Hizmet pantolonu
+battle_legs uk 1939 moss drab map dress6 Battledress trousers|Muharebe pantolonu
+shorts uk 1936 sand tan shorts sa1 Khaki Drill shorts and hose|Haki şort ve uzun çorap
+navy_legs uk 1936 navy ink flare nav0 Naval bell-bottoms|Bahriye pantolonu
+crew_legs uk 1936 ink steel zip dress1 Crew trousers|Mürettebat pantolonu
+raf_legs uk 1936 blue slate wool raf2 RAF trousers|RAF pantolonu
+ats_skirt uk 1939 khaki brown skirt gov1 ATS service skirt|ATS hizmet eteği
+waaf_skirt uk 1939-09 blue slate skirt dress0 WAAF skirt|WAAF eteği
+wrns_skirt uk 1939-09 navy ink skirt navy4 WRNS skirt|WRNS eteği
+feet
+boots uk 1936 ink khaki puttee dress1 Ammunition boots and puttees|Asker botları ve dolaklar
+gaiters uk 1939 ink web gaiter web1 Ankle boots and web anklets|Bot ve kısa tozluk
+flying_boots uk 1936 brown fleece boot raf2 Flying boots|Uçuş botları
+shoes uk 1936 ink steel shoes nav0 Service shoes|Hizmet ayakkabısı
+civil_head
+worker_cap uk 1936 coal grey flat civil4 Worker’s flat cap|İşçi kasketi
+miner_cap uk 1936 coal brass lamp civil8 Miner’s lamp helmet|Madenci lambalı başlığı
+rail_cap uk 1936 navy ink peak civil4 Railway cap|Demiryolcu şapkası
+police_hat uk 1936 navy steel police civil4 Constable’s helmet|Polis miğferi
+fire_hat uk 1939 ink cream dish civil4 Fire service helmet|İtfaiye miğferi
+nurse_cap uk 1936 white cream nurse civil4 Nurse’s cap|Hemşire başlığı
+civil_chest
+factory uk 1936 denim sky bib civil4 Factory overalls|Fabrika işçisi tulumu
+miner uk 1936 coal grey pit civil8 Miner’s work shirt|Madenci iş gömleği
+farmer uk 1936 tan brown farm civil8 Farmer’s waistcoat|Çiftçi yeleği
+railway uk 1936 navy brass rail civil4 Railway guard’s tunic|Tren görevlisi ceketi
+dock uk 1936 slate web dock civil4 Dockworker’s jacket|Liman işçisi ceketi
+fisher uk 1936 yellow tan rain civil8 Fisherman’s oilskin|Balıkçı muşambası
+merchant uk 1936 navy brass merchant nav0 Merchant Navy reefer|Ticaret filosu denizci ceketi
+pilot uk 1936 brown cream pilot civil4 Civil pilot’s jacket|Sivil pilot ceketi
+builder uk 1936 cream brown bib civil8 Builder’s overalls|İnşaat işçisi tulumu
+official uk 1936 coal grey official civil4 Civil service suit|Memur takımı
+doctor uk 1936 white sky doctor civil4 Doctor’s coat|Doktor önlüğü
+nurse uk 1936 sky white apron civil4 Nurse’s apron dress|Hemşire elbisesi ve önlüğü
+police uk 1936 navy steel police civil4 Constable’s tunic|Polis ceketi
+fireman uk 1936 ink scarlet fire civil4 Fire brigade tunic|İtfaiyeci ceketi
+suit uk 1936 grey maroon suitcoat civil1 Men’s lounge suit|Erkek günlük ceketi
+dress uk 1942 teal cream dress civil1 Women’s utility dress|Kadın tasarruf elbisesi
+civil_winter uk 1936 coal brown coat civil1 Winter overcoat|Sivil kışlık palto
+tropical uk 1936 cream tan tropical civil4 Tropical linen shirt|Tropik keten gömlek
+civil_legs
+work_legs uk 1936 denim slate map civil4 Work trousers|İş pantolonu
+skirt uk 1936 teal cream skirt civil1 Pleated skirt|Pileli etek
+civil_feet
+work_boots uk 1936 brown coal boot civil8 Work boots|İş botları

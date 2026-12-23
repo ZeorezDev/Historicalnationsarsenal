@@ -805,8 +805,9 @@ def main():
     from fleet.submarines import SUBMARINES
     from fleet.capital import CAPITAL
     from fleet.civilian import CIVILIANS
-    VESSELS.update(CIVILIANS | CAPITAL | CRUISERS | DESTROYERS_PATROL | SUBMARINES)
-    for id in (VESSELS if sys.argv[1] == 'all' else sys.argv[1:]):
+    from fleet.soviet import SOVIET
+    VESSELS.update(CIVILIANS | CAPITAL | CRUISERS | DESTROYERS_PATROL | SUBMARINES | SOVIET)
+    for id in (VESSELS if sys.argv[1] == 'all' else SOVIET if sys.argv[1] == 'soviet' else sys.argv[1:]):
         prepare(id)
 
 
@@ -815,14 +816,16 @@ def prepare(id):
     assert L.id == id
     assert {'helm','cargo','fuel','repair','info','anchor','ladder'} <= {s['kind'] for s in L.stations}
     assert all(x in L.mats for x in [c[2] for c in L.cubes+L.cyls] if isinstance(x,str))
+    if id.startswith('su_'): L.cubes = [c for c in L.cubes if min(abs(c[6]-c[3]), abs(c[7]-c[4]), abs(c[8]-c[5])) > .004]
     physics['year'] = max(1936, physics['year'])
+    if id == 'de_trawler': physics['fishing'] = True
     out = ROOT / 'build/naval'
     out.mkdir(parents=True, exist_ok=True)
     (out / f'{id}.args.json').write_text(json.dumps(L.args()), encoding='utf8')
     data = json.loads(HULLS.read_text(encoding='utf8')) if HULLS.exists() else {'hulls': []}
     keep_pivots = {k: v for k, v in L.pivots.items()
                    if k.startswith(('prop', 'rudder', 'anchor'))}
-    entry = dict(physics, solids=L.solids, stations=L.stations, pivots=keep_pivots, rooms=L.rooms,
+    entry = dict(physics, solids=[b for b in L.solids if all(a < c for a, c in zip(b, b[3:]))], stations=L.stations, pivots=keep_pivots, rooms=L.rooms,
                  **({'guns': L.guns} if L.guns else {}))
     data['hulls'] = [h for h in data['hulls'] if h['id'] != id] + [entry]
     HULLS.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,126 @@
+{
+ "itemGroup.historical_nations_arsenal.su_naval_capital": [
+  "Soviet Battleships & Cruisers",
+  "Sovyet Muharebe Gemileri ve Kruvazörleri"
+ ],
+ "itemGroup.historical_nations_arsenal.su_naval_destroyers": [
+  "Soviet Destroyers & Patrol Vessels",
+  "Sovyet Muhripleri ve Karakol Gemileri"
+ ],
+ "itemGroup.historical_nations_arsenal.su_naval_submarines": [
+  "Soviet Submarines",
+  "Sovyet Denizaltıları"
+ ],
+ "itemGroup.historical_nations_arsenal.su_naval_civilian": [
+  "Soviet Civilian Ships",
+  "Sovyet Sivil Gemileri"
+ ],
+ "itemGroup.historical_nations_arsenal.su_naval_fishing": [
+  "Soviet Fishing Vessels",
+  "Sovyet Balıkçı Gemileri"
+ ],
+ "itemGroup.historical_nations_arsenal.su_naval_experimental": [
+  "Soviet Experimental Naval Projects",
+  "Sovyet Deneysel Deniz Projeleri"
+ ],
+ "naval.historical_nations_arsenal.status_domestic": [
+  "Built in the Soviet Union",
+  "Sovyetler Birliği'nde yapıldı"
+ ],
+ "naval.historical_nations_arsenal.status_imported": [
+  "Bought abroad · no Soviet production licence",
+  "Yurt dışından alındı · Sovyet üretim lisansı yok"
+ ],
+ "naval.historical_nations_arsenal.status_leased": [
+  "On loan or Lend-Lease · no Soviet production licence",
+  "Ödünç ya da kiralık · Sovyet üretim lisansı yok"
+ ],
+ "naval.historical_nations_arsenal.status_transferred": [
+  "War reparation · no Soviet production licence",
+  "Savaş tazminatı · Sovyet üretim lisansı yok"
+ ],
+ "naval.historical_nations_arsenal.status_converted": [
+  "Foreign hull converted in a Soviet yard",
+  "Sovyet tersanesinde dönüştürülen yabancı tekne"
+ ],
+ "naval.historical_nations_arsenal.status_unfinished": [
+  "ALTERNATE HISTORY · never completed · creative only",
+  "ALTERNATİF TARİH · hiç tamamlanmadı · yalnızca yaratıcı mod"
+ ],
+ "naval.historical_nations_arsenal.kit_fishing": [
+  "Works with fishing grounds: net, winch and fish hold",
+  "Avlak seferlerinde çalışır: ağ, vinç ve balık ambarı"
+ ],
+ "naval.historical_nations_arsenal.kit_icebreaker": [
+  "Opens natural sea ice outside protected land",
+  "Korunan bölgeler dışında doğal deniz buzunu kırar"
+ ],
+ "naval.historical_nations_arsenal.kit_submarine": [
+  "Dives: Page Down deeper, Page Up shallower at the helm",
+  "Dalar: dümende daha derin ve daha sığ için dalış tuşları"
+ ],
+ "naval.historical_nations_arsenal.kit_controls": [
+  "Helm: W/S telegraph · A/D rudder · X anchor · H horn",
+  "Dümen: W/S telgraf · A/D dümen · X demir · H düdük"
+ ],
+ "naval.historical_nations_arsenal.gun_masked": [
+  "Line of fire masked by the ship's own superstructure",
+  "Atış hattını geminin kendi üst yapısı kapatıyor"
+ ],
+ "naval.historical_nations_arsenal.ice_blocked": [
+  "Stopped by sea ice: an icebreaker has to open the way",
+  "Deniz buzu yolu kapattı: önden bir buzkıran geçmeli"
+ ],
+ "naval.historical_nations_arsenal.ice_held": [
+  "This ice cannot be broken here: too thick, too hard or protected",
+  "Bu buz burada kırılamaz: çok kalın, çok sert ya da korumalı"
+ ],
+ "hna.crew.ice": [
+  "Route closed by ice",
+  "Rotayı buz kapatıyor"
+ ],
+ "hna.crew.engineer": [
+  "Engineer",
+  "Çarkçı"
+ ],
+ "hna.crew.cargohand": [
+  "Cargo operator",
+  "Yük operatörü"
+ ],
+ "hn.panel.navy_river": [
+  "  · River forces",
+  "  · Nehir gemileri"
+ ],
+ "hn.panel.navy_rescue": [
+  "  · Rescue ships",
+  "  · Kurtarma gemileri"
+ ],
+ "hn.panel.navy_icebreaker": [
+  "  · Icebreakers",
+  "  · Buzkıranlar"
+ ],
+ "subtitles.historical_nations_arsenal.naval.engine_stop": [
+  "Ship engine stops",
+  "Gemi makinesi duruyor"
+ ],
+ "subtitles.historical_nations_arsenal.naval.propeller": [
+  "Propeller turns",
+  "Pervane dönüyor"
+ ],
+ "subtitles.historical_nations_arsenal.naval.interior": [
+  "Below decks",
+  "Güverte altı"
+ ],
+ "subtitles.historical_nations_arsenal.naval.winch": [
+  "Winch hauls",
+  "Vinç çekiyor"
+ ],
+ "subtitles.historical_nations_arsenal.naval.ice": [
+  "Sea ice cracks",
+  "Deniz buzu çatlıyor"
+ ],
+ "subtitles.historical_nations_arsenal.naval.wave": [
+  "Wave strikes the hull",
+  "Dalga gövdeye çarpıyor"
+ ]
+}

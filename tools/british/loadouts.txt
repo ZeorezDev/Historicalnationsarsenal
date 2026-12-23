@@ -1,0 +1,33 @@
+line36 uk rifleman service_cap service trousers boots smle flask bayonet07|Service Dress infantry|Hizmet üniformalı piyade
+line39 uk rifleman mk2 battle battle_legs gaiters smle pack pouches|Battle Order infantry|Muharebe düzeninde piyade
+line44 uk rifleman mk3 austerity battle_legs gaiters no4 spike pouches|1944 infantry|1944 piyadesi
+line49 uk rifleman mk3 battle49 battle_legs gaiters no4 spike|Postwar infantry|Savaş sonrası piyade
+observer uk rifleman mk2 battle battle_legs gaiters no4t binoculars|Observer|Gözcü
+support uk machine_gunner mk2 battle battle_legs gaiters bren1 webbing|Bren section|Bren mangası
+anti_tank uk rifleman mk2 austerity battle_legs gaiters piat flask|PIAT section|PIAT mangası
+captain uk officer officer_cap officer trousers shoes enfield2 binoculars|Company officer|Bölük subayı
+command uk officer general_cap general trousers shoes webley6 binoculars|General officer|General
+tank_crew uk crew tank_beret tank crew_legs boots -|Tank crew|Tank mürettebatı
+air_crew uk crew flight_helmet flight crew_legs flying_boots -|Flight crew|Uçuş mürettebatı
+sea_crew uk crew navy_cap sailor navy_legs shoes -|Naval crew|Donanma mürettebatı
+navy uk officer naval_peak naval_officer navy_legs shoes webley4 binoculars|Naval officer|Donanma subayı
+marines uk rifleman marine_cap marine battle_legs gaiters lanchester pouches|Royal Marines|Kraliyet Deniz Piyadeleri
+raid uk rifleman commando_cap commando battle_legs gaiters sten2 flask|Commando|Komando
+para uk rifleman airborne denison battle_legs gaiters sten5 pouches|Parachute Regiment|Paraşüt Alayı
+sapper uk rifleman mk2 engineer battle_legs gaiters smle spade|Royal Engineers|Kraliyet İstihkâm Birliği
+gunner uk crew mk2 artillery battle_legs gaiters enfield2 radio|Royal Artillery|Kraliyet Topçu Birliği
+med uk medic service_cap medic trousers boots - medical flask|Medical orderly|Sıhhiye eri
+home_guard uk rifleman service_cap home trousers boots smle|Home Guard|Yurt Muhafızları
+winter uk rifleman mk2 greatcoat battle_legs gaiters no4 pack|Winter infantry|Kış piyadesi
+desert_patrol uk rifleman mk2 desert shorts boots smle flask|Desert patrol|Çöl devriyesi
+territorial uk crew ats_cap ats ats_skirt shoes -|Auxiliary Territorial Service|Yardımcı Bölge Hizmeti
+waaf_service uk crew raf_cap waaf waaf_skirt shoes -|Women’s Auxiliary Air Force|Kadın Yardımcı Hava Kuvvetleri
+wrns_service uk crew wrns_hat wrns wrns_skirt shoes -|Women’s Royal Naval Service|Kadın Kraliyet Donanması Hizmeti
+canadian ca rifleman ca_wedge ca_battle battle_legs gaiters long_branch webbing|Canadian infantry|Kanada piyadesi
+canadian_support ca machine_gunner mk2 ca_battle battle_legs gaiters inglis_bren pack|Canadian support|Kanada destek birliği
+australian au rifleman slouch au_jacket trousers boots lithgow flask|Australian infantry|Avustralya piyadesi
+pacific au rifleman slouch drill shorts boots owen pouches|Australian jungle patrol|Avustralya orman devriyesi
+new_zealand nz rifleman lemon nz_jacket trousers boots smle flask|New Zealand infantry|Yeni Zelanda piyadesi
+indian in rifleman pugri in_drill shorts boots ishapore flask|British Indian Army infantry|Britanya Hindistanı piyadesi
+south_african za rifleman sa_mk1 za_drill shorts boots smle flask|South African infantry|Güney Afrika piyadesi
+west_african wa rifleman mk2 wa_bush battle_legs gaiters smle pack|West African infantry|Batı Afrika piyadesi

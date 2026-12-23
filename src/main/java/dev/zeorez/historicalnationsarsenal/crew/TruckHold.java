@@ -7,7 +7,7 @@ import net.minecraftforge.items.ItemStackHandler;
 import java.lang.reflect.*;
 
 /** MTS 23.0.0 exposes IWrapperItemStack but keeps the Minecraft backing stack package-private. */
-final class TruckHold extends ItemStackHandler {
+public final class TruckHold extends ItemStackHandler {
     private final EntityInventoryContainer box;
     private final Constructor<WrapperItemStack> wrap;
     private TruckHold(EntityInventoryContainer box)throws ReflectiveOperationException{

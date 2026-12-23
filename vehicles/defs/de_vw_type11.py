@@ -32,7 +32,7 @@ VEHICLE = {
         ],
         "rendering": {
             "animatedObjects": [
-                steering([0.35, 1.00, 0.40], [0, 3.00, 5.20]),
+                steering([0.35, 1.00, 0.40], [0, -3.00, 5.20]),
                 door("$door_l", [0.68, 0.70, 0.76], -1), door("$door_r", [-0.68, 0.70, 0.76], 1),
             ],
             "lightObjects": headlights((("l", 0.665), ("r", -0.665)), 0.74, 1.645) + taillights(),

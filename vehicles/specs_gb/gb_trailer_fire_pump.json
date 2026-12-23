@@ -1,0 +1,83 @@
+{
+ "id": "gb_trailer_fire_pump",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$jack",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [],
+  "crates": [
+   {
+    "pos": [
+     0.0,
+     0.55,
+     -0.45
+    ],
+    "part": "utility"
+   }
+  ],
+  "barrels": [
+   {
+    "pos": [
+     0,
+     0.65,
+     0.1
+    ],
+    "part": "water"
+   }
+  ],
+  "kind": "trailer",
+  "wheel": "gb_wheel_trailer",
+  "hookup": [
+   0,
+   0.62,
+   1.855
+  ],
+  "wheels": [
+   {
+    "pos": [
+     0.63,
+     0.37,
+     -0.06
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.63,
+     0.37,
+     -0.06
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "body": [
+   [
+    0,
+    0.89,
+    -0.275,
+    1.45,
+    1.02
+   ],
+   [
+    0,
+    0.89,
+    0.275,
+    1.45,
+    1.02
+   ]
+  ],
+  "size": [
+   2.799,
+   1.48,
+   1.268
+  ]
+ }
+}

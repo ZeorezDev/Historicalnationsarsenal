@@ -1,0 +1,142 @@
+{
+ "id": "gb_fordson_n",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$steering_wheel",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [
+   {
+    "pos": [
+     0,
+     1.07,
+     -0.82
+    ],
+    "controller": true,
+    "dismount": [
+     1.5,
+     0.3,
+     -0.82
+    ]
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     -0.335,
+     0.8,
+     -0.82
+    ],
+    "part": "toolbox"
+   }
+  ],
+  "barrels": [],
+  "spin": [],
+  "exhaust": [
+   -0.28,
+   0.51,
+   -0.52
+  ],
+  "steering": {
+   "center": [
+    -0.0,
+    1.3,
+    -0.36
+   ],
+   "tilt": 50
+  },
+  "hitch": [
+   0,
+   0.46,
+   -1.36
+  ],
+  "implement": [
+   0,
+   0.48,
+   -1.39
+  ],
+  "fan": null,
+  "kind": "wheeled_tractor",
+  "wheel": "gb_wheel_steel_rear",
+  "wheels": [
+   {
+    "pos": [
+     0.56,
+     0.36,
+     0.8
+    ],
+    "steer": true,
+    "mirror": false,
+    "part": "gb_wheel_steel_front"
+   },
+   {
+    "pos": [
+     -0.56,
+     0.36,
+     0.8
+    ],
+    "steer": true,
+    "mirror": true,
+    "part": "gb_wheel_steel_front"
+   },
+   {
+    "pos": [
+     0.58,
+     0.6,
+     -0.8
+    ],
+    "steer": false,
+    "mirror": false,
+    "part": "gb_wheel_steel_rear"
+   },
+   {
+    "pos": [
+     -0.58,
+     0.6,
+     -0.8
+    ],
+    "steer": false,
+    "mirror": true,
+    "part": "gb_wheel_steel_rear"
+   }
+  ],
+  "engine": [
+   0,
+   0.73,
+   0.43
+  ],
+  "body": [
+   [
+    0,
+    0.815,
+    -0.86,
+    0.68,
+    0.77
+   ],
+   [
+    0,
+    0.815,
+    -0.08,
+    0.68,
+    0.77
+   ],
+   [
+    0,
+    0.815,
+    0.7,
+    0.68,
+    0.77
+   ]
+  ],
+  "size": [
+   2.461,
+   1.42,
+   1.441
+  ]
+ }
+}

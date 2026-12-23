@@ -7,6 +7,15 @@ public final class HnaConfig {
     private HnaConfig() {}
 
     public static final ForgeConfigSpec SERVER_SPEC;
+    public static final ForgeConfigSpec ARMOUR_CLIENT;
+    public static final ForgeConfigSpec.DoubleValue SHAKE;
+    public static final ForgeConfigSpec.IntValue EFFECTS;
+    static {
+        var client = new ForgeConfigSpec.Builder();
+        SHAKE = client.comment("Camera movement on firing. Set to zero to disable.").defineInRange("shakeIntensity", 1.0, 0.0, 1.5);
+        EFFECTS = client.comment("Additional local smoke and terrain particles. Zero disables both.").defineInRange("effectQuality", 2, 0, 3);
+        ARMOUR_CLIENT = client.build();
+    }
     public static final ForgeConfigSpec.DoubleValue SHELL_SPEED, SHELL_DRAG, SHELL_GRAVITY;
     public static final ForgeConfigSpec.IntValue RELOAD_TICKS;
     public static final ForgeConfigSpec.BooleanValue INDUSTRIAL_PRODUCTION;
@@ -36,6 +45,7 @@ public final class HnaConfig {
     public static final ForgeConfigSpec.BooleanValue VEHICLE_OPEN_PASSENGER_SEATS;
     public static final ForgeConfigSpec.BooleanValue VEHICLE_WAR_SEIZURE;
     public static final ForgeConfigSpec.BooleanValue VEHICLE_OPERATOR_BYPASS;
+    public static final ForgeConfigSpec.BooleanValue VEHICLE_SERVICES;
 
     static {
         ForgeConfigSpec.Builder b = new ForgeConfigSpec.Builder();
@@ -88,6 +98,9 @@ public final class HnaConfig {
                 .define("openPassengerSeats", true);
         VEHICLE_WAR_SEIZURE = b.comment("During an ongoing HNC war, the enemy nation's players may use the vehicle as if",
                 "authorised. Off by default: property protection holds even in war.").define("warSeizure", false);
+        VEHICLE_SERVICES = b.comment("Working vehicles do their job: tankers refuel, workshops repair, ambulances treat, fire engines",
+                "extinguish, tippers unload, rollers surface tracks and forklifts load. Off leaves them as plain transport.")
+                .define("workingVehicles", true);
         VEHICLE_OPERATOR_BYPASS = b.comment("Server operators (permission level 3) may use and manage every vehicle.")
                 .define("operatorBypass", true);
         b.pop();

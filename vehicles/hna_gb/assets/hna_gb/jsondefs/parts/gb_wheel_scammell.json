@@ -1,0 +1,96 @@
+{
+ "general": {
+  "name": "13.50-20 Scammell balloon wheel",
+  "description": "Pneumatic tyre on a steel wheel. Diameter 1.27 m.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "create:iron_sheet:0:7",
+    "minecraft:black_dye:0:6"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.351,
+  "height": 1.269,
+  "climbHeight": 1.02,
+  "motiveFriction": 1.12,
+  "lateralFriction": 0.92,
+  "frictionModifiers": {
+   "dirt": 1.05,
+   "dirt_wet": 0.95,
+   "grass": 1.02,
+   "gravel": 1.0,
+   "sand": 0.92,
+   "sand_wet": 0.88,
+   "snow": 0.9,
+   "ice": 0.48,
+   "clay": 0.96
+  },
+  "flatHeight": 1.104
+ },
+ "rendering": {
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     0,
+     -0.5844999999999999,
+     0
+    ],
+    "initialVelocity": [
+     0,
+     0.02,
+     0
+    ],
+    "spreadRandomness": [
+     0.05,
+     0.01,
+     0.05
+    ],
+    "scale": 0.12,
+    "toScale": 0.5,
+    "transparency": 0.16,
+    "toTransparency": 0.01,
+    "duration": 16,
+    "quantity": 1,
+    "color": "#b4b2ac",
+    "toColor": "#a8a6a0",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "ground_slipping",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ]
+ }
+}

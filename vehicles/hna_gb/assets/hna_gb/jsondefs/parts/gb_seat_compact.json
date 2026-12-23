@@ -1,0 +1,21 @@
+{
+ "general": {
+  "name": "Built-in saddle or bench seat",
+  "description": "Narrow saddle or bus seat modelled into the vehicle.",
+  "type": "seat",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:oak_planks:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "seat",
+  "width": 0.36,
+  "height": 0.5
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

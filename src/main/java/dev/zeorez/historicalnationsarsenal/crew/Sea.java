@@ -17,12 +17,16 @@ record Sea(NavalVessel body,List<Integer> seats) implements Vehicle {
             String k=ship.spec().stations().get(i).kind();
             if(k.startsWith("seat")||k.equals("gun"))seats.add(i);
         }
+        seats.addAll(ship.stationsOfKind("engineer"));
+        seats.addAll(ship.stationsOfKind("cargohand"));
     }
     public List<String> roles(){
         return seats.stream().map(i->switch(body.spec().stations().get(i).kind()){
             case "helm"->"captain";
-            case "deckhand"->body.specId().equals("de_trawler")?"fisher":"sailor";
+            case "deckhand"->body.spec().fishing()?"fisher":"sailor";
             case "gun"->"gunner";
+            case "engineer"->"engineer";
+            case "cargohand"->"cargohand";
             default->"passenger";
         }).toList();
     }
@@ -59,7 +63,8 @@ record Sea(NavalVessel body,List<Integer> seats) implements Vehicle {
                 Vec3 at=body.pose().toWorld(side*s.beam(),-s.draft()+.05,(reverse?-1:1)*(s.length()*.48+d));
                 var pos=BlockPos.containing(at);
                 if(!level.hasChunkAt(pos))return "unloaded";
-                if(!level.getFluidState(pos).is(FluidTags.WATER))return "blocked";
+                if(!level.getFluidState(pos).is(FluidTags.WATER)&&!(s.icebreaker()>0&&body.ice(pos)))return "blocked";
+                if(s.icebreaker()==0&&body.frozen(BlockPos.containing(at.x,body.getY()-.4,at.z)))return "ice";
             }
         }
         body.crewHelm(operator,reverse?(slow?-1:-2):(slow?1:3),rudder);

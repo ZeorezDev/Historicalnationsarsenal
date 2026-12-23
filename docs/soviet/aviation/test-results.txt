@@ -1,0 +1,184 @@
+Phase IV aviation · selected local results · 22 December 2026
+Full logs stay in build/su_aviation and build/trial-*.
+
+Release build
+-------------
+Validated 400 unique industrial recipes
+Technology checks passed for 423 definitions and license lifecycle
+definitions: 460 (item-backed: 423)
+lang keys:   en_us=1547 tr_tr=1547
+BUILD SUCCESSFUL in 24s
+
+JAR verification
+----------------
+  su_tb3 length: model 25.31 m, real 25.1 m
+  su_pe2 length: model 12.88 m, real 12.66 m
+  su_tu2 length: model 14.03 m, real 13.8 m
+  su_tu4 length: model 30.70 m, real 30.18 m
+  su_pe3 length: model 12.88 m, real 12.66 m
+  su_be6 length: model 24.02 m, real 23.5 m
+Verified 82 airframes, 290 seats, 1547 matching EN/TR keys.
+Flight logs passed: 54 aircraft, 4 from water.
+
+Fleet run, four clients
+-----------------------
+trial-fleet4-0 exit 0 pass 240 fail 0 not landed []
+trial-fleet4-1 exit 0 pass 240 fail 0 not landed []
+trial-fleet4-2 exit 0 pass 227 fail 0 not landed []
+trial-fleet4-3 exit 0 pass 232 fail 0 not landed []
+
+Sorties (peak in blocks above ground)
+-------------------------------------
+[sortie] su_i15 W=1.9460535270425225 S=-2.953697790466265 peak=13.19905605213971 roll=22.425327 gear=false end=(68.4328102542308, -60.0, 173.57107041590805) ticks=236 rid
+[sortie] su_mig1 W=1.9367783160335676 S=-2.980723282366114 peak=18.58938328535919 roll=23.20614 gear=true end=(76.70373625263818, -60.0, 187.63541398758736) ticks=250 rid
+[sortie] su_yak9 W=1.8263804884119708 S=-2.981301036696891 peak=18.931226596168756 roll=22.486143 gear=true end=(76.72006285345039, -60.0, 191.57131299330464) ticks=253 r
+[sortie] su_la5fn W=1.9368011640984832 S=-2.9814054206312193 peak=18.872676998963776 roll=22.469152 gear=true end=(75.50837826792791, -60.0, 190.23855769011647) ticks=250
+[sortie] su_la11 W=1.8261928502353015 S=-2.981430840369825 peak=18.20394586259129 roll=23.292723 gear=true end=(77.3219710630882, -60.0, 190.93971887257354) ticks=248 rid
+[sortie] su_su2 W=1.9465238914275034 S=-2.850527229055672 peak=11.508438630500137 roll=21.9712 gear=true end=(67.19069816724341, -60.0, 171.2212378631977) ticks=234 rider
+[sortie] su_il4 W=2.067371168289185 S=-2.8307530533121508 peak=7.934989096816594 roll=18.096537 gear=true end=(59.765542501369126, -60.0, 163.95240244565542) ticks=227 ri
+[sortie] su_tu4 W=1.82752358606146 S=-2.844034391122989 peak=8.587934585129446 roll=12.818633 gear=true end=(57.55707750499918, -60.0, 191.07949223237432) ticks=305 rider
+[sortie] su_an2 W=1.9463553265831877 S=-2.805589414867967 peak=6.320633357320915 roll=19.050041 gear=false end=(58.460056211574354, -60.0, 159.21240999929773) ticks=221 r
+[sortie] su_ut1 W=1.9465154315393107 S=-2.8641464812831714 peak=8.503445454555127 roll=23.7815 gear=false end=(63.21764408440097, -60.0, 161.66994414680622) ticks=223 rid
+[sortie] su_yak18 W=1.8263043256395122 S=-2.9797668664745345 peak=13.334446632002738 roll=22.23816 gear=true end=(67.57629002307011, -60.0, 175.66675387964463) ticks=238 
+[sortie] su_yak17 W=1.8292974442402397 S=-2.9783942661313603 peak=26.757262725141352 roll=22.606691 gear=true end=(84.31795310751006, -60.0, 206.49432340066866) ticks=272
+[sortie] su_mig15bis W=1.8292507206879662 S=-2.97685275625507 peak=29.071497032761282 roll=22.421156 gear=true end=(86.74370806509744, -60.0, 212.70385094715093) ticks=28
+[sortie] su_be6 W=3.418764865946031 S=-4.467584023336883 peak=10.644902655349135 roll=14.760738 gear=false end=(62.44919208494784, -60.17442193715553, 209.9304207432023) 
+[sortie] su_i15bis W=1.9460300717162937 S=-2.95262902043919 peak=13.088378652565417 roll=22.336527 gear=false end=(68.67256107423896, -60.0, 173.4523514348088) ticks=236 
+[sortie] su_mig3 W=1.9367783160335676 S=-2.980723282366114 peak=18.52770204019903 roll=22.374441 gear=true end=(75.16506446616766, -60.0, 189.16816761270334) ticks=249 ri
+[sortie] su_yak3 W=1.9370116443718501 S=-2.982123306860231 peak=18.856679706933278 roll=22.601202 gear=true end=(76.14230968026189, -60.0, 191.18826567010726) ticks=251 r
+[sortie] su_la7 W=1.9468310475644586 S=-2.97937484483451 peak=18.896175842582238 roll=22.454317 gear=true end=(75.48614158235792, -60.0, 190.52616114723358) ticks=250 rid
+[sortie] su_il2 W=1.9465098573362098 S=-2.969866166916489 peak=11.445407420227347 roll=21.072521 gear=true end=(65.91049251128035, -60.0, 171.0323666550473) ticks=234 rid
+[sortie] su_tb3 W=1.9457900112647621 S=-2.858176556675957 peak=8.882343070447341 roll=12.715331 gear=false end=(57.23294955740134, -60.0, 191.57036886678108) ticks=306 ri
+[sortie] su_pe2 W=1.9370334174968207 S=-2.965153534005907 peak=11.108565957067036 roll=21.60902 gear=true end=(64.53064849621367, -60.0, 169.98808674886786) ticks=234 rid
+[sortie] su_li2 W=2.0556517903980165 S=-2.809486285132607 peak=6.278498768636446 roll=17.53204 gear=true end=(58.342394005694196, -60.0, 161.43510408194012) ticks=223 rid
+[sortie] su_il14 W=1.9486492751845503 S=-2.914900204906317 peak=5.63097363874072 roll=16.787466 gear=true end=(57.628053084549855, -60.0, 160.37073864326138) ticks=221 ri
+[sortie] su_ut2 W=1.9463384272137603 S=-2.97919951628748 peak=7.895944831779772 roll=24.437366 gear=false end=(61.52934048731004, -60.0, 160.93721546414193) ticks=223 rid
+[sortie] su_mig9 W=1.9499050057171843 S=-2.975100625490626 peak=26.428527194442104 roll=23.49343 gear=true end=(84.71883175890983, -60.0, 206.03674375099828) ticks=273 ri
+[sortie] su_mig15 W=1.9499040967852892 S=-2.854930700208925 peak=29.250884623051842 roll=23.155777 gear=true end=(87.36311915609153, -60.0, 213.0635801262952) ticks=281 r
+[sortie] su_il28 W=1.9390435567778894 S=-2.9508154413925496 peak=23.885841493882005 roll=19.80899 gear=true end=(80.39807211555747, -60.0, 207.30683352913204) ticks=279 r
+[sortie] su_mbr2 W=4.005872413421372 S=-4.9935781912836745 peak=17.281407560499147 roll=19.231571 gear=false end=(71.57050889268963, -60.20732670970125, 226.7707536845047
+[sortie] su_i16 W=1.946039691527858 S=-2.981929728301438 peak=17.589827996648637 roll=27.396627 gear=true end=(77.87041146617918, -60.0, 189.48917644253333) ticks=245 rid
+[sortie] su_yak1 W=1.9369565096942125 S=-2.860757294369222 peak=18.491674912293888 roll=25.111338 gear=true end=(75.9161970668031, -60.0, 190.51877978148138) ticks=251 ri
+[sortie] su_lagg3 W=1.946112519395868 S=-2.8581768396279585 peak=18.671037258579368 roll=25.17197 gear=true end=(76.416325968114, -60.0, 191.64494999069362) ticks=253 rid
+[sortie] su_p39 W=1.9498849487405465 S=-2.854420556128673 peak=19.568331377231303 roll=26.099472 gear=true end=(74.33289166634864, -60.0, 193.75832289362083) ticks=256 ri
+[sortie] su_il2m W=1.9351300542343495 S=-2.8506273616952598 peak=11.475953699858117 roll=23.507484 gear=true end=(65.92566803032742, -60.0, 171.08502825688834) ticks=234 
+[sortie] su_sb W=1.9463997391597587 S=-2.8346125361724717 peak=8.106801689321387 roll=21.32091 gear=true end=(60.25772356556472, -60.0, 164.31162762672255) ticks=226 ride
+[sortie] su_pe8 W=2.0557120089798673 S=-2.7585273323932995 peak=10.092285829565434 roll=15.382516 gear=true end=(58.41102838628672, -60.0, 193.7673669814041) ticks=309 ri
+[sortie] su_c47 W=1.945895672749316 S=-2.9292691981800516 peak=6.2294780199220625 roll=18.632217 gear=true end=(58.25703694944739, -60.0, 161.29570194516523) ticks=223 ri
+[sortie] su_r5 W=1.945330585807227 S=-2.814757466066638 peak=6.922138811344254 roll=23.242008 gear=false end=(60.16223796511672, -60.0, 158.97557835070262) ticks=222 ride
+[sortie] su_pe3 W=1.94638963342733 S=-2.8423373630674718 peak=11.604047415759652 roll=22.970913 gear=true end=(65.61644841275584, -60.0, 172.56383879143934) ticks=238 rid
+[sortie] su_su9_46 W=1.9498379189428192 S=-2.8530646867712903 peak=26.112182384268728 roll=24.90456 gear=true end=(84.93486776523747, -60.0, 206.95609863388947) ticks=276
+[sortie] su_la15 W=1.9499709608892744 S=-2.97714794543036 peak=29.59799957069863 roll=25.613407 gear=true end=(87.32379349813066, -60.0, 212.79312146964176) ticks=280 rid
+[sortie] su_be4 W=3.8838310221491525 S=-5.315725881688692 peak=28.685423128493728 roll=21.39163 gear=false end=(79.13815220307764, -59.91588469295224, 238.78479571880547)
+[sortie] su_i153 W=1.9460418247629718 S=-2.9531631209384273 peak=13.210963315008769 roll=25.168104 gear=true end=(68.96933777275592, -60.0, 174.00435403936896) ticks=237 
+[sortie] su_yak7 W=1.946100769640637 S=-2.8578366503236907 peak=18.513529290618393 roll=27.45613 gear=true end=(75.89212777246155, -60.0, 190.69230942194872) ticks=251 ri
+[sortie] su_la5 W=1.9468310475644586 S=-2.954860616571139 peak=18.834052412652625 roll=27.524395 gear=true end=(75.49330214900658, -60.0, 190.43305902146426) ticks=250 ri
+[sortie] su_la9 W=1.945866337388864 S=-2.8584103995044075 peak=18.9516436781644 roll=25.361948 gear=true end=(75.71087531972341, -60.0, 191.00491325331458) ticks=251 ride
+[sortie] su_il10 W=1.9458709793271112 S=-2.971284149464708 peak=11.818867313785468 roll=23.922699 gear=true end=(66.53925526085946, -60.0, 172.36598414573487) ticks=235 r
+[sortie] su_db3 W=1.9460975898184785 S=-2.831886088893924 peak=7.8645395322632154 roll=22.136719 gear=true end=(59.92868375643997, -60.0, 163.62559403987552) ticks=226 ri
+[sortie] su_tu2 W=1.9469981648627623 S=-2.932858732642501 peak=10.835551920098766 roll=22.6418 gear=true end=(64.4209164620299, -60.0, 170.31072405803013) ticks=235 rider
+[sortie] su_il12 W=1.9486476522126281 S=-2.9149002040814764 peak=5.591681969306279 roll=19.419783 gear=true end=(57.45826840867145, -60.0, 160.09270421522726) ticks=220 r
+[sortie] su_po2 W=1.9449962801578238 S=-2.8279040540038096 peak=7.881112544584951 roll=25.723858 gear=false end=(61.29849218074302, -60.0, 159.7342660514732) ticks=223 ri
+[sortie] su_yak11 W=1.9461333360442126 S=-2.978857968215223 peak=13.663864536436087 roll=26.586817 gear=true end=(68.71290314753618, -60.0, 176.34255359804078) ticks=240 
+[sortie] su_pby5 W=1.9486476522126281 S=-2.7949002569851586 peak=9.103498567483754 roll=18.567919 gear=true end=(61.33711929894712, -60.0, 172.08816743920525) ticks=236 r
+[sortie] su_yak15 W=1.9469071761697734 S=-2.9786453709798906 peak=25.67672539961073 roll=27.330214 gear=true end=(84.73367160265018, -60.0, 206.59090626116918) ticks=270 
+[sortie] su_yak23 W=1.9499805568509316 S=-2.977319218875934 peak=26.803559123161115 roll=25.490515 gear=true end=(85.5413988003526, -60.0, 208.47705947952892) ticks=276 r
+[sortie] su_pby5 W=3.5372002079975857 S=-4.5136265804920015 peak=11.850283647502195 roll=17.86793 gear=true end=(64.67977846245512, -60.244457909595766, 210.4234139897559
+
+Water and quay
+--------------
+[flight] PASS dock clear su_be6
+[flight] PASS dock obstruction rejected su_be6
+[flight] PASS dock assembly su_be6
+[flight] PASS blocked water runway refused su_be6
+[flight] PASS dock service su_be6
+[flight] PASS water flight su_be6
+[flight] PASS water landing su_be6
+[flight] PASS dock clear su_mbr2
+[flight] PASS dock obstruction rejected su_mbr2
+[flight] PASS dock assembly su_mbr2
+[flight] PASS blocked water runway refused su_mbr2
+[flight] PASS dock service su_mbr2
+[flight] PASS water flight su_mbr2
+[flight] PASS water landing su_mbr2
+[flight] PASS dock clear su_be4
+[flight] PASS dock obstruction rejected su_be4
+[flight] PASS dock assembly su_be4
+[flight] PASS blocked water runway refused su_be4
+[flight] PASS dock service su_be4
+[flight] PASS water flight su_be4
+[flight] PASS water landing su_be4
+[flight] PASS dock clear su_pby5
+[flight] PASS dock obstruction rejected su_pby5
+[flight] PASS dock assembly su_pby5
+[flight] PASS blocked water runway refused su_pby5
+[flight] PASS dock service su_pby5
+[flight] PASS water flight su_pby5
+[flight] PASS water landing su_pby5
+
+HNC war rules and restart, dedicated server
+-------------------------------------------
+[flight] PASS HNC live fire
+[flight] PASS friendly plane protected
+[flight] PASS claimed territory protected
+[flight] PASS hostile aircraft
+[flight] PASS airframe contact
+[flight] PASS war paused
+[flight] PASS closed war window
+[flight] PASS muzzle clear
+[flight] PASS practice round consumed
+[flight] PASS airframe damage
+[flight] PASS dismounted trigger rejected
+[flight] PASS pilot ownership after restart
+[flight] PASS stored ammunition after restart
+
+Pilot and observer, dedicated server
+------------------------------------
+[peer] HnaPilot true mounted f6c0c444-6c53-4920-9276-ec5e3bce540e
+[peer] PASS peak=14.571610243659144 bank=24.303755 up=true position=(30.42492002465072, -60.0, 81.46621247005451) gear=0.0
+[peer] HnaObserver false mounted f6c0c444-6c53-4920-9276-ec5e3bce540e
+[peer] PASS peak=14.125697496700155 bank=16.073265 up=true position=(30.40253456579366, -59.99995109016581, 81.44497812041772) gear=0.0
+
+Creative tabs
+-------------
+[aviation-tab] PASS tabs=7 kits=82 search=true page=2
+
+NPC trial suli2a
+----------------
+[naval] PASS air board
+[naval] PASS air return to ground
+[naval] PASS air cargo conservation [13 apple]
+[naval] PASS pilot disembarked with same citizen ID
+
+NPC trial supo2a
+----------------
+[naval] PASS air board
+[naval] PASS air return to ground
+[naval] PASS air cargo conservation [13 apple]
+[naval] PASS pilot disembarked with same citizen ID
+
+NPC trial suan2d
+----------------
+[naval] PASS NPC pilot seated in aircraft cockpit [true, 1]
+[naval] PASS paid state aircraft passenger ticket and national treasury credit [true, 55, 20, [c116ec45-63cf-45ef-88b1-884a5b09a925 TRY 20 4b8f17f1-5ebc-32f7-9613-e033b7522982]]
+
+NPC trial suli2d
+----------------
+[naval] PASS NPC pilot seated in aircraft cockpit [true, 1]
+[naval] PASS paid state aircraft passenger ticket and national treasury credit [true, 55, 20, [fba10ed3-9c2e-4de9-a8a0-62236d836694 TRY 20 4b8f17f1-5ebc-32f7-9613-e033b7522982]]
+
+NPC trial stor3
+---------------
+[naval] PASS NPC pilot seated in aircraft cockpit [true, 1]
+[naval] PASS paid state aircraft passenger ticket and national treasury credit [true, 55, 20, [f287fca5-a08a-4158-9062-c8c520073422 TRY 20 4b8f17f1-5ebc-32f7-9613-e033b7522982]]
+
+German fleet, four clients
+--------------------------
+trial-german1-0 exit 0 pass 119 fail 0 not landed []
+trial-german1-1 exit 0 pass 120 fail 0 not landed []
+trial-german1-2 exit 0 pass 120 fail 0 not landed []
+trial-german1-3 exit 0 pass 117 fail 0 not landed []
+
+Packaged JARs, dedicated server with HNC and companion mods
+-----------------------------------------------------------
+Server reached Done, summoned su_tu4 and de_bf109_e, exit 0

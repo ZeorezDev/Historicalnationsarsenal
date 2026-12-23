@@ -26,7 +26,10 @@
   "hasOpenTop": true,
   "hasHeadlights": true,
   "hasRunningLights": true,
-  "brakingFactor": 1.2
+  "brakingFactor": 1.2,
+  "crashSpeedMin": 22,
+  "crashSpeedMax": 70,
+  "crashSpeedDestroyed": 1000
  },
  "parts": [
   {
@@ -129,6 +132,11 @@
     1.2,
     0.3,
     -1.0
+   ],
+   "playerScale": [
+    1.0,
+    1.0,
+    1.0
    ]
   }
  ],
@@ -148,12 +156,26 @@
      "distance": 2.0
     }
    ]
+  },
+  {
+   "groupName": "Front towing eye",
+   "isHookup": true,
+   "connections": [
+    {
+     "type": "hna_recovery",
+     "pos": [
+      0,
+      0.55,
+      1.6175
+     ],
+     "distance": 4.0
+    }
+   ]
   }
  ],
  "collisionGroups": [
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack",
     "click"
@@ -181,7 +203,6 @@
   },
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack"
    ],
@@ -196,10 +217,86 @@
      "height": 1.3
     }
    ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.25,
+      0.0
+     ],
+     "width": 1.0,
+     "height": 0.4
+    },
+    {
+     "pos": [
+      0,
+      1.25,
+      1.0
+     ],
+     "width": 1.0,
+     "height": 0.4
+    },
+    {
+     "pos": [
+      0,
+      1.35,
+      -1.0
+     ],
+     "width": 1.7,
+     "height": 0.6
+    }
+   ]
   }
  ],
  "rendering": {
   "animatedObjects": [
+   {
+    "objectName": "body",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_heave",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_pitch",
+      "axis": [
+       0.35,
+       0,
+       0
+      ],
+      "centerPoint": [
+       0,
+       0.45,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_roll",
+      "axis": [
+       0,
+       0,
+       0.4
+      ],
+      "centerPoint": [
+       0,
+       0.45,
+       0
+      ]
+     }
+    ]
+   },
    {
     "objectName": "$steering_wheel",
     "animations": [
@@ -213,11 +310,32 @@
       ],
       "axis": [
        0,
-       3.44,
+       -3.44,
        4.91
       ]
      }
-    ]
+    ],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&headlight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&taillight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&headlight_r",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&taillight_r",
+    "animations": [],
+    "applyAfter": "body"
    }
   ],
   "lightObjects": [
@@ -318,6 +436,100 @@
        1,
        0
       ]
+     }
+    ]
+   }
+  ],
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     -0.16,
+     2.06,
+     1.2
+    ],
+    "initialVelocity": [
+     0,
+     0.16,
+     0
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.16,
+    "toScale": 0.48,
+    "transparency": 0.306,
+    "toTransparency": 0.01,
+    "duration": 22,
+    "quantity": 1,
+    "color": "#4a4a48",
+    "toColor": "#8a8a88",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0,
+      "clampMax": 0.3
+     },
+     {
+      "animationType": "visibility",
+      "variable": "7_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "type": "smoke",
+    "pos": [
+     -0.16,
+     2.06,
+     1.2
+    ],
+    "initialVelocity": [
+     0,
+     0.16,
+     0
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.2,
+    "toScale": 0.6000000000000001,
+    "transparency": 0.47600000000000003,
+    "toTransparency": 0.01,
+    "duration": 28,
+    "quantity": 1,
+    "color": "#4a4a48",
+    "toColor": "#8a8a88",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0.3,
+      "clampMax": 1
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
      }
     ]
    }

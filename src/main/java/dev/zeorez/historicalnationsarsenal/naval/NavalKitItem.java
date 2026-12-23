@@ -48,6 +48,16 @@ public class NavalKitItem extends Item {
         tip.add(Component.translatable("naval.historical_nations_arsenal.kit_size", fmt(s.length()), fmt(s.beam()), fmt(s.draft())).withStyle(ChatFormatting.GRAY));
         tip.add(Component.translatable("naval.historical_nations_arsenal.category." + s.category()).withStyle(ChatFormatting.DARK_AQUA));
         tip.add(Component.translatable("naval.historical_nations_arsenal.kit_year", s.year()).withStyle(ChatFormatting.DARK_GRAY));
+        var entry = dev.zeorez.historicalnationsarsenal.content.ContentRegistry.catalog().get(hull + "_kit").orElse(null);
+        String about = "item.historical_nations_arsenal." + hull + "_kit.desc";
+        if (net.minecraft.locale.Language.getInstance().has(about) && entry != null && entry.gameplay().getString("origin", null) != null) {
+            tip.add(Component.translatable(about).withStyle(ChatFormatting.GRAY));
+            tip.add(Component.translatable("naval.historical_nations_arsenal.status_" + entry.gameplay().getString("origin", "domestic")).withStyle(ChatFormatting.GOLD));
+            if (s.fishing()) tip.add(Component.translatable("naval.historical_nations_arsenal.kit_fishing").withStyle(ChatFormatting.DARK_AQUA));
+            if (s.icebreaker() > 0) tip.add(Component.translatable("naval.historical_nations_arsenal.kit_icebreaker").withStyle(ChatFormatting.DARK_AQUA));
+            if (s.submarine()) tip.add(Component.translatable("naval.historical_nations_arsenal.kit_submarine").withStyle(ChatFormatting.DARK_AQUA));
+        }
+        tip.add(Component.translatable("naval.historical_nations_arsenal.kit_controls").withStyle(ChatFormatting.DARK_GRAY));
         tip.add(Component.translatable("naval.historical_nations_arsenal.kit_use").withStyle(ChatFormatting.DARK_GRAY));
     }
     private static String fmt(double v) { return String.format(java.util.Locale.ROOT, "%.1f", v); }

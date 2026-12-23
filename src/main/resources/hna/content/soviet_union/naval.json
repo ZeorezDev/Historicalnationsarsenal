@@ -1,0 +1,2207 @@
+{
+  "items": [
+    {
+      "id": "su_marat_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Марат (Петропавловск)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start.",
+        "retired": "1941"
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Battleship Marat",
+          "url": "https://en.wikipedia.org/wiki/Russian_battleship_Petropavlovsk_(1911)"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_marat_kit.json",
+        "texture": "textures/item/su_marat_kit.png",
+        "blockbench": "art/blockbench/naval/su_marat.bbmodel"
+      }
+    },
+    {
+      "id": "su_oktyabrskaya_revolyutsiya_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Октябрьская Революция (Гангут)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Battleship Oktyabrskaya Revolyutsiya",
+          "url": "https://en.wikipedia.org/wiki/Russian_battleship_Gangut_(1911)"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_oktyabrskaya_revolyutsiya_kit.json",
+        "texture": "textures/item/su_oktyabrskaya_revolyutsiya_kit.png",
+        "blockbench": "art/blockbench/naval/su_oktyabrskaya_revolyutsiya.bbmodel"
+      }
+    },
+    {
+      "id": "su_parizhskaya_kommuna_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Парижская Коммуна (Севастополь)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Battleship Parizhskaya Kommuna (Sevastopol)",
+          "url": "https://en.wikipedia.org/wiki/Russian_battleship_Sevastopol_(1911)"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_parizhskaya_kommuna_kit.json",
+        "texture": "textures/item/su_parizhskaya_kommuna_kit.png",
+        "blockbench": "art/blockbench/naval/su_parizhskaya_kommuna.bbmodel"
+      }
+    },
+    {
+      "id": "su_arkhangelsk_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Архангельск (HMS Royal Sovereign)",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "On loan from an ally; no automatic domestic production right.",
+        "retired": "1949"
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "leased",
+        "production_status": "production",
+        "imported": true,
+        "origin_country": "united_kingdom"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Battleship Arkhangelsk",
+          "url": "https://en.wikipedia.org/wiki/HMS_Royal_Sovereign_(05)"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_arkhangelsk_kit.json",
+        "texture": "textures/item/su_arkhangelsk_kit.png",
+        "blockbench": "art/blockbench/naval/su_arkhangelsk.bbmodel"
+      }
+    },
+    {
+      "id": "su_sovetsky_soyuz_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Советский Союз, проект 23",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Never completed historically. Alternate-history, creative-only content."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "experimental",
+        "origin": "unfinished",
+        "production_status": "prototype"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Project 23 Sovetsky Soyuz (alternate history)",
+          "url": "https://en.wikipedia.org/wiki/Sovetsky_Soyuz-class_battleship"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_sovetsky_soyuz_kit.json",
+        "texture": "textures/item/su_sovetsky_soyuz_kit.png",
+        "blockbench": "art/blockbench/naval/su_sovetsky_soyuz.bbmodel"
+      }
+    },
+    {
+      "id": "su_kronshtadt_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Кронштадт, проект 69",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Never completed historically. Alternate-history, creative-only content."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "experimental",
+        "origin": "unfinished",
+        "production_status": "prototype"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Project 69 Kronshtadt (alternate history)",
+          "url": "https://en.wikipedia.org/wiki/Kronshtadt-class_battlecruiser"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_kronshtadt_kit.json",
+        "texture": "textures/item/su_kronshtadt_kit.png",
+        "blockbench": "art/blockbench/naval/su_kronshtadt.bbmodel"
+      }
+    },
+    {
+      "id": "su_kirov_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Киров, проект 26",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Kirov (Project 26)",
+          "url": "https://en.wikipedia.org/wiki/Kirov-class_cruiser"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_kirov_kit.json",
+        "texture": "textures/item/su_kirov_kit.png",
+        "blockbench": "art/blockbench/naval/su_kirov.bbmodel"
+      }
+    },
+    {
+      "id": "su_voroshilov_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Ворошилов, проект 26",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Voroshilov (Project 26)",
+          "url": "https://en.wikipedia.org/wiki/Kirov-class_cruiser"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_voroshilov_kit.json",
+        "texture": "textures/item/su_voroshilov_kit.png",
+        "blockbench": "art/blockbench/naval/su_voroshilov.bbmodel"
+      }
+    },
+    {
+      "id": "su_maxim_gorky_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Максим Горький, проект 26-бис",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Maxim Gorky (Project 26bis)",
+          "url": "https://en.wikipedia.org/wiki/Kirov-class_cruiser"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_maxim_gorky_kit.json",
+        "texture": "textures/item/su_maxim_gorky_kit.png",
+        "blockbench": "art/blockbench/naval/su_maxim_gorky.bbmodel"
+      }
+    },
+    {
+      "id": "su_molotov_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Молотов, проект 26-бис",
+      "availability": {
+        "introduced": "1941-06",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Molotov (Project 26bis)",
+          "url": "https://en.wikipedia.org/wiki/Kirov-class_cruiser"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_molotov_kit.json",
+        "texture": "textures/item/su_molotov_kit.png",
+        "blockbench": "art/blockbench/naval/su_molotov.bbmodel"
+      }
+    },
+    {
+      "id": "su_kalinin_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Калинин, проект 26-бис-2",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Kalinin (Project 26bis2)",
+          "url": "https://en.wikipedia.org/wiki/Kirov-class_cruiser"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_kalinin_kit.json",
+        "texture": "textures/item/su_kalinin_kit.png",
+        "blockbench": "art/blockbench/naval/su_kalinin.bbmodel"
+      }
+    },
+    {
+      "id": "su_kaganovich_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Каганович, проект 26-бис-2",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Kaganovich (Project 26bis2)",
+          "url": "https://en.wikipedia.org/wiki/Kirov-class_cruiser"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_kaganovich_kit.json",
+        "texture": "textures/item/su_kaganovich_kit.png",
+        "blockbench": "art/blockbench/naval/su_kaganovich.bbmodel"
+      }
+    },
+    {
+      "id": "su_krasny_kavkaz_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Красный Кавказ",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start.",
+        "retired": "1947"
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Krasny Kavkaz",
+          "url": "https://en.wikipedia.org/wiki/Soviet_cruiser_Krasny_Kavkaz"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_krasny_kavkaz_kit.json",
+        "texture": "textures/item/su_krasny_kavkaz_kit.png",
+        "blockbench": "art/blockbench/naval/su_krasny_kavkaz.bbmodel"
+      }
+    },
+    {
+      "id": "su_krasny_krym_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Красный Крым (Светлана)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Krasny Krym",
+          "url": "https://en.wikipedia.org/wiki/Soviet_cruiser_Krasny_Krym"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_krasny_krym_kit.json",
+        "texture": "textures/item/su_krasny_krym_kit.png",
+        "blockbench": "art/blockbench/naval/su_krasny_krym.bbmodel"
+      }
+    },
+    {
+      "id": "su_chervona_ukraina_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Червона Украина",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start.",
+        "retired": "1941"
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Chervona Ukraina",
+          "url": "https://en.wikipedia.org/wiki/Soviet_cruiser_Chervona_Ukraina"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_chervona_ukraina_kit.json",
+        "texture": "textures/item/su_chervona_ukraina_kit.png",
+        "blockbench": "art/blockbench/naval/su_chervona_ukraina.bbmodel"
+      }
+    },
+    {
+      "id": "su_admiral_makarov_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Адмирал Макаров (Nürnberg)",
+      "availability": {
+        "introduced": "1946",
+        "periods": [
+          "postwar"
+        ],
+        "note": "War reparation; no automatic domestic production right."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "capital",
+        "origin": "transferred",
+        "production_status": "postwar",
+        "imported": true,
+        "origin_country": "germany"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cruiser Admiral Makarov",
+          "url": "https://en.wikipedia.org/wiki/German_cruiser_N%C3%BCrnberg"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_admiral_makarov_kit.json",
+        "texture": "textures/item/su_admiral_makarov_kit.png",
+        "blockbench": "art/blockbench/naval/su_admiral_makarov.bbmodel"
+      }
+    },
+    {
+      "id": "su_novik_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Эсминец типа «Новик»",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Novik-class destroyer",
+          "url": "https://en.wikipedia.org/wiki/Russian_destroyer_Novik_(1911)"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_novik_kit.json",
+        "texture": "textures/item/su_novik_kit.png",
+        "blockbench": "art/blockbench/naval/su_novik.bbmodel"
+      }
+    },
+    {
+      "id": "su_leningrad_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Ленинград, проект 1",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Destroyer leader Leningrad (Project 1)",
+          "url": "https://en.wikipedia.org/wiki/Leningrad-class_destroyer"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_leningrad_kit.json",
+        "texture": "textures/item/su_leningrad_kit.png",
+        "blockbench": "art/blockbench/naval/su_leningrad.bbmodel"
+      }
+    },
+    {
+      "id": "su_minsk_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Минск, проект 38",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Destroyer leader Minsk (Project 38)",
+          "url": "https://en.wikipedia.org/wiki/Leningrad-class_destroyer"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_minsk_kit.json",
+        "texture": "textures/item/su_minsk_kit.png",
+        "blockbench": "art/blockbench/naval/su_minsk.bbmodel"
+      }
+    },
+    {
+      "id": "su_tashkent_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Ташкент",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Built abroad and bought; no automatic domestic production right.",
+        "retired": "1942"
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "imported",
+        "production_status": "production",
+        "imported": true,
+        "origin_country": "italy"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Destroyer leader Tashkent",
+          "url": "https://en.wikipedia.org/wiki/Tashkent-class_destroyer"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_tashkent_kit.json",
+        "texture": "textures/item/su_tashkent_kit.png",
+        "blockbench": "art/blockbench/naval/su_tashkent.bbmodel"
+      }
+    },
+    {
+      "id": "su_gnevny_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Гневный, проект 7",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Gnevny-class destroyer (Project 7)",
+          "url": "https://en.wikipedia.org/wiki/Gnevny-class_destroyer"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_gnevny_kit.json",
+        "texture": "textures/item/su_gnevny_kit.png",
+        "blockbench": "art/blockbench/naval/su_gnevny.bbmodel"
+      }
+    },
+    {
+      "id": "su_storozhevoy_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Сторожевой, проект 7-У",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Storozhevoy-class destroyer (Project 7U)",
+          "url": "https://en.wikipedia.org/wiki/Storozhevoy-class_destroyer"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_storozhevoy_kit.json",
+        "texture": "textures/item/su_storozhevoy_kit.png",
+        "blockbench": "art/blockbench/naval/su_storozhevoy.bbmodel"
+      }
+    },
+    {
+      "id": "su_ognevoy_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Огневой, проект 30",
+      "availability": {
+        "introduced": "1945",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Ognevoy-class destroyer (Project 30)",
+          "url": "https://en.wikipedia.org/wiki/Ognevoy-class_destroyer"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_ognevoy_kit.json",
+        "texture": "textures/item/su_ognevoy_kit.png",
+        "blockbench": "art/blockbench/naval/su_ognevoy.bbmodel"
+      }
+    },
+    {
+      "id": "su_skoryy_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Скорый, проект 30-бис",
+      "availability": {
+        "introduced": "1949",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "postwar"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Skoryy-class destroyer (Project 30bis)",
+          "url": "https://en.wikipedia.org/wiki/Skoryy-class_destroyer"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_skoryy_kit.json",
+        "texture": "textures/item/su_skoryy_kit.png",
+        "blockbench": "art/blockbench/naval/su_skoryy.bbmodel"
+      }
+    },
+    {
+      "id": "su_uragan_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Ураган, проект 2",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Uragan-class patrol ship",
+          "url": "https://en.wikipedia.org/wiki/Uragan-class_guard_ship"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_uragan_kit.json",
+        "texture": "textures/item/su_uragan_kit.png",
+        "blockbench": "art/blockbench/naval/su_uragan.bbmodel"
+      }
+    },
+    {
+      "id": "su_g5_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Г-5",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "G-5 torpedo cutter",
+          "url": "https://en.wikipedia.org/wiki/G-5-class_motor_torpedo_boat"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_g5_kit.json",
+        "texture": "textures/item/su_g5_kit.png",
+        "blockbench": "art/blockbench/naval/su_g5.bbmodel"
+      }
+    },
+    {
+      "id": "su_d3_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Д-3",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "D-3 torpedo cutter",
+          "url": "http://www.wio.ru/fleet/ww2torpb.htm"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_d3_kit.json",
+        "texture": "textures/item/su_d3_kit.png",
+        "blockbench": "art/blockbench/naval/su_d3.bbmodel"
+      }
+    },
+    {
+      "id": "su_mo4_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "МО-4",
+      "availability": {
+        "introduced": "1937",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "MO-4 submarine chaser",
+          "url": "https://en.wikipedia.org/wiki/MO-class_small_guard_ship"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_mo4_kit.json",
+        "texture": "textures/item/su_mo4_kit.png",
+        "blockbench": "art/blockbench/naval/su_mo4.bbmodel"
+      }
+    },
+    {
+      "id": "su_fugas_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Фугас, проект 3/53",
+      "availability": {
+        "introduced": "1937",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Fugas-class minesweeper",
+          "url": "https://en.wikipedia.org/wiki/Fugas-class_minesweeper"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_fugas_kit.json",
+        "texture": "textures/item/su_fugas_kit.png",
+        "blockbench": "art/blockbench/naval/su_fugas.bbmodel"
+      }
+    },
+    {
+      "id": "su_pr122_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Артиллерист, проект 122",
+      "availability": {
+        "introduced": "1941-11",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Project 122 large submarine chaser",
+          "url": "http://russianships.info/eng/warships/project_122a.htm"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_pr122_kit.json",
+        "texture": "textures/item/su_pr122_kit.png",
+        "blockbench": "art/blockbench/naval/su_pr122.bbmodel"
+      }
+    },
+    {
+      "id": "su_bka1124_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "БКА пр. 1124",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Project 1124 armoured river boat",
+          "url": "http://wio.ru/fleet/ww2armorb.htm"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_bka1124_kit.json",
+        "texture": "textures/item/su_bka1124_kit.png",
+        "blockbench": "art/blockbench/naval/su_bka1124.bbmodel"
+      }
+    },
+    {
+      "id": "su_bka1125_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "БКА пр. 1125",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Project 1125 armoured river boat",
+          "url": "http://wio.ru/fleet/ww2armorb.htm"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_bka1125_kit.json",
+        "texture": "textures/item/su_bka1125_kit.png",
+        "blockbench": "art/blockbench/naval/su_bka1125.bbmodel"
+      }
+    },
+    {
+      "id": "su_zheleznyakov_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Железняков, проект СБ-37",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "River monitor Zheleznyakov",
+          "url": "https://en.wikipedia.org/wiki/Soviet_monitor_Zhelezniakov"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_zheleznyakov_kit.json",
+        "texture": "textures/item/su_zheleznyakov_kit.png",
+        "blockbench": "art/blockbench/naval/su_zheleznyakov.bbmodel"
+      }
+    },
+    {
+      "id": "su_marti_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Марти (Штандарт)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Foreign hull rebuilt in a Soviet yard; the kit represents the Soviet conversion."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "destroyers",
+        "origin": "converted",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Minelayer Marti",
+          "url": "https://en.wikipedia.org/wiki/Russian_yacht_Standart"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_marti_kit.json",
+        "texture": "textures/item/su_marti_kit.png",
+        "blockbench": "art/blockbench/naval/su_marti.bbmodel"
+      }
+    },
+    {
+      "id": "su_kommuna_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Коммуна (Волхов)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Salvage ship Kommuna",
+          "url": "https://en.wikipedia.org/wiki/Russian_rescue_ship_Kommuna"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_kommuna_kit.json",
+        "texture": "textures/item/su_kommuna_kit.png",
+        "blockbench": "art/blockbench/naval/su_kommuna.bbmodel"
+      }
+    },
+    {
+      "id": "su_dekabrist_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Декабрист, серия I",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "submarines",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "D-class submarine Dekabrist",
+          "url": "https://en.wikipedia.org/wiki/Dekabrist-class_submarine"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_dekabrist_kit.json",
+        "texture": "textures/item/su_dekabrist_kit.png",
+        "blockbench": "art/blockbench/naval/su_dekabrist.bbmodel"
+      }
+    },
+    {
+      "id": "su_leninets_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Ленинец, серия II",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "submarines",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "L-class submarine Leninets",
+          "url": "https://en.wikipedia.org/wiki/Leninets-class_submarine"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_leninets_kit.json",
+        "texture": "textures/item/su_leninets_kit.png",
+        "blockbench": "art/blockbench/naval/su_leninets.bbmodel"
+      }
+    },
+    {
+      "id": "su_shchuka_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Щука, серия X",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "submarines",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Shch-class submarine Shchuka",
+          "url": "https://en.wikipedia.org/wiki/Shchuka-class_submarine"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_shchuka_kit.json",
+        "texture": "textures/item/su_shchuka_kit.png",
+        "blockbench": "art/blockbench/naval/su_shchuka.bbmodel"
+      }
+    },
+    {
+      "id": "su_srednyaya_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Средняя, серия IX",
+      "availability": {
+        "introduced": "1937",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "submarines",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "S-class submarine Srednyaya",
+          "url": "https://en.wikipedia.org/wiki/Soviet_S-class_submarine"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_srednyaya_kit.json",
+        "texture": "textures/item/su_srednyaya_kit.png",
+        "blockbench": "art/blockbench/naval/su_srednyaya.bbmodel"
+      }
+    },
+    {
+      "id": "su_malyutka_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Малютка, серия XII",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "submarines",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "M-class submarine Malyutka",
+          "url": "https://en.wikipedia.org/wiki/Soviet_M-class_submarine"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_malyutka_kit.json",
+        "texture": "textures/item/su_malyutka_kit.png",
+        "blockbench": "art/blockbench/naval/su_malyutka.bbmodel"
+      }
+    },
+    {
+      "id": "su_kreyser_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Крейсерская, серия XIV",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "submarines",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "K-class submarine Kreyserskaya",
+          "url": "https://en.wikipedia.org/wiki/Soviet_K-class_submarine"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_kreyser_kit.json",
+        "texture": "textures/item/su_kreyser_kit.png",
+        "blockbench": "art/blockbench/naval/su_kreyser.bbmodel"
+      }
+    },
+    {
+      "id": "su_pravda_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Правда, серия IV",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "MILITARY",
+        "subtab": "submarines",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "P-class submarine Pravda",
+          "url": "https://en.wikipedia.org/wiki/Pravda-class_submarine"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_pravda_kit.json",
+        "texture": "textures/item/su_pravda_kit.png",
+        "blockbench": "art/blockbench/naval/su_pravda.bbmodel"
+      }
+    },
+    {
+      "id": "su_motobot_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Рыболовный мотобот",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "fishing",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Fishing motor boat (general context)",
+          "url": "https://en.wikipedia.org/wiki/Fishing_vessel"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_motobot_kit.json",
+        "texture": "textures/item/su_motobot_kit.png",
+        "blockbench": "art/blockbench/naval/su_motobot.bbmodel"
+      }
+    },
+    {
+      "id": "su_seiner_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Черноморский сейнер",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "fishing",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Black Sea seiner (general context)",
+          "url": "https://en.wikipedia.org/wiki/Seine_fishing"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_seiner_kit.json",
+        "texture": "textures/item/su_seiner_kit.png",
+        "blockbench": "art/blockbench/naval/su_seiner.bbmodel"
+      }
+    },
+    {
+      "id": "su_trawler_rt_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Рыболовный траулер РТ",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "fishing",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "RT steam trawler",
+          "url": "https://en.wikipedia.org/wiki/Soviet_patrol_boat_Tuman"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_trawler_rt_kit.json",
+        "texture": "textures/item/su_trawler_rt_kit.png",
+        "blockbench": "art/blockbench/naval/su_trawler_rt.bbmodel"
+      }
+    },
+    {
+      "id": "su_harbour_tug_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Портовый буксир",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Steam harbour tug (general context)",
+          "url": "https://en.wikipedia.org/wiki/Tugboat"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_harbour_tug_kit.json",
+        "texture": "textures/item/su_harbour_tug_kit.png",
+        "blockbench": "art/blockbench/naval/su_harbour_tug.bbmodel"
+      }
+    },
+    {
+      "id": "su_epron_rescue_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Спасательный буксир ЭПРОН",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "EPRON rescue tug (general context)",
+          "url": "https://en.wikipedia.org/wiki/EPRON"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_epron_rescue_kit.json",
+        "texture": "textures/item/su_epron_rescue_kit.png",
+        "blockbench": "art/blockbench/naval/su_epron_rescue.bbmodel"
+      }
+    },
+    {
+      "id": "su_moskvitch_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Москвич, проект 544",
+      "availability": {
+        "introduced": "1948",
+        "periods": [
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "postwar"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "River ferry Moskvitch",
+          "url": "https://en.wikipedia.org/wiki/Moskvitch-class_motorship"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_moskvitch_kit.json",
+        "texture": "textures/item/su_moskvitch_kit.png",
+        "blockbench": "art/blockbench/naval/su_moskvitch.bbmodel"
+      }
+    },
+    {
+      "id": "su_moscow_canal_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Иосиф Сталин, теплоход канала Москва–Волга",
+      "availability": {
+        "introduced": "1937",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Moscow Canal motor ship (general context)",
+          "url": "https://en.wikipedia.org/wiki/Moscow_Canal"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_moscow_canal_kit.json",
+        "texture": "textures/item/su_moscow_canal_kit.png",
+        "blockbench": "art/blockbench/naval/su_moscow_canal.bbmodel"
+      }
+    },
+    {
+      "id": "su_river_barge_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Самоходная баржа",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Self-propelled river barge (general context)",
+          "url": "https://en.wikipedia.org/wiki/Barge"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_river_barge_kit.json",
+        "texture": "textures/item/su_river_barge_kit.png",
+        "blockbench": "art/blockbench/naval/su_river_barge.bbmodel"
+      }
+    },
+    {
+      "id": "su_lesovoz_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Лесовоз «Товарищ Красин»",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Timber carrier Tovarishch Krasin (general context)",
+          "url": "https://en.wikipedia.org/wiki/Baltic_Shipyard"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_lesovoz_kit.json",
+        "texture": "textures/item/su_lesovoz_kit.png",
+        "blockbench": "art/blockbench/naval/su_lesovoz.bbmodel"
+      }
+    },
+    {
+      "id": "su_liberty_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Пароход типа «Либерти»",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "On loan from an ally; no automatic domestic production right."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "leased",
+        "production_status": "production",
+        "imported": true,
+        "origin_country": "united_states"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Liberty ship (Lend-Lease)",
+          "url": "https://en.wikipedia.org/wiki/Liberty_ship"
+        },
+        {
+          "title": "Liberty ship (Lend-Lease)",
+          "url": "https://www.themoscowtimes.com/archive/odessa-last-breath-of-soviet-liberty"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_liberty_kit.json",
+        "texture": "textures/item/su_liberty_kit.png",
+        "blockbench": "art/blockbench/naval/su_liberty.bbmodel"
+      }
+    },
+    {
+      "id": "su_sovetskaya_neft_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Советская нефть",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Built abroad and bought; no automatic domestic production right."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "imported",
+        "production_status": "production",
+        "imported": true,
+        "origin_country": "france"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Tanker Sovetskaya Neft",
+          "url": "https://www.cia.gov/readingroom/node/1537913"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_sovetskaya_neft_kit.json",
+        "texture": "textures/item/su_sovetskaya_neft_kit.png",
+        "blockbench": "art/blockbench/naval/su_sovetskaya_neft.bbmodel"
+      }
+    },
+    {
+      "id": "su_kooperatsiya_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Кооперация",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Passenger ship Kooperatsiya (general context)",
+          "url": "https://en.wikipedia.org/wiki/Baltic_Shipyard"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_kooperatsiya_kit.json",
+        "texture": "textures/item/su_kooperatsiya_kit.png",
+        "blockbench": "art/blockbench/naval/su_kooperatsiya.bbmodel"
+      }
+    },
+    {
+      "id": "su_krim_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Крым",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Built abroad and bought; no automatic domestic production right."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "imported",
+        "production_status": "production",
+        "imported": true,
+        "origin_country": "germany"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cargo liner Krim",
+          "url": "https://en.wikipedia.org/wiki/Krim-class_cargo_liner"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_krim_kit.json",
+        "texture": "textures/item/su_krim_kit.png",
+        "blockbench": "art/blockbench/naval/su_krim.bbmodel"
+      }
+    },
+    {
+      "id": "su_abkhaziya_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Абхазия",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start.",
+        "retired": "1942"
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Cargo liner Abkhaziya",
+          "url": "https://en.wikipedia.org/wiki/Krim-class_cargo_liner"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_abkhaziya_kit.json",
+        "texture": "textures/item/su_abkhaziya_kit.png",
+        "blockbench": "art/blockbench/naval/su_abkhaziya.bbmodel"
+      }
+    },
+    {
+      "id": "su_iosif_stalin_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Иосиф Сталин, турбоэлектроход",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "prewar",
+          "wartime"
+        ],
+        "note": "Built abroad and bought; no automatic domestic production right.",
+        "retired": "1941"
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "imported",
+        "production_status": "production",
+        "imported": true,
+        "origin_country": "netherlands"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Passenger ship Iosif Stalin",
+          "url": "https://en.wikipedia.org/wiki/Iosif_Stalin-class_passenger_ship"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_iosif_stalin_kit.json",
+        "texture": "textures/item/su_iosif_stalin_kit.png",
+        "blockbench": "art/blockbench/naval/su_iosif_stalin.bbmodel"
+      }
+    },
+    {
+      "id": "su_ib_stalin_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "И. Сталин, проект 51",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Icebreaker Iosif Stalin (Project 51)",
+          "url": "https://en.wikipedia.org/wiki/Sibir_(1937_icebreaker)"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_ib_stalin_kit.json",
+        "texture": "textures/item/su_ib_stalin_kit.png",
+        "blockbench": "art/blockbench/naval/su_ib_stalin.bbmodel"
+      }
+    },
+    {
+      "id": "su_ib_kaganovich_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Л. Каганович, проект 51",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Icebreaker Lazar Kaganovich (Project 51)",
+          "url": "https://en.wikipedia.org/wiki/Sibir_(1937_icebreaker)"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_ib_kaganovich_kit.json",
+        "texture": "textures/item/su_ib_kaganovich_kit.png",
+        "blockbench": "art/blockbench/naval/su_ib_kaganovich.bbmodel"
+      }
+    },
+    {
+      "id": "su_ib_mikoyan_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "А. Микоян, проект 51",
+      "availability": {
+        "introduced": "1941-08",
+        "periods": [
+          "wartime",
+          "postwar"
+        ],
+        "note": "Scenario production window. Designs older than 1936 begin at scenario start."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "domestic",
+        "production_status": "production"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Icebreaker Anastas Mikoyan (Project 51)",
+          "url": "https://en.wikipedia.org/wiki/Sibir_(1937_icebreaker)"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_ib_mikoyan_kit.json",
+        "texture": "textures/item/su_ib_mikoyan_kit.png",
+        "blockbench": "art/blockbench/naval/su_ib_mikoyan.bbmodel"
+      }
+    },
+    {
+      "id": "su_ib_lenin_kit",
+      "country": "soviet_union",
+      "category": "naval_vehicle",
+      "behavior": "naval",
+      "historical_name": "Ленин (Св. Александр Невский)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "postwar"
+        ],
+        "note": "Built abroad and bought; no automatic domestic production right."
+      },
+      "gameplay": {
+        "sector": "TRANSPORT",
+        "subtab": "civilian",
+        "origin": "imported",
+        "production_status": "production",
+        "imported": true,
+        "origin_country": "united_kingdom"
+      },
+      "integrations": [
+        "hnc_calendar"
+      ],
+      "references": [
+        {
+          "title": "Icebreaker Lenin (1917)",
+          "url": "https://en.wikipedia.org/wiki/Lenin_(1916_icebreaker)"
+        }
+      ],
+      "model": {
+        "model": "models/item/su_ib_lenin_kit.json",
+        "texture": "textures/item/su_ib_lenin_kit.png",
+        "blockbench": "art/blockbench/naval/su_ib_lenin.bbmodel"
+      }
+    }
+  ]
+}

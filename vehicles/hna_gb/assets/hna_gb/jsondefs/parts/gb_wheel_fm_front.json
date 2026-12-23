@@ -1,0 +1,96 @@
+{
+ "general": {
+  "name": "Field Marshall front wheel",
+  "description": "Pneumatic tyre on a steel wheel. Diameter 0.76 m.",
+  "stackSize": 4,
+  "materialLists": [
+   [
+    "create:iron_sheet:0:3",
+    "minecraft:black_dye:0:2"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "ground_wheel",
+  "movementAnimations": [
+   {
+    "animationType": "rotation",
+    "centerPoint": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "variable": "ground_rotation"
+   }
+  ]
+ },
+ "ground": {
+  "isWheel": true,
+  "width": 0.16,
+  "height": 0.764,
+  "climbHeight": 0.8,
+  "motiveFriction": 0.8,
+  "lateralFriction": 0.94,
+  "frictionModifiers": {
+   "dirt": 1.15,
+   "dirt_wet": 1.08,
+   "grass": 1.12,
+   "gravel": 1.05,
+   "sand": 1.0,
+   "sand_wet": 0.98,
+   "snow": 1.02,
+   "ice": 0.56,
+   "clay": 1.1
+  },
+  "flatHeight": 0.665
+ },
+ "rendering": {
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     0,
+     -0.332,
+     0
+    ],
+    "initialVelocity": [
+     0,
+     0.02,
+     0
+    ],
+    "spreadRandomness": [
+     0.05,
+     0.01,
+     0.05
+    ],
+    "scale": 0.12,
+    "toScale": 0.5,
+    "transparency": 0.16,
+    "toTransparency": 0.01,
+    "duration": 16,
+    "quantity": 1,
+    "color": "#b4b2ac",
+    "toColor": "#a8a6a0",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "ground_slipping",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ]
+ }
+}

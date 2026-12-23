@@ -1,0 +1,263 @@
+{
+ "id": "gb_scammell_pioneer",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$door_fl",
+  "$window_door_fl",
+  "$door_fr",
+  "$window_door_fr",
+  "window",
+  "&headlight_l",
+  "&headlight_r",
+  "$steering_wheel",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "crates": [
+   {
+    "pos": [
+     0,
+     1.66,
+     -3.145
+    ],
+    "part": "workshop"
+   }
+  ],
+  "barrels": [],
+  "seats": [
+   {
+    "pos": [
+     -0.5096,
+     1.495,
+     0.065
+    ],
+    "controller": true,
+    "dismount": [
+     -2.045,
+     0.3,
+     0.065
+    ],
+    "scale": 0.806
+   },
+   {
+    "pos": [
+     0.5096,
+     1.495,
+     0.065
+    ],
+    "controller": false,
+    "dismount": [
+     2.045,
+     0.3,
+     0.065
+    ],
+    "scale": 0.806
+   }
+  ],
+  "exhaust": [
+   1.065,
+   0.755,
+   -1.105
+  ],
+  "doors": [
+   {
+    "obj": "$door_fl",
+    "hinge": [
+     0.984,
+     1.005,
+     0.765
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_fr",
+    "hinge": [
+     -0.984,
+     1.005,
+     0.765
+    ],
+    "sign": -1
+   }
+  ],
+  "headlights": [
+   [
+    "l",
+    0.8575,
+    1.53,
+    2.4507
+   ],
+   [
+    "r",
+    -0.8575,
+    1.53,
+    2.4507
+   ]
+  ],
+  "steering": {
+   "center": [
+    -0.5096,
+    1.795,
+    0.545
+   ],
+   "tilt": 42
+  },
+  "closed": [
+   0,
+   2.095,
+   0.105
+  ],
+  "hitch": [
+   0,
+   0.875,
+   -3.715
+  ],
+  "kind": "truck",
+  "wheel": "gb_wheel_scammell",
+  "wheels": [
+   {
+    "pos": [
+     0.92,
+     0.635,
+     1.855
+    ],
+    "steer": true,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.92,
+     0.635,
+     1.855
+    ],
+    "steer": true,
+    "mirror": true
+   },
+   {
+    "pos": [
+     0.92,
+     0.635,
+     -1.195
+    ],
+    "steer": false,
+    "mirror": false,
+    "part": "gb_wheel_scammell"
+   },
+   {
+    "pos": [
+     -0.92,
+     0.635,
+     -1.195
+    ],
+    "steer": false,
+    "mirror": true,
+    "part": "gb_wheel_scammell"
+   },
+   {
+    "pos": [
+     0.92,
+     0.635,
+     -2.515
+    ],
+    "steer": false,
+    "mirror": false,
+    "part": "gb_wheel_scammell"
+   },
+   {
+    "pos": [
+     -0.92,
+     0.635,
+     -2.515
+    ],
+    "steer": false,
+    "mirror": true,
+    "part": "gb_wheel_scammell"
+   }
+  ],
+  "engine": [
+   0,
+   1.225,
+   1.595
+  ],
+  "body": [
+   [
+    0.55,
+    1.873,
+    -3.195,
+    1.1,
+    1.995
+   ],
+   [
+    -0.55,
+    1.873,
+    -3.195,
+    1.1,
+    1.995
+   ],
+   [
+    0.55,
+    1.873,
+    -1.935,
+    1.1,
+    1.995
+   ],
+   [
+    -0.55,
+    1.873,
+    -1.935,
+    1.1,
+    1.995
+   ],
+   [
+    0.55,
+    1.873,
+    -0.675,
+    1.1,
+    1.995
+   ],
+   [
+    -0.55,
+    1.873,
+    -0.675,
+    1.1,
+    1.995
+   ],
+   [
+    0.55,
+    1.675,
+    0.585,
+    1.1,
+    1.6
+   ],
+   [
+    -0.55,
+    1.675,
+    0.585,
+    1.1,
+    1.6
+   ],
+   [
+    0.55,
+    1.675,
+    1.845,
+    1.1,
+    1.6
+   ],
+   [
+    -0.55,
+    1.675,
+    1.845,
+    1.1,
+    1.6
+   ]
+  ],
+  "size": [
+   6.925,
+   2.55,
+   3.108
+  ]
+ }
+}

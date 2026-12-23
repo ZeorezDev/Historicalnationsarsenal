@@ -22,10 +22,10 @@ public final class NavalTestClient {
     static void multiplayer(Minecraft mc) {
         boolean captain=mc.player.getGameProfile().getName().equals("HelmTest");
         for(var ship:dev.zeorez.historicalnationsarsenal.naval.DeckPhysics.vessels(mc.level)) {
-            if(!"de_ferry".equals(ship.specId()) || ship.spec()==null) continue;
+            if(!NavalTest.hull("de_ferry").equals(ship.specId()) || ship.spec()==null) continue;
             if(mc.player.getVehicle()!=ship) {
                 if(++age%10!=0) return;
-                var index=ship.stationsOfKind(captain?"helm":"seat_ferry").get(0);
+                var index=ship.stationsOfKind(captain?"helm":NavalTest.hull("de_ferry").equals("de_ferry")?"seat_ferry":"seat_deck").get(0);
                 var station=ship.spec().stations().get(index);
                 if(ship.stationWorld(station).distanceTo(mc.player.position())<5)
                     dev.zeorez.historicalnationsarsenal.network.HnaNetwork.sendToServer(
@@ -43,7 +43,7 @@ public final class NavalTestClient {
                     new dev.zeorez.historicalnationsarsenal.naval.NavalPackets.Helm(ship.getId(),(byte)-1,(byte)1,(byte)1,(byte)0));
             if(riding==125) {
                 NavalTest.check(ship.speed()>.08 && ship.order()==3 && !ship.flag(NavalVessel.ANCHORED)
-                    && ship.seatKind(mc.player).equals(captain?"helm":"seat_ferry"),"multiplayer two stations and passenger input refused",ship.speed(),ship.order(),ship.getPassengers().size(),ship.seatKind(mc.player));
+                    && ship.seatKind(mc.player).equals(captain?"helm":NavalTest.hull("de_ferry").equals("de_ferry")?"seat_ferry":"seat_deck"),"multiplayer two stations and passenger input refused",ship.speed(),ship.order(),ship.getPassengers().size(),ship.seatKind(mc.player));
                 shot("mp_"+mc.player.getGameProfile().getName());
             }
             if(riding>=200) mc.stop();
@@ -115,6 +115,7 @@ public final class NavalTestClient {
             if (phase.startsWith("z1_")) GameplayCapture.frame(mc,phase,age);
             else if (phase.equals("done") && age==1) GameplayCapture.close();
         }
+        if (NavalTest.PHASE2==5) { FleetTrial.client(mc,v,phase,age); return; }
         if (phase.startsWith("fleet_") && v!=null && v.spec()!=null) {
             o.hideGui=true;
             double len=v.spec().length();
@@ -238,6 +239,12 @@ public final class NavalTestClient {
                 // Keep camera on player through age 76 so LocalPlayer sends carried position Inside the turbine room!
                 if (age < 78) { release(mc); o.setCameraType(CameraType.FIRST_PERSON); }
                 if (age == 65) shot("z1_interior_engine");
+                if (age == 74) {
+                    // measured where movement is simulated: the server copy trails by however many ticks the client is behind
+                    Vec3 in = v.pose().toFrame(mc.player.getX(), mc.player.getY(), mc.player.getZ());
+                    NavalTest.check(Math.abs(in.x - .85) < .45 && in.z > -12.8 && in.z < -7.4 && Math.abs(in.y - 1.1) < .25,
+                            "z1: player carried cleanly inside walkable aft turbine room while accelerating (client)", in, v.speed());
+                }
                 if (age >= 80 && age < 200) {
                     o.hideGui = true;
                     if (age < 118) look(mc, v, 18, 7.5, 22, 0, 3.0, 2);

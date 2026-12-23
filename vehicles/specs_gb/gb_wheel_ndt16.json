@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_ndt16",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   0.735,
+   0.181,
+   0.366
+  ]
+ }
+}

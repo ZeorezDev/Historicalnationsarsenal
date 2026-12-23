@@ -21,7 +21,10 @@
   "isTrailer": true,
   "emptyMass": 900,
   "hasRunningLights": true,
-  "brakingFactor": 1.0
+  "brakingFactor": 1.0,
+  "crashSpeedMin": 22,
+  "crashSpeedMax": 70,
+  "crashSpeedDestroyed": 1000
  },
  "parts": [
   {
@@ -124,7 +127,6 @@
  "collisionGroups": [
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack"
    ],
@@ -146,6 +148,31 @@
      ],
      "width": 1.7,
      "height": 1.2
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.525,
+      -0.85
+     ],
+     "width": 1.7,
+     "height": 0.95
+    },
+    {
+     "pos": [
+      0,
+      1.525,
+      0.85
+     ],
+     "width": 1.7,
+     "height": 0.95
     }
    ]
   }

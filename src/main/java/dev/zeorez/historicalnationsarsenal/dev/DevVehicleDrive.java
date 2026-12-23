@@ -28,7 +28,7 @@ final class DevVehicleDrive {
             if (vehicle == null) return;
             if (t == 60) {
                 vehicle.parkingBrakeVar.setTo(0, true);
-                for (Object o : vehicle.engines) ((PartEngine) o).autoStartEngine();
+                for (Object o : vehicle.engines) dev.zeorez.historicalnationsarsenal.crew.VehicleServices.start((PartEngine)o);
             }
             if (t == 140) for (Object o : vehicle.engines) ((PartEngine) o).shiftUp();
             if (t >= 150 && t < 420) { vehicle.throttleVar.setTo(1.0, true); vehicle.brakeVar.setTo(0, true); }

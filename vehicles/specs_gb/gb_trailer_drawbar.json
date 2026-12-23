@@ -1,0 +1,120 @@
+{
+ "id": "gb_trailer_drawbar",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$front_bogie",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [],
+  "crates": [
+   {
+    "pos": [
+     0,
+     1.52,
+     0.95
+    ],
+    "part": "truck"
+   },
+   {
+    "pos": [
+     0,
+     1.52,
+     -0.95
+    ],
+    "part": "truck"
+   }
+  ],
+  "barrels": [],
+  "bogie": {
+   "obj": "$front_bogie",
+   "center": [
+    0,
+    0.93,
+    1.38
+   ]
+  },
+  "kind": "trailer",
+  "wheel": "gb_wheel_truck20_civ",
+  "hookup": [
+   0,
+   0.62,
+   3.73
+  ],
+  "wheels": [
+   {
+    "pos": [
+     0.975,
+     0.45,
+     1.38
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.975,
+     0.45,
+     1.38
+    ],
+    "steer": false,
+    "mirror": true
+   },
+   {
+    "pos": [
+     0.975,
+     0.45,
+     -1.288
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.975,
+     0.45,
+     -1.288
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "body": [
+   [
+    0,
+    1.275,
+    -1.7,
+    2.2,
+    0.79
+   ],
+   [
+    0,
+    1.275,
+    0.0,
+    2.2,
+    0.79
+   ],
+   [
+    0,
+    1.275,
+    1.7,
+    2.2,
+    0.79
+   ]
+  ],
+  "hitch": [
+   0,
+   0.86,
+   -2.43
+  ],
+  "size": [
+   6.2,
+   2.286,
+   1.62
+  ]
+ }
+}

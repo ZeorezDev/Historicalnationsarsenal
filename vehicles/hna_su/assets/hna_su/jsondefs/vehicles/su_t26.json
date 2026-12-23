@@ -1,0 +1,1317 @@
+{
+ "definitions": [
+  {
+   "subName": "",
+   "name": "T-26",
+   "extraMaterialLists": [
+    []
+   ]
+  }
+ ],
+ "general": {
+  "description": "1933 · Single turret · 3 seats.  W/S drive · gunner V / B · Soviet tank supply",
+  "materialLists": [
+   [
+    "historical_nations_arsenal:su_t26:0:1"
+   ]
+  ],
+  "stackSize": 1,
+  "health": 66
+ },
+ "motorized": {
+  "isRearWheelDrive": true,
+  "isFrontWheelDrive": true,
+  "emptyMass": 2177,
+  "axleRatio": 8.4,
+  "fuelCapacity": 52000,
+  "defaultFuelQty": 0,
+  "brakingFactor": 1.26,
+  "hasHeadlights": true,
+  "hasPermanentSkidSteer": true
+ },
+ "parts": [
+  {
+   "pos": [
+    1.005,
+    0.44,
+    1.4183
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_track_contact",
+   "minValue": 0.79,
+   "maxValue": 0.98,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    -1.005,
+    0.44,
+    1.4183
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_track_contact",
+   "minValue": 0.79,
+   "maxValue": 0.98,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    1.005,
+    0.44,
+    0.4851
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_track_contact",
+   "minValue": 0.79,
+   "maxValue": 0.98,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    -1.005,
+    0.44,
+    0.4851
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_track_contact",
+   "minValue": 0.79,
+   "maxValue": 0.98,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    1.005,
+    0.44,
+    -0.4851
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_track_contact",
+   "minValue": 0.79,
+   "maxValue": 0.98,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    -1.005,
+    0.44,
+    -0.4851
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_track_contact",
+   "minValue": 0.79,
+   "maxValue": 0.98,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    1.005,
+    0.44,
+    -1.4183
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_track_contact",
+   "minValue": 0.79,
+   "maxValue": 0.98,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    -1.005,
+    0.44,
+    -1.4183
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_su:su_track_contact",
+   "minValue": 0.79,
+   "maxValue": 0.98,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "isPermanent": true
+  },
+  {
+   "pos": [
+    0,
+    0.88,
+    -1.4322
+   ],
+   "types": [
+    "engine_car"
+   ],
+   "defaultPart": "hna_su:su_armor_motor_0",
+   "minValue": 0.01,
+   "maxValue": 5.0,
+   "isPermanent": true,
+   "linkedParts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "pos": [
+    0,
+    1.469,
+    -1.8988
+   ],
+   "types": [
+    "interactable_crate"
+   ],
+   "defaultPart": "hna_su:su_storage_boot",
+   "isPermanent": true,
+   "minValue": 0,
+   "maxValue": 64
+  },
+  {
+   "pos": [
+    0.36,
+    0.51,
+    1.187
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_su:su_seat_compact",
+   "isPermanent": true,
+   "isController": true,
+   "dismountPos": [
+    1.87,
+    0.25,
+    1.187
+   ]
+  },
+  {
+   "pos": [
+    0.32,
+    1.019,
+    0.38
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_su:su_seat_compact",
+   "isPermanent": true,
+   "dismountPos": [
+    1.87,
+    0.25,
+    0.38
+   ]
+  },
+  {
+   "pos": [
+    -0.32,
+    1.019,
+    0.38
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_su:su_seat_compact",
+   "isPermanent": true,
+   "dismountPos": [
+    -1.87,
+    0.25,
+    0.38
+   ]
+  }
+ ],
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "entity",
+    "attack"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      0.9445,
+      -1.2791
+     ],
+     "width": 1.7568,
+     "height": 1.209
+    },
+    {
+     "pos": [
+      0,
+      0.9445,
+      0.0
+     ],
+     "width": 1.7568,
+     "height": 1.209
+    },
+    {
+     "pos": [
+      0,
+      0.9445,
+      1.2791
+     ],
+     "width": 1.7568,
+     "height": 1.209
+    },
+    {
+     "pos": [
+      0,
+      1.9395,
+      0.26
+     ],
+     "width": 1.1096,
+     "height": 0.681
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.2995,
+      -1.2791
+     ],
+     "width": 1.7568,
+     "height": 0.499
+    },
+    {
+     "pos": [
+      0,
+      1.2995,
+      0.0
+     ],
+     "width": 1.7568,
+     "height": 0.499
+    },
+    {
+     "pos": [
+      0,
+      1.2995,
+      1.2791
+     ],
+     "width": 1.7568,
+     "height": 0.499
+    },
+    {
+     "pos": [
+      0,
+      1.9395,
+      0.26
+     ],
+     "width": 1.1096,
+     "height": 0.681
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "animatedObjects": [
+   {
+    "objectName": "$hull",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_kick",
+      "axis": [
+       0,
+       -0.038,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$turret",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_yaw",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "centerPoint": [
+       0.0,
+       1.549,
+       0.26
+      ]
+     }
+    ],
+    "applyAfter": "$hull"
+   },
+   {
+    "objectName": "$cannon",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_pitch",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       0.0,
+       1.89686,
+       0.93706
+      ]
+     }
+    ],
+    "applyAfter": "$turret"
+   },
+   {
+    "objectName": "$recoil",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_kick",
+      "axis": [
+       0,
+       0,
+       -0.21545000000000003
+      ]
+     }
+    ],
+    "applyAfter": "$cannon"
+   },
+   {
+    "objectName": "$secondary",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_mg",
+      "axis": [
+       0,
+       0,
+       -0.044
+      ]
+     }
+    ],
+    "applyAfter": "$cannon"
+   },
+   {
+    "objectName": "$hatch",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_hatch",
+      "axis": [
+       -93,
+       0,
+       0
+      ],
+      "centerPoint": [
+       0.24674,
+       2.298,
+       -0.20276
+      ]
+     }
+    ],
+    "applyAfter": "$turret"
+   },
+   {
+    "objectName": "$loader",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_reload",
+      "axis": [
+       -64,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -0.26426,
+       2.198,
+       0.0621
+      ]
+     }
+    ],
+    "applyAfter": "$turret"
+   },
+   {
+    "objectName": "$wheel_l0",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       -0.014602320346320348,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.27317,
+       -1.29736
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l1",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       -0.010430277056277056,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.27317,
+       -0.92669
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l2",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       -0.006258121212121212,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.27317,
+       -0.55601
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l3",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       -0.002086077922077922,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.27317,
+       -0.18534
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l4",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       0.002086077922077922,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.27317,
+       0.18534
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l5",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       0.006258121212121212,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.27317,
+       0.55601
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l6",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       0.010430277056277056,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.27317,
+       0.92669
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l7",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       0.014602320346320348,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.27317,
+       1.29736
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l8",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.38664,
+       -1.848
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_l9",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinl",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       1.005,
+       0.38664,
+       1.848
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$track_l",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_phasel",
+      "axis": [
+       0,
+       0,
+       0.1607
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$lower_l",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_phasel",
+      "axis": [
+       0,
+       0,
+       -0.1607
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r0",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       -0.014602320346320348,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.27317,
+       -1.29736
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r1",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       -0.010430277056277056,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.27317,
+       -0.92669
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r2",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       -0.006258121212121212,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.27317,
+       -0.55601
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r3",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       -0.002086077922077922,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.27317,
+       -0.18534
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r4",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       0.002086077922077922,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.27317,
+       0.18534
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r5",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       0.006258121212121212,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.27317,
+       0.55601
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r6",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       0.010430277056277056,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.27317,
+       0.92669
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r7",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_suspension",
+      "axis": [
+       0,
+       0.014602320346320348,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.27317,
+       1.29736
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r8",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.38664,
+       -1.848
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$wheel_r9",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "hna_spinr",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "centerPoint": [
+       -1.005,
+       0.38664,
+       1.848
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$track_r",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_phaser",
+      "axis": [
+       0,
+       0,
+       0.1607
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$lower_r",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_phaser",
+      "axis": [
+       0,
+       0,
+       -0.1607
+      ]
+     }
+    ]
+   }
+  ],
+  "lightObjects": [
+   {
+    "objectName": "&headlight_l",
+    "color": "#fff1c8",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       0.9447,
+       0.8613,
+       2.1374
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 15.0
+     }
+    ]
+   },
+   {
+    "objectName": "&headlight_r",
+    "color": "#fff1c8",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       -0.9447,
+       0.8613,
+       2.1374
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 15.0
+     }
+    ]
+   }
+  ],
+  "sounds": [
+   {
+    "name": "hna_su:engine_armor_start",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_starter_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_starter_1",
+      "axis": [
+       0,
+       0.85,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "name": "hna_su:engine_armor_run",
+    "looping": true,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent_1",
+      "axis": [
+       0,
+       0.45,
+       0
+      ],
+      "offset": 0.55
+     }
+    ],
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "engine_rpm_percent_1",
+      "axis": [
+       0,
+       0.65,
+       0
+      ],
+      "offset": 0.72
+     }
+    ]
+   },
+   {
+    "name": "hna_su:engine_armor_stop",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 0.0,
+      "clampMax": 0.0,
+      "reverseDelay": 1
+     }
+    ]
+   },
+   {
+    "name": "hna_su:horn_truck",
+    "looping": true,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "horn",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "horn",
+      "axis": [
+       0,
+       1.0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "name": "hna_su:armor_tracks",
+    "looping": true,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_travel",
+      "clampMin": 0.02,
+      "clampMax": 1000
+     }
+    ],
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_travel",
+      "axis": [
+       0,
+       2.1,
+       0
+      ],
+      "offset": 0.74,
+      "clampMax": 1.8
+     }
+    ]
+   },
+   {
+    "name": "hna_su:armor_traverse",
+    "looping": true,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_turn",
+      "clampMin": 0.02,
+      "clampMax": 1000
+     }
+    ]
+   },
+   {
+    "name": "hna_su:armor_spring",
+    "looping": true,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_bump",
+      "clampMin": 0.02,
+      "clampMax": 1000
+     }
+    ]
+   },
+   {
+    "name": "hna_su:armor_hatch",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_hatch",
+      "clampMin": 1,
+      "clampMax": 1
+     }
+    ]
+   }
+  ],
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     0.5441,
+     0.8403,
+     -2.3191
+    ],
+    "initialVelocity": [
+     0.0,
+     -0.05,
+     -0.25
+    ],
+    "scale": 0.22,
+    "toScale": 0.572,
+    "transparency": 0.52,
+    "toTransparency": 0.01,
+    "duration": 26,
+    "quantity": 2,
+    "color": "#242422",
+    "toColor": "#4a4a48",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "3_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -70,7 +70,7 @@ final class RecruitTrial {
             put(w,"playerTowns",p.getUUID(),city);
             put(w,"townNations",city,nation);
 
-            vessel=NavalRegistry.VESSEL.get().create(l);vessel.setup(HullSpec.get("de_s100"),0);
+            vessel=NavalRegistry.VESSEL.get().create(l);vessel.setup(HullSpec.get(NavalTest.hull("de_s100")),0);
             vessel.setPos(3.5,59.89,.5);l.addFreshEntity(vessel);
             // Keep observer player close enough for Console's 12-block crew assignment check, then move behind camera once underway!
             p.connection.teleport(6,63,-3,145,15);
@@ -87,7 +87,7 @@ final class RecruitTrial {
             gunner=enlist(l,military,gunnerCitizen,"Friedrich",4.0,61.0,-3.0);
 
             // Submarine Type VIIC in adjacent deep lane
-            uboat=NavalRegistry.VESSEL.get().create(l);uboat.setup(HullSpec.get("de_uboot_viic"),0);
+            uboat=NavalRegistry.VESSEL.get().create(l);uboat.setup(HullSpec.get(NavalTest.hull("de_uboot_viic")),0);
             uboat.setPos(-5.5,59.89,.5);l.addFreshEntity(uboat);
             VehicleOwnership.get(p.server).registerPlaced(uboat.getUUID(),p.getUUID(),"naval:de_uboot_viic",l.getGameTime());
             VehicleOwnership.get(p.server).put(uboat.getUUID(),

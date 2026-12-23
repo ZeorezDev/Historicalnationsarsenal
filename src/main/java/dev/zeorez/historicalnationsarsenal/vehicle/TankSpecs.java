@@ -18,7 +18,7 @@ public final class TankSpecs {
         public boolean at(double px, double pz) { return Math.abs(px - x) < .01 && Math.abs(pz - z) < .01; }
     }
     public record Spec(String id, int health,
-                       double turretY, double turretZ, float traverse, float limit,
+                       double turretX, double turretY, double turretZ, float traverse, float limit,
                        double gunY, double gunZ, double muzzle, float elevationUp, float elevationDown,
                        double reloadScale, double penetration, double damage, boolean shellRound, double speedScale, double kick,
                        Double coaxX, double coaxLength,
@@ -34,12 +34,12 @@ public final class TankSpecs {
     private static final Map<String, Spec> BY_ID;
     static {
         var map = new LinkedHashMap<String, Spec>();
-        try (var in = TankSpecs.class.getResourceAsStream("/hna/armour/tanks.json")) {
-            if (in == null) throw new IllegalStateException("hna/armour/tanks.json missing");
+        for (String file : new String[]{"tanks.json", "soviet.json"}) try (var in = TankSpecs.class.getResourceAsStream("/hna/armour/" + file)) {
+            if (in == null) throw new IllegalStateException(file + " missing");
             JsonArray tanks = JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)).getAsJsonObject().getAsJsonArray("tanks");
             for (var e : tanks) {
                 Spec s = parse(e.getAsJsonObject());
-                map.put(s.id(), s);
+                if (map.putIfAbsent(s.id(), s) != null) throw new IllegalStateException("Duplicate tank " + s.id());
             }
         } catch (java.io.IOException ex) {
             throw new IllegalStateException(ex);
@@ -68,7 +68,7 @@ public final class TankSpecs {
         var tr = o.getAsJsonObject("tracks");
         var op = o.getAsJsonObject("optic");
         return new Spec(o.get("id").getAsString(), o.get("health").getAsInt(),
-                t.get("y").getAsDouble(), t.get("z").getAsDouble(), t.get("traverse").getAsFloat(), t.get("limit").getAsFloat(),
+                t.has("x") ? t.get("x").getAsDouble() : 0, t.get("y").getAsDouble(), t.get("z").getAsDouble(), t.get("traverse").getAsFloat(), t.get("limit").getAsFloat(),
                 g.get("y").getAsDouble(), g.get("z").getAsDouble(), g.get("muzzle").getAsDouble(),
                 el.get(0).getAsFloat(), el.get(1).getAsFloat(),
                 g.get("reloadScale").getAsDouble(), g.get("penetration").getAsDouble(), g.get("damage").getAsDouble(),

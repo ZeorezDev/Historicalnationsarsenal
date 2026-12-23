@@ -1,0 +1,220 @@
+{
+ "id": "gb_austin_10_ambulance",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$door_fl",
+  "$window_door_fl",
+  "$door_fr",
+  "$window_door_fr",
+  "window",
+  "$steering_wheel",
+  "&headlight_l",
+  "&taillight_l",
+  "&brakelight_l",
+  "&headlight_r",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "exhaust": [
+   0.22,
+   0.29,
+   -2.6685
+  ],
+  "doors": [
+   {
+    "obj": "$door_fl",
+    "hinge": [
+     0.764,
+     0.33,
+     0.3065
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_fr",
+    "hinge": [
+     -0.764,
+     0.33,
+     0.3065
+    ],
+    "sign": -1
+   }
+  ],
+  "steering": {
+   "center": [
+    -0.38,
+    1.055,
+    0.0615
+   ],
+   "tilt": 34
+  },
+  "seats": [
+   {
+    "pos": [
+     -0.38,
+     0.755,
+     -0.3885
+    ],
+    "controller": true,
+    "dismount": [
+     -1.625,
+     0.3,
+     -0.389
+    ],
+    "scale": 0.988
+   },
+   {
+    "pos": [
+     0.38,
+     0.755,
+     -0.3885
+    ],
+    "controller": false,
+    "dismount": [
+     1.625,
+     0.3,
+     -0.389
+    ],
+    "scale": 0.988
+   },
+   {
+    "pos": [
+     0.35,
+     0.775,
+     -1.6035
+    ],
+    "controller": false,
+    "dismount": [
+     1.05,
+     0.3,
+     -3.388
+    ]
+   },
+   {
+    "pos": [
+     -0.35,
+     0.775,
+     -1.6035
+    ],
+    "controller": false,
+    "dismount": [
+     -1.05,
+     0.3,
+     -3.388
+    ]
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     0,
+     0.835,
+     -1.603
+    ],
+    "part": "medical"
+   }
+  ],
+  "headlights": [
+   [
+    "l",
+    0.5836,
+    0.79,
+    1.8119
+   ],
+   [
+    "r",
+    -0.5836,
+    0.79,
+    1.8119
+   ]
+  ],
+  "kind": "car",
+  "wheel": "gb_wheel_large16",
+  "wheels": [
+   {
+    "pos": [
+     0.765,
+     0.36,
+     1.3715
+    ],
+    "steer": true,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.765,
+     0.36,
+     1.3715
+    ],
+    "steer": true,
+    "mirror": true
+   },
+   {
+    "pos": [
+     0.765,
+     0.36,
+     -1.3715
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.765,
+     0.36,
+     -1.3715
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "engine": [
+   0,
+   0.65,
+   1.121
+  ],
+  "barrels": [],
+  "body": [
+   [
+    0,
+    0.72,
+    -2.088,
+    1.61,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    -0.508,
+    1.61,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    1.072,
+    1.61,
+    0.85
+   ],
+   [
+    0,
+    1.73,
+    -1.038,
+    1.292,
+    0.6
+   ]
+  ],
+  "closed": [
+   0,
+   1.27,
+   -0.389
+  ],
+  "size": [
+   4.655,
+   1.861,
+   2.25
+  ]
+ }
+}

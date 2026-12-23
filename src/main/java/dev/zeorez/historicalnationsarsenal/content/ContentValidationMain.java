@@ -64,8 +64,8 @@ public final class ContentValidationMain {
         }
 
         selfTest(r);
-        dev.zeorez.historicalnationsarsenal.industry.ProductionPlan.validate(catalog);
-        dev.zeorez.historicalnationsarsenal.technology.TechnologyChecks.run(catalog);
+        if (r.ok()) dev.zeorez.historicalnationsarsenal.industry.ProductionPlan.validate(catalog);
+        if (r.ok()) dev.zeorez.historicalnationsarsenal.technology.TechnologyChecks.run(catalog);
 
         System.out.println("Historical Nations Arsenal content validation");
         System.out.println("  countries:   " + catalog.countries().keySet());

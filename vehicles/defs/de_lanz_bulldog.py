@@ -29,7 +29,7 @@ VEHICLE = {
             body([(0, 0.95, z, 1.0, 1.0) for z in (0.0, 1.0)] + [(0, 1.00, -1.00, 1.7, 1.3)]),
         ],
         "rendering": {
-            "animatedObjects": [steering([0, 1.62, -0.55], [0, 3.44, 4.91])],
+            "animatedObjects": [steering([0, 1.62, -0.55], [0, -3.44, 4.91])],
             "lightObjects": headlights((("l", 0.40), ("r", -0.40)), 1.30, 1.615, beam=10.0) + taillights(),
         },
     },

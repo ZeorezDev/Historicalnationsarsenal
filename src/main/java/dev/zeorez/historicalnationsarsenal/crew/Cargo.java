@@ -28,6 +28,12 @@ public final class Cargo {
         }
         return pending?-1:0;
     }
+    private static boolean manned(Fleet.Trip t,Vehicle v){
+        var roles=v.roles();
+        for(var m:t.crew.values())if(m.seat()<roles.size()&&roles.get(m.seat()).equals("cargohand")
+            &&((ServerLevel)v.body().level()).getEntity(m.entity()) instanceof net.minecraft.world.entity.Mob mob&&v.aboard(mob,m.seat()))return true;
+        return false;
+    }
     static String service(Fleet.Trip t,Vehicle v,Fleet.Stop s,boolean fish){
         ServerLevel level=(ServerLevel)v.body().level();
         var pos=s.store();
@@ -46,6 +52,10 @@ public final class Cargo {
         if(store==null)return "storage";
         boolean load=!fish&&s.policy()==Fleet.Policy.LOAD;
         int n=load?move(store,hold,x->true):move(hold,store,x->!fish||Fishery.species(x)>=0);
+        if(n>0&&manned(t,v)){   // a cargo operator at the winches handles a second stack in the same pulse
+            int more=load?move(store,hold,x->true):move(hold,store,x->!fish||Fishery.species(x)>=0);
+            if(more>0)n+=more;
+        }
         if(n>0){
             t.record(load?-n:n);be.setChanged();t.timer+=n;return "";
         }

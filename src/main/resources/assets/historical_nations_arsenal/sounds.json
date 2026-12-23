@@ -295,5 +295,121 @@
       "historical_nations_arsenal:shot/su_assault1",
       "historical_nations_arsenal:shot/su_assault2"
     ]
+  },
+  "naval.engine_steam": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/engine_steam",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.engine"
+  },
+  "naval.engine_diesel": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/engine_diesel",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.engine"
+  },
+  "naval.engine_stop": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/engine_stop",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.engine_stop"
+  },
+  "naval.propeller": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/propeller",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.propeller"
+  },
+  "naval.interior": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/interior",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.interior"
+  },
+  "naval.winch": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/winch",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.winch"
+  },
+  "naval.ice_crack": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/ice_crack",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.ice"
+  },
+  "naval.wave_slap": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/wave_slap",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.wave"
+  },
+  "naval.cannon_battleship": {
+    "sounds": [
+      {
+        "name": "historical_nations_arsenal:naval/cannon_battleship",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.historical_nations_arsenal.naval.cannon"
+  },
+  "shot.gb_rifle": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.rifle",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_rifle1",
+      "historical_nations_arsenal:shot/gb_rifle2"
+    ]
+  },
+  "shot.gb_pistol": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.pistol",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_pistol1",
+      "historical_nations_arsenal:shot/gb_pistol2"
+    ]
+  },
+  "shot.gb_smg": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.smg",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_smg1",
+      "historical_nations_arsenal:shot/gb_smg2"
+    ]
+  },
+  "shot.gb_mg": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.mg",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_mg1",
+      "historical_nations_arsenal:shot/gb_mg2"
+    ]
+  },
+  "shot.gb_launcher": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.launcher",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_launcher1",
+      "historical_nations_arsenal:shot/gb_launcher2"
+    ]
   }
 }

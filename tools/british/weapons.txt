@@ -1,0 +1,33 @@
+webley6 uk 1936 pistol webley0 Webley Mk VI|Webley Mk VI|Long-frame revolver retained from earlier service.|Önceki dönemden kalan uzun gövdeli toplu tabanca.
+webley4 uk 1940 pistol w40 Webley Mk IV (.38)|Webley Mk IV (.38)|Compact wartime supplementary issue.|Savaş döneminde ek olarak verilen kısa model.
+enfield2 uk 1936 pistol hand0 Enfield No. 2 Mk I|Enfield No. 2 Mk I|Service revolver with a spur hammer.|Horoz çıkıntılı hizmet tabancası.
+hp_uk uk 1945-03 pistol hp22 Browning Hi-Power No. 2 (British issue)|Browning Hi-Power No. 2 (Britanya)|Canadian supply for British service, import licence required.|Kanada üretimi, Britanya için ithalat lisansı gerekir.
+hp_ca ca 1945 pistol hp20 Inglis Hi-Power No. 2 Mk I*|Inglis Hi-Power No. 2 Mk I*|Toronto production with fixed sights.|Toronto üretimi, sabit gezli Kanada modeli.
+smle uk 1936 rifle long0 SMLE No. 1 Mk III|Lee-Enfield SMLE No. 1 Mk III|Short Magazine Lee-Enfield with a full nose cap.|Uç başlıklı geleneksel Lee-Enfield piyade tüfeği.
+no4 uk 1941-12 rifle enfield5 Lee-Enfield No. 4 Mk I|Lee-Enfield No. 4 Mk I|British wartime production with aperture sight.|Delikli gezli Britanya savaş üretimi.
+no4t uk 1942-12 rifle enfield4 Lee-Enfield No. 4 Mk I(T)|Lee-Enfield No. 4 Mk I(T)|Selected rifle with a No. 32 sight and cheek rest.|No. 32 dürbün ve yanak destekli seçme tüfek.
+no5 uk 1944-09 rifle carbine3 Lee-Enfield No. 5 Mk I|Lee-Enfield No. 5 Mk I|Shortened carbine with a flared muzzle.|Geniş ağızlı kısa karabina.
+p14 uk 1936 rifle p142 Pattern 1914 Enfield (No. 3)|Pattern 1914 Enfield (No. 3)|US-built reserve stock, no domestic recipe.|ABD yapımı yedek stok, yerli üretim tarifi yoktur.
+long_branch ca 1942-12 rifle canada6 Long Branch No. 4 Mk I*|Long Branch No. 4 Mk I*|Canadian simplified No. 4 pattern.|Kanada yapımı sadeleştirilmiş No. 4.
+lithgow au 1936 rifle ww20 Lithgow SMLE Mk III*|Lithgow SMLE Mk III*|Australian short rifle with local timber furniture.|Yerel ahşap kundaklı Avustralya tüfeği.
+ishapore in 1936 rifle india0 Ishapore SMLE Mk III*|İşapur SMLE Mk III*|Indian production under British administration.|Britanya yönetimi döneminde Hindistan üretimi.
+lanchester uk 1941-12 smg lan0 Lanchester Mk I|Lanchester Mk I|Naval issue with timber stock and brass housing.|Ahşap dipçikli, pirinç yuvalı donanma modeli.
+sten1 uk 1941-09 smg sten4 Sten Mk I|Sten Mk I|Early model with a wooden fore-end and folding grip.|Ahşap el kundağı ve katlanır tutamaklı ilk model.
+sten2 uk 1941-12 smg sten4 Sten Mk II|Sten Mk II|Tubular steel stock and short barrel jacket.|Boru dipçik ve kısa namlu kılıfı.
+sten3 uk 1942-12 smg sten0 Sten Mk III|Sten Mk III|Long pressed jacket with a raised seam.|Yükseltilmiş dikişli uzun pres gövde.
+sten5 uk 1944-06 smg sten1 Sten Mk V|Sten Mk V|Late wooden furniture and protected front sight.|Ahşap dipçikli, korumalı arpacıklı geç model.
+thompson uk 1940-09 smg tom0 Thompson M1928A1 (British issue)|Thompson M1928A1 (Britanya)|American import for British service.|Britanya hizmeti için ABD’den ithal edildi.
+owen au 1942-12 smg auto0 Owen Mk I|Owen Mk I|Australian top-fed model in jungle finish.|Orman kamuflajlı, üstten şarjörlü Avustralya modeli.
+austen au 1942-12 smg auto2 Austen Mk I|Austen Mk I|Australian pattern with twin grips and folding stock.|Çift tutamaklı ve katlanır dipçikli Avustralya modeli.
+patchett uk 1944-12 smg pat0 Patchett Mk I (experimental)|Patchett Mk I (deneysel)|Trials specimen only. No factory recipe or licence.|Deneme örneği. Üretim tarifi ve lisans yoktur.
+bren1 uk 1938-12 mg mg6 Bren Mk I|Bren Mk I|Early light machine gun with drum rear sight.|Tambur gezli ilk hafif makineli tüfek.
+bren2 uk 1942 mg mg0 Bren Mk II|Bren Mk II|Simplified wartime rear sight and bipod.|Sadeleştirilmiş gez ve ayaklı savaş üretimi.
+bren3 uk 1944-12 mg mg1 Bren Mk III|Bren Mk III|Shortened late-war variant.|Savaşın son dönemine ait kısa model.
+inglis_bren ca 1942 mg bren8 Inglis Bren Mk II|Inglis Bren Mk II|Canadian production at John Inglis, Toronto.|Toronto’daki John Inglis fabrikasının Kanada üretimi.
+vickers uk 1936 mg vick6 Vickers Mk I|Vickers Mk I|Jacketed support gun, represented as a portable game item.|Taşınabilir oyun eşyası olarak modellenen kılıflı destek silahı.
+vickers_k uk 1940 mg vickers0 Vickers K (VGO)|Vickers K (VGO)|Aircraft pattern with pan magazine and rear grip.|Disk şarjörlü ve arka tutamaklı uçak modeli.
+lewis uk 1936 mg lewis0 Lewis Mk I|Lewis Mk I|Reserve gun with cooling jacket and pan magazine.|Soğutma kılıflı ve disk şarjörlü yedek model.
+boys uk 1938 rifle boys0 Boys Mk I anti-tank rifle|Boys Mk I tanksavar tüfeği|Heavy infantry model with a padded stock.|Destekli dipçikli ağır piyade modeli.
+piat uk 1943-07 launcher piat3 PIAT|PIAT piyade tanksavarı|Infantry support with fictional HNA projectiles.|Kurgusal HNA mermileri kullanan piyade desteği.
+mills uk 1936 grenade mills0 Mills No. 36M|Mills No. 36M el bombası|Segmented cast body. Uses the shared HNA throwable effect.|Dilimli döküm gövde. Ortak HNA fırlatma efektini kullanır.
+no69 uk 1941 grenade gam0 No. 69 Mk I grenade|No. 69 Mk I el bombası|Lightweight moulded body. Uses the shared HNA throwable effect.|Hafif kalıp gövde. Ortak HNA fırlatma efektini kullanır.

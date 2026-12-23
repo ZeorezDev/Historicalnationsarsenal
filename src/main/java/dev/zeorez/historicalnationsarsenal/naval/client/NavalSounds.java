@@ -34,7 +34,7 @@ final class NavalSounds {
         final Loop[] loops;
         int prevOrder;
         boolean prevDocked;
-        int nextCreakAt;
+        int nextCreakAt, nextSlapAt;
 
         VoiceState(Loop[] loops, int order, boolean docked, int nextCreakAt) {
             this.loops = loops;
@@ -65,15 +65,18 @@ final class NavalSounds {
         boolean wanted = d < 140 * 140 && (STATES.containsKey(v) || STATES.size() < VOICES);
         VoiceState st = STATES.get(v);
         if (wanted && st == null) {
-            boolean large = s.length() > 35;
             Loop[] loops = s.submarine()
                     ? new Loop[]{
-                    new Loop(v, NavalRegistry.sound(large ? "engine_large" : "engine_small"), Loop.ENGINE),
+                    new Loop(v, NavalRegistry.sound(s.engine()), Loop.ENGINE),
                     new Loop(v, NavalRegistry.sound("hull_water"), Loop.WATER),
+                    new Loop(v, NavalRegistry.sound("propeller"), Loop.PROPELLER),
+                    new Loop(v, NavalRegistry.sound("interior"), Loop.INTERIOR),
                     new Loop(v, NavalRegistry.sound("underwater"), Loop.UNDERWATER)}
                     : new Loop[]{
-                    new Loop(v, NavalRegistry.sound(large ? "engine_large" : "engine_small"), Loop.ENGINE),
-                    new Loop(v, NavalRegistry.sound("hull_water"), Loop.WATER)};
+                    new Loop(v, NavalRegistry.sound(s.engine()), Loop.ENGINE),
+                    new Loop(v, NavalRegistry.sound("hull_water"), Loop.WATER),
+                    new Loop(v, NavalRegistry.sound("propeller"), Loop.PROPELLER),
+                    new Loop(v, NavalRegistry.sound("interior"), Loop.INTERIOR)};
             st = new VoiceState(loops, v.order(), v.flag(NavalVessel.DOCKED), v.tickCount + 120);
             STATES.put(v, st);
             for (Loop l : loops) mc.getSoundManager().play(l);
@@ -91,7 +94,21 @@ final class NavalSounds {
             float pitch = (float) Mth.clamp(Math.pow(24.0 / Math.max(8.0, s.length()), 0.22), 0.65, 1.25);
             playOneShot(mc, NavalRegistry.sound("engine_start"), eng, 0.85f * master, pitch);
         }
+        if (st.prevOrder != 0 && curOrder == 0 && master > 0.01f)
+            playOneShot(mc, NavalRegistry.sound("engine_stop"), v.pose().toWorld(0, .7, -s.length() * .2), 0.7f * master,
+                    (float) Mth.clamp(Math.pow(24.0 / Math.max(8.0, s.length()), 0.22), 0.65, 1.25));
         st.prevOrder = curOrder;
+
+        // waves striking the plating: more often and harder with speed, deeper on a large hull
+        if (v.tickCount >= st.nextSlapAt && d < 56 * 56 && master > 0.01f) {
+            double frac = Math.abs(v.speed()) / Math.max(1e-4, v.maxSpeed());
+            if (!s.submarine() || v.depth() < 1.2f) {
+                double side = p.getRandom().nextBoolean() ? .5 : -.5;
+                playOneShot(mc, NavalRegistry.sound("wave_slap"), v.pose().toWorld(side * s.beam(), .1, (p.getRandom().nextDouble() - .2) * s.length() * .5),
+                        (float) (.25 + .55 * frac) * master, (float) (Mth.clamp(Math.pow(24.0 / Math.max(8.0, s.length()), 0.2), .7, 1.2) * (.9 + p.getRandom().nextFloat() * .2)));
+            }
+            st.nextSlapAt = v.tickCount + (int) (90 - 55 * frac) + p.getRandom().nextInt(50);
+        }
 
         // 2. Docking fender/mooring contact sound
         boolean docked = v.flag(NavalVessel.DOCKED);
@@ -126,7 +143,7 @@ final class NavalSounds {
     }
 
     static final class Loop extends AbstractTickableSoundInstance {
-        static final int ENGINE = 0, WATER = 1, UNDERWATER = 2;
+        static final int ENGINE = 0, WATER = 1, UNDERWATER = 2, PROPELLER = 3, INTERIOR = 4;
         private final NavalVessel v;
         private final int kind;
         private float level;
@@ -173,6 +190,17 @@ final class NavalSounds {
                 pitch = (float) (0.80 + 0.30 * frac);
                 Vec3 bow = v.pose().toWorld(0, .3, size * .24);
                 x = bow.x; y = bow.y; z = bow.z;
+            } else if (kind == PROPELLER) {
+                // screw beat: loudest close to the stern and under water
+                target = (float) (v.order() == 0 && frac < .02 ? 0 : (.10 + .5 * frac) * Mth.clamp(size / 32.0, .45, 1.4) * (listenerSubmerged ? 1.5 : 1) * (inside ? .55 : 1));
+                pitch = (float) Mth.clamp((.62 + .6 * frac) * Math.pow(26.0 / Math.max(6.0, size), .2), .5, 1.6);
+                Vec3 screw = v.pose().toWorld(0, -.4, -size * .48);
+                x = screw.x; y = screw.y; z = screw.z;
+            } else if (kind == INTERIOR) {
+                // room tone: ventilation, plating and distant machinery, only for a listener below or in a cabin
+                target = inside ? (float) (.20 + .10 * frac) : 0;
+                pitch = (float) Mth.clamp(Math.pow(30.0 / Math.max(8.0, size), .12), .85, 1.15);
+                x = mc.player.getX(); y = mc.player.getY() + 1; z = mc.player.getZ();
             } else {
                 // UNDERWATER pressure & hydrophone ambience
                 double active = Math.max(subFactor, listenerSubmerged ? 0.5 : 0.0) * (inside ? 1.0 : 0.65);

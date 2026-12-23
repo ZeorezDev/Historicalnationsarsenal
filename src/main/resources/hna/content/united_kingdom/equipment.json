@@ -1,0 +1,547 @@
+{
+  "items": [
+    {
+      "id": "gb_pack",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Pattern 1937 large pack",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Canvas storage for carried supplies."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 3,
+        "sound": "equipment.pack",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Pack, large, officers' and other ranks', universal pattern, 1937-1946",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1978-07-92-6"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_pack.geo.json",
+        "texture": "textures/item/model/gb_pack.png",
+        "blockbench": "art/blockbench/british/gb_pack.bbmodel",
+        "animation": "animations/item/gb_pack.animation.json"
+      }
+    },
+    {
+      "id": "gb_webbing",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Pattern 1937 belt and braces",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Canvas storage for carried supplies."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 1,
+        "sound": "equipment.pack",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "1937 pattern webbing waist belt",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-02-259-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_webbing.geo.json",
+        "texture": "textures/item/model/gb_webbing.png",
+        "blockbench": "art/blockbench/british/gb_webbing.bbmodel",
+        "animation": "animations/item/gb_webbing.animation.json"
+      }
+    },
+    {
+      "id": "gb_pouches",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Pattern 1937 basic pouches",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Canvas storage for carried supplies."
+      },
+      "gameplay": {
+        "function": "storage",
+        "rows": 1,
+        "sound": "equipment.pack",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Pattern 1937 utility pouches, 1940 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1984-01-50-2"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_pouches.geo.json",
+        "texture": "textures/item/model/gb_pouches.png",
+        "blockbench": "art/blockbench/british/gb_pouches.bbmodel",
+        "animation": "animations/item/gb_pouches.animation.json"
+      }
+    },
+    {
+      "id": "gb_flask",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Mk VII water bottle",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Water bottle with felt cover."
+      },
+      "gameplay": {
+        "function": "canteen",
+        "durability": 8,
+        "food": 1,
+        "saturation": 0.6,
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Pattern 1937 water bottle",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=2001-01-254-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_flask.geo.json",
+        "texture": "textures/item/model/gb_flask.png",
+        "blockbench": "art/blockbench/british/gb_flask.bbmodel",
+        "animation": "animations/item/gb_flask.animation.json"
+      }
+    },
+    {
+      "id": "gb_binoculars",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Field binoculars",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Optical aid for observation."
+      },
+      "gameplay": {
+        "function": "binoculars",
+        "zoom": 0.2,
+        "sound": "equipment.binoculars",
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Indian Army Vickers machine gun section and related equipment, India, 1940 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1993-05-153-72"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_binoculars.geo.json",
+        "texture": "textures/item/model/gb_binoculars.png",
+        "blockbench": "art/blockbench/british/gb_binoculars.bbmodel",
+        "animation": "animations/item/gb_binoculars.animation.json"
+      }
+    },
+    {
+      "id": "gb_radio",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Wireless Set No. 38",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Portable wireless on the national field network."
+      },
+      "gameplay": {
+        "function": "field_telephone",
+        "cooldown": 200,
+        "sound": "equipment.telephone",
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Portable wireless set No. 38, 1944 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-12-2-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_radio.geo.json",
+        "texture": "textures/item/model/gb_radio.png",
+        "blockbench": "art/blockbench/british/gb_radio.bbmodel",
+        "animation": "animations/item/gb_radio.animation.json"
+      }
+    },
+    {
+      "id": "gb_medical",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Field dressing satchel",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Field dressings for first aid."
+      },
+      "gameplay": {
+        "function": "medical_kit",
+        "durability": 16,
+        "heal": 6,
+        "regeneration_ticks": 100,
+        "cooldown": 100,
+        "sound": "equipment.bandage",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Pack, large, officers' and other ranks', universal pattern, 1937-1946",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1978-07-92-6"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_medical.geo.json",
+        "texture": "textures/item/model/gb_medical.png",
+        "blockbench": "art/blockbench/british/gb_medical.bbmodel",
+        "animation": "animations/item/gb_medical.animation.json"
+      }
+    },
+    {
+      "id": "gb_spade",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Entrenching tool",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "General Service pattern for digging."
+      },
+      "gameplay": {
+        "function": "shovel",
+        "durability": 300,
+        "speed": 5.0,
+        "attack_bonus": 1.5,
+        "tier": 2,
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Pack, large, officers' and other ranks', universal pattern, 1937-1946",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1978-07-92-6"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_spade.geo.json",
+        "texture": "textures/item/model/gb_spade.png",
+        "blockbench": "art/blockbench/british/gb_spade.bbmodel",
+        "animation": "animations/item/gb_spade.animation.json"
+      }
+    },
+    {
+      "id": "gb_bayonet07",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Pattern 1907 bayonet",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Separate melee item, carried with the infantry kit."
+      },
+      "gameplay": {
+        "function": "bayonet",
+        "durability": 230,
+        "attack_bonus": 2,
+        "attack_speed": -2.3,
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Australian issued rifles and bayonets of the First World War",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/articles/blog/australian-issued-rifles-and-bayonets-first-world-war"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_bayonet07.geo.json",
+        "texture": "textures/item/model/gb_bayonet07.png",
+        "blockbench": "art/blockbench/british/gb_bayonet07.bbmodel",
+        "animation": "animations/item/gb_bayonet07.animation.json"
+      }
+    },
+    {
+      "id": "gb_spike",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "No. 4 Mk II spike bayonet",
+      "availability": {
+        "introduced": "1941-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Separate melee item, carried with the infantry kit."
+      },
+      "gameplay": {
+        "function": "bayonet",
+        "durability": 230,
+        "attack_bonus": 2,
+        "attack_speed": -2.3,
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Lee-Enfield No 4 Mk I Rifle",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/collection/C244160"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_spike.geo.json",
+        "texture": "textures/item/model/gb_spike.png",
+        "blockbench": "art/blockbench/british/gb_spike.bbmodel",
+        "animation": "animations/item/gb_spike.animation.json"
+      }
+    },
+    {
+      "id": "gb_rifle_ammo",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Rifle supply carton",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Abstract inventory supply for the British collection."
+      },
+      "gameplay": {
+        "function": "ammunition",
+        "stack": 64,
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Short Magazine Lee-Enfield No 1 Mk III Rifle",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/collection/C243598"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_rifle_ammo.geo.json",
+        "texture": "textures/item/model/gb_rifle_ammo.png",
+        "blockbench": "art/blockbench/british/gb_rifle_ammo.bbmodel",
+        "animation": "animations/item/gb_rifle_ammo.animation.json"
+      }
+    },
+    {
+      "id": "gb_light_ammo",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Light supply carton",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Abstract inventory supply for the British collection."
+      },
+      "gameplay": {
+        "function": "ammunition",
+        "stack": 64,
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Enfield .38 inch No 2 Mk I service revolver, 1935",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1991-09-28-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_light_ammo.geo.json",
+        "texture": "textures/item/model/gb_light_ammo.png",
+        "blockbench": "art/blockbench/british/gb_light_ammo.bbmodel",
+        "animation": "animations/item/gb_light_ammo.animation.json"
+      }
+    },
+    {
+      "id": "gb_support_ammo",
+      "country": "united_kingdom",
+      "category": "equipment",
+      "behavior": "equipment",
+      "historical_name": "Support supply case",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Abstract inventory supply for the British collection."
+      },
+      "gameplay": {
+        "function": "ammunition",
+        "stack": 64,
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "British .55 inch Boys Mk I anti-tank rifle, 1939 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1964-05-60-69"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_support_ammo.geo.json",
+        "texture": "textures/item/model/gb_support_ammo.png",
+        "blockbench": "art/blockbench/british/gb_support_ammo.bbmodel",
+        "animation": "animations/item/gb_support_ammo.animation.json"
+      }
+    }
+  ]
+}

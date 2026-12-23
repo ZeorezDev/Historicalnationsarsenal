@@ -6,7 +6,8 @@ key=sys.argv[1]
 assert key.isalnum()
 source=root/'build'/('trial-'+key)
 assert 'PASS actual return and warehouse conservation' in (source/'test.log').read_text(errors='ignore')
-dest=root/'build'/('crew-restart-'+str(int(time.time())))
+dest=root/'build'/('crew-restart-'+key+str(int(time.time())))
+port=25853+sum(map(ord,key))%40
 print(dest,flush=True)
 (dest/'mods').mkdir(parents=True)
 shutil.copy(root/'run-server/eula.txt',dest)
@@ -16,8 +17,8 @@ for f in (root/'build/naval-dedicated/mods').glob('*.jar'):
     if not f.name.startswith(('historical_nations_arsenal-','hna_','historical_nations-')):
         shutil.copy(f,dest/'mods')
 shutil.copy(root/'libs/historical_nations-14.2.1.jar',dest/'mods')
-for f in (root/'build/libs').glob('*-0.11.0.jar'):shutil.copy(f,dest/'mods')
-(dest/'server.properties').write_text('server-ip=127.0.0.1\nserver-port=25853\nonline-mode=false\nenforce-secure-profile=false\nlevel-name=water\nview-distance=5\nsimulation-distance=5\n')
+for f in (root/'build/libs').glob('*-0.12.0.jar'):shutil.copy(f,dest/'mods')
+(dest/'server.properties').write_text('server-ip=127.0.0.1\nserver-port=%d\nonline-mode=false\nenforce-secure-profile=false\nlevel-name=water\nview-distance=5\nsimulation-distance=5\n'%port)
 def snapshot():
     nbt=gzip.open(dest/'water/data/hna_fleet.dat','rb').read()
     assert b'Nordsee 11' in nbt and b'Crew 0' in nbt and b'Crew 1' in nbt
@@ -63,7 +64,7 @@ for run in range(2):
             if p.poll()==None:
                 send('stop')
                 p.wait(timeout=55)
-    lines=[s for s in log().splitlines() if 'following' in s or 'Overall:' in s]
+    lines=[s for s in log().splitlines() if 'following' in s or 'Overall:' in s or 'Crew route' in s]
     for s in lines:print(s[:210],flush=True)
     assert any(s.count('HncCitizen')==2 for s in lines), 'two citizens not restored'
     assert any('minecraft:cod' in s or 'minecraft:salmon' in s for s in lines)

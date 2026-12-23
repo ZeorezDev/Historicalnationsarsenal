@@ -23,7 +23,10 @@ public class FlightTest {
     static final boolean CABIN=Boolean.getBoolean("hna.cabinTest");
     static final boolean LAND=Boolean.getBoolean("hna.landingTest");
     static final boolean GROUND=Boolean.getBoolean("hna.groundTest") || LAND;
-    static volatile int t=GROUND?354:0;
+    /** Comma separated aircraft ids: gallery, cabin checks and sorties for one shard of the fleet. */
+    static final Set<String> FLEET=Set.of(System.getProperty("hna.fleet","").split(","));
+    static final boolean SHARD=!FLEET.contains("");
+    static volatile int t=GROUND || SHARD?354:0;
     static volatile String gallery="",captured="";
     static int index;
     static volatile int age;
@@ -32,10 +35,61 @@ public class FlightTest {
     static float yaw,bank;
     static boolean raised;
     static volatile boolean flying;
-    static final List<Airframe> frames=Airframe.ALL.values().stream().filter(f->!LAND || f.pitch()==0 || f.id().equals("de_ju87")).toList();
+    static final List<Airframe> frames=Airframe.ALL.values().stream().filter(f->!LAND || f.pitch()==0 || f.id().equals("de_ju87")).filter(f->!SHARD || FLEET.contains(f.id())).toList();
+    record Sortie(Airframe frame,boolean water){}
+    /** Wheeled sorties first, then every seaplane from a lake dug over the strip. */
+    static final List<Sortie> sorties=new ArrayList<>();
+    static {
+        for(var f:frames) if(!f.seaplane() || f.amphibian()) sorties.add(new Sortie(f,false));
+        for(var f:frames) if(f.seaplane()) sorties.add(new Sortie(f,true));
+    }
+    static volatile boolean water;
+    static int hold;
+    /** Throttle-back tick: a hull or a heavy bomber needs a longer run. */
+    static int cut() {return water || plane!=null && plane.frame().span()>32?240:170;}
+    static boolean lake;
+    static void lake(net.minecraft.server.level.ServerLevel level) {
+        lake=true;
+        for(int x=-52;x<=148;x++) for(int z=96;z<=420;z++) for(int y=-62;y<=-61;y++)
+            level.setBlock(new BlockPos(x,y,z),Blocks.WATER.defaultBlockState(),2);
+        level.setBlock(new BlockPos(48,-61,95),Blocks.IRON_BLOCK.defaultBlockState(),2);
+    }
+    static void dock(net.minecraft.server.level.ServerPlayer p,Airframe f) {
+        var level=p.serverLevel();
+        var quay=new BlockPos(48,-61,95);
+        p.connection.teleport(48.5,-60,93.5,0,0);
+        p.setItemInHand(InteractionHand.MAIN_HAND,new ItemStack(HnaItems.all().get(f.id()).get()));
+        check(Aviation.readySeaplaneDock(level,quay,p,f)==Direction.SOUTH,"dock clear "+f.id());
+        level.setBlock(quay.offset(0,2,6),Blocks.STONE.defaultBlockState(),2);
+        check(Aviation.readySeaplaneDock(level,quay,p,f)==null,"dock obstruction rejected "+f.id());
+        level.setBlock(quay.offset(0,2,6),Blocks.AIR.defaultBlockState(),2);
+        var ctx=new UseOnContext(p,InteractionHand.MAIN_HAND,new BlockHitResult(Vec3.atCenterOf(quay),Direction.UP,quay,false));
+        boolean ok=Aviation.assemble(ctx)==InteractionResult.CONSUME;
+        var built=level.getEntitiesOfClass(Aviation.Storch.class,new AABB(quay).inflate(40));
+        check(ok && built.size()==1 && built.get(0).frame()==f,"dock assembly "+f.id());
+        if(!built.isEmpty()){
+            var moored=built.get(0);
+            level.setBlock(quay,Blocks.ANVIL.defaultBlockState(),2);
+            level.setBlock(quay.above(),Blocks.BARREL.defaultBlockState(),2);
+            var barrel=(net.minecraft.world.level.block.entity.BarrelBlockEntity)level.getBlockEntity(quay.above());
+            barrel.setItem(0,new ItemStack(Items.IRON_INGOT));
+            moored.setHealth(.6f);
+            level.setBlock(quay.offset(0,1,-5),Blocks.STONE.defaultBlockState(),2); // the field behind the quay is a valid land strip
+            level.setBlock(quay.offset(0,0,20),Blocks.STONE.defaultBlockState(),2);
+            check(!Airfield.service(p,quay.above(),barrel,moored),"blocked water runway refused "+f.id());
+            level.setBlock(quay.offset(0,0,20),Blocks.WATER.defaultBlockState(),2);
+            check(Airfield.service(p,quay.above(),barrel,moored) && barrel.isEmpty() && moored.getHealth()>.7,"dock service "+f.id());
+            level.setBlock(quay.offset(0,1,-5),Blocks.AIR.defaultBlockState(),2);
+            level.setBlock(quay.above(),Blocks.AIR.defaultBlockState(),2);
+            level.setBlock(quay,Blocks.IRON_BLOCK.defaultBlockState(),2);
+        }
+        built.forEach(net.minecraft.world.entity.Entity::discard);
+        p.setItemInHand(InteractionHand.MAIN_HAND,ItemStack.EMPTY);
+    }
     static Aviation.Storch plane;
     static FakePlayer stranger;
     static final BlockPos C=new BlockPos(48,-61,48);
+    static Item ammo(Airframe f) {return HnaItems.all().get(f.id().startsWith("su_")?"su_rifle_ammo":"de_rifle_ammo").get();}
     static void check(boolean pass,String label) { LOGGER.info("[flight] {} {}",pass?"PASS":"FAIL",label); }
     @SubscribeEvent public static void tick(TickEvent.ServerTickEvent e) {
         if (!Boolean.getBoolean("hna.flightTest") || e.phase!=TickEvent.Phase.END) return;
@@ -84,14 +138,20 @@ public class FlightTest {
         }
         if(t>=380){
             if(plane==null) {
-                if(index>=frames.size()){
+                if(index>=(flying?sorties.size():frames.size())){
                     if(!flying && !CABIN){index=0;flying=true;gallery="";}
                     else {gallery="done";return;}
                 }
-                var f=frames.get(index++);
+                water=flying && sorties.get(index).water();
+                var f=flying?sorties.get(index).frame():frames.get(index);
+                index++;
+                if(water) {
+                    if(!lake) lake(level);
+                    dock(p,f);
+                }
                 for(var old:level.getEntitiesOfClass(Aviation.Storch.class,new AABB(48,-60,110,49,-59,111).inflate(12))) old.discard();
                 plane=Aviation.PLANES.get(f.id()).get().create(level);
-                plane.moveTo(48,-59.985,110,0,-f.pitch());
+                plane.moveTo(48,water?-60.3:-59.985,110,0,water?-2.5f:-f.pitch());
                 check(level.addFreshEntity(plane),"spawn "+f.id());
                 VehicleOwnership.get(p.server).registerPlaced(plane.getUUID(),p.getUUID(),f.id(),level.getGameTime());
                 p.connection.teleport(48-f.span()*.12,-60,110+f.nose()+.2,-43,0);
@@ -102,11 +162,15 @@ public class FlightTest {
                 }else gallery=f.id();
                 age=0;
             }
-            age++;
+            // A hull glides on before it backs up: hold the reverse key 25 ticks longer on water.
+            if(flying && water && age==48 && hold<25)hold++; else age++;
+            if(age==1)hold=0;
             if(flying) {
                 var f=plane.frame();
                 run=age;
-                if(age==18)forward=plane.getZ();
+                // Keys follow the client clock, so take the furthest point instead of the position on one server tick.
+                if(age==1)forward=plane.getZ();
+                if(age<=50)forward=Math.max(forward,plane.getZ());
                 if(age==50)reverse=plane.getZ();
                 if(GROUND && !LAND && f.pitch()>0 && f.span()<19 && age==51) {
                     LOGGER.info("[ground] {} W={} S={}",f.id(),forward-110,reverse-forward);
@@ -118,16 +182,21 @@ public class FlightTest {
                     p.connection.teleport(48,-60,110,0,0);
                     return;
                 }
-                if(age>=52 && age<170)plane.setEngineTarget(1);
-                if(age>=170)plane.setEngineTarget(0);
+                if(age>=52 && age<cut())plane.setEngineTarget(1);
+                if(age>=cut())plane.setEngineTarget(0);
+                if(SHARD && f.armed() && age==cut()-62) plane.setItem(plane.getContainerSize()-1,new ItemStack(ammo(f),8));
+                if(SHARD && f.armed() && age>=cut()-60 && age<cut()-44) plane.trigger(p);
                 peak=Math.max(peak,plane.getY());
                 raised|=plane.getEntityData().get(Aviation.Storch.UP);
                 bank=Math.max(bank,Math.abs(plane.getRoll()));
-                if(age>=190 && plane.onGround() && plane.getY()<-59.92 || age>=390){
+                boolean down=water?plane.seaplaneOnWater() && plane.getY()<-59.8:plane.onGround() && plane.getY()<-59.92;
+                if(age>=cut()+20 && down || age>=(SHARD?520:390)){
                     LOGGER.info("[sortie] {} W={} S={} peak={} yaw={} roll={} gear={} end={} ticks={} rider={}",f.id(),forward-110,reverse-forward,peak+60,plane.getYRot(),bank,raised,plane.position(),age,p.getVehicle()==plane);
                     check(forward>110.1 && reverse<forward-.1,"taxi "+f.id());
-                    check(peak>-58 && plane.getZ()>125,"flight "+f.id());
-                    check(peak>-58 && plane.onGround() && plane.getY()<-59.92 && plane.isAlive() && p.getVehicle()==plane,"landing "+f.id());
+                    check(peak>-58 && plane.getZ()>125,(water?"water flight ":"flight ")+f.id());
+                    check(peak>-58 && down && plane.isAlive() && p.getVehicle()==plane,(water?"water landing ":"landing ")+f.id());
+                    if(SHARD && f.armed()) check(plane.getItem(plane.getContainerSize()-1).getCount()<8,"fired in flight "+f.id());
+                    if(SHARD && f.retractable()) check(raised,"gear retracted "+f.id());
                     p.stopRiding();
                     plane.discard();
                     plane=null;
@@ -173,10 +242,38 @@ public class FlightTest {
                 }
                 check(p.startRiding(plane,true) && plane.getControllingPassenger()==p,"pilot "+f.id());
                 int slot=plane.getContainerSize()-1;
-                plane.setItem(slot,new ItemStack(HnaItems.all().get("de_rifle_ammo").get(),2));
+                plane.setItem(slot,new ItemStack(ammo(f),2));
                 plane.trigger(p);
                 plane.trigger(p);
                 check(plane.getItem(slot).getCount()==(f.armed()?1:2) && (plane.reload()>0)==f.armed(),"ammo and cooldown "+f.id());
+                if(SHARD) {
+                    var body=new AirCrew(plane);
+                    check(body.roles().size()==f.seats() && body.roles().get(0).equals("pilot") && plane.getControllingPassenger()==p,"crew stations "+f.id());
+                    int riders=1;
+                    for(int i=1;i<f.seats();i++) {
+                        var npc=net.minecraft.world.entity.EntityType.VILLAGER.create(level);
+                        npc.moveTo(plane.position());
+                        level.addFreshEntity(npc);
+                        if(npc.startRiding(plane,true)) riders++;
+                    }
+                    Set<String> places=new HashSet<>();
+                    plane.getPassengers().forEach(e2->{plane.positionRider(e2);places.add(e2.position().toString());});
+                    check(riders==f.seats() && places.size()==f.seats(),"every seat occupied "+f.id());
+                    for(var rider:List.copyOf(plane.getPassengers())) if(rider!=p) rider.discard();
+                    var hold=body.hold();
+                    if(hold!=null) hold.extractItem(0,64,false); // the maintenance check above may have loaded cargo here
+                    var before=hold==null?ItemStack.EMPTY:hold.getStackInSlot(0).copy();
+                    var left=hold==null?null:hold.insertItem(0,new ItemStack(Items.WHEAT,16),false);
+                    var taken=hold==null?null:hold.extractItem(0,16,false);
+                    check(left!=null && left.isEmpty() && taken.getCount()==16,"cargo hold "+f.id()+" slots="+(hold==null?0:hold.getSlots())+" before="+before+" left="+left+" taken="+taken);
+                    var tag=new net.minecraft.nbt.CompoundTag();
+                    plane.setItem(slot,new ItemStack(Items.COAL,7));
+                    check(plane.save(tag),"save "+f.id());
+                    var copy=(Aviation.Storch)net.minecraft.world.entity.EntityType.create(tag,level).orElseThrow();
+                    check(copy.frame()==f && copy.getItem(slot).getCount()==7,"entity NBT round trip "+f.id());
+                    var stranger=FakePlayerFactory.get(level,new GameProfile(UUID.fromString("00000000-0000-4000-8000-0000000f1156"),"HnaStranger"));
+                    check(!Aviation.mayFly(stranger,plane),"stranger refused "+f.id());
+                }
                 p.stopRiding();
                 plane.discard();
                 plane=null;

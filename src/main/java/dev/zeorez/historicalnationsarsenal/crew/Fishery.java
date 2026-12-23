@@ -73,9 +73,9 @@ public final class Fishery {
         var world=(ServerLevel)v.level();
         int period=PERIOD.get(),phase=t.timer%period;
         if(phase<5||phase>=period-40&&phase<period-35)
-            world.playSound(null,v.blockPosition(),SoundEvents.CHAIN_PLACE,SoundSource.BLOCKS,1.2f,.65f);
+            world.playSound(null,v.blockPosition(),dev.zeorez.historicalnationsarsenal.naval.NavalRegistry.sound("winch"),SoundSource.BLOCKS,1.2f,1);
         v.net(Math.min(1,Math.min(phase,period-phase)/40f));
-        var at=v.pose().toWorld(0,.05,-9.25);
+        var at=v.pose().toWorld(0,.05,-9.25*v.spec().rig().scale()+v.spec().rig().z());
         world.sendParticles(phase>period-40?ParticleTypes.DRIPPING_WATER:ParticleTypes.SPLASH,at.x,at.y,at.z,5,.65,.1,.28,.04);
         if(phase<period-40||phase>=period-35)return;
         if(world.random.nextDouble()>=Math.min(1,RATE.get()*.01*productivity(fleet,v)*(1+.25*hands)))return;

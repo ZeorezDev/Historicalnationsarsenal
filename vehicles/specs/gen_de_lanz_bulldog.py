@@ -20,7 +20,7 @@ S = Spec("de_lanz_bulldog",
          ["radiator grille bars", "big rear wheels"])
 b = S.box
 
-S.group("$steering_wheel", [0.0, 1.62, -0.55], [-35, 0, 0])
+S.group("$steering_wheel", [0.0, 1.62, -0.55], [35, 0, 0])        # the face looks up at the driver
 for s, x in (("l", 0.40), ("r", -0.40)):
     S.group(f"&headlight_{s}", [x, 1.30, 1.62])
     S.group(f"&taillight_{s}", [x * 2.0, 1.10, RA - 0.62])
@@ -75,8 +75,8 @@ for s, x in (("l", 0.40), ("r", -0.40)):
     S.cylinder(f"headlight_lens_{s}", [x, 1.30, 1.615], 0.06, 0.01, "z", 10, f"&headlight_{s}")
     b(f"taillight_{s}", (0.78 if x > 0 else -0.86), (0.86 if x > 0 else -0.78), 1.06, 1.14, RA - 0.68, RA - 0.62,
       parent=f"&taillight_{s}")
-b("steering_column", -0.03, 0.03, 0.90, 1.62, -0.55, -0.20, rot=[-35, 0, 0], origin=[0, 1.26, -0.38])
-b("column_support", -0.05, 0.05, 0.84, 1.10, -0.40, -0.30)
+b("steering_column", -0.025, 0.025, 1.595, 1.645, -0.55, 0.09, rot=[35, 0, 0], origin=[0, 1.62, -0.55])
+b("column_support", -0.05, 0.05, 0.84, 1.48, -0.40, -0.30)
 S.cylinder("steering_rim", [0, 1.62, -0.55], 0.24, 0.03, "z", 16, "$steering_wheel", inner=0.215)
 S.cylinder("steering_hub", [0, 1.62, -0.55], 0.05, 0.05, "z", 8, "$steering_wheel")
 b("seat_spring", -0.03, 0.03, 0.84, 1.18, -1.40, -1.30)

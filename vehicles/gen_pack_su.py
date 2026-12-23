@@ -12,7 +12,7 @@ Usage: python -I vehicles/gen_pack_su.py [pack version]
 import importlib.util, json, pathlib, shutil, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "vehicles" / "defs_su"))
+sys.path[:0] = [str(ROOT / "vehicles" / "defs_su"), str(ROOT / "vehicles")]
 from common_su import PACK, finalize  # noqa: E402
 
 BASE = ROOT / "vehicles" / PACK
@@ -360,6 +360,8 @@ Requires Immersive Vehicles 1.20.1 and Historical Nations Arsenal (assembly kits
         if c["id"] not in ledger["ids"]:
             ledger["ids"].append(c["id"])
     led.write_text(json.dumps(ledger, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    import ride
+    ride.apply(PACK)
     print(f"pack {PACK} {VERSION}: {len(defs)} vehicles, {len(engines)} engines, {len(wheels_)} wheels, "
           f"{len(en)} pack language keys, {len(hna_en)} kit language keys")
 

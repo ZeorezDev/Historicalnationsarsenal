@@ -123,8 +123,8 @@ final class PublicServiceTrial {
             for (int z = -4; z <= 6; z++) l.setBlock(new BlockPos(-4, 60, z), Blocks.STONE_BRICKS.defaultBlockState(), 3);
             l.setBlock(new BlockPos(-4, 60, 0), Blocks.BARREL.defaultBlockState(), 3);
             // Spawn Fi 156 at tick 30 so it settles onto the runway (onGround == true) before tick 95!
-            stPlane = ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.parse("hna_aviation:de_fi156")).create(l);
-            stPlane.moveTo(-14.5, 60.05, 16.5, 0, -10.6f);
+            stPlane = ForgeRegistries.ENTITY_TYPES.getValue(ResourceLocation.parse("hna_aviation:"+TransportTrial.PLANE)).create(l);
+            stPlane.moveTo(-14.5, 60.05, 16.5, 0, TransportTrial.SMALL ? -10.6f : 0);
             l.addFreshEntity(stPlane);
             playerA.connection.teleport(-6, 61, 2, 0, 10);
         }
@@ -166,7 +166,7 @@ final class PublicServiceTrial {
 
             // 2. Town B's Municipal Ferry (MUNICIPAL -> townB, managed by mayorB, fare = 15)
             ferry = NavalRegistry.VESSEL.get().create(l);
-            ferry.setup(HullSpec.get("de_ferry"), 0);
+            ferry.setup(HullSpec.get(NavalTest.hull("de_ferry")), 0);
             ferry.setPos(1.5, 59.89, 1.0);
             l.addFreshEntity(ferry);
             vessel = ferry;
@@ -243,7 +243,7 @@ final class PublicServiceTrial {
 
             // 4. Paid State Civilian Aircraft (de_fi156, STATE -> nationB, fare = 20) with NPC pilot in seat 0
             plane = Vehicle.Adapters.find(stPlane);
-            VehicleOwnership.get(s).registerPlaced(plane.id(), mayorBId, "de_fi156", l.getGameTime());
+            VehicleOwnership.get(s).registerPlaced(plane.id(), mayorBId, TransportTrial.PLANE, l.getGameTime());
             VehicleOwnership.get(s).put(plane.id(),
                     VehicleOwnership.get(s).entry(plane.id()).get().withOwner(VehicleOwnership.Kind.STATE, nationB));
             airTrip = new Fleet.Trip();
@@ -261,6 +261,7 @@ final class PublicServiceTrial {
             log("AIR pre-buy airCur {} cur {} canManageActor {} canManagePlayer {} isPass {}",
                     Fares.currency(s, airOwner), cur, VehicleOwnership.canManage(s, airOwner, mayorBId),
                     VehicleOwnership.canManage(s, airOwner, playerA.getUUID()), playerA.isPassenger());
+            log("AIR state speed {} ground {} range {} within {} distance {} seats {}", plane.speed(), stPlane.onGround(), plane.range(), plane.within(playerA.position(), 10), playerA.position().subtract(stPlane.position()), plane.hasPassengers());
             consoleProcess(playerA, 105, new Console.Input("buy", plane.id(), 20, ""));
             long walletAfterAir = w.playerWalletBalance(playerA.getUUID(), cur);
             long nationBAfterAir = w.nationTreasuryBalance(nationB, cur);
@@ -288,7 +289,7 @@ final class PublicServiceTrial {
 
             // 6. Manual player-helm trawler fishing & HNC Political World Map click-planning
             trawler = NavalRegistry.VESSEL.get().create(l);
-            trawler.setup(HullSpec.get("de_trawler"), 0);
+            trawler.setup(HullSpec.get(NavalTest.hull("de_trawler")), 0);
             trawler.setPos(8.5, 59.89, 30.5);
             l.addFreshEntity(trawler);
             VehicleOwnership.get(s).registerPlaced(trawler.getUUID(), playerA.getUUID(), "naval:de_trawler", l.getGameTime());
@@ -348,6 +349,23 @@ final class PublicServiceTrial {
         }
     }
 
+    static int step;
+    static net.minecraft.client.gui.components.Button find(Minecraft mc, String key) {
+        for (var c : mc.screen.children()) if (c instanceof net.minecraft.client.gui.components.Button b
+                && b.getMessage().getString().equals(net.minecraft.network.chat.Component.translatable(key).getString())) return b;
+        return null;
+    }
+    static void press(Minecraft mc, String key) { var b = find(mc, key); if (b != null) b.onPress(); }
+    /** The crew button sits right after the route layer, inside the bar and over no other widget. */
+    static void toolbar(Minecraft mc, String when) {
+        var b = find(mc, "hna.crew.crew"); var r = find(mc, "hna.crew.map_layer");
+        boolean ok = b != null && r != null && b.getX() + b.getWidth() <= mc.screen.width && b.getY() < mc.screen.height / 3
+                && (b.getY() == r.getY() ? b.getX() == r.getX() + r.getWidth() + 3 : b.getX() == 6);
+        if (ok) for (var c : mc.screen.children()) if (c != b && c instanceof net.minecraft.client.gui.components.AbstractWidget w
+                && w.getX() < b.getX() + b.getWidth() && b.getX() < w.getX() + w.getWidth() && w.getY() < b.getY() + b.getHeight() && b.getY() < w.getY() + w.getHeight()) ok = false;
+        check(ok, "crew button inside the HNC map toolbar, " + when, mc.screen.width, b == null ? "none" : b.getX() + "," + b.getY());
+    }
+
     static void client(Minecraft mc) {
         if (CrewTrial.finished) {
             mc.stop();
@@ -361,6 +379,11 @@ final class PublicServiceTrial {
         if (t >= 145 && mapOpened && !mapShot && mc.screen != null) {
             mapShot = true;
             NavalTestClient.shot("crew_map");
+            toolbar(mc, "default scale");
         }
+        if (t >= 149 && mapShot && step == 0) { step++; mc.options.guiScale().set(3); mc.resizeDisplay(); }
+        if (t >= 153 && step == 1) { step++; toolbar(mc, "scale 3"); NavalTestClient.shot("crew_map_scale3"); }
+        if (t >= 156 && step == 2) { step++; press(mc, "hna.crew.map_layer"); }
+        if (t >= 160 && step == 3) { step++; toolbar(mc, "after a mode change"); NavalTestClient.shot("crew_map_mode"); }
     }
 }

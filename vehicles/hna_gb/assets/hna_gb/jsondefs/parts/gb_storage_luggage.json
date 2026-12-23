@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Luggage hold",
+  "description": "Passengers' luggage space.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 0.9,
+  "height": 0.6
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 2
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

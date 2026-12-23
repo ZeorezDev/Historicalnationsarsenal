@@ -119,7 +119,7 @@ public final class Console {
         var l=p.serverLevel();
         Vehicle v=Dispatch.resolve(l,t);
         boolean naval=v instanceof Sea;
-        if(pol==Policy.GROUND&&(v==null||!(v instanceof Sea s)||!s.body().specId().equals("de_trawler")))return "ground_vessel";
+        if(pol==Policy.GROUND&&(v==null||!(v instanceof Sea s)||!s.body().spec().fishing()))return "ground_vessel";
         if(pol==Policy.GROUND&&(t.stops.isEmpty()||t.stops.get(0).policy()!=Policy.PORT))return "ground_port";
         BlockPos pos;
         if(l.hasChunkAt(new BlockPos(wx,0,wz))){
@@ -178,7 +178,7 @@ public final class Console {
                 out.putUUID("selected",sel);
                 out.putString("selectedName",t.name);
                 Vehicle sv=Dispatch.resolve(p.serverLevel(),t);
-                out.putString("selectedKind",sv instanceof Sea ss?(ss.body().specId().equals("de_trawler")?"trawler":"sea"):sv==null?"":sv.aircraft()?"air":"road");
+                out.putString("selectedKind",sv instanceof Sea ss?(ss.body().spec().fishing()?"trawler":"sea"):sv==null?"":sv.aircraft()?"air":"road");
             }
         }
         ListTag routes=new ListTag();
@@ -267,7 +267,7 @@ public final class Console {
                 }
                 if(!Personnel.permits(p.serverLevel(),pos,actor,false))return "denied";
                 if(policy==Policy.GROUND){
-                    if(!(v instanceof Sea s)||!s.body().specId().equals("de_trawler"))return "ground_vessel";
+                    if(!(v instanceof Sea s)||!s.body().spec().fishing())return "ground_vessel";
                     if(t.stops.isEmpty()||t.stops.get(0).policy()!=Policy.PORT)return "ground_port";
                     if(t.stops.get(0).pos().getCenter().subtract(pos.getCenter()).horizontalDistance()<24)return "ground_near";
                     if(!deep(p.serverLevel(),pos))return "ground_shallow";
@@ -300,7 +300,7 @@ public final class Console {
                     t.follow=lead.body().getUUID();Routes.order(t,Mode.FOLLOW,0);return "";
                 }
                 if(t.stops.isEmpty()||t.manual&&!t.fishing())return "invalid";
-                if(t.fishing()&&(!(v instanceof Sea s)||!s.body().specId().equals("de_trawler")))return "invalid";
+                if(t.fishing()&&(!(v instanceof Sea s)||!s.body().spec().fishing()))return "invalid";
                 if(a.action.equals("home"))Routes.order(t,Mode.HOME,0);
                 else Routes.order(t,Mode.ROUTE,a.action.equals("move")?t.stops.size()-1:0);
             }
@@ -316,7 +316,7 @@ public final class Console {
             for(Tag row:n.getList("stops",10))((CompoundTag)row).remove("store");
         }
         if(v==null){n.putString("error","unloaded");return n;}
-        n.putBoolean("trawler",v instanceof Sea s&&s.body().specId().equals("de_trawler"));
+        n.putBoolean("trawler",v instanceof Sea s&&s.body().spec().fishing());
         n.putBoolean("ship",v instanceof Sea);
         n.putBoolean("transit",v.hasPassengers());
         n.putString("currency",Fares.currency(p.server,dev.zeorez.historicalnationsarsenal.vehicle.VehicleOwnership.get(p.server).entry(t.vehicle).orElse(null)));

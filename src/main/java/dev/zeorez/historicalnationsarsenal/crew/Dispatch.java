@@ -43,6 +43,7 @@ public final class Dispatch {
     static void warn(Trip t,Vehicle v,String error){
         var p=v.body().getServer().getPlayerList().getPlayer(t.actor);
         if(!t.warning.equals(error)&&p!=null)p.displayClientMessage(Component.translatable("hna.crew."+error),false);
+        if(!t.warning.equals(error))HistoricalNationsArsenal.LOGGER.info("Crew route \"{}\" of vehicle {} held: {}",t.name,t.vehicle,error);
         t.warning=error;
         if(error.equals("unloaded")){if(!t.manual)v.stop();return;}
         stop(t,v,true);

@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Cargo bed",
+  "description": "Cargo bed. Right-click it to load or unload.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 1.2,
+  "height": 0.8
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 6
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

@@ -367,11 +367,12 @@ def make(id_):
                                                             "axis": [-0.6 * sgn, 0, 0], "clampMin": -30 if sgn > 0 else 0,
                                                             "clampMax": 0 if sgn > 0 else 30}]})
     elif "axis" in st:      # motorcycle: the fork turns about the raked steering axis, as on the BMW R 75
-        anim.append(steering(st["center"], st["axis"]))
+        anim.append(steering(st["center"], [-v for v in st["axis"]]))    # right rudder turns the fork to the right, like its wheel
+        anim.append({"objectName": "&headlight_c", "applyAfter": "$steering_wheel", "animations": []})
     else:
         # the wheel turns six times the road-wheel angle about its own face normal, pointing away from the driver
         t = math.radians(st["tilt"])
-        ax = [0, 6 * math.cos(t), 6 * math.sin(t)] if st.get("axis_y") else [0, -6 * math.sin(t), 6 * math.cos(t)]
+        ax = [0, -6 * math.cos(t), 6 * math.sin(t)] if st.get("axis_y") else [0, -6 * math.sin(t), 6 * math.cos(t)]
         anim.append(steering(st["center"], ax))
     for dr in L["doors"]:
         anim.append(door(dr["obj"], dr["hinge"], dr["sign"]))

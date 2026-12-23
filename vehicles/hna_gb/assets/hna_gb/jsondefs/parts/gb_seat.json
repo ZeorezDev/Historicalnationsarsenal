@@ -1,0 +1,21 @@
+{
+ "general": {
+  "name": "Built-in vehicle seat",
+  "description": "Seat modelled into the vehicle body.",
+  "type": "seat",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:oak_planks:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "seat",
+  "width": 0.75,
+  "height": 0.75
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

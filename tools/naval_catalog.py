@@ -48,6 +48,7 @@ def generate():
     ids=json.loads(ledger.read_text())
     for h in json.loads((HNA/'naval/hulls.json').read_text())['hulls']:
         ship=h['id']
+        if not ship.startswith('de_'): continue        # the Soviet fleet has its own register: tools/soviet_naval/roster.py
         key=ship[3:]
         kit=ship+'_kit'
         civil=h['category']=='civilian'

@@ -1,0 +1,117 @@
+{
+ "id": "gb_re_wdre",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$front_fork",
+  "&headlight_c",
+  "&taillight_c"
+ ],
+ "layout": {
+  "seats": [
+   {
+    "pos": [
+     0,
+     0.7,
+     -0.267
+    ],
+    "controller": true,
+    "dismount": [
+     1.1,
+     0.3,
+     -0.267
+    ]
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     0,
+     0.725,
+     -0.657
+    ],
+    "part": "pannier"
+   }
+  ],
+  "barrels": [],
+  "exhaust": [
+   -0.14,
+   0.3,
+   -0.737
+  ],
+  "headlights": [
+   [
+    "c",
+    0.0,
+    0.6921,
+    0.6809
+   ]
+  ],
+  "steer_axis": [
+   0,
+   0.9514,
+   -0.3078
+  ],
+  "fork": [
+   0.0,
+   0.72,
+   0.382
+  ],
+  "kind": "motorcycle",
+  "wheel": "gb_wheel_moto_flea",
+  "wheels": [
+   {
+    "pos": [
+     0,
+     0.3,
+     0.597
+    ],
+    "steer": true,
+    "mirror": false
+   },
+   {
+    "pos": [
+     0,
+     0.3,
+     -0.597
+    ],
+    "steer": false,
+    "mirror": false
+   }
+  ],
+  "engine": [
+   0,
+   0.35,
+   0.06
+  ],
+  "body": [
+   [
+    0,
+    0.55,
+    0.497,
+    0.5,
+    0.7
+   ],
+   [
+    0,
+    0.55,
+    0,
+    0.5,
+    0.7
+   ],
+   [
+    0,
+    0.55,
+    -0.497,
+    0.5,
+    0.7
+   ]
+  ],
+  "compact": true,
+  "size": [
+   1.892,
+   0.77,
+   1.054
+  ]
+ }
+}

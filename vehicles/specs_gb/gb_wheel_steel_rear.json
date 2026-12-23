@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_steel_rear",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   1.306,
+   0.3,
+   0.653
+  ]
+ }
+}
