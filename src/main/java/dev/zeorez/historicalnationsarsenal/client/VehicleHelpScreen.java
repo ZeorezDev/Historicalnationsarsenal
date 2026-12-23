@@ -14,7 +14,7 @@ import java.util.List;
  * Plain help page for driving Immersive Vehicles and for HNA vehicle ownership. Tank triggers are remappable Minecraft key bindings.
  */
 public final class VehicleHelpScreen extends Screen {
-    static final String[] TOPICS = {"enter", "start", "drive", "seats", "refuel", "storage", "armour", "repair", "ownership"};
+    static final String[] TOPICS = {"enter", "start", "drive", "seats", "refuel", "storage", "working", "armour", "repair", "ownership"};
     private final List<FormattedCharSequence> lines = new ArrayList<>();
     private int scroll;
 

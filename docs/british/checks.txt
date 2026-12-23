@@ -1,0 +1,103 @@
+Historical Nations Arsenal 0.13.0   /   Forge 47.4.28   /   Java 17
+Local QA, 22 December 2026. Selected log lines.
+
+Integrated client and HNC, English
+OpenAL initialized on device Wave File Writer
+GB-TAB British Weapons 26
+GB-TAB British Military Uniforms 54
+GB-TAB British Military Equipment 20
+GB-TAB British Civilian Clothing 27
+GB-TAB Commonwealth Equipment 19
+GB-CLIENT PASS 146 items
+GB-SHOTS PASS 31
+GB-WORKER valid exchanges 25
+GB-PERSONNEL PASS workers:fisherman
+GB-PROFILES PASS 7
+GB-CREW PASS gb_sea_crew
+GB-CREW PASS gb_air_crew
+GB-CREW PASS gb_tank_crew
+GB-PERSONNEL PASS recruits:recruit
+GB-GEAR PASS gb_bayonet07
+GB-GEAR PASS gb_binoculars
+GB-GEAR PASS gb_flask
+GB-GEAR PASS gb_light_ammo
+GB-GEAR PASS gb_medical
+GB-GEAR PASS gb_rifle_ammo
+GB-GEAR PASS gb_pack
+GB-GEAR PASS gb_pouches
+GB-GEAR PASS gb_support_ammo
+GB-GEAR PASS gb_webbing
+GB-GEAR PASS gb_spade
+GB-GEAR PASS gb_spike
+GB-GEAR PASS gb_radio
+GB-FACTORY PASS 143
+GB-SERVER PASS
+MTSERROR: Failed to load entity on builder from saved NBT.  Did a pack change?
+GB-NPC PASS Saved screenshot as 2026-12-22_21.04.18.png
+GB-CAPTURE range
+GB-CAPTURE live 15
+GB-LIVE PASS
+GB-CAPTURE live 249
+46 first-person captures, 6 player outfit pages
+
+Integrated client and HNC, Turkish
+GB-SHOTS PASS 31
+GB-WORKER valid exchanges 25
+GB-PERSONNEL PASS workers:fisherman
+GB-PROFILES PASS 7
+GB-CREW PASS gb_sea_crew
+GB-CREW PASS gb_air_crew
+GB-CREW PASS gb_tank_crew
+GB-PERSONNEL PASS recruits:recruit
+GB-FACTORY PASS 143
+GB-SERVER PASS
+GB-TAB Britanya Silahları 26
+GB-TAB Britanya Askerî Üniformaları 54
+GB-TAB Britanya Askerî Teçhizatı 20
+GB-TAB Britanya Sivil Giysileri 27
+GB-TAB İngiliz Milletler Topluluğu Teçhizatı 19
+GB-CLIENT PASS 146 items
+GB-NPC PASS Ekran görüntüsü 2026-12-22_21.02.47.png olarak kaydedildi
+GB-LIVE PASS
+46 first-person captures, 6 player outfit pages
+
+Dedicated server, observer A
+GB-SYNC PASS 0 HelmTest
+GB-SYNC PASS 1 HelmTest
+
+Dedicated server, observer B
+GB-SYNC PASS 0 DeckTest
+GB-SYNC PASS 1 DeckTest
+
+Existing Soviet fixture
+SU-CLIENT PASS 99 items
+SU-SHOTS PASS 24
+SU-PERSONNEL PASS workers:fisherman
+SU-CREW PASS su_sea_crew
+SU-CREW PASS su_air_crew
+SU-CREW PASS su_tank_crew
+SU-PERSONNEL PASS recruits:recruit
+SU-FACTORY PASS 292
+SU-SERVER PASS
+SU-NPC PASS Ekran görüntüsü 2026-12-22_20.59.28.png olarak kaydedildi
+
+Gradle release build
+Validated 594 unique industrial recipes
+Commonwealth origin, shared supplies and end-of-service checks passed
+Technology checks passed for 630 definitions and license lifecycle
+definitions: 700 (item-backed: 630)
+ledger ids:  630
+lang keys:   en_us=2167 tr_tr=2167
+WARN  content/germany/equipment.json#de_medical_bag: historical reference still pending verification
+WARN  content/germany/equipment.json#de_weapon_toolkit: historical reference still pending verification
+WARN  content/germany/headgear.json#de_km_officer_cap: historical reference still pending verification
+WARN  content/germany/uniforms.json#de_lw_trousers: historical reference still pending verification
+WARN  content/germany/uniforms.json#de_lw_flying_boots: historical reference still pending verification
+WARN  content/germany/uniforms.json#de_km_sailor_trousers: historical reference still pending verification
+WARN  content/germany/uniforms.json#de_km_officer_jacket: historical reference still pending verification
+WARN  content/germany/workwear.json#de_bib_overalls: historical reference still pending verification
+BUILD SUCCESSFUL in 1m 10s
+SHA-256  6be5ee3e593a2e35aa2cd1eba7c80a06fa5a42cf84d8bc4e3027c54505eae993  historical_nations_arsenal-0.13.0.jar
+SHA-256  0c3c2bfff398a7b5640799a10d943b3b4e5fc10d4e64a85ff824ba9628fe47ab  hna_aviation-0.13.0.jar
+SHA-256  fffe3d81bd2da470a9c34f23b2e8d58b856464b37aefc36c6198b155ba4a7c00  hna_german_vehicles-0.13.0.jar
+SHA-256  9aa38b87bae50b47fcc7a44d9f1ae84bbbceeea7ceae5c8b50a26f9dfe996555  hna_soviet_vehicles-0.13.0.jar

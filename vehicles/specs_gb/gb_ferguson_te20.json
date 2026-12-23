@@ -1,0 +1,158 @@
+{
+ "id": "gb_ferguson_te20",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "&headlight_l",
+  "&headlight_r",
+  "$steering_wheel",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [
+   {
+    "pos": [
+     0,
+     1.07,
+     -0.889
+    ],
+    "controller": true,
+    "dismount": [
+     1.552,
+     0.3,
+     -0.889
+    ]
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     -0.423,
+     0.8,
+     -0.909
+    ],
+    "part": "toolbox"
+   }
+  ],
+  "barrels": [],
+  "spin": [],
+  "exhaust": [
+   -0.25,
+   0.43,
+   -0.939
+  ],
+  "headlights": [
+   [
+    "l",
+    0.33,
+    1.14,
+    0.969
+   ],
+   [
+    "r",
+    -0.33,
+    1.14,
+    0.969
+   ]
+  ],
+  "steering": {
+   "center": [
+    -0.0,
+    1.3,
+    -0.429
+   ],
+   "tilt": 58
+  },
+  "hitch": [
+   0,
+   0.46,
+   -1.449
+  ],
+  "implement": [
+   0,
+   0.48,
+   -1.479
+  ],
+  "fan": null,
+  "kind": "wheeled_tractor",
+  "wheel": "gb_wheel_te20_rear",
+  "wheels": [
+   {
+    "pos": [
+     0.61,
+     0.32,
+     0.889
+    ],
+    "steer": true,
+    "mirror": false,
+    "part": "gb_wheel_te20_front"
+   },
+   {
+    "pos": [
+     -0.61,
+     0.32,
+     0.889
+    ],
+    "steer": true,
+    "mirror": true,
+    "part": "gb_wheel_te20_front"
+   },
+   {
+    "pos": [
+     0.65,
+     0.6,
+     -0.889
+    ],
+    "steer": false,
+    "mirror": false,
+    "part": "gb_wheel_te20_rear"
+   },
+   {
+    "pos": [
+     -0.65,
+     0.6,
+     -0.889
+    ],
+    "steer": false,
+    "mirror": true,
+    "part": "gb_wheel_te20_rear"
+   }
+  ],
+  "engine": [
+   0,
+   0.73,
+   0.43
+  ],
+  "body": [
+   [
+    0,
+    0.815,
+    -0.949,
+    0.68,
+    0.77
+   ],
+   [
+    0,
+    0.815,
+    -0.08,
+    0.68,
+    0.77
+   ],
+   [
+    0,
+    0.815,
+    0.789,
+    0.68,
+    0.77
+   ]
+  ],
+  "size": [
+   2.71,
+   1.605,
+   1.419
+  ]
+ }
+}

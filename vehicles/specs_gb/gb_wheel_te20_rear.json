@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_te20_rear",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   1.2,
+   0.265,
+   0.6
+  ]
+ }
+}

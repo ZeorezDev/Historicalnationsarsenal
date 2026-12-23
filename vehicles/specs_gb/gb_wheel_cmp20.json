@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_cmp20",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   1.078,
+   0.28,
+   0.539
+  ]
+ }
+}

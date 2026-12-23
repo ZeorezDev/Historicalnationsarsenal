@@ -38,7 +38,7 @@
   "guard_crown": "mass",
   "guard_back": "mass",
   "guard_inner": "mass",
-  "guard_edge": "mass",
+  "guard": "mass",
   "drawbar_frame": "mass",
   "drawbar": "mass",
   "front_weight": "mass",
@@ -89,7 +89,7 @@
     -0.55
    ],
    "rotation": [
-    -35,
+    35,
     0,
     0
    ]
@@ -936,25 +936,25 @@
    {
     "name": "steering_column",
     "from": [
-     -0.03,
-     0.9,
+     -0.025,
+     1.595,
      -0.55
     ],
     "to": [
-     0.03,
-     1.62,
-     -0.2
+     0.025,
+     1.645,
+     0.09
     ],
     "parent": "body",
     "rotation": [
-     -35,
+     35,
      0,
      0
     ],
     "origin": [
      0,
-     1.26,
-     -0.38
+     1.62,
+     -0.55
     ]
    },
    {
@@ -966,7 +966,7 @@
     ],
     "to": [
      0.05,
-     1.1,
+     1.48,
      -0.3
     ],
     "parent": "body"

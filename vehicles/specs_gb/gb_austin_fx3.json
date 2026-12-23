@@ -1,0 +1,272 @@
+{
+ "id": "gb_austin_fx3",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$door_fl",
+  "$window_door_fl",
+  "$door_rl",
+  "$window_door_rl",
+  "$door_fr",
+  "$window_door_fr",
+  "$door_rr",
+  "$window_door_rr",
+  "window",
+  "$steering_wheel",
+  "&headlight_l",
+  "&taillight_l",
+  "&brakelight_l",
+  "&headlight_r",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "exhaust": [
+   0.22,
+   0.29,
+   -2.465
+  ],
+  "doors": [
+   {
+    "obj": "$door_fl",
+    "hinge": [
+     0.744,
+     0.33,
+     0.29
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_rl",
+    "hinge": [
+     0.744,
+     0.33,
+     -0.49
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_fr",
+    "hinge": [
+     -0.744,
+     0.33,
+     0.29
+    ],
+    "sign": -1
+   },
+   {
+    "obj": "$door_rr",
+    "hinge": [
+     -0.744,
+     0.33,
+     -0.49
+    ],
+    "sign": -1
+   }
+  ],
+  "steering": {
+   "center": [
+    -0.37,
+    1.055,
+    0.045
+   ],
+   "tilt": 34
+  },
+  "seats": [
+   {
+    "pos": [
+     -0.37,
+     0.755,
+     -0.405
+    ],
+    "controller": true,
+    "dismount": [
+     -1.61,
+     0.3,
+     -0.405
+    ],
+    "scale": 0.746
+   },
+   {
+    "pos": [
+     0.37,
+     0.755,
+     -0.405
+    ],
+    "controller": false,
+    "dismount": [
+     1.61,
+     0.3,
+     -0.405
+    ],
+    "scale": 0.746
+   },
+   {
+    "pos": [
+     0.3404,
+     0.785,
+     -1.515
+    ],
+    "controller": false,
+    "dismount": [
+     1.61,
+     0.3,
+     -1.515
+    ],
+    "scale": 0.72
+   },
+   {
+    "pos": [
+     -0.3404,
+     0.785,
+     -1.515
+    ],
+    "controller": false,
+    "dismount": [
+     -1.61,
+     0.3,
+     -1.515
+    ],
+    "scale": 0.72
+   },
+   {
+    "pos": [
+     0.32,
+     0.805,
+     -0.99
+    ],
+    "controller": false,
+    "dismount": [
+     1.61,
+     0.3,
+     -0.99
+    ],
+    "scale": 0.72
+   },
+   {
+    "pos": [
+     -0.32,
+     0.805,
+     -0.99
+    ],
+    "controller": false,
+    "dismount": [
+     -1.61,
+     0.3,
+     -0.99
+    ],
+    "scale": 0.72
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     0,
+     0.755,
+     -2.005
+    ],
+    "part": "boot"
+   }
+  ],
+  "headlights": [
+   [
+    "l",
+    0.4243,
+    0.896,
+    1.585
+   ],
+   [
+    "r",
+    -0.4243,
+    0.896,
+    1.585
+   ]
+  ],
+  "kind": "car",
+  "wheel": "gb_wheel_large16",
+  "wheels": [
+   {
+    "pos": [
+     0.75,
+     0.36,
+     1.405
+    ],
+    "steer": true,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.75,
+     0.36,
+     1.405
+    ],
+    "steer": true,
+    "mirror": true
+   },
+   {
+    "pos": [
+     0.75,
+     0.36,
+     -1.405
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.75,
+     0.36,
+     -1.405
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "engine": [
+   0,
+   0.65,
+   1.155
+  ],
+  "barrels": [],
+  "body": [
+   [
+    0,
+    0.72,
+    -1.885,
+    1.582,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    -0.415,
+    1.582,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    1.055,
+    1.582,
+    0.85
+   ],
+   [
+    0,
+    1.43,
+    -0.955,
+    1.258,
+    0.6
+   ]
+  ],
+  "closed": [
+   0,
+   1.25,
+   -0.405
+  ],
+  "size": [
+   4.455,
+   1.801,
+   1.853
+  ]
+ }
+}

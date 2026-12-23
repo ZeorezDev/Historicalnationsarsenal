@@ -1,0 +1,255 @@
+{
+ "id": "gb_tilly_austin",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$door_fl",
+  "$window_door_fl",
+  "$door_fr",
+  "$window_door_fr",
+  "window",
+  "$steering_wheel",
+  "&headlight_l",
+  "&taillight_l",
+  "&brakelight_l",
+  "&headlight_r",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "exhaust": [
+   0.22,
+   0.26,
+   -2.326
+  ],
+  "doors": [
+   {
+    "obj": "$door_fl",
+    "hinge": [
+     0.634,
+     0.33,
+     0.239
+    ],
+    "sign": 1
+   },
+   {
+    "obj": "$door_fr",
+    "hinge": [
+     -0.634,
+     0.33,
+     0.239
+    ],
+    "sign": -1
+   }
+  ],
+  "seats": [
+   {
+    "pos": [
+     0.53,
+     0.84,
+     -1.8005
+    ],
+    "controller": false,
+    "dismount": [
+     1.1,
+     0.3,
+     -3.046
+    ],
+    "scale": 0.952
+   },
+   {
+    "pos": [
+     -0.53,
+     0.84,
+     -1.8005
+    ],
+    "controller": false,
+    "dismount": [
+     -1.1,
+     0.3,
+     -3.046
+    ],
+    "scale": 0.952
+   },
+   {
+    "pos": [
+     0.53,
+     0.84,
+     -1.2065
+    ],
+    "controller": false,
+    "dismount": [
+     1.1,
+     0.3,
+     -3.046
+    ],
+    "scale": 0.952
+   },
+   {
+    "pos": [
+     -0.53,
+     0.84,
+     -1.2065
+    ],
+    "controller": false,
+    "dismount": [
+     -1.1,
+     0.3,
+     -3.046
+    ],
+    "scale": 0.952
+   },
+   {
+    "pos": [
+     -0.315,
+     0.725,
+     -0.456
+    ],
+    "controller": true,
+    "dismount": [
+     -1.55,
+     0.3,
+     -0.456
+    ],
+    "scale": 0.931
+   },
+   {
+    "pos": [
+     0.315,
+     0.725,
+     -0.456
+    ],
+    "controller": false,
+    "dismount": [
+     1.55,
+     0.3,
+     -0.456
+    ],
+    "scale": 0.931
+   }
+  ],
+  "steering": {
+   "center": [
+    -0.315,
+    1.02,
+    -0.006
+   ],
+   "tilt": 34
+  },
+  "crates": [
+   {
+    "pos": [
+     0,
+     0.805,
+     -1.486
+    ],
+    "part": "utility"
+   }
+  ],
+  "headlights": [
+   [
+    "l",
+    0.5319,
+    0.735,
+    1.6146
+   ],
+   [
+    "r",
+    -0.5319,
+    0.735,
+    1.6146
+   ]
+  ],
+  "hitch": [
+   0,
+   0.44,
+   -2.366
+  ],
+  "kind": "car",
+  "wheel": "gb_wheel_easi17_wd",
+  "wheels": [
+   {
+    "pos": [
+     0.69,
+     0.3325,
+     1.194
+    ],
+    "steer": true,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.69,
+     0.3325,
+     1.194
+    ],
+    "steer": true,
+    "mirror": true
+   },
+   {
+    "pos": [
+     0.69,
+     0.3325,
+     -1.194
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.69,
+     0.3325,
+     -1.194
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "engine": [
+   0,
+   0.62,
+   0.944
+  ],
+  "barrels": [],
+  "body": [
+   [
+    0,
+    0.72,
+    -1.746,
+    1.472,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    -0.411,
+    1.472,
+    0.85
+   ],
+   [
+    0,
+    0.72,
+    0.924,
+    1.472,
+    0.85
+   ],
+   [
+    0,
+    1.63,
+    -0.92,
+    1.071,
+    0.6
+   ]
+  ],
+  "closed": [
+   0,
+   1.2,
+   -0.456
+  ],
+  "size": [
+   4.097,
+   1.6,
+   1.98
+  ]
+ }
+}

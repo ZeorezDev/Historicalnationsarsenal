@@ -257,6 +257,29 @@ tasks.register('buildSovietVehiclePack', Zip) {
 }
 build.dependsOn buildSovietVehiclePack
 
+// British and Commonwealth ground vehicle pack (0.13.0), built the same way from vehicles/hna_gb.
+tasks.register('compileBritishVehiclePackStub', JavaCompile) {
+    source = fileTree('vehicles/stub_gb')
+    classpath = configurations.compileClasspath
+    destinationDirectory = layout.buildDirectory.dir('britishVehiclePackStub')
+    options.release = 17
+}
+tasks.register('buildBritishVehiclePack', Zip) {
+    group = 'build'
+    description = 'Packages the Historical Nations Arsenal British and Commonwealth MTS vehicle content pack.'
+    dependsOn 'compileBritishVehiclePackStub'
+    inputs.property 'version', project.version
+    from('vehicles/hna_gb') {
+        filesMatching('META-INF/mods.toml') { expand version: project.version }
+    }
+    from(layout.buildDirectory.dir('britishVehiclePackStub'))
+    archiveFileName = "hna_british_vehicles-${project.mod_version}.jar"
+    destinationDirectory = layout.buildDirectory.dir('libs')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+build.dependsOn buildBritishVehiclePack
+
 tasks.register('aviationJar', Jar) {
     from sourceSets.aviation.output
     archiveBaseName = 'hna_aviation'
@@ -272,9 +295,10 @@ tasks.named('aviationJar') { finalizedBy 'reobfAviationJar' }
 build.dependsOn aviationJar
 // Dev runs with -PhnaMts also load the pack (MTS scans <gameDir>/mods for packdefinition.json).
 tasks.register('installVehiclePackDev', Copy) {
-    dependsOn buildVehiclePack, buildSovietVehiclePack
+    dependsOn buildVehiclePack, buildSovietVehiclePack, buildBritishVehiclePack
     from(tasks.named("buildVehiclePack").flatMap { it.archiveFile })
     from(tasks.named("buildSovietVehiclePack").flatMap { it.archiveFile })
+    from(tasks.named("buildBritishVehiclePack").flatMap { it.archiveFile })
     into(project.hasProperty('hnaSovietInspect') ? 'build/su_armor/restart/mods' : project.hasProperty('hnaSovietRange') ? (project.hasProperty('hnaVehicleDrive') ? 'build/su_armor/drive/mods' : 'build/su_armor/gallery/mods') : project.hasProperty('hnaArmorTest') ? (project.hasProperty('hnaCorePreview') ? 'build/armor-core/mods' : (project.hasProperty('hnaReachTest') ? 'build/armor-reach/mods' : 'build/armor-test/mods')) : 'run/mods')
 }
 if (project.hasProperty('hnaMts')) {

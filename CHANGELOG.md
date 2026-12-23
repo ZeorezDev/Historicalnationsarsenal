@@ -1,5 +1,34 @@
 # Changelog
 
+<!-- gb-phase2:begin -->
+## 0.13.0 — British Empire Phase II: ground vehicles · 23 December 2026
+
+- Added the `hna_british_vehicles` pack with 127 British and Commonwealth vehicles and trailers: 22 cars, 10 light military vehicles, 25 lorries, 14 Commonwealth types, 10 buses, 11 motorcycles, 13 farm and industrial machines, 13 emergency and special vehicles and 9 trailers. Every model is an original Blockbench project with interior, dashboard and right-hand drive. The American Willys and Dodge keep left-hand drive.
+- Added nine creative tabs, kits, Create pairs, periods, sources and descriptions in English and Turkish. The Willys MB and both Dodges are imports and need a foreign licence.
+- Added working vehicles: tankers refuel, workshops repair with iron from their storage, ambulances treat with medical kits, fire engines put out fires with water from their tank, tippers unload onto the ground, the roller surfaces a path, the forklift moves a chest's contents, and tractors plough, drill and mow. Everything comes from real storage. Matching German and Soviet types do the same. `vehicles.workingVehicles` in the server config turns it off.
+- Added recovery towing. The Scammell Pioneer, CMP wrecker and the low loader take vehicles of all three packs in tow.
+- Fixed for all packs: when a Workers or Recruits driver started an engine, other players saw and heard it standing still with the engine off. Clients now start the engine too.
+- Fixed for all packs: hard corners no longer throw up a thick white burnout cloud.
+- Fixed for all packs: vehicles climb full blocks on their wheels and no longer stop in front of a slab, motorcycles and sidecars no longer hang on ledges, long full-throttle work no longer destroys engines, and a wall costs damage by speed instead of blowing up the vehicle.
+- Fixed: the doors of the British vehicles swung into the cab. All 215 now open outwards.
+- Fixed: the forks of the BMW R 75 and the Soviet motorcycles and the front wheels of six Soviet armoured cars and carriers turned against the steering. The BMW's front mudguard and headlight now turn with the fork, and so does the headlight glass of every motorcycle.
+- Fixed: riders of the German and Soviet vehicles stuck out of the bodywork. Seats, rider size and direction now follow each body, and passengers on side benches face inwards. The crews of closed armour, the Sd.Kfz. 251 crew and the drivers of the BTR-40 and BTR-152 are not drawn, so the driver's view stays as it was. A commander who opens the hatch is visible.
+- Fixed: the last seats of the BTR-40 and BTR-152 were behind the rear wall, outside the vehicle.
+- Fixed: the steering wheels of the Lanz Bulldog, VW Type 11 and 82, Kommunar, STZ-1 and Universal were tilted away from the driver. Wheel, column and turning axis now match.
+- Fixed: a towing loop with two trailers could lock the server tick.
+- German and Soviet vehicles gained exhaust smoke by load, body roll and pitch, and dust, mud and water at the wheels.
+- See [vehicles, dates and inputs](CONTENT_CATALOG.md), [models](MODEL_INVENTORY.md), [sources](HISTORICAL_REFERENCES.md) and [test results and limits](DEVELOPMENT_PROGRESS.md).
+
+<!-- gb-phase2:end -->
+
+## 0.13.0 — British Empire Phase I · 22 December 2026
+
+- Added 146 equipment items, 33 personnel sets and seven national or regional profiles. All new names, descriptions, periods and five creative tabs have English and Turkish entries.
+- Separated common British stock issue from the production rights of each profile. Added 143 fixed Create input pairs, import and experimental exceptions, dated service windows and technology checks. Existing German and Soviet IDs remain unchanged.
+- Extended Worker clothing exchange and Recruit supply, including three crew uniforms. Added two bayonets using the existing tool tier and melee handling. Updated profile selection for small screens.
+- Added 146 editable Blockbench projects, runtime armor and held-item geometry, weapon and equipment animation tracks, and ten original audio variations. The British expansion in this version covers personnel and equipment only.
+- See [equipment, dates and inputs](CONTENT_CATALOG.md), [asset list](MODEL_INVENTORY.md), [historical sources](HISTORICAL_REFERENCES.md) and [test evidence](docs/british).
+
 ## 0.12.0 — Soviet Union Phase V: naval and maritime · 22 December 2026
 
 - Added 61 Soviet vessels to the existing HNA naval engine: 4 battleships, 10 cruisers, 8 destroyer and leader classes, 10 patrol, torpedo, minesweeping, river and auxiliary types, 7 submarine classes, 17 civilian ships, 3 fishing vessels and 2 unfinished projects. Every model is an original Blockbench project with its own interior.

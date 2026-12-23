@@ -1,0 +1,164 @@
+{
+ "id": "gb_muirhill_dumper",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$steering_wheel",
+  "$skip",
+  "&headlight_l",
+  "&taillight_l",
+  "&brakelight_l",
+  "&headlight_r",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [
+   {
+    "pos": [
+     0,
+     1.225,
+     -0.3
+    ],
+    "controller": true,
+    "dismount": [
+     1.55,
+     0.3,
+     -0.3
+    ]
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     0,
+     1.16,
+     0.75
+    ],
+    "part": "skip"
+   }
+  ],
+  "barrels": [],
+  "spin": [],
+  "steering": {
+   "center": [
+    0.0,
+    1.615,
+    -0.05
+   ],
+   "tilt": 48
+  },
+  "headlights": [
+   [
+    "l",
+    0.43,
+    0.88,
+    1.37
+   ],
+   [
+    "r",
+    -0.43,
+    0.88,
+    1.37
+   ]
+  ],
+  "hitch": [
+   0,
+   0.54,
+   -1.54
+  ],
+  "tip": {
+   "obj": "$skip",
+   "center": [
+    0,
+    1.02,
+    1.15
+   ],
+   "deg": 55
+  },
+  "kind": "wheeled_tractor",
+  "wheel": "gb_wheel_tractor_rear",
+  "exhaust": [
+   0.16,
+   1.94,
+   -0.96
+  ],
+  "exhaust_up": true,
+  "engine": [
+   0,
+   0.95,
+   -0.98
+  ],
+  "rear_steer": true,
+  "wheels": [
+   {
+    "pos": [
+     0.76,
+     0.625,
+     0.95
+    ],
+    "steer": false,
+    "mirror": false,
+    "part": "gb_wheel_tractor_rear"
+   },
+   {
+    "pos": [
+     -0.76,
+     0.625,
+     0.95
+    ],
+    "steer": false,
+    "mirror": true,
+    "part": "gb_wheel_tractor_rear"
+   },
+   {
+    "pos": [
+     0.59,
+     0.365,
+     -0.98
+    ],
+    "steer": true,
+    "mirror": false,
+    "part": "gb_wheel_tractor_front"
+   },
+   {
+    "pos": [
+     -0.59,
+     0.365,
+     -0.98
+    ],
+    "steer": true,
+    "mirror": true,
+    "part": "gb_wheel_tractor_front"
+   }
+  ],
+  "body": [
+   [
+    0,
+    0.95,
+    -0.98,
+    0.7,
+    0.8
+   ],
+   [
+    0,
+    0.75,
+    -0.1,
+    1.0,
+    0.5
+   ],
+   [
+    0,
+    1.25,
+    0.85,
+    1.7,
+    0.9
+   ]
+  ],
+  "size": [
+   3.173,
+   1.91,
+   1.92
+  ]
+ }
+}

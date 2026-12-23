@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_scammell",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   1.269,
+   0.351,
+   0.634
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Medical locker",
+  "description": "Medical supplies used to treat wounded riders.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 0.9,
+  "height": 0.65
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 3
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

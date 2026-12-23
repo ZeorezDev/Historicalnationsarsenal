@@ -45,6 +45,7 @@ public final class HnaConfig {
     public static final ForgeConfigSpec.BooleanValue VEHICLE_OPEN_PASSENGER_SEATS;
     public static final ForgeConfigSpec.BooleanValue VEHICLE_WAR_SEIZURE;
     public static final ForgeConfigSpec.BooleanValue VEHICLE_OPERATOR_BYPASS;
+    public static final ForgeConfigSpec.BooleanValue VEHICLE_SERVICES;
 
     static {
         ForgeConfigSpec.Builder b = new ForgeConfigSpec.Builder();
@@ -97,6 +98,9 @@ public final class HnaConfig {
                 .define("openPassengerSeats", true);
         VEHICLE_WAR_SEIZURE = b.comment("During an ongoing HNC war, the enemy nation's players may use the vehicle as if",
                 "authorised. Off by default: property protection holds even in war.").define("warSeizure", false);
+        VEHICLE_SERVICES = b.comment("Working vehicles do their job: tankers refuel, workshops repair, ambulances treat, fire engines",
+                "extinguish, tippers unload, rollers surface tracks and forklifts load. Off leaves them as plain transport.")
+                .define("workingVehicles", true);
         VEHICLE_OPERATOR_BYPASS = b.comment("Server operators (permission level 3) may use and manage every vehicle.")
                 .define("operatorBypass", true);
         b.pop();

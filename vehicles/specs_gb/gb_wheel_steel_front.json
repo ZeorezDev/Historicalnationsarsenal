@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_steel_front",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   0.77,
+   0.21,
+   0.385
+  ]
+ }
+}

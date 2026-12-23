@@ -1,0 +1,592 @@
+{
+ "definitions": [
+  {
+   "subName": "",
+   "name": "Royal Enfield WD/CO",
+   "extraMaterialLists": [
+    []
+   ]
+  }
+ ],
+ "general": {
+  "description": "Overhead-valve army machine from Redditch, sturdy and easy to start.",
+  "materialLists": [
+   [
+    "historical_nations_arsenal:gb_re_wdco:0:1"
+   ]
+  ],
+  "stackSize": 1,
+  "health": 45
+ },
+ "motorized": {
+  "emptyMass": 159,
+  "climbSpeed": 0.09,
+  "brakingFactor": 0.55,
+  "hasRunningLights": true,
+  "axleRatio": 4.8,
+  "fuelCapacity": 13000,
+  "defaultFuelQty": 0,
+  "hasHeadlights": true,
+  "steeringForceFactor": 0.4,
+  "dragCoefficient": 1.4,
+  "isRearWheelDrive": true,
+  "hasOpenTop": true,
+  "maxTiltAngle": 24,
+  "crashSpeedMin": 22,
+  "crashSpeedMax": 70,
+  "crashSpeedDestroyed": 1000
+ },
+ "parts": [
+  {
+   "pos": [
+    0.0,
+    0.33,
+    0.686
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_moto19",
+   "minValue": 0.592,
+   "maxValue": 0.724,
+   "turnsWithSteer": true,
+   "animations": [
+    {
+     "animationType": "rotation",
+     "variable": "rudder",
+     "axis": [
+      0.0,
+      -0.9514,
+      0.3078
+     ],
+     "centerPoint": [
+      0.0,
+      0.78,
+      0.471
+     ]
+    }
+   ]
+  },
+  {
+   "pos": [
+    0.0,
+    0.33,
+    -0.686
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_moto19",
+   "minValue": 0.592,
+   "maxValue": 0.724
+  },
+  {
+   "pos": [
+    0.0,
+    0.34,
+    0.1
+   ],
+   "types": [
+    "engine_car"
+   ],
+   "defaultPart": "hna_gb:gb_engine_enfield_co",
+   "minValue": 0.29,
+   "maxValue": 0.82,
+   "linkedParts": [
+    2
+   ]
+  },
+  {
+   "pos": [
+    0.0,
+    0.76,
+    -0.356
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat_compact",
+   "isPermanent": true,
+   "dismountPos": [
+    1.1,
+    0.3,
+    -0.356
+   ],
+   "isController": true
+  },
+  {
+   "pos": [
+    0.0,
+    0.785,
+    -0.746
+   ],
+   "types": [
+    "interactable_crate"
+   ],
+   "defaultPart": "hna_gb:gb_storage_pannier",
+   "isPermanent": true,
+   "minValue": 0,
+   "maxValue": 64
+  }
+ ],
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "entity",
+    "attack",
+    "click"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.0,
+      0.55,
+      0.586
+     ],
+     "width": 0.5,
+     "height": 0.7
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "entity",
+    "attack"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.0,
+      0.55,
+      0.0
+     ],
+     "width": 0.5,
+     "height": 0.7
+    },
+    {
+     "pos": [
+      0.0,
+      0.55,
+      -0.586
+     ],
+     "width": 0.5,
+     "height": 0.7
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.15,
+      0
+     ],
+     "width": 0.9,
+     "height": 0.2
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "animatedObjects": [
+   {
+    "objectName": "body",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_heave",
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_pitch",
+      "axis": [
+       0.3,
+       0.0,
+       0.0
+      ],
+      "centerPoint": [
+       0.0,
+       0.45,
+       0.0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_roll",
+      "axis": [
+       0.0,
+       0.0,
+       0.15
+      ],
+      "centerPoint": [
+       0.0,
+       0.45,
+       0.0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$front_fork",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "rudder",
+      "axis": [
+       0.0,
+       -0.9514,
+       0.3078
+      ],
+      "centerPoint": [
+       0.0,
+       0.78,
+       0.471
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&headlight_c",
+    "animations": [],
+    "applyAfter": "$front_fork"
+   },
+   {
+    "objectName": "&taillight_c",
+    "animations": [],
+    "applyAfter": "body"
+   }
+  ],
+  "lightObjects": [
+   {
+    "objectName": "&headlight_c",
+    "color": "#ffeebb",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       0.0,
+       0.7521,
+       0.7699
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 12.0
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_c",
+    "color": "#b82018",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   }
+  ],
+  "sounds": [
+   {
+    "name": "hna_gb:tyre_road",
+    "looping": true,
+    "maxDistance": 24,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_road",
+      "clampMin": 0.03,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_road",
+      "axis": [
+       0,
+       0.75,
+       0
+      ],
+      "offset": 0
+     }
+    ],
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_road",
+      "axis": [
+       0,
+       0.7,
+       0
+      ],
+      "offset": 0.6
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:tyre_rough",
+    "looping": true,
+    "maxDistance": 28,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_rough",
+      "clampMin": 0.03,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_rough",
+      "axis": [
+       0,
+       0.85,
+       0
+      ],
+      "offset": 0
+     }
+    ],
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_rough",
+      "axis": [
+       0,
+       0.6,
+       0
+      ],
+      "offset": 0.6
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:skid",
+    "looping": true,
+    "maxDistance": 40,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_skid",
+      "clampMin": 0.1,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_skid",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "offset": 0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:wet",
+    "looping": true,
+    "maxDistance": 28,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_wet",
+      "clampMin": 0.03,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_wet",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "offset": 0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:spring",
+    "maxDistance": 20,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_bump",
+      "clampMin": 0.5,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "tick",
+      "axis": [
+       0,
+       0,
+       0.0001
+      ],
+      "offset": 0.7,
+      "clampMin": 0.7,
+      "clampMax": 0.7
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:horn_moto",
+    "looping": true,
+    "maxDistance": 96,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "horn",
+      "clampMin": 1.0,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "horn",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "offset": 0
+     }
+    ]
+   }
+  ],
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     -0.14,
+     0.29,
+     -0.746
+    ],
+    "initialVelocity": [
+     0,
+     0.01,
+     -0.1
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.1,
+    "toScale": 0.3,
+    "transparency": 0.22,
+    "toTransparency": 0.01,
+    "duration": 14,
+    "quantity": 1,
+    "color": "#a8acb0",
+    "toColor": "#9a9a98",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0.3,
+      "clampMax": 1
+     },
+     {
+      "animationType": "visibility",
+      "variable": "5_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "type": "smoke",
+    "pos": [
+     -0.14,
+     0.29,
+     -0.746
+    ],
+    "initialVelocity": [
+     0,
+     0.01,
+     -0.1
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.08,
+    "toScale": 0.24,
+    "transparency": 0.14,
+    "toTransparency": 0.01,
+    "duration": 12,
+    "quantity": 1,
+    "color": "#b0b4b8",
+    "toColor": "#9a9a98",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0,
+      "clampMax": 0.3
+     },
+     {
+      "animationType": "visibility",
+      "variable": "9_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ]
+ }
+}

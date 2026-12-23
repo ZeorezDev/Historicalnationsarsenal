@@ -1,0 +1,92 @@
+{
+ "general": {
+  "name": "Mounted mower",
+  "description": "Cuts ripe crops and tall grass while lowered. The crop goes into the tractor's toolbox.",
+  "stackSize": 1,
+  "health": 0,
+  "materialLists": [
+   [
+    "create:iron_sheet:0:8",
+    "minecraft:iron_ingot:0:6"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "effector_gb_implement",
+  "width": 0.6,
+  "height": 0.6
+ },
+ "effector": {
+  "type": "harvester",
+  "operationDelay": 3
+ },
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "effector"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      -0.9,
+      -0.22,
+      -0.6
+     ],
+     "width": 0.25,
+     "height": 0.25
+    },
+    {
+     "pos": [
+      -0.3,
+      -0.22,
+      -0.6
+     ],
+     "width": 0.25,
+     "height": 0.25
+    },
+    {
+     "pos": [
+      0.3,
+      -0.22,
+      -0.6
+     ],
+     "width": 0.25,
+     "height": 0.25
+    },
+    {
+     "pos": [
+      0.9,
+      -0.22,
+      -0.6
+     ],
+     "width": 0.25,
+     "height": 0.25
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "animatedObjects": [
+   {
+    "objectName": "$knife",
+    "animations": [
+     {
+      "animationType": "inhibitor",
+      "variable": "implement_down",
+      "clampMin": 0,
+      "clampMax": 0
+     },
+     {
+      "animationType": "translation",
+      "variable": "2_2_0_cycle",
+      "axis": [
+       0.05,
+       0.0,
+       0.0
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

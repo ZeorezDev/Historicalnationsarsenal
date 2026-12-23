@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Dumper skip",
+  "description": "Spoil skip. Tip it to unload in front.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 1.0,
+  "height": 0.7
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 3
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

@@ -44,7 +44,8 @@ VEHICLE = {
                  + [(-0.85, 0.55, z, 0.7, 0.6) for z in (-0.60, 0.10, 0.60)]),
         ],
         "rendering": {
-            "animatedObjects": [steering([0, 0.98, 0.622], [0, 0.906, -0.423])],
+            "animatedObjects": [steering([0, 0.98, 0.419], [0, -0.906, 0.423]),
+                                {"objectName": "&headlight_c", "applyAfter": "$steering_wheel", "animations": []}],
             "lightObjects": headlights((("c", 0.0),), 0.90, 0.797, beam=12.0) + taillights(("c",)),
         },
     },

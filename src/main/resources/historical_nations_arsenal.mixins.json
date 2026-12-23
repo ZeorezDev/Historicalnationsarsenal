@@ -8,10 +8,12 @@
     "mts.PacketEntityInteractMixin",
     "mts.EntityVehicleMixin",
     "mts.WorkerSeatMixin",
+    "mts.TowLoopMixin",
     "naval.EntityCollideMixin",
     "naval.ServerFloatMixin"
   ],
   "client": [
+    "mts.HiddenCrewMixin",
     "naval.CameraFluidMixin"
   ],
   "injectors": {

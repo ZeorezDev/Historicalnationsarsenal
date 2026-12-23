@@ -38,7 +38,9 @@ public record TechSnapshot(UUID nation, String name, String date, String currenc
             if (!d.category().itemBacked() || d.retired()) continue;
             rights.put(d.id(), Technology.decide(d, date, HnaConfig.ENFORCE_AVAILABILITY.get(), profile, licensed.contains(d.id())));
             var item = HnaItems.all().get(d.id());
-            if (id != null && !profile.equals(d.country()) && item != null
+            if (id != null && (dev.zeorez.historicalnationsarsenal.country.Commonwealth.PROFILES.contains(d.country())
+                    ? Technology.decide(d, date, false, profile, false) == Technology.Access.UNLICENSED
+                    : !profile.equals(d.country())) && item != null
                     && p.getInventory().hasAnyMatching(stack -> stack.is(item.get()))) imports.add(d.id());
         }
         var partners = leader ? HncBridge.nations(s).stream().filter(n -> !n.id().equals(id)).limit(256).toList()

@@ -1,0 +1,3045 @@
+{
+  "items": [
+    {
+      "id": "gb_service_cap",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Field service cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_service_cap.geo.json",
+        "texture": "textures/models/armor/gb_service_cap.png",
+        "blockbench": "art/blockbench/british/gb_service_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_officer_cap",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Officer’s service cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_officer_cap.geo.json",
+        "texture": "textures/models/armor/gb_officer_cap.png",
+        "blockbench": "art/blockbench/british/gb_officer_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_general_cap",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "General’s peaked cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_general_cap.geo.json",
+        "texture": "textures/models/armor/gb_general_cap.png",
+        "blockbench": "art/blockbench/british/gb_general_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_mk2",
+      "country": "united_kingdom",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "Mk II steel helmet",
+      "availability": {
+        "introduced": "1938-12",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Mark II helmet, 1941 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1989-02-5-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_mk2.geo.json",
+        "texture": "textures/models/armor/gb_mk2.png",
+        "blockbench": "art/blockbench/british/gb_mk2.bbmodel"
+      }
+    },
+    {
+      "id": "gb_mk3",
+      "country": "united_kingdom",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "Mk III steel helmet",
+      "availability": {
+        "introduced": "1944-06",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "CASQUE MODELE MK3 - Musée du Débarquement - Arromanches",
+          "institution": "musee-arromanches.fr",
+          "url": "https://musee-arromanches.fr/collection/casque-modele-mk3/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_mk3.geo.json",
+        "texture": "textures/models/armor/gb_mk3.png",
+        "blockbench": "art/blockbench/british/gb_mk3.bbmodel"
+      }
+    },
+    {
+      "id": "gb_airborne",
+      "country": "united_kingdom",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "Airborne steel helmet",
+      "availability": {
+        "introduced": "1943",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Denison smock worn by Sergeant S W Scott, No 3 Commando, 1944",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-06-204-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_airborne.geo.json",
+        "texture": "textures/models/armor/gb_airborne.png",
+        "blockbench": "art/blockbench/british/gb_airborne.bbmodel"
+      }
+    },
+    {
+      "id": "gb_tank_beret",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Black tank beret",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_tank_beret.geo.json",
+        "texture": "textures/models/armor/gb_tank_beret.png",
+        "blockbench": "art/blockbench/british/gb_tank_beret.bbmodel"
+      }
+    },
+    {
+      "id": "gb_marine_cap",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Royal Marines field cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Royal Naval Volunteer Reserve uniform: pattern 1921",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-72294"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_marine_cap.geo.json",
+        "texture": "textures/models/armor/gb_marine_cap.png",
+        "blockbench": "art/blockbench/british/gb_marine_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_commando_cap",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Commando green beret",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Denison smock worn by Sergeant S W Scott, No 3 Commando, 1944",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-06-204-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_commando_cap.geo.json",
+        "texture": "textures/models/armor/gb_commando_cap.png",
+        "blockbench": "art/blockbench/british/gb_commando_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_para_cap",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Airborne maroon beret",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Denison smock, Lieutenant Sydney Jary, 4th Battalion, Somerset Light Infantry (Prince Albert's), 1944-1945",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1995-12-136-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_para_cap.geo.json",
+        "texture": "textures/models/armor/gb_para_cap.png",
+        "blockbench": "art/blockbench/british/gb_para_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_raf_cap",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "RAF field service cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "WAAFs",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2020-09/OPS_BLOCK_Largeprint.pdf#page=7"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_raf_cap.geo.json",
+        "texture": "textures/models/armor/gb_raf_cap.png",
+        "blockbench": "art/blockbench/british/gb_raf_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_navy_cap",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Royal Navy sailor’s cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Colours on naval uniform",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/stories/maritime-history/colours-on-naval-uniform"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_navy_cap.geo.json",
+        "texture": "textures/models/armor/gb_navy_cap.png",
+        "blockbench": "art/blockbench/british/gb_navy_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_naval_peak",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Naval officer’s cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Royal Naval Volunteer Reserve uniform: pattern 1921",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-72294"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_naval_peak.geo.json",
+        "texture": "textures/models/armor/gb_naval_peak.png",
+        "blockbench": "art/blockbench/british/gb_naval_peak.bbmodel"
+      }
+    },
+    {
+      "id": "gb_ats_cap",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "ATS service cap",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Wartime auxiliary issue with a limited service period.",
+        "retired": "1949-01-31"
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Service dress peaked forage cap, Auxiliary Territorial Service, 1942 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1963-02-68-3"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_ats_cap.geo.json",
+        "texture": "textures/models/armor/gb_ats_cap.png",
+        "blockbench": "art/blockbench/british/gb_ats_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_wrns_hat",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "WRNS tricorne",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "SS Aguila WRNS",
+          "institution": "memorials.iwm.org.uk",
+          "url": "https://memorials.iwm.org.uk/memorial/63245"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_wrns_hat.geo.json",
+        "texture": "textures/models/armor/gb_wrns_hat.png",
+        "blockbench": "art/blockbench/british/gb_wrns_hat.bbmodel"
+      }
+    },
+    {
+      "id": "gb_flight_helmet",
+      "country": "united_kingdom",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "Leather flying helmet",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "RAF Stories – Introduction and Meet the RAF",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/documents/LargePrintGuides/Introduction%20and%20Meet%20the%20RAF.pdf#page=21"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_flight_helmet.geo.json",
+        "texture": "textures/models/armor/gb_flight_helmet.png",
+        "blockbench": "art/blockbench/british/gb_flight_helmet.bbmodel"
+      }
+    },
+    {
+      "id": "gb_type_c",
+      "country": "united_kingdom",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "RAF Type C flying helmet",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Flying Helmet Type C",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/documents/LargePrintGuides/Headgear%20-.pdf#page=65"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_type_c.geo.json",
+        "texture": "textures/models/armor/gb_type_c.png",
+        "blockbench": "art/blockbench/british/gb_type_c.bbmodel"
+      }
+    },
+    {
+      "id": "gb_goggles",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Flying goggles",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Worn as clothing. No special survival effect."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "RAF Stories – Introduction and Meet the RAF",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/documents/LargePrintGuides/Introduction%20and%20Meet%20the%20RAF.pdf#page=21"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_goggles.geo.json",
+        "texture": "textures/models/armor/gb_goggles.png",
+        "blockbench": "art/blockbench/british/gb_goggles.bbmodel"
+      }
+    },
+    {
+      "id": "gb_mask",
+      "country": "united_kingdom",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Lightweight respirator",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Worn as clothing. No special survival effect."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Respirator No 4 Mk II, pattern 1944, 1945, reissued 1955",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=2000-05-135-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_mask.geo.json",
+        "texture": "textures/models/armor/gb_mask.png",
+        "blockbench": "art/blockbench/british/gb_mask.bbmodel"
+      }
+    },
+    {
+      "id": "gb_ca_wedge",
+      "country": "canada",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Canadian field service wedge",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Dominion of Canada, including Long Branch and Inglis production."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "AB8.1 Battle Dress Jacket",
+          "institution": "www.warmuseum.ca",
+          "url": "https://www.warmuseum.ca/wp-content/uploads/2023/08/AB8.1-Eng-BattleDressJacket.pdf#page=1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_ca_wedge.geo.json",
+        "texture": "textures/models/armor/gb_ca_wedge.png",
+        "blockbench": "art/blockbench/british/gb_ca_wedge.bbmodel"
+      }
+    },
+    {
+      "id": "gb_slouch",
+      "country": "australia",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "Australian slouch hat",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Australian Dominion patterns including Lithgow, Austen and Owen."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "The slouch hat: Trademark of the Australian Army",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/articles/encyclopedia/slouch/army"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_slouch.geo.json",
+        "texture": "textures/models/armor/gb_slouch.png",
+        "blockbench": "art/blockbench/british/gb_slouch.bbmodel"
+      }
+    },
+    {
+      "id": "gb_lemon",
+      "country": "new_zealand",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "New Zealand lemon squeezer",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "New Zealand Dominion dress and shared issue."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Lemon-squeezer hat",
+          "institution": "teara.govt.nz",
+          "url": "https://teara.govt.nz/en/ephemera/41161/lemon-squeezer-hat"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_lemon.geo.json",
+        "texture": "textures/models/armor/gb_lemon.png",
+        "blockbench": "art/blockbench/british/gb_lemon.bbmodel"
+      }
+    },
+    {
+      "id": "gb_pugri",
+      "country": "india",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "British Indian Army pugri",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar"
+        ],
+        "note": "British India to 14 August 1947, then independent India. Equipment only.",
+        "retired": "1947-08-14"
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Turbans and Tales",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/whats-on/turbans-and-tales"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_pugri.geo.json",
+        "texture": "textures/models/armor/gb_pugri.png",
+        "blockbench": "art/blockbench/british/gb_pugri.bbmodel"
+      }
+    },
+    {
+      "id": "gb_sa_mk1",
+      "country": "south_africa",
+      "category": "helmet",
+      "behavior": "clothing",
+      "historical_name": "South African Mk I* helmet",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Dominion service clothing for southern and eastern Africa."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "THE SOUTH AFRICAN STEEL HELMET MARK I *",
+          "institution": "ditsong.org.za",
+          "url": "https://ditsong.org.za/en/the-south-african-steel-helmet-mark-i/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_sa_mk1.geo.json",
+        "texture": "textures/models/armor/gb_sa_mk1.png",
+        "blockbench": "art/blockbench/british/gb_sa_mk1.bbmodel"
+      }
+    },
+    {
+      "id": "gb_wa_fez",
+      "country": "british_west_africa",
+      "category": "hat",
+      "behavior": "clothing",
+      "historical_name": "RWAFF dress fez",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Regional colonial forces. This profile represents several territories."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Fez, The Queen's Own Nigeria Regiment, Royal West African Frontier Force, 1955 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1961-07-165-15"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_wa_fez.geo.json",
+        "texture": "textures/models/armor/gb_wa_fez.png",
+        "blockbench": "art/blockbench/british/gb_wa_fez.bbmodel"
+      }
+    },
+    {
+      "id": "gb_service",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Service Dress tunic",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_service.geo.json",
+        "texture": "textures/models/armor/gb_service.png",
+        "blockbench": "art/blockbench/british/gb_service.bbmodel"
+      }
+    },
+    {
+      "id": "gb_officer",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Captain’s Service Dress",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_officer.geo.json",
+        "texture": "textures/models/armor/gb_officer.png",
+        "blockbench": "art/blockbench/british/gb_officer.bbmodel"
+      }
+    },
+    {
+      "id": "gb_general",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "General officer’s Service Dress",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_general.geo.json",
+        "texture": "textures/models/armor/gb_general.png",
+        "blockbench": "art/blockbench/british/gb_general.bbmodel"
+      }
+    },
+    {
+      "id": "gb_parade",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Guards full dress",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Full Dress tunic, Ronald Giles Daubeny, 1936 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=2015-08-30-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_parade.geo.json",
+        "texture": "textures/models/armor/gb_parade.png",
+        "blockbench": "art/blockbench/british/gb_parade.bbmodel"
+      }
+    },
+    {
+      "id": "gb_battle",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Battledress blouse with 1937 webbing",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Field blouse with Pattern 1937 braces and basic pouches."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, universal pattern, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1982-06-41-3"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_battle.geo.json",
+        "texture": "textures/models/armor/gb_battle.png",
+        "blockbench": "art/blockbench/british/gb_battle.bbmodel"
+      }
+    },
+    {
+      "id": "gb_austerity",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Austerity Battledress blouse",
+      "availability": {
+        "introduced": "1942-10",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Field blouse with Pattern 1937 braces and basic pouches."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, 1940 Pattern, worn by Sergeant Max Kahn, Pioneer Corps, 1944 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-02-19-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_austerity.geo.json",
+        "texture": "textures/models/armor/gb_austerity.png",
+        "blockbench": "art/blockbench/british/gb_austerity.bbmodel"
+      }
+    },
+    {
+      "id": "gb_battle49",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "1949 Pattern Battledress",
+      "availability": {
+        "introduced": "1949-12",
+        "periods": [
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, Captain Alfred Rowe, Royal Corps of Signals and Middlesex Regiment (Duke of Cambridge's Own), 1949 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=2000-09-103-2"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_battle49.geo.json",
+        "texture": "textures/models/armor/gb_battle49.png",
+        "blockbench": "art/blockbench/british/gb_battle49.bbmodel"
+      }
+    },
+    {
+      "id": "gb_drill",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Khaki Drill bush jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "# Army and Empire",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/sites/default/files/learning-resource-files/2023-10/army-empire-gallery-trail_final.pdf#page=1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_drill.geo.json",
+        "texture": "textures/models/armor/gb_drill.png",
+        "blockbench": "art/blockbench/british/gb_drill.bbmodel"
+      }
+    },
+    {
+      "id": "gb_desert",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Desert field shirt and webbing",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "World War Two: East African Campaign. South African Troops of the 1st South African Brigade in Bush Warfare uniform and polo helmets cheer the British Governor of Kenya, Sir Henry Moore, at the King's Parade at Gil Gil in Kenya, 1940.",
+          "institution": "www.nationalarchives.gov.za",
+          "url": "https://www.nationalarchives.gov.za/node/3799594"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_desert.geo.json",
+        "texture": "textures/models/armor/gb_desert.png",
+        "blockbench": "art/blockbench/british/gb_desert.bbmodel"
+      }
+    },
+    {
+      "id": "gb_denison",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Parachute Regiment Denison smock",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Field blouse with Pattern 1937 braces and basic pouches."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Denison smock, Lieutenant Sydney Jary, 4th Battalion, Somerset Light Infantry (Prince Albert's), 1944-1945",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1995-12-136-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_denison.geo.json",
+        "texture": "textures/models/armor/gb_denison.png",
+        "blockbench": "art/blockbench/british/gb_denison.bbmodel"
+      }
+    },
+    {
+      "id": "gb_commando",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Commando Battledress",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Field blouse with Pattern 1937 braces and basic pouches."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Denison smock worn by Sergeant S W Scott, No 3 Commando, 1944",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-06-204-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_commando.geo.json",
+        "texture": "textures/models/armor/gb_commando.png",
+        "blockbench": "art/blockbench/british/gb_commando.bbmodel"
+      }
+    },
+    {
+      "id": "gb_tank",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Tank crew coverall",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_tank.geo.json",
+        "texture": "textures/models/armor/gb_tank.png",
+        "blockbench": "art/blockbench/british/gb_tank.bbmodel"
+      }
+    },
+    {
+      "id": "gb_pixie",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Winter tank suit",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_pixie.geo.json",
+        "texture": "textures/models/armor/gb_pixie.png",
+        "blockbench": "art/blockbench/british/gb_pixie.bbmodel"
+      }
+    },
+    {
+      "id": "gb_raf",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "RAF service jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "RAF Stories – Introduction and Meet the RAF",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/documents/LargePrintGuides/Introduction%20and%20Meet%20the%20RAF.pdf#page=21"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_raf.geo.json",
+        "texture": "textures/models/armor/gb_raf.png",
+        "blockbench": "art/blockbench/british/gb_raf.bbmodel"
+      }
+    },
+    {
+      "id": "gb_flight",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Sheepskin flying jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "RAF Stories – Introduction and Meet the RAF",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/documents/LargePrintGuides/Introduction%20and%20Meet%20the%20RAF.pdf#page=21"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_flight.geo.json",
+        "texture": "textures/models/armor/gb_flight.png",
+        "blockbench": "art/blockbench/british/gb_flight.bbmodel"
+      }
+    },
+    {
+      "id": "gb_sailor",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Royal Navy square rig",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Colours on naval uniform",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/stories/maritime-history/colours-on-naval-uniform"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_sailor.geo.json",
+        "texture": "textures/models/armor/gb_sailor.png",
+        "blockbench": "art/blockbench/british/gb_sailor.bbmodel"
+      }
+    },
+    {
+      "id": "gb_naval_officer",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Royal Navy commander’s jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Royal Naval Volunteer Reserve uniform: pattern 1921",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-72294"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_naval_officer.geo.json",
+        "texture": "textures/models/armor/gb_naval_officer.png",
+        "blockbench": "art/blockbench/british/gb_naval_officer.bbmodel"
+      }
+    },
+    {
+      "id": "gb_marine",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Royal Marines Battledress",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Field blouse with Pattern 1937 braces and basic pouches."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_marine.geo.json",
+        "texture": "textures/models/armor/gb_marine.png",
+        "blockbench": "art/blockbench/british/gb_marine.bbmodel"
+      }
+    },
+    {
+      "id": "gb_engineer",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Royal Engineers blouse",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Field blouse with Pattern 1937 braces and basic pouches."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "1937 pattern brace attachment",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1998-02-256-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_engineer.geo.json",
+        "texture": "textures/models/armor/gb_engineer.png",
+        "blockbench": "art/blockbench/british/gb_engineer.bbmodel"
+      }
+    },
+    {
+      "id": "gb_artillery",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Royal Artillery blouse",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Field blouse with Pattern 1937 braces and basic pouches."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_artillery.geo.json",
+        "texture": "textures/models/armor/gb_artillery.png",
+        "blockbench": "art/blockbench/british/gb_artillery.bbmodel"
+      }
+    },
+    {
+      "id": "gb_medic",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Army medical orderly tunic",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_medic.geo.json",
+        "texture": "textures/models/armor/gb_medic.png",
+        "blockbench": "art/blockbench/british/gb_medic.bbmodel"
+      }
+    },
+    {
+      "id": "gb_home",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Home Guard denim blouse",
+      "availability": {
+        "introduced": "1940-07",
+        "periods": [
+          "wartime"
+        ],
+        "note": "Wartime auxiliary issue with a limited service period.",
+        "retired": "1944-12-03"
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Civilian soldiers",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/explore/civilian-soldiers"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_home.geo.json",
+        "texture": "textures/models/armor/gb_home.png",
+        "blockbench": "art/blockbench/british/gb_home.bbmodel"
+      }
+    },
+    {
+      "id": "gb_ats",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "ATS service tunic",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Wartime auxiliary issue with a limited service period.",
+        "retired": "1949-01-31"
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Service dress tunic, Major Pelly, Auxiliary Territorial Service, 1941 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1994-04-166-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_ats.geo.json",
+        "texture": "textures/models/armor/gb_ats.png",
+        "blockbench": "art/blockbench/british/gb_ats.bbmodel"
+      }
+    },
+    {
+      "id": "gb_waaf",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "WAAF service jacket",
+      "availability": {
+        "introduced": "1939-09",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Wartime auxiliary issue with a limited service period.",
+        "retired": "1949-01-31"
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "WAAF WW2",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/womens-auxiliary-air-force-waaf-1939-1949/"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_waaf.geo.json",
+        "texture": "textures/models/armor/gb_waaf.png",
+        "blockbench": "art/blockbench/british/gb_waaf.bbmodel"
+      }
+    },
+    {
+      "id": "gb_wrns",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "WRNS officer’s jacket",
+      "availability": {
+        "introduced": "1939-09",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "SS Aguila WRNS",
+          "institution": "memorials.iwm.org.uk",
+          "url": "https://memorials.iwm.org.uk/memorial/63245"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_wrns.geo.json",
+        "texture": "textures/models/armor/gb_wrns.png",
+        "blockbench": "art/blockbench/british/gb_wrns.bbmodel"
+      }
+    },
+    {
+      "id": "gb_greatcoat",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Wool greatcoat",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Great coat",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-75071"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_greatcoat.geo.json",
+        "texture": "textures/models/armor/gb_greatcoat.png",
+        "blockbench": "art/blockbench/british/gb_greatcoat.bbmodel"
+      }
+    },
+    {
+      "id": "gb_navy_vest",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Naval flotation belt and vest",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Worn as clothing. No special survival effect."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Royal Naval Volunteer Reserve uniform: pattern 1921",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-72294"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_navy_vest.geo.json",
+        "texture": "textures/models/armor/gb_navy_vest.png",
+        "blockbench": "art/blockbench/british/gb_navy_vest.bbmodel"
+      }
+    },
+    {
+      "id": "gb_mae_west",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "RAF Mae West life preserver",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Worn as clothing. No special survival effect."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "RAF Stories – Introduction and Meet the RAF",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/documents/LargePrintGuides/Introduction%20and%20Meet%20the%20RAF.pdf#page=21"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_mae_west.geo.json",
+        "texture": "textures/models/armor/gb_mae_west.png",
+        "blockbench": "art/blockbench/british/gb_mae_west.bbmodel"
+      }
+    },
+    {
+      "id": "gb_chute",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Airborne harness and pack",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Worn as clothing. No special survival effect."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "equipment"
+      },
+      "references": [
+        {
+          "title": "Type X Mk 2 Parachute pack, 1944 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1983-06-37-3"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_chute.geo.json",
+        "texture": "textures/models/armor/gb_chute.png",
+        "blockbench": "art/blockbench/british/gb_chute.bbmodel"
+      }
+    },
+    {
+      "id": "gb_ca_battle",
+      "country": "canada",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Canadian Battledress",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Dominion of Canada, including Long Branch and Inglis production."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "AB8.1 Battle Dress Jacket",
+          "institution": "www.warmuseum.ca",
+          "url": "https://www.warmuseum.ca/wp-content/uploads/2023/08/AB8.1-Eng-BattleDressJacket.pdf#page=1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_ca_battle.geo.json",
+        "texture": "textures/models/armor/gb_ca_battle.png",
+        "blockbench": "art/blockbench/british/gb_ca_battle.bbmodel"
+      }
+    },
+    {
+      "id": "gb_au_jacket",
+      "country": "australia",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Australian Service Dress",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Australian Dominion patterns including Lithgow, Austen and Owen."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Service dress tunic : Sergeant H W Mills, Headquarters 9 Australian Division",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/collection/C1068572"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_au_jacket.geo.json",
+        "texture": "textures/models/armor/gb_au_jacket.png",
+        "blockbench": "art/blockbench/british/gb_au_jacket.bbmodel"
+      }
+    },
+    {
+      "id": "gb_nz_jacket",
+      "country": "new_zealand",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "New Zealand service tunic",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "New Zealand Dominion dress and shared issue."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Photograph Album: 28 Maori Battalion - WWII",
+          "institution": "nam.recollect.co.nz",
+          "url": "https://nam.recollect.co.nz/nodes/view/15112"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_nz_jacket.geo.json",
+        "texture": "textures/models/armor/gb_nz_jacket.png",
+        "blockbench": "art/blockbench/british/gb_nz_jacket.bbmodel"
+      }
+    },
+    {
+      "id": "gb_in_drill",
+      "country": "india",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "British Indian Army drill kurta",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar"
+        ],
+        "note": "British India to 14 August 1947, then independent India. Equipment only.",
+        "retired": "1947-08-14"
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "# Army and Empire",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/sites/default/files/learning-resource-files/2023-10/army-empire-gallery-trail_final.pdf#page=1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_in_drill.geo.json",
+        "texture": "textures/models/armor/gb_in_drill.png",
+        "blockbench": "art/blockbench/british/gb_in_drill.bbmodel"
+      }
+    },
+    {
+      "id": "gb_za_drill",
+      "country": "south_africa",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "South African desert jacket",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Dominion service clothing for southern and eastern Africa."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "World War Two: East African Campaign. South African Troops of the 1st South African Brigade in Bush Warfare uniform and polo helmets cheer the British Governor of Kenya, Sir Henry Moore, at the King's Parade at Gil Gil in Kenya, 1940.",
+          "institution": "www.nationalarchives.gov.za",
+          "url": "https://www.nationalarchives.gov.za/node/3799594"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_za_drill.geo.json",
+        "texture": "textures/models/armor/gb_za_drill.png",
+        "blockbench": "art/blockbench/british/gb_za_drill.bbmodel"
+      }
+    },
+    {
+      "id": "gb_wa_bush",
+      "country": "british_west_africa",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "West African bush shirt, Burma",
+      "availability": {
+        "introduced": "1944",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Regional colonial forces. This profile represents several territories."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 2,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Troops of the Royal West African Frontier Force in the Arakan, Burma, 1944",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/explore/royal-west-african-frontier-force-burma-1944"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_wa_bush.geo.json",
+        "texture": "textures/models/armor/gb_wa_bush.png",
+        "blockbench": "art/blockbench/british/gb_wa_bush.bbmodel"
+      }
+    },
+    {
+      "id": "gb_trousers",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Service trousers",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_trousers.geo.json",
+        "texture": "textures/models/armor/gb_trousers.png",
+        "blockbench": "art/blockbench/british/gb_trousers.bbmodel"
+      }
+    },
+    {
+      "id": "gb_battle_legs",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Battledress trousers",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battle dress blouse, universal pattern, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1982-06-41-3"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_battle_legs.geo.json",
+        "texture": "textures/models/armor/gb_battle_legs.png",
+        "blockbench": "art/blockbench/british/gb_battle_legs.bbmodel"
+      }
+    },
+    {
+      "id": "gb_shorts",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Khaki Drill shorts and hose",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "World War Two: East African Campaign. South African Troops of the 1st South African Brigade in Bush Warfare uniform and polo helmets cheer the British Governor of Kenya, Sir Henry Moore, at the King's Parade at Gil Gil in Kenya, 1940.",
+          "institution": "www.nationalarchives.gov.za",
+          "url": "https://www.nationalarchives.gov.za/node/3799594"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_shorts.geo.json",
+        "texture": "textures/models/armor/gb_shorts.png",
+        "blockbench": "art/blockbench/british/gb_shorts.bbmodel"
+      }
+    },
+    {
+      "id": "gb_navy_legs",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Naval bell-bottoms",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Royal Naval Volunteer Reserve uniform: pattern 1921",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-72294"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_navy_legs.geo.json",
+        "texture": "textures/models/armor/gb_navy_legs.png",
+        "blockbench": "art/blockbench/british/gb_navy_legs.bbmodel"
+      }
+    },
+    {
+      "id": "gb_crew_legs",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Crew trousers",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_crew_legs.geo.json",
+        "texture": "textures/models/armor/gb_crew_legs.png",
+        "blockbench": "art/blockbench/british/gb_crew_legs.bbmodel"
+      }
+    },
+    {
+      "id": "gb_raf_legs",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "RAF trousers",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "RAF Stories – Introduction and Meet the RAF",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/documents/LargePrintGuides/Introduction%20and%20Meet%20the%20RAF.pdf#page=21"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_raf_legs.geo.json",
+        "texture": "textures/models/armor/gb_raf_legs.png",
+        "blockbench": "art/blockbench/british/gb_raf_legs.bbmodel"
+      }
+    },
+    {
+      "id": "gb_ats_skirt",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "ATS service skirt",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Wartime auxiliary issue with a limited service period.",
+        "retired": "1949-01-31"
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Auxiliary Territorial Service",
+          "institution": "www.nam.ac.uk",
+          "url": "https://www.nam.ac.uk/explore/auxiliary-territorial-service"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_ats_skirt.geo.json",
+        "texture": "textures/models/armor/gb_ats_skirt.png",
+        "blockbench": "art/blockbench/british/gb_ats_skirt.bbmodel"
+      }
+    },
+    {
+      "id": "gb_waaf_skirt",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "WAAF skirt",
+      "availability": {
+        "introduced": "1939-09",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Wartime auxiliary issue with a limited service period.",
+        "retired": "1949-01-31"
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "WAAFs",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2020-09/OPS_BLOCK_Largeprint.pdf#page=7"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_waaf_skirt.geo.json",
+        "texture": "textures/models/armor/gb_waaf_skirt.png",
+        "blockbench": "art/blockbench/british/gb_waaf_skirt.bbmodel"
+      }
+    },
+    {
+      "id": "gb_wrns_skirt",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "WRNS skirt",
+      "availability": {
+        "introduced": "1939-09",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "SS Aguila WRNS",
+          "institution": "memorials.iwm.org.uk",
+          "url": "https://memorials.iwm.org.uk/memorial/63245"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_wrns_skirt.geo.json",
+        "texture": "textures/models/armor/gb_wrns_skirt.png",
+        "blockbench": "art/blockbench/british/gb_wrns_skirt.bbmodel"
+      }
+    },
+    {
+      "id": "gb_boots",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Ammunition boots and puttees",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Battledress blouse, Staff Sergeant, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-33-24"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_boots.geo.json",
+        "texture": "textures/models/armor/gb_boots.png",
+        "blockbench": "art/blockbench/british/gb_boots.bbmodel"
+      }
+    },
+    {
+      "id": "gb_gaiters",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Ankle boots and web anklets",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Pack, large, officers' and other ranks', universal pattern, 1937-1946",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1978-07-92-6"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_gaiters.geo.json",
+        "texture": "textures/models/armor/gb_gaiters.png",
+        "blockbench": "art/blockbench/british/gb_gaiters.bbmodel"
+      }
+    },
+    {
+      "id": "gb_flying_boots",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Flying boots",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "RAF Stories – Introduction and Meet the RAF",
+          "institution": "www.rafmuseum.org.uk",
+          "url": "https://www.rafmuseum.org.uk/documents/LargePrintGuides/Introduction%20and%20Meet%20the%20RAF.pdf#page=21"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_flying_boots.geo.json",
+        "texture": "textures/models/armor/gb_flying_boots.png",
+        "blockbench": "art/blockbench/british/gb_flying_boots.bbmodel"
+      }
+    },
+    {
+      "id": "gb_shoes",
+      "country": "united_kingdom",
+      "category": "uniform",
+      "behavior": "clothing",
+      "historical_name": "Service shoes",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British service dress. Insignia confer no authority."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 1,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "uniforms"
+      },
+      "references": [
+        {
+          "title": "Royal Naval Volunteer Reserve uniform: pattern 1921",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-72294"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/armor/gb_shoes.geo.json",
+        "texture": "textures/models/armor/gb_shoes.png",
+        "blockbench": "art/blockbench/british/gb_shoes.bbmodel"
+      }
+    }
+  ]
+}

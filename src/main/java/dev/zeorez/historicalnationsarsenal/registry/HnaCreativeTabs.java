@@ -1,5 +1,6 @@
 package dev.zeorez.historicalnationsarsenal.registry;
 
+import dev.zeorez.historicalnationsarsenal.country.Commonwealth;
 import dev.zeorez.historicalnationsarsenal.HistoricalNationsArsenal;
 import dev.zeorez.historicalnationsarsenal.content.ContentCategory;
 import dev.zeorez.historicalnationsarsenal.content.ContentDefinition;
@@ -30,7 +31,7 @@ public final class HnaCreativeTabs {
             if (group == ContentCategory.CreativeGroup.NONE || group == ContentCategory.CreativeGroup.VEHICLES) continue;
             List<String> ids = new ArrayList<>();
             for (ContentDefinition d : ContentRegistry.catalog().sorted())
-                if (!d.country().equals("soviet_union") && d.category().group() == group && !d.retired() && HnaItems.all().containsKey(d.id())) ids.add(d.id());
+                if (!Commonwealth.strict(d.country()) && d.category().group() == group && !d.retired() && HnaItems.all().containsKey(d.id())) ids.add(d.id());
             if (ids.isEmpty()) continue;
             String name = group.name().toLowerCase(Locale.ROOT);
             TABS.register(name, () -> CreativeModeTab.builder()
@@ -64,6 +65,19 @@ public final class HnaCreativeTabs {
         sovietNaval("civilian", "su_krim_kit");
         sovietNaval("fishing", "su_trawler_rt_kit");
         sovietNaval("experimental", "su_sovetsky_soyuz_kit");
+        for (String tab : List.of("weapons", "uniforms", "equipment", "civilian", "commonwealth")) {
+            var ids = ContentRegistry.catalog().sorted().stream()
+                    .filter(d -> Commonwealth.PROFILES.contains(d.country()) && !d.retired()
+                            && tab.equals(d.gameplay().getString("british_tab", "")) && HnaItems.all().containsKey(d.id()))
+                    .map(ContentDefinition::id).toList();
+            if (ids.isEmpty()) continue;
+            TABS.register("gb_" + tab, () -> CreativeModeTab.builder()
+                    .title(Component.translatable("itemGroup." + HistoricalNationsArsenal.MODID + ".gb_" + tab))
+                    .icon(() -> new ItemStack(HnaItems.all().get(ids.get(0)).get()))
+                    .displayItems((params, out) -> ids.forEach(id -> out.accept(HnaItems.all().get(id).get())))
+                    .build());
+        }
+        for (String tab : dev.zeorez.historicalnationsarsenal.content.GameplayRules.BRITISH_VEHICLE_TABS) britishVehicles(tab);
         TABS.register(modBus);
     }
 
@@ -111,13 +125,28 @@ public final class HnaCreativeTabs {
         TABS.register(name, () -> CreativeModeTab.builder()
                 .title(Component.translatable("itemGroup." + HistoricalNationsArsenal.MODID + "." + name))
                 .icon(() -> new ItemStack(HnaItems.all().get(icon).get()))
-                .displayItems((params, out) -> ids.forEach(d -> {
-                    out.accept(HnaItems.all().get(d.id()).get());
-                    var mts = net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(
-                            new net.minecraft.resources.ResourceLocation("mts", d.gameplay().getString("mts_item", "")));
-                    if (mts != null && mts != net.minecraft.world.item.Items.AIR) out.accept(mts);
-                }))
+                .displayItems((params, out) -> ids.forEach(d -> accept(out, d)))
                 .build());
+    }
+
+    /** British and Commonwealth ground vehicles (0.13.0): each kit followed by its finished vehicle when the hna_gb pack is installed. */
+    private static void britishVehicles(String tab) {
+        var ids = ContentRegistry.catalog().sorted().stream()
+                .filter(d -> Commonwealth.PROFILES.contains(d.country()) && !d.retired() && tab.equals(d.gameplay().getString("british_tab", ""))
+                        && HnaItems.all().containsKey(d.id())).toList();
+        if (ids.isEmpty()) return;
+        TABS.register("gb_" + tab, () -> CreativeModeTab.builder()
+                .title(Component.translatable("itemGroup." + HistoricalNationsArsenal.MODID + ".gb_" + tab))
+                .icon(() -> new ItemStack(HnaItems.all().get(ids.get(0).id()).get()))
+                .displayItems((params, out) -> ids.forEach(d -> accept(out, d)))
+                .build());
+    }
+
+    private static void accept(CreativeModeTab.Output out, ContentDefinition d) {
+        out.accept(HnaItems.all().get(d.id()).get());
+        var mts = net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(
+                new net.minecraft.resources.ResourceLocation("mts", d.gameplay().getString("mts_item", "")));
+        if (mts != null && mts != net.minecraft.world.item.Items.AIR) out.accept(mts);
     }
 
     private static void soviet(String name, String icon, ContentCategory... categories) {

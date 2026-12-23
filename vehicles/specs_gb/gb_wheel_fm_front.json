@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_fm_front",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   0.764,
+   0.16,
+   0.382
+  ]
+ }
+}

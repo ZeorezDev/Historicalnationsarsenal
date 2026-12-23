@@ -1,5 +1,6 @@
 package dev.zeorez.historicalnationsarsenal.technology;
 
+import dev.zeorez.historicalnationsarsenal.country.Commonwealth;
 import dev.zeorez.historicalnationsarsenal.compat.hnc.HncBridge;
 import dev.zeorez.historicalnationsarsenal.config.HnaConfig;
 import dev.zeorez.historicalnationsarsenal.content.*;
@@ -27,7 +28,8 @@ public final class Technology {
             if (!origin.isEmpty() && origin.equals(profile)) return Access.DOMESTIC;
             return license ? Access.LICENSED : Access.UNLICENSED;
         }
-        if (d.country().equals(profile)) return Access.DOMESTIC;
+        if (d.country().equals(profile) || Commonwealth.shared(d, profile)
+                && d.gameplay().getBoolean("shared_production", false)) return Access.DOMESTIC;
         return license ? Access.LICENSED : Access.UNLICENSED;
     }
 

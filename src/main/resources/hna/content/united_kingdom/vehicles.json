@@ -1,0 +1,5555 @@
+{
+ "items": [
+  {
+   "id": "gb_austin_seven",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin 7 Ruby",
+   "availability": {
+    "introduced": "1934",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "The Seven dates from 1922; the Ruby body was built from 1934 to 1939."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_seven",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.23,
+    "width_m": 1.35,
+    "height_m": 1.56,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Austin 7",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_7",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_seven.json",
+    "texture": "textures/item/gb_austin_seven.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_seven.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_8",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin 8 AR",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Introduced in February 1939."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_8",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.83,
+    "width_m": 1.47,
+    "height_m": 1.59,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Austin 8",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_8",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_8.json",
+    "texture": "textures/item/gb_austin_8.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_8.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_10",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin 10",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The Ten line ran from 1932; the modelled Cambridge body belongs to the later series."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_10",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.08,
+    "width_m": 1.52,
+    "height_m": 1.62,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Austin 10",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_10",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_10.json",
+    "texture": "textures/item/gb_austin_10.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_10.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_12",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin 12 HS1",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Launched in August 1939."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_12",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.39,
+    "width_m": 1.7,
+    "height_m": 1.67,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Austin 12 (1939)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_12_(1939)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_12.json",
+    "texture": "textures/item/gb_austin_12.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_12.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_a40",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin A40 Devon GS2",
+   "availability": {
+    "introduced": "1947",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Previewed in October 1947; production continued to 1952."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_a40",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.94,
+    "width_m": 1.61,
+    "height_m": 1.62,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Austin A40 Devon",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_A40_Devon",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_a40.json",
+    "texture": "textures/item/gb_austin_a40.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_a40.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_morris_8",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Morris Eight Series E",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The Eight began in 1935; the Series E body was announced in 1938."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_morris_8",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.78,
+    "width_m": 1.44,
+    "height_m": 1.57,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Morris Eight",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Morris_Eight",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_morris_8.json",
+    "texture": "textures/item/gb_morris_8.png",
+    "blockbench": "art/blockbench/vehicles/gb_morris_8.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_morris_10",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Morris Ten Series M",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The Series M body followed earlier Ten models from 1933 on."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_morris_10",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.07,
+    "width_m": 1.55,
+    "height_m": 1.59,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Morris Ten",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Morris_Ten",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_morris_10.json",
+    "texture": "textures/item/gb_morris_10.png",
+    "blockbench": "art/blockbench/vehicles/gb_morris_10.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_morris_minor",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Morris Minor Series MM",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Shown at Earls Court in October 1948; the MM series ran to 1953."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_morris_minor",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.81,
+    "width_m": 1.62,
+    "height_m": 1.51,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Morris Minor",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Morris_Minor",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_morris_minor.json",
+    "texture": "textures/item/gb_morris_minor.png",
+    "blockbench": "art/blockbench/vehicles/gb_morris_minor.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_ford_y",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Ford Model Y",
+   "availability": {
+    "introduced": "1932",
+    "periods": [
+     "prewar"
+    ],
+    "note": "In production from 1932 to 1937, so it is a late pre-war survivor in this period."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_ford_y",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.7,
+    "width_m": 1.43,
+    "height_m": 1.59,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Ford Model Y",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Ford_Model_Y",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_ford_y.json",
+    "texture": "textures/item/gb_ford_y.png",
+    "blockbench": "art/blockbench/vehicles/gb_ford_y.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_ford_prefect",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Ford Prefect E93A",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Introduced in 1938 and built again after the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_ford_prefect",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.0,
+    "width_m": 1.49,
+    "height_m": 1.6,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Ford Prefect (car)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Ford_Prefect_(car)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_ford_prefect.json",
+    "texture": "textures/item/gb_ford_prefect.png",
+    "blockbench": "art/blockbench/vehicles/gb_ford_prefect.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_ford_anglia",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Ford Anglia E04A",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The E04A was launched in late 1939."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_ford_anglia",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.92,
+    "width_m": 1.48,
+    "height_m": 1.59,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Ford Anglia",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Ford_Anglia",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_ford_anglia.json",
+    "texture": "textures/item/gb_ford_anglia.png",
+    "blockbench": "art/blockbench/vehicles/gb_ford_anglia.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_hillman_minx",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Hillman Minx Phase I",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The Minx name dates from 1931; this is the 1939 body."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_hillman_minx",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.01,
+    "width_m": 1.58,
+    "height_m": 1.59,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Hillman Minx",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Hillman_Minx",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_hillman_minx.json",
+    "texture": "textures/item/gb_hillman_minx.png",
+    "blockbench": "art/blockbench/vehicles/gb_hillman_minx.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_standard_8",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Standard 8 hp",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Sold as the Flying Eight before the war and as the 8 hp from 1945."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_standard_8",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.58,
+    "width_m": 1.47,
+    "height_m": 1.51,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Standard Eight",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Standard_Eight",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_standard_8.json",
+    "texture": "textures/item/gb_standard_8.png",
+    "blockbench": "art/blockbench/vehicles/gb_standard_8.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_standard_vanguard",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Standard Vanguard Phase I",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Announced in July 1947, delivered from 1948."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_standard_vanguard",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.28,
+    "width_m": 1.92,
+    "height_m": 1.62,
+    "seats": 5,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Standard Vanguard",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Standard_Vanguard",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_standard_vanguard.json",
+    "texture": "textures/item/gb_standard_vanguard.png",
+    "blockbench": "art/blockbench/vehicles/gb_standard_vanguard.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_rover_10",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Rover 10 P2",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The Ten was built from 1927 to 1947; the model shows the late P2 body."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_rover_10",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.29,
+    "width_m": 1.64,
+    "height_m": 1.59,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Rover 10",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Rover_10",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_rover_10.json",
+    "texture": "textures/item/gb_rover_10.png",
+    "blockbench": "art/blockbench/vehicles/gb_rover_10.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_rover_p3",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Rover Seventy-Five P3",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Announced in February 1948 and built until the summer of 1949."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_rover_p3",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.42,
+    "width_m": 1.74,
+    "height_m": 1.6,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Rover P3",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Rover_P3",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_rover_p3.json",
+    "texture": "textures/item/gb_rover_p3.png",
+    "blockbench": "art/blockbench/vehicles/gb_rover_p3.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_vauxhall_10",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Vauxhall 10-4 H-type",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Launched at the October 1937 London Motor Show."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_vauxhall_10",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.0,
+    "width_m": 1.59,
+    "height_m": 1.59,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Vauxhall 10-4",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Vauxhall_10-4",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_vauxhall_10.json",
+    "texture": "textures/item/gb_vauxhall_10.png",
+    "blockbench": "art/blockbench/vehicles/gb_vauxhall_10.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_rolls_phantom_iii",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Rolls-Royce Phantom III",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Every body was made to order by a coachbuilder, so the model shows one representative limousine."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_rolls_phantom_iii",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 5.5,
+    "width_m": 1.95,
+    "height_m": 1.82,
+    "seats": 6,
+    "role": "state"
+   },
+   "references": [
+    {
+     "title": "Rolls-Royce Phantom III",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Phantom_III",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_rolls_phantom_iii.json",
+    "texture": "textures/item/gb_rolls_phantom_iii.png",
+    "blockbench": "art/blockbench/vehicles/gb_rolls_phantom_iii.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bentley_mk6",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Bentley Mark VI Standard Steel",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Announced in May 1946; production continued to 1952."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bentley_mk6",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.93,
+    "width_m": 1.84,
+    "height_m": 1.63,
+    "seats": 4,
+    "role": "car"
+   },
+   "references": [
+    {
+     "title": "Bentley Mark VI",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bentley_Mark_VI",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bentley_mk6.json",
+    "texture": "textures/item/gb_bentley_mk6.png",
+    "blockbench": "art/blockbench/vehicles/gb_bentley_mk6.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_fx3",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin FX3",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Built by Carbodies on an Austin chassis from 1948 to 1958."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_fx3",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 4.46,
+    "width_m": 1.8,
+    "height_m": 1.85,
+    "seats": 6,
+    "role": "taxi"
+   },
+   "references": [
+    {
+     "title": "Austin FX3",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_FX3",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_fx3.json",
+    "texture": "textures/item/gb_austin_fx3.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_fx3.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_land_rover_s1",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Land Rover Series I (1.6)",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Launched in April 1948."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_land_rover_s1",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.45,
+    "width_m": 1.81,
+    "height_m": 1.88,
+    "seats": 4,
+    "role": "farm"
+   },
+   "references": [
+    {
+     "title": "Land Rover series",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Land_Rover_series",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_land_rover_s1.json",
+    "texture": "textures/item/gb_land_rover_s1.png",
+    "blockbench": "art/blockbench/vehicles/gb_land_rover_s1.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_land_rover_s1_tilt",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Land Rover Series I (1.6, full tilt)",
+   "availability": {
+    "introduced": "1948",
+    "periods": [
+     "postwar"
+    ],
+    "note": "Same vehicle as the open Series I, supplied with a full-length canvas tilt."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_land_rover_s1_tilt",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_cars",
+    "length_m": 3.48,
+    "width_m": 1.81,
+    "height_m": 1.9,
+    "seats": 4,
+    "role": "farm"
+   },
+   "references": [
+    {
+     "title": "Land Rover series",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Land_Rover_series",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_land_rover_s1_tilt.json",
+    "texture": "textures/item/gb_land_rover_s1_tilt.png",
+    "blockbench": "art/blockbench/vehicles/gb_land_rover_s1_tilt.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_morris_z_van",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Morris Z-type 5-cwt van (GPO)",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Supplied to the General Post Office from 1940 to 1953; the museum link is the institution, not a page on this van."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_morris_z_van",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_emergency",
+    "length_m": 3.71,
+    "width_m": 1.51,
+    "height_m": 1.82,
+    "seats": 2,
+    "role": "post"
+   },
+   "references": [
+    {
+     "title": "Morris Z-type 5-cwt van (GPO)",
+     "institution": "The Postal Museum",
+     "url": "https://www.postalmuseum.org/",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_morris_z_van.json",
+    "texture": "textures/item/gb_morris_z_van.png",
+    "blockbench": "art/blockbench/vehicles/gb_morris_z_van.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_wolseley_1885_police",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Wolseley 18/85",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Built from 1938 to 1948; police use before and after the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_wolseley_1885_police",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_emergency",
+    "length_m": 4.42,
+    "width_m": 1.72,
+    "height_m": 1.8,
+    "seats": 4,
+    "role": "police"
+   },
+   "references": [
+    {
+     "title": "Wolseley 18/85",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Wolseley_18%2F85",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_wolseley_1885_police.json",
+    "texture": "textures/item/gb_wolseley_1885_police.png",
+    "blockbench": "art/blockbench/vehicles/gb_wolseley_1885_police.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_10_ambulance",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin light civil ambulance",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A representative coachbuilt body. Local authorities ordered many different ones."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_10_ambulance",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_emergency",
+    "length_m": 4.66,
+    "width_m": 1.86,
+    "height_m": 2.25,
+    "seats": 4,
+    "role": "ambulance"
+   },
+   "references": [
+    {
+     "title": "Austin 12 (1939)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_12_(1939)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_10_ambulance.json",
+    "texture": "textures/item/gb_austin_10_ambulance.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_10_ambulance.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_8_military",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin 8 AP (military tourer)",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Ordered for the services from 1939."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_8_military",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 3.86,
+    "width_m": 1.42,
+    "height_m": 1.52,
+    "seats": 4,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "Austin 8",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_8",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_8_military.json",
+    "texture": "textures/item/gb_austin_8_military.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_8_military.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_tilly_austin",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Car, Light Utility 4x2, Austin G/YG",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "One of four makes built to the same wartime light utility requirement."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_tilly_austin",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 4.1,
+    "width_m": 1.6,
+    "height_m": 1.98,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Tilly (vehicle)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Tilly_(vehicle)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_tilly_austin.json",
+    "texture": "textures/item/gb_tilly_austin.png",
+    "blockbench": "art/blockbench/vehicles/gb_tilly_austin.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_tilly_hillman",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Car, Light Utility 4x2, Hillman",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "One of four makes built to the same wartime light utility requirement."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_tilly_hillman",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 3.98,
+    "width_m": 1.58,
+    "height_m": 1.95,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Tilly (vehicle)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Tilly_(vehicle)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_tilly_hillman.json",
+    "texture": "textures/item/gb_tilly_hillman.png",
+    "blockbench": "art/blockbench/vehicles/gb_tilly_hillman.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_tilly_morris",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Car, Light Utility 4x2, Morris M",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "One of four makes built to the same wartime light utility requirement."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_tilly_morris",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 4.12,
+    "width_m": 1.6,
+    "height_m": 1.98,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Tilly (vehicle)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Tilly_(vehicle)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_tilly_morris.json",
+    "texture": "textures/item/gb_tilly_morris.png",
+    "blockbench": "art/blockbench/vehicles/gb_tilly_morris.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_tilly_standard",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Car, Light Utility 4x2, Standard UV",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "One of four makes built to the same wartime light utility requirement."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_tilly_standard",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 4.28,
+    "width_m": 1.63,
+    "height_m": 1.95,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Tilly (vehicle)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Tilly_(vehicle)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_tilly_standard.json",
+    "texture": "textures/item/gb_tilly_standard.png",
+    "blockbench": "art/blockbench/vehicles/gb_tilly_standard.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_humber_fwd",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Car, 4x4, Heavy Utility, Humber FWD",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Built from 1941 to 1945."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_humber_fwd",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 4.37,
+    "width_m": 1.94,
+    "height_m": 1.96,
+    "seats": 5,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "Humber FWD",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Humber_FWD",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_humber_fwd.json",
+    "texture": "textures/item/gb_humber_fwd.png",
+    "blockbench": "art/blockbench/vehicles/gb_humber_fwd.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_humber_snipe_staff",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Humber Super Snipe (WD saloon)",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The Super Snipe appeared in 1938; the modelled car is in wartime finish."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_humber_snipe_staff",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 4.53,
+    "width_m": 1.8,
+    "height_m": 1.7,
+    "seats": 4,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "Humber Super Snipe",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Humber_Super_Snipe",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_humber_snipe_staff.json",
+    "texture": "textures/item/gb_humber_snipe_staff.png",
+    "blockbench": "art/blockbench/vehicles/gb_humber_snipe_staff.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_ford_woa2",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Car, 4x2, Heavy Utility, Ford WOA2",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The linked article covers the Ford V8 Pilot of the same family; the date is approximate."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_ford_woa2",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 4.47,
+    "width_m": 1.94,
+    "height_m": 1.8,
+    "seats": 5,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "Ford Pilot",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Ford_Pilot",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_ford_woa2.json",
+    "texture": "textures/item/gb_ford_woa2.png",
+    "blockbench": "art/blockbench/vehicles/gb_ford_woa2.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_willys_mb",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Car, 5-cwt, 4x4, Willys MB",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Built in the United States. British factories need a licence to make it."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_willys_mb",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 3.53,
+    "width_m": 1.73,
+    "height_m": 1.45,
+    "seats": 4,
+    "role": "recon",
+    "imported": true,
+    "origin_country": "united_states"
+   },
+   "references": [
+    {
+     "title": "Willys MB",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Willys_MB",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_willys_mb.json",
+    "texture": "textures/item/gb_willys_mb.png",
+    "blockbench": "art/blockbench/vehicles/gb_willys_mb.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_dodge_wc51",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 15-cwt, 4x4, Dodge WC-51",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Built in the United States. British factories need a licence to make it."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_dodge_wc51",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_utility",
+    "length_m": 4.39,
+    "width_m": 2.21,
+    "height_m": 2.07,
+    "seats": 6,
+    "role": "supply",
+    "imported": true,
+    "origin_country": "united_states"
+   },
+   "references": [
+    {
+     "title": "Dodge WC series",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Dodge_WC_series",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_dodge_wc51.json",
+    "texture": "textures/item/gb_dodge_wc51.png",
+    "blockbench": "art/blockbench/vehicles/gb_dodge_wc51.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_dodge_wc54",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Ambulance, 4x4, Dodge WC-54",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Built in the United States from 1942 to 1945."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_dodge_wc54",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_emergency",
+    "length_m": 5.14,
+    "width_m": 2.09,
+    "height_m": 2.28,
+    "seats": 4,
+    "role": "ambulance",
+    "imported": true,
+    "origin_country": "united_states"
+   },
+   "references": [
+    {
+     "title": "Dodge WC54",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Dodge_WC54",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_dodge_wc54.json",
+    "texture": "textures/item/gb_dodge_wc54.png",
+    "blockbench": "art/blockbench/vehicles/gb_dodge_wc54.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_mw",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 15-cwt, 4x2, GS, Bedford MWD",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "In service from the outbreak of war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_mw",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 4.48,
+    "width_m": 2.26,
+    "height_m": 2.28,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Bedford MW",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_MW",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_mw.json",
+    "texture": "textures/item/gb_bedford_mw.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_mw.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_oy",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x2, GS, Bedford OYD",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Introduced in 1939."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_oy",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.33,
+    "width_m": 2.45,
+    "height_m": 3.05,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Bedford OY",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_OY",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_oy.json",
+    "texture": "textures/item/gb_bedford_oy.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_oy.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_ox",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 30-cwt, 4x2, GS, Bedford OXD",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Built alongside the OY from 1939."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_ox",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 5.21,
+    "width_m": 2.45,
+    "height_m": 2.75,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Bedford OY",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_OY",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_ox.json",
+    "texture": "textures/item/gb_bedford_ox.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_ox.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_ql",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x4, GS, Bedford QLD",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "In production from 1941."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_ql",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.12,
+    "width_m": 2.65,
+    "height_m": 3.0,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Bedford QL",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_QL",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_ql.json",
+    "texture": "textures/item/gb_bedford_ql.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_ql.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_ql_ambulance",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Ambulance body on Bedford QL",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "A representative body. The date is an estimate based on QL production."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_ql_ambulance",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_emergency",
+    "length_m": 6.28,
+    "width_m": 2.65,
+    "height_m": 3.03,
+    "seats": 4,
+    "role": "ambulance"
+   },
+   "references": [
+    {
+     "title": "Bedford QL",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_QL",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_ql_ambulance.json",
+    "texture": "textures/item/gb_bedford_ql_ambulance.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_ql_ambulance.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_k2",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin K30/K2 mobile canteen",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The body represents the many canteens run by NAAFI and voluntary services."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_k2",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trucks",
+    "length_m": 5.67,
+    "width_m": 3.19,
+    "height_m": 2.78,
+    "seats": 2,
+    "role": "canteen"
+   },
+   "references": [
+    {
+     "title": "Austin K2/Y",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_K2%2FY",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_k2.json",
+    "texture": "textures/item/gb_austin_k2.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_k2.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_k2y",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Ambulance, heavy, 4x2, Austin K2/Y",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Used by all the Commonwealth services."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_k2y",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_emergency",
+    "length_m": 5.77,
+    "width_m": 2.42,
+    "height_m": 2.87,
+    "seats": 4,
+    "role": "ambulance"
+   },
+   "references": [
+    {
+     "title": "Austin K2/Y",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_K2%2FY",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_k2y.json",
+    "texture": "textures/item/gb_austin_k2y.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_k2y.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_k3",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x2, GS, Austin K3",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "About seventeen thousand were built between 1939 and 1945."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_k3",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.57,
+    "width_m": 2.45,
+    "height_m": 3.02,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Lorry, 3-ton, 4x2, GS, Austin K3",
+     "institution": "Danish Army Vehicles",
+     "url": "https://www.armyvehicles.dk/austink3.htm",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_k3.json",
+    "texture": "textures/item/gb_austin_k3.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_k3.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_k5",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x4, GS, Austin K5",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Also used as a six-pounder portee."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_k5",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.13,
+    "width_m": 2.6,
+    "height_m": 3.02,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Austin K5",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Austin_K5",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_k5.json",
+    "texture": "textures/item/gb_austin_k5.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_k5.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_morris_cs8",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 15-cwt, 4x2, GS, Morris CS8",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "The type appeared in 1934 and was replaced by the C4."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_morris_cs8",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 4.41,
+    "width_m": 2.21,
+    "height_m": 2.1,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Morris CS8",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Morris_CS8",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_morris_cs8.json",
+    "texture": "textures/item/gb_morris_cs8.png",
+    "blockbench": "art/blockbench/vehicles/gb_morris_cs8.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_morris_c4",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 15-cwt, 4x2, GS, Morris C4",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Took over from the CS8 in 1942."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_morris_c4",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 4.65,
+    "width_m": 2.26,
+    "height_m": 2.18,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Truck, 15-cwt, 4x2, GS, Morris C4",
+     "institution": "Danish Army Vehicles",
+     "url": "https://www.armyvehicles.dk/morriscomc4.htm",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_morris_c4.json",
+    "texture": "textures/item/gb_morris_c4.png",
+    "blockbench": "art/blockbench/vehicles/gb_morris_c4.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_morris_c8",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Tractor, 4x4, Field Artillery, Morris C8",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "In service from 1939. The sloped body was not armoured."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_morris_c8",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 4.57,
+    "width_m": 2.37,
+    "height_m": 2.26,
+    "seats": 5,
+    "role": "towing"
+   },
+   "references": [
+    {
+     "title": "Morris C8",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Morris_C8",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_morris_c8.json",
+    "texture": "textures/item/gb_morris_c8.png",
+    "blockbench": "art/blockbench/vehicles/gb_morris_c8.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_fordson_wot2",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 15-cwt, 4x2, GS, Fordson WOT2",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Built from 1939 to 1945."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_fordson_wot2",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 4.61,
+    "width_m": 2.28,
+    "height_m": 2.28,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Fordson WOT",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Fordson_WOT",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_fordson_wot2.json",
+    "texture": "textures/item/gb_fordson_wot2.png",
+    "blockbench": "art/blockbench/vehicles/gb_fordson_wot2.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_fordson_wot6",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x4, GS, Fordson WOT6",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Produced from 1942."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_fordson_wot6",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.2,
+    "width_m": 2.67,
+    "height_m": 3.15,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Fordson WOT",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Fordson_WOT",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_fordson_wot6.json",
+    "texture": "textures/item/gb_fordson_wot6.png",
+    "blockbench": "art/blockbench/vehicles/gb_fordson_wot6.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_fordson_wot8",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 30-cwt, 4x4, GS, Fordson WOT8",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Production years are approximate."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_fordson_wot8",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 5.23,
+    "width_m": 2.67,
+    "height_m": 2.85,
+    "seats": 6,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Fordson WOT",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Fordson_WOT",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_fordson_wot8.json",
+    "texture": "textures/item/gb_fordson_wot8.png",
+    "blockbench": "art/blockbench/vehicles/gb_fordson_wot8.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_leyland_retriever",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 6x4, GS, Leyland Retriever",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Built for the army from 1939 to 1945. Montgomery's caravan used this chassis."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_leyland_retriever",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 7.12,
+    "width_m": 2.42,
+    "height_m": 3.12,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Leyland Retriever",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Leyland_Retriever",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_leyland_retriever.json",
+    "texture": "textures/item/gb_leyland_retriever.png",
+    "blockbench": "art/blockbench/vehicles/gb_leyland_retriever.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_retriever_workshop",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 6x4, Machinery, Leyland Retriever",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Iron sheets and ingots in its locker are used up to repair damaged vehicles parked beside it."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_retriever_workshop",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_emergency",
+    "length_m": 7.12,
+    "width_m": 2.42,
+    "height_m": 3.15,
+    "seats": 2,
+    "role": "workshop"
+   },
+   "references": [
+    {
+     "title": "Leyland Retriever",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Leyland_Retriever",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_retriever_workshop.json",
+    "texture": "textures/item/gb_retriever_workshop.png",
+    "blockbench": "art/blockbench/vehicles/gb_retriever_workshop.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_leyland_hippo",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 10-ton, 6x4, GS, Leyland Hippo Mk II",
+   "availability": {
+    "introduced": "1944",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The Hippo name goes back to 1929; the wartime Mk II arrived late in the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_leyland_hippo",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 8.45,
+    "width_m": 2.69,
+    "height_m": 3.33,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Leyland Hippo",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Leyland_Hippo",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_leyland_hippo.json",
+    "texture": "textures/item/gb_leyland_hippo.png",
+    "blockbench": "art/blockbench/vehicles/gb_leyland_hippo.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_aec_matador",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Tractor, 4x4, Medium Artillery, AEC Matador 0853",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Built for British and Commonwealth forces during the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_aec_matador",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.46,
+    "width_m": 2.69,
+    "height_m": 3.1,
+    "seats": 8,
+    "role": "towing"
+   },
+   "references": [
+    {
+     "title": "AEC Matador",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/AEC_Matador",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_aec_matador.json",
+    "texture": "textures/item/gb_aec_matador.png",
+    "blockbench": "art/blockbench/vehicles/gb_aec_matador.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_aec_marshal",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 6x4, GS, AEC Marshal 644",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Dates of service are approximate."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_aec_marshal",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 7.05,
+    "width_m": 2.65,
+    "height_m": 3.05,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Lorry, 3-ton, 6x4, GS, AEC Marshal 644",
+     "institution": "Trucksplanet",
+     "url": "https://www.trucksplanet.com/catalog/model.php?id=472",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_aec_marshal.json",
+    "texture": "textures/item/gb_aec_marshal.png",
+    "blockbench": "art/blockbench/vehicles/gb_aec_marshal.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_scammell_r100",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Tractor, 6x4, Heavy Artillery, Scammell R100",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Introduced around 1935-1936."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_scammell_r100",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.44,
+    "width_m": 2.55,
+    "height_m": 2.97,
+    "seats": 8,
+    "role": "towing"
+   },
+   "references": [
+    {
+     "title": "Scammell Pioneer",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Scammell_Pioneer",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_scammell_r100.json",
+    "texture": "textures/item/gb_scammell_r100.png",
+    "blockbench": "art/blockbench/vehicles/gb_scammell_r100.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_scammell_pioneer",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Tractor, 6x4, Heavy Breakdown, Scammell SV/2S",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The definitive British recovery vehicle of the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_scammell_pioneer",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_emergency",
+    "length_m": 6.92,
+    "width_m": 2.55,
+    "height_m": 3.11,
+    "seats": 2,
+    "role": "recovery"
+   },
+   "references": [
+    {
+     "title": "Scammell Pioneer",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Scammell_Pioneer",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_scammell_pioneer.json",
+    "texture": "textures/item/gb_scammell_pioneer.png",
+    "blockbench": "art/blockbench/vehicles/gb_scammell_pioneer.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_albion_by5",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 6x4, GS, Albion BY5",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The BY series began in 1937; the BY5 dates from May 1941."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_albion_by5",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.9,
+    "width_m": 2.62,
+    "height_m": 3.15,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Lorry, 3-ton, 6x4, GS, Albion BY5",
+     "institution": "Danish Army Vehicles",
+     "url": "https://www.armyvehicles.dk/albionby5.htm",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_albion_by5.json",
+    "texture": "textures/item/gb_albion_by5.png",
+    "blockbench": "art/blockbench/vehicles/gb_albion_by5.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_crossley_q",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x4, Crossley Q (RAF)",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Built for the RAF during the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_crossley_q",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.39,
+    "width_m": 2.68,
+    "height_m": 3.05,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Lorry, 3-ton, 4x4, Crossley Q (RAF)",
+     "institution": "Danish Army Vehicles",
+     "url": "https://www.armyvehicles.dk/crossleyfwd.htm",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_crossley_q.json",
+    "texture": "textures/item/gb_crossley_q.png",
+    "blockbench": "art/blockbench/vehicles/gb_crossley_q.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_foden_dg",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Foden DG 4/7½",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The DG range ran from 1936 until the FG cab of 1948."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_foden_dg",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trucks",
+    "length_m": 7.08,
+    "width_m": 2.69,
+    "height_m": 2.52,
+    "seats": 2,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Foden Trucks",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Foden_Trucks",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_foden_dg.json",
+    "texture": "textures/item/gb_foden_dg.png",
+    "blockbench": "art/blockbench/vehicles/gb_foden_dg.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_foden_dg6",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Foden DG 6/12",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Dates follow the DG range as a whole."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_foden_dg6",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trucks",
+    "length_m": 8.33,
+    "width_m": 2.69,
+    "height_m": 2.52,
+    "seats": 2,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Foden Trucks",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Foden_Trucks",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_foden_dg6.json",
+    "texture": "textures/item/gb_foden_dg6.png",
+    "blockbench": "art/blockbench/vehicles/gb_foden_dg6.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_o",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Bedford OLB 5-ton",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The O-series was announced in 1939 and returned after the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_o",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.5,
+    "width_m": 2.44,
+    "height_m": 2.14,
+    "seats": 2,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Bedford Vehicles",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_Vehicles",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_o.json",
+    "texture": "textures/item/gb_bedford_o.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_o.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_o_tipper",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Bedford OSB tipper",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A standard body on the O-series short chassis."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_o_tipper",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trucks",
+    "length_m": 5.05,
+    "width_m": 2.44,
+    "height_m": 2.14,
+    "seats": 2,
+    "role": "tipper"
+   },
+   "references": [
+    {
+     "title": "Bedford Vehicles",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_Vehicles",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_o_tipper.json",
+    "texture": "textures/item/gb_bedford_o_tipper.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_o_tipper.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_o_van",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Bedford OLB Luton van",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A representative coachbuilt body."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_o_van",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trucks",
+    "length_m": 6.5,
+    "width_m": 2.45,
+    "height_m": 2.95,
+    "seats": 2,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Bedford Vehicles",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_Vehicles",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_o_van.json",
+    "texture": "textures/item/gb_bedford_o_van.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_o_van.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_o_fridge",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Bedford OLB insulated body",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A representative body. The introduction date is an estimate."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_o_fridge",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_emergency",
+    "length_m": 6.5,
+    "width_m": 2.45,
+    "height_m": 3.09,
+    "seats": 2,
+    "role": "cold"
+   },
+   "references": [
+    {
+     "title": "Bedford Vehicles",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_Vehicles",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_o_fridge.json",
+    "texture": "textures/item/gb_bedford_o_fridge.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_o_fridge.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_oy_tanker",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x2, Petrol, Bedford OYC",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The OYC was the tank-bodied variant."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_oy_tanker",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_emergency",
+    "length_m": 6.4,
+    "width_m": 2.45,
+    "height_m": 2.48,
+    "seats": 2,
+    "role": "fuel"
+   },
+   "references": [
+    {
+     "title": "Bedford OY",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_OY",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_oy_tanker.json",
+    "texture": "textures/item/gb_bedford_oy_tanker.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_oy_tanker.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_aec_refueller",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Refueller, 2500 gallon, 6x6, AEC 0854",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Six-wheeled development of the Matador for the RAF."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_aec_refueller",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_emergency",
+    "length_m": 7.76,
+    "width_m": 2.69,
+    "height_m": 2.75,
+    "seats": 2,
+    "role": "fuel"
+   },
+   "references": [
+    {
+     "title": "AEC Matador",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/AEC_Matador",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_aec_refueller.json",
+    "texture": "textures/item/gb_aec_refueller.png",
+    "blockbench": "art/blockbench/vehicles/gb_aec_refueller.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_austin_k4_fire",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Austin K4 Heavy Unit",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The National Fire Service replaced the AFS and local brigades in August 1941."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_austin_k4_fire",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_emergency",
+    "length_m": 6.71,
+    "width_m": 2.45,
+    "height_m": 2.65,
+    "seats": 4,
+    "role": "fire"
+   },
+   "references": [
+    {
+     "title": "Auxiliary Fire Service",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Auxiliary_Fire_Service",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_austin_k4_fire.json",
+    "texture": "textures/item/gb_austin_k4_fire.png",
+    "blockbench": "art/blockbench/vehicles/gb_austin_k4_fire.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_dennis_light4",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Dennis Light Four pump escape",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Dates are approximate for the Light Four range."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_dennis_light4",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_emergency",
+    "length_m": 6.65,
+    "width_m": 2.4,
+    "height_m": 2.57,
+    "seats": 4,
+    "role": "fire"
+   },
+   "references": [
+    {
+     "title": "Dennis Specialist Vehicles",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Dennis_Specialist_Vehicles",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_dennis_light4.json",
+    "texture": "textures/item/gb_dennis_light4.png",
+    "blockbench": "art/blockbench/vehicles/gb_dennis_light4.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_cmp_chevrolet_c8",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 8-cwt, 4x2, Chevrolet C8",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Canadian-built, right-hand drive to British requirements."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_chevrolet_c8",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 4.34,
+    "width_m": 2.5,
+    "height_m": 2.28,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_chevrolet_c8.json",
+    "texture": "textures/item/gb_cmp_chevrolet_c8.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_chevrolet_c8.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_chevrolet_c15",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 15-cwt, 4x2, Chevrolet C15",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Canadian-built from 1940."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_chevrolet_c15",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 4.46,
+    "width_m": 2.52,
+    "height_m": 2.28,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_chevrolet_c15.json",
+    "texture": "textures/item/gb_cmp_chevrolet_c15.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_chevrolet_c15.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_chevrolet_c30",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 30-cwt, 4x4, Chevrolet C30",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Canadian-built."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_chevrolet_c30",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 5.32,
+    "width_m": 2.52,
+    "height_m": 2.9,
+    "seats": 8,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_chevrolet_c30.json",
+    "texture": "textures/item/gb_cmp_chevrolet_c30.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_chevrolet_c30.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_chevrolet_c60",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x4, Chevrolet C60L",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Canadian-built."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_chevrolet_c60",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 6.32,
+    "width_m": 2.53,
+    "height_m": 3.02,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_chevrolet_c60.json",
+    "texture": "textures/item/gb_cmp_chevrolet_c60.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_chevrolet_c60.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_ford_f15",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 15-cwt, 4x2, Ford F15",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Canadian-built by Ford."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_ford_f15",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 4.42,
+    "width_m": 2.52,
+    "height_m": 2.28,
+    "seats": 6,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_ford_f15.json",
+    "texture": "textures/item/gb_cmp_ford_f15.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_ford_f15.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_ford_f30",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 30-cwt, 4x4, Ford F30",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime"
+    ],
+    "note": "Canadian-built by Ford."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_ford_f30",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 5.3,
+    "width_m": 2.52,
+    "height_m": 2.95,
+    "seats": 8,
+    "role": "supply"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_ford_f30.json",
+    "texture": "textures/item/gb_cmp_ford_f30.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_ford_f30.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_ford_f60",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x4, Ford F60L",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Canadian-built by Ford."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_ford_f60",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 6.32,
+    "width_m": 2.53,
+    "height_m": 3.02,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_ford_f60.json",
+    "texture": "textures/item/gb_cmp_ford_f60.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_ford_f60.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_ambulance",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Ambulance body on CMP 3-ton 4x4",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "A representative body."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_ambulance",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 5.84,
+    "width_m": 2.53,
+    "height_m": 2.93,
+    "seats": 4,
+    "role": "ambulance"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_ambulance.json",
+    "texture": "textures/item/gb_cmp_ambulance.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_ambulance.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_hup",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Truck, 8-cwt, Heavy Utility, Personnel, Chevrolet C8A",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Built at Oshawa."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_hup",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 4.42,
+    "width_m": 2.52,
+    "height_m": 2.28,
+    "seats": 6,
+    "role": "staff"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_hup.json",
+    "texture": "textures/item/gb_cmp_hup.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_hup.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_petrol_tanker",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x4, Petrol, CMP",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "A representative tank body."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_petrol_tanker",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 6.29,
+    "width_m": 2.53,
+    "height_m": 2.43,
+    "seats": 2,
+    "role": "fuel"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_petrol_tanker.json",
+    "texture": "textures/item/gb_cmp_petrol_tanker.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_petrol_tanker.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_wrecker",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x4, Breakdown, CMP",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "A representative breakdown body."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_wrecker",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 7.02,
+    "width_m": 2.53,
+    "height_m": 2.97,
+    "seats": 2,
+    "role": "recovery"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_wrecker.json",
+    "texture": "textures/item/gb_cmp_wrecker.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_wrecker.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "canada"
+  },
+  {
+   "id": "gb_cmp_australian_blitz",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "CMP Chevrolet C60L, Australian body",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Canadian chassis, Australian assembly and coachwork. The link is the institution's home page."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_australian_blitz",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_dominion",
+    "length_m": 6.32,
+    "width_m": 2.53,
+    "height_m": 2.36,
+    "seats": 2,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "CMP Chevrolet C60L, Australian body",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_australian_blitz.json",
+    "texture": "textures/item/gb_cmp_australian_blitz.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_australian_blitz.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "australia"
+  },
+  {
+   "id": "gb_cmp_australian_ambulance",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "CMP 4x4 ambulance, Australian body",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "A representative body. The link is the institution's home page."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_australian_ambulance",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 5.74,
+    "width_m": 2.53,
+    "height_m": 2.88,
+    "seats": 4,
+    "role": "ambulance"
+   },
+   "references": [
+    {
+     "title": "CMP 4x4 ambulance, Australian body",
+     "institution": "Australian War Memorial",
+     "url": "https://www.awm.gov.au/",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_australian_ambulance.json",
+    "texture": "textures/item/gb_cmp_australian_ambulance.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_australian_ambulance.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "australia"
+  },
+  {
+   "id": "gb_cmp_indian_f60",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Lorry, 3-ton, 4x4, Ford F60, Indian body",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Canadian chassis with bodywork fitted in India."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_cmp_indian_f60",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_dominion",
+    "length_m": 6.37,
+    "width_m": 2.53,
+    "height_m": 3.05,
+    "seats": 8,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Canadian Military Pattern truck",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Military_Pattern_truck",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_cmp_indian_f60.json",
+    "texture": "textures/item/gb_cmp_indian_f60.png",
+    "blockbench": "art/blockbench/vehicles/gb_cmp_indian_f60.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "india"
+  },
+  {
+   "id": "gb_aec_regent",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "AEC Regent I (London STL type)",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The STL class was built through the 1930s."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_aec_regent",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 8.06,
+    "width_m": 2.73,
+    "height_m": 4.34,
+    "seats": 22,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "AEC Regent",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/AEC_Regent",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_aec_regent.json",
+    "texture": "textures/item/gb_aec_regent.png",
+    "blockbench": "art/blockbench/vehicles/gb_aec_regent.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_aec_regent_rt",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "AEC Regent III RT",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The first RT ran in 1939; mass production followed in 1947."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_aec_regent_rt",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 8.09,
+    "width_m": 2.73,
+    "height_m": 4.38,
+    "seats": 22,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "AEC Regent III RT",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/AEC_Regent_III_RT",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_aec_regent_rt.json",
+    "texture": "textures/item/gb_aec_regent_rt.png",
+    "blockbench": "art/blockbench/vehicles/gb_aec_regent_rt.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_leyland_titan",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Leyland Titan TD/PD",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Titans were built from 1927 to 1942 and again from 1945."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_leyland_titan",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 8.06,
+    "width_m": 2.73,
+    "height_m": 4.32,
+    "seats": 22,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "Leyland Titan (front-engined double-decker)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Leyland_Titan_(front-engined_double-decker)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_leyland_titan.json",
+    "texture": "textures/item/gb_leyland_titan.png",
+    "blockbench": "art/blockbench/vehicles/gb_leyland_titan.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bristol_k",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Bristol K5G",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The introduction year is an estimate, not confirmed by the linked article."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bristol_k",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 8.04,
+    "width_m": 2.73,
+    "height_m": 4.3,
+    "seats": 22,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "Bristol Commercial Vehicles",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bristol_Commercial_Vehicles",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bristol_k.json",
+    "texture": "textures/item/gb_bristol_k.png",
+    "blockbench": "art/blockbench/vehicles/gb_bristol_k.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_daimler_cwa6",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Daimler CWA6",
+   "availability": {
+    "introduced": "1943",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Wartime CW series, from about 1943."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_daimler_cwa6",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 8.04,
+    "width_m": 2.73,
+    "height_m": 4.36,
+    "seats": 22,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "The Daimler Company",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/The_Daimler_Company",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_daimler_cwa6.json",
+    "texture": "textures/item/gb_daimler_cwa6.png",
+    "blockbench": "art/blockbench/vehicles/gb_daimler_cwa6.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_aec_regal",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "AEC Regal I",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The Regal was the single-deck counterpart of the Regent."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_aec_regal",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 8.52,
+    "width_m": 2.71,
+    "height_m": 3.09,
+    "seats": 11,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "Associated Equipment Company",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Associated_Equipment_Company",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_aec_regal.json",
+    "texture": "textures/item/gb_aec_regal.png",
+    "blockbench": "art/blockbench/vehicles/gb_aec_regal.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_leyland_tiger",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Leyland Tiger PS1",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Production resumed in 1946."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_leyland_tiger",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 8.52,
+    "width_m": 2.71,
+    "height_m": 3.12,
+    "seats": 11,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "Leyland Tiger (front-engined)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Leyland_Tiger_(front-engined)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_leyland_tiger.json",
+    "texture": "textures/item/gb_leyland_tiger.png",
+    "blockbench": "art/blockbench/vehicles/gb_leyland_tiger.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_ob",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Bedford OB",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The chassis dates from 1939; most coaches were built after the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_ob",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 7.45,
+    "width_m": 2.66,
+    "height_m": 2.86,
+    "seats": 10,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "Bedford OB",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_OB",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_ob.json",
+    "texture": "textures/item/gb_bedford_ob.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_ob.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bedford_owb",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Bedford OWB",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Built to Ministry of Supply specification."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bedford_owb",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 7.38,
+    "width_m": 2.66,
+    "height_m": 2.79,
+    "seats": 10,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "Bedford OB",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_OB",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bedford_owb.json",
+    "texture": "textures/item/gb_bedford_owb.png",
+    "blockbench": "art/blockbench/vehicles/gb_bedford_owb.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_aec_regal_sydney",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "AEC Regal III, Australian body",
+   "availability": {
+    "introduced": "1947",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "British chassis, Australian coachwork. The link is the institution's home page."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_aec_regal_sydney",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_buses",
+    "length_m": 8.52,
+    "width_m": 2.86,
+    "height_m": 3.07,
+    "seats": 11,
+    "role": "bus"
+   },
+   "references": [
+    {
+     "title": "AEC Regal III, Australian body",
+     "institution": "Sydney Bus Museum",
+     "url": "https://www.sydneybusmuseum.info/",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_aec_regal_sydney.json",
+    "texture": "textures/item/gb_aec_regal_sydney.png",
+    "blockbench": "art/blockbench/vehicles/gb_aec_regal_sydney.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "australia"
+  },
+  {
+   "id": "gb_bsa_m20",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BSA W-M20",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "In production from 1937. About 126,000 were in active service."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bsa_m20",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.12,
+    "width_m": 0.77,
+    "height_m": 1.11,
+    "seats": 1,
+    "role": "dispatch"
+   },
+   "references": [
+    {
+     "title": "BSA M20",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/BSA_M20",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bsa_m20.json",
+    "texture": "textures/item/gb_bsa_m20.png",
+    "blockbench": "art/blockbench/vehicles/gb_bsa_m20.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_norton_16h",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Norton WD16H",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The 16H line ran from 1911 to 1954."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_norton_16h",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.12,
+    "width_m": 0.77,
+    "height_m": 1.11,
+    "seats": 1,
+    "role": "dispatch"
+   },
+   "references": [
+    {
+     "title": "Norton 16H",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Norton_16H",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_norton_16h.json",
+    "texture": "textures/item/gb_norton_16h.png",
+    "blockbench": "art/blockbench/vehicles/gb_norton_16h.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_norton_big4",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Norton No. 1 WD Big 4, sidecar",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "In this pack only the motorcycle's rear wheel drives."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_norton_big4",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.12,
+    "width_m": 1.49,
+    "height_m": 1.11,
+    "seats": 2,
+    "role": "recon"
+   },
+   "references": [
+    {
+     "title": "Norton Big 4",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Norton_Big_4",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_norton_big4.json",
+    "texture": "textures/item/gb_norton_big4.png",
+    "blockbench": "art/blockbench/vehicles/gb_norton_big4.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_matchless_g3",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Matchless G3 (WD)",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime"
+    ],
+    "note": "Forerunner of the G3/L."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_matchless_g3",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.09,
+    "width_m": 0.77,
+    "height_m": 1.11,
+    "seats": 1,
+    "role": "dispatch"
+   },
+   "references": [
+    {
+     "title": "Matchless G3/L",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Matchless_G3%2FL",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_matchless_g3.json",
+    "texture": "textures/item/gb_matchless_g3.png",
+    "blockbench": "art/blockbench/vehicles/gb_matchless_g3.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_matchless_g3l",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Matchless G3/L",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Together about 80,000 G3 and G3/L were built."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_matchless_g3l",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.09,
+    "width_m": 0.77,
+    "height_m": 1.11,
+    "seats": 1,
+    "role": "dispatch"
+   },
+   "references": [
+    {
+     "title": "Matchless G3/L",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Matchless_G3%2FL",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_matchless_g3l.json",
+    "texture": "textures/item/gb_matchless_g3l.png",
+    "blockbench": "art/blockbench/vehicles/gb_matchless_g3l.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_triumph_3hw",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Triumph 3HW",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The link is the institution's home page."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_triumph_3hw",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.09,
+    "width_m": 0.77,
+    "height_m": 1.11,
+    "seats": 1,
+    "role": "dispatch"
+   },
+   "references": [
+    {
+     "title": "Triumph 3HW",
+     "institution": "Imperial War Museums",
+     "url": "https://www.iwm.org.uk/",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_triumph_3hw.json",
+    "texture": "textures/item/gb_triumph_3hw.png",
+    "blockbench": "art/blockbench/vehicles/gb_triumph_3hw.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_re_wdco",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Royal Enfield WD/CO",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "About thirty thousand built. The link is the institution's home page."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_re_wdco",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.12,
+    "width_m": 0.77,
+    "height_m": 1.11,
+    "seats": 1,
+    "role": "dispatch"
+   },
+   "references": [
+    {
+     "title": "Royal Enfield WD/CO",
+     "institution": "Imperial War Museums",
+     "url": "https://www.iwm.org.uk/",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_re_wdco.json",
+    "texture": "textures/item/gb_re_wdco.png",
+    "blockbench": "art/blockbench/vehicles/gb_re_wdco.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_re_wdre",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Royal Enfield WD/RE",
+   "availability": {
+    "introduced": "1942",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Developed from a pre-war German-designed lightweight."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_re_wdre",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_bikes",
+    "length_m": 1.89,
+    "width_m": 0.77,
+    "height_m": 1.05,
+    "seats": 1,
+    "role": "airborne"
+   },
+   "references": [
+    {
+     "title": "Royal Enfield WD/RE",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Royal_Enfield_WD%2FRE",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_re_wdre.json",
+    "texture": "textures/item/gb_re_wdre.png",
+    "blockbench": "art/blockbench/vehicles/gb_re_wdre.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_triumph_speed_twin",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Triumph 5T Speed Twin",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Launched at the 1937 Motorcycle Show."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_triumph_speed_twin",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.15,
+    "width_m": 0.7,
+    "height_m": 1.07,
+    "seats": 2,
+    "role": "civil"
+   },
+   "references": [
+    {
+     "title": "Triumph Speed Twin",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Triumph_Speed_Twin",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_triumph_speed_twin.json",
+    "texture": "textures/item/gb_triumph_speed_twin.png",
+    "blockbench": "art/blockbench/vehicles/gb_triumph_speed_twin.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bsa_a7",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BSA A7",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Launched in 1946."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bsa_a7",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.14,
+    "width_m": 0.7,
+    "height_m": 1.07,
+    "seats": 2,
+    "role": "civil"
+   },
+   "references": [
+    {
+     "title": "BSA A7",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/BSA_A7",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bsa_a7.json",
+    "texture": "textures/item/gb_bsa_a7.png",
+    "blockbench": "art/blockbench/vehicles/gb_bsa_a7.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_bsa_m21_aa",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "BSA M21 with AA patrol sidecar",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The M21 was made before and after the war; the livery represents the post-war patrols."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_bsa_m21_aa",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_bikes",
+    "length_m": 2.12,
+    "width_m": 1.49,
+    "height_m": 0.97,
+    "seats": 1,
+    "role": "patrol"
+   },
+   "references": [
+    {
+     "title": "BSA M21",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/BSA_M21",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_bsa_m21_aa.json",
+    "texture": "textures/item/gb_bsa_m21_aa.png",
+    "blockbench": "art/blockbench/vehicles/gb_bsa_m21_aa.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_fordson_n",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Fordson Model N",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Built at Dagenham from 1933. Orange was replaced by green during the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_fordson_n",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 2.46,
+    "width_m": 1.42,
+    "height_m": 1.44,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "Fordson",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Fordson",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_fordson_n.json",
+    "texture": "textures/item/gb_fordson_n.png",
+    "blockbench": "art/blockbench/vehicles/gb_fordson_n.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_fordson_n_war",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Fordson Model N",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Green paint was adopted early in the war."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_fordson_n_war",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 2.48,
+    "width_m": 1.45,
+    "height_m": 1.44,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "Fordson",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Fordson",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_fordson_n_war.json",
+    "texture": "textures/item/gb_fordson_n_war.png",
+    "blockbench": "art/blockbench/vehicles/gb_fordson_n_war.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_fordson_e27n",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Fordson E27N Major",
+   "availability": {
+    "introduced": "1945",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Built from 1945 to 1952."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_fordson_e27n",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 2.84,
+    "width_m": 1.65,
+    "height_m": 2.06,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "Fordson",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Fordson",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_fordson_e27n.json",
+    "texture": "textures/item/gb_fordson_e27n.png",
+    "blockbench": "art/blockbench/vehicles/gb_fordson_e27n.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_ferguson_te20",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Ferguson TE20",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Built at Coventry from 1946 to 1956."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_ferguson_te20",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 2.71,
+    "width_m": 1.6,
+    "height_m": 1.42,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "Ferguson TE20",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Ferguson_TE20",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_ferguson_te20.json",
+    "texture": "textures/item/gb_ferguson_te20.png",
+    "blockbench": "art/blockbench/vehicles/gb_ferguson_te20.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_david_brown_vak1",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "David Brown VAK 1",
+   "availability": {
+    "introduced": "1939",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Announced in 1939."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_david_brown_vak1",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 2.76,
+    "width_m": 1.67,
+    "height_m": 1.78,
+    "seats": 2,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "David Brown Ltd.",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/David_Brown_Ltd.",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_david_brown_vak1.json",
+    "texture": "textures/item/gb_david_brown_vak1.png",
+    "blockbench": "art/blockbench/vehicles/gb_david_brown_vak1.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_david_brown_cropmaster",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "David Brown Cropmaster",
+   "availability": {
+    "introduced": "1947",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Built from 1947 to 1953. The game gearbox has four ratios."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_david_brown_cropmaster",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 2.77,
+    "width_m": 1.63,
+    "height_m": 1.58,
+    "seats": 2,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "David Brown Ltd.",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/David_Brown_Ltd.",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_david_brown_cropmaster.json",
+    "texture": "textures/item/gb_david_brown_cropmaster.png",
+    "blockbench": "art/blockbench/vehicles/gb_david_brown_cropmaster.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_david_brown_vig1",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Tractor, industrial, David Brown VIG 1",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "The introduction year is an estimate."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_david_brown_vig1",
+    "sector": "MILITARY",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 3.01,
+    "width_m": 1.67,
+    "height_m": 1.52,
+    "seats": 2,
+    "role": "tug"
+   },
+   "references": [
+    {
+     "title": "David Brown Ltd.",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/David_Brown_Ltd.",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_david_brown_vig1.json",
+    "texture": "textures/item/gb_david_brown_vig1.png",
+    "blockbench": "art/blockbench/vehicles/gb_david_brown_vig1.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_field_marshall_1",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Field Marshall Mk I",
+   "availability": {
+    "introduced": "1945",
+    "periods": [
+     "wartime",
+     "early_postwar"
+    ],
+    "note": "Production of Field Marshalls ran from 1945 to 1957."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_field_marshall_1",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 2.86,
+    "width_m": 1.67,
+    "height_m": 2.02,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "Field Marshall",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Field_Marshall",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_field_marshall_1.json",
+    "texture": "textures/item/gb_field_marshall_1.png",
+    "blockbench": "art/blockbench/vehicles/gb_field_marshall_1.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_field_marshall_2",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Field Marshall Mk II",
+   "availability": {
+    "introduced": "1947",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Shares its chassis with the Series I. The dates are approximate."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_field_marshall_2",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 2.86,
+    "width_m": 1.71,
+    "height_m": 2.02,
+    "seats": 1,
+    "role": "tractor"
+   },
+   "references": [
+    {
+     "title": "Field Marshall",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Field_Marshall",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_field_marshall_2.json",
+    "texture": "textures/item/gb_field_marshall_2.png",
+    "blockbench": "art/blockbench/vehicles/gb_field_marshall_2.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_fowler_vf",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Fowler VF",
+   "availability": {
+    "introduced": "1947",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The dates are approximate."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_fowler_vf",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 2.52,
+    "width_m": 1.66,
+    "height_m": 2.15,
+    "seats": 1,
+    "role": "crawler"
+   },
+   "references": [
+    {
+     "title": "John Fowler & Co.",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/John_Fowler_%26_Co.",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_fowler_vf.json",
+    "texture": "textures/item/gb_fowler_vf.png",
+    "blockbench": "art/blockbench/vehicles/gb_fowler_vf.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_aveling_roller",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Aveling-Barford three-roll diesel roller",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A representative machine of the later 1930s. The date is an estimate."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_aveling_roller",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 3.91,
+    "width_m": 1.96,
+    "height_m": 2.92,
+    "seats": 1,
+    "role": "roller"
+   },
+   "references": [
+    {
+     "title": "Aveling-Barford",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Aveling-Barford",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_aveling_roller.json",
+    "texture": "textures/item/gb_aveling_roller.png",
+    "blockbench": "art/blockbench/vehicles/gb_aveling_roller.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_muirhill_dumper",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Muir-Hill 2-yard dumper",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Muir-Hill developed its dumpers in the 1930s from Fordson tractor units."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_muirhill_dumper",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 3.17,
+    "width_m": 1.91,
+    "height_m": 1.92,
+    "seats": 1,
+    "role": "dumper"
+   },
+   "references": [
+    {
+     "title": "Muir-Hill",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Muir-Hill",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_muirhill_dumper.json",
+    "texture": "textures/item/gb_muirhill_dumper.png",
+    "blockbench": "art/blockbench/vehicles/gb_muirhill_dumper.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_climax_forklift",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Coventry Climax ET199",
+   "availability": {
+    "introduced": "1946",
+    "periods": [
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Announced in 1946 with a 4,000 lb lift. The engine shown is a representative ten-horsepower unit."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_climax_forklift",
+    "sector": "TRANSPORT",
+    "subtab": "industrial",
+    "british_tab": "vehicles_farm",
+    "length_m": 3.09,
+    "width_m": 1.04,
+    "height_m": 2.12,
+    "seats": 1,
+    "role": "forklift"
+   },
+   "references": [
+    {
+     "title": "Coventry Climax",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Coventry_Climax",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_climax_forklift.json",
+    "texture": "textures/item/gb_climax_forklift.png",
+    "blockbench": "art/blockbench/vehicles/gb_climax_forklift.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_trailer_farm",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Two-wheel farm trailer",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A generic British type, not a single maker's product. Date estimated."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_trailer_farm",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trailers",
+    "length_m": 4.88,
+    "width_m": 1.99,
+    "height_m": 1.76,
+    "seats": 0,
+    "role": "farm"
+   },
+   "references": [
+    {
+     "title": "Agricultural machinery",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Agricultural_machinery",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_trailer_farm.json",
+    "texture": "textures/item/gb_trailer_farm.png",
+    "blockbench": "art/blockbench/vehicles/gb_trailer_farm.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_trailer_harvest",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Four-wheel harvest trailer",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A generic British type. Date estimated."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_trailer_harvest",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trailers",
+    "length_m": 5.61,
+    "width_m": 2.09,
+    "height_m": 2.3,
+    "seats": 0,
+    "role": "farm"
+   },
+   "references": [
+    {
+     "title": "Agricultural machinery",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Agricultural_machinery",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_trailer_harvest.json",
+    "texture": "textures/item/gb_trailer_harvest.png",
+    "blockbench": "art/blockbench/vehicles/gb_trailer_harvest.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_trailer_10cwt",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Trailer, 10-cwt, 2-wheeled, GS",
+   "availability": {
+    "introduced": "1941",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Date estimated. The link is the institution's home page."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_trailer_10cwt",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trailers",
+    "length_m": 3.07,
+    "width_m": 1.73,
+    "height_m": 1.55,
+    "seats": 0,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Trailer, 10-cwt, 2-wheeled, GS",
+     "institution": "Imperial War Museums",
+     "url": "https://www.iwm.org.uk/",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_trailer_10cwt.json",
+    "texture": "textures/item/gb_trailer_10cwt.png",
+    "blockbench": "art/blockbench/vehicles/gb_trailer_10cwt.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_trailer_water",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Trailer, 2-wheeled, Water, 180 gallon",
+   "availability": {
+    "introduced": "1940",
+    "periods": [
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "Date estimated. The link is the institution's home page."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_trailer_water",
+    "sector": "MILITARY",
+    "subtab": "military",
+    "british_tab": "vehicles_trailers",
+    "length_m": 3.15,
+    "width_m": 1.78,
+    "height_m": 1.62,
+    "seats": 0,
+    "role": "water"
+   },
+   "references": [
+    {
+     "title": "Trailer, 2-wheeled, Water, 180 gallon",
+     "institution": "Imperial War Museums",
+     "url": "https://www.iwm.org.uk/",
+     "note": "Secondary source; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_trailer_water.json",
+    "texture": "textures/item/gb_trailer_water.png",
+    "blockbench": "art/blockbench/vehicles/gb_trailer_water.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_trailer_drawbar",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Four-wheel drawbar trailer",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A generic British type. Date estimated."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_trailer_drawbar",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trailers",
+    "length_m": 6.2,
+    "width_m": 2.29,
+    "height_m": 1.62,
+    "seats": 0,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Trailer (vehicle)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Trailer_(vehicle)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_trailer_drawbar.json",
+    "texture": "textures/item/gb_trailer_drawbar.png",
+    "blockbench": "art/blockbench/vehicles/gb_trailer_drawbar.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_trailer_box",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Four-wheel van trailer",
+   "availability": {
+    "introduced": "1936",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A generic British type. Date estimated."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_trailer_box",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trailers",
+    "length_m": 6.2,
+    "width_m": 2.28,
+    "height_m": 3.05,
+    "seats": 0,
+    "role": "cargo"
+   },
+   "references": [
+    {
+     "title": "Trailer (vehicle)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Trailer_(vehicle)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_trailer_box.json",
+    "texture": "textures/item/gb_trailer_box.png",
+    "blockbench": "art/blockbench/vehicles/gb_trailer_box.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_trailer_tank",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Four-wheel tank trailer",
+   "availability": {
+    "introduced": "1937",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A generic British type. Date estimated."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_trailer_tank",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trailers",
+    "length_m": 6.2,
+    "width_m": 2.25,
+    "height_m": 2.51,
+    "seats": 0,
+    "role": "fuel"
+   },
+   "references": [
+    {
+     "title": "Trailer (vehicle)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Trailer_(vehicle)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_trailer_tank.json",
+    "texture": "textures/item/gb_trailer_tank.png",
+    "blockbench": "art/blockbench/vehicles/gb_trailer_tank.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_trailer_low_loader",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Drawbar low-loading trailer",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "A generic British type. Date estimated."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_trailer_low_loader",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trailers",
+    "length_m": 8.17,
+    "width_m": 2.3,
+    "height_m": 1.4,
+    "seats": 0,
+    "role": "plant"
+   },
+   "references": [
+    {
+     "title": "Lowboy (trailer)",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Lowboy_(trailer)",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_trailer_low_loader.json",
+    "texture": "textures/item/gb_trailer_low_loader.png",
+    "blockbench": "art/blockbench/vehicles/gb_trailer_low_loader.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  },
+  {
+   "id": "gb_trailer_fire_pump",
+   "category": "ground_vehicle",
+   "behavior": "mts_vehicle",
+   "historical_name": "Trailer fire pump, medium",
+   "availability": {
+    "introduced": "1938",
+    "periods": [
+     "prewar",
+     "wartime",
+     "early_postwar",
+     "postwar"
+    ],
+    "note": "The Auxiliary Fire Service was formed in 1938."
+   },
+   "gameplay": {
+    "mts_item": "hna_gb.gb_trailer_fire_pump",
+    "sector": "TRANSPORT",
+    "subtab": "civilian",
+    "british_tab": "vehicles_trailers",
+    "length_m": 2.8,
+    "width_m": 1.48,
+    "height_m": 1.27,
+    "seats": 0,
+    "role": "fire"
+   },
+   "references": [
+    {
+     "title": "Auxiliary Fire Service",
+     "institution": "Wikipedia (en)",
+     "url": "https://en.wikipedia.org/wiki/Auxiliary_Fire_Service",
+     "note": "Secondary source for type and service dates; figures rounded for play."
+    }
+   ],
+   "model": {
+    "model": "models/item/gb_trailer_fire_pump.json",
+    "texture": "textures/item/gb_trailer_fire_pump.png",
+    "blockbench": "art/blockbench/vehicles/gb_trailer_fire_pump.bbmodel"
+   },
+   "integrations": [
+    "mts",
+    "hnc_calendar"
+   ],
+   "country": "united_kingdom"
+  }
+ ]
+}

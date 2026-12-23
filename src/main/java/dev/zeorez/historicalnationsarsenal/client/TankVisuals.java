@@ -27,14 +27,15 @@ public final class TankVisuals {
         double left,right,spring;
         int turning;
     }
-    /** Soviet crawler tractors of the hna_su pack: sprocket radius, track link pitch and half track gauge, metres. */
+    /** Crawler tractors of the Soviet and British packs: sprocket radius, track link pitch and half track gauge, metres. */
     private static final Map<String,double[]> CRAWLERS=Map.of(
             "su_kommunar",new double[]{.15,.17,.80}, "su_stz_3",new double[]{.21,.17,.7175},
-            "su_s_60",new double[]{.20,.17,.94}, "su_s_65",new double[]{.20,.17,.94}, "su_dt_54",new double[]{.21,.17,.7175});
+            "su_s_60",new double[]{.20,.17,.94}, "su_s_65",new double[]{.20,.17,.94}, "su_dt_54",new double[]{.21,.17,.7175},
+            "gb_fowler_vf",new double[]{.3247,.17,.62});
     private static double[] crawler(EntityVehicleF_Physics v) {
-        return "hna_su".equals(v.definition.packID)?CRAWLERS.get(v.definition.systemName):null;
+        return v.definition.packID.startsWith("hna_")?CRAWLERS.get(v.definition.systemName):null;
     }
-    private static void set(EntityVehicleF_Physics v,String key,double n) {
+    static void set(EntityVehicleF_Physics v,String key,double n) {
         v.getOrCreateVariable("hna_"+key).setTo(n,false);
     }
     public static void accept(TurretPacket packet) {
@@ -63,7 +64,7 @@ public final class TankVisuals {
             shake=7;
     }
     public static void tick(Minecraft mc) {
-        if (mc.level==null || mc.player==null) {states.clear(); shake=0; return;}
+        if (mc.level==null || mc.player==null) {states.clear(); RideVisuals.clear(); shake=0; return;}
         if (mc.isPaused()) return;
         if (shake>0) shake--;
         boolean main=HnaClientForgeEvents.MAIN.consumeClick();
@@ -76,6 +77,7 @@ public final class TankVisuals {
             boolean half="hna_de".equals(v.definition.packID) && "de_251_8".equals(v.definition.systemName);
             double[] crawler=crawler(v);
             if (!v.isValid) continue;
+            if (v.definition.packID.startsWith("hna_") && !half && !TankMount.supports(v)) RideVisuals.tick(mc,v);
             if (crawler!=null) {track(v,states.computeIfAbsent(v,k->new Visual()),crawler[0],crawler[1],crawler[2]); continue;}
             if (!half && !TankMount.supports(v)) continue;
             var s=states.computeIfAbsent(v,k->new Visual());

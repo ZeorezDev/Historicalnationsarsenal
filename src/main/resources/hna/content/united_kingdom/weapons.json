@@ -1,0 +1,1715 @@
+{
+  "items": [
+    {
+      "id": "gb_webley6",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Webley Mk VI",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Long-frame revolver retained from earlier service."
+      },
+      "gameplay": {
+        "type": "pistol",
+        "ammo": "gb_light_ammo",
+        "magazine": 7,
+        "damage": 6,
+        "interval": 9,
+        "range": 42,
+        "reload_ticks": 28,
+        "recoil": 1.1,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_pistol",
+        "reload_sound": "reload.pistol",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": false,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Webley .455 inch Mk VI service revolver, 1916",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1965-10-204-39-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_webley6.geo.json",
+        "texture": "textures/item/model/gb_webley6.png",
+        "blockbench": "art/blockbench/british/gb_webley6.bbmodel",
+        "animation": "animations/item/gb_webley6.animation.json"
+      }
+    },
+    {
+      "id": "gb_webley4",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Webley Mk IV (.38)",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Compact wartime supplementary issue."
+      },
+      "gameplay": {
+        "type": "pistol",
+        "ammo": "gb_light_ammo",
+        "magazine": 7,
+        "damage": 6,
+        "interval": 9,
+        "range": 42,
+        "reload_ticks": 28,
+        "recoil": 1.1,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_pistol",
+        "reload_sound": "reload.pistol",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": false,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Inventory – Webley military model Mk IV, war finish",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/inventory/objects/results.php?associatedName=&campaign=&event=&flag=1&keyword=&page=9&placeNotes=&productionNotes=&shortDescription=&unit=army"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_webley4.geo.json",
+        "texture": "textures/item/model/gb_webley4.png",
+        "blockbench": "art/blockbench/british/gb_webley4.bbmodel",
+        "animation": "animations/item/gb_webley4.animation.json"
+      }
+    },
+    {
+      "id": "gb_enfield2",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Enfield No. 2 Mk I",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Service revolver with a spur hammer."
+      },
+      "gameplay": {
+        "type": "pistol",
+        "ammo": "gb_light_ammo",
+        "magazine": 7,
+        "damage": 6,
+        "interval": 9,
+        "range": 42,
+        "reload_ticks": 28,
+        "recoil": 1.1,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_pistol",
+        "reload_sound": "reload.pistol",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": false,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Enfield .38 inch No 2 Mk I service revolver, 1935",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1991-09-28-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_enfield2.geo.json",
+        "texture": "textures/item/model/gb_enfield2.png",
+        "blockbench": "art/blockbench/british/gb_enfield2.bbmodel",
+        "animation": "animations/item/gb_enfield2.animation.json"
+      }
+    },
+    {
+      "id": "gb_hp_uk",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Browning Hi-Power No. 2 (British issue)",
+      "availability": {
+        "introduced": "1945-03",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Canadian supply for British service, import licence required."
+      },
+      "gameplay": {
+        "type": "pistol",
+        "ammo": "gb_light_ammo",
+        "magazine": 12,
+        "damage": 6,
+        "interval": 9,
+        "range": 42,
+        "reload_ticks": 24,
+        "recoil": 1.1,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_pistol",
+        "reload_sound": "reload.pistol",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": false,
+        "imported": true,
+        "origin_country": "canada",
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Browning Model 35 Mark I*",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-3128"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_hp_uk.geo.json",
+        "texture": "textures/item/model/gb_hp_uk.png",
+        "blockbench": "art/blockbench/british/gb_hp_uk.bbmodel",
+        "animation": "animations/item/gb_hp_uk.animation.json"
+      }
+    },
+    {
+      "id": "gb_hp_ca",
+      "country": "canada",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Inglis Hi-Power No. 2 Mk I*",
+      "availability": {
+        "introduced": "1945",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Toronto production with fixed sights."
+      },
+      "gameplay": {
+        "type": "pistol",
+        "ammo": "gb_light_ammo",
+        "magazine": 12,
+        "damage": 6,
+        "interval": 9,
+        "range": 42,
+        "reload_ticks": 24,
+        "recoil": 1.1,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_pistol",
+        "reload_sound": "reload.pistol",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": false,
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Automatic Pistol",
+          "institution": "www.warmuseum.ca",
+          "url": "https://www.warmuseum.ca/collections/artifact/1034919"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_hp_ca.geo.json",
+        "texture": "textures/item/model/gb_hp_ca.png",
+        "blockbench": "art/blockbench/british/gb_hp_ca.bbmodel",
+        "animation": "animations/item/gb_hp_ca.animation.json"
+      }
+    },
+    {
+      "id": "gb_smle",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "SMLE No. 1 Mk III",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Short Magazine Lee-Enfield with a full nose cap."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 8,
+        "damage": 12,
+        "interval": 20,
+        "range": 91,
+        "reload_ticks": 48,
+        "recoil": 3.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_rifle",
+        "reload_sound": "reload.bolt",
+        "spread": 4,
+        "aim_spread": 0.38,
+        "automatic": false,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Short Magazine Lee-Enfield No 1 Mk III Rifle",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/collection/C243598"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_smle.geo.json",
+        "texture": "textures/item/model/gb_smle.png",
+        "blockbench": "art/blockbench/british/gb_smle.bbmodel",
+        "animation": "animations/item/gb_smle.animation.json"
+      }
+    },
+    {
+      "id": "gb_no4",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Lee-Enfield No. 4 Mk I",
+      "availability": {
+        "introduced": "1941-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "British wartime production with aperture sight."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 8,
+        "damage": 12,
+        "interval": 20,
+        "range": 91,
+        "reload_ticks": 48,
+        "recoil": 3.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_rifle",
+        "reload_sound": "reload.bolt",
+        "spread": 4,
+        "aim_spread": 0.38,
+        "automatic": false,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Lee Enfield .303 inch bolt action rifle, No 4 Mk I, 1945",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1993-07-143-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_no4.geo.json",
+        "texture": "textures/item/model/gb_no4.png",
+        "blockbench": "art/blockbench/british/gb_no4.bbmodel",
+        "animation": "animations/item/gb_no4.animation.json"
+      }
+    },
+    {
+      "id": "gb_no4t",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Lee-Enfield No. 4 Mk I(T)",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Selected rifle with a No. 32 sight and cheek rest."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 8,
+        "damage": 12,
+        "interval": 25,
+        "range": 91,
+        "reload_ticks": 48,
+        "recoil": 3.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_rifle",
+        "reload_sound": "reload.bolt",
+        "spread": 4,
+        "aim_spread": 0.17,
+        "automatic": false,
+        "zoom": 0.39,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "No 4 Mk I(T) .303 inch bolt action sniper rifle, 1944",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1993-07-144-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_no4t.geo.json",
+        "texture": "textures/item/model/gb_no4t.png",
+        "blockbench": "art/blockbench/british/gb_no4t.bbmodel",
+        "animation": "animations/item/gb_no4t.animation.json"
+      }
+    },
+    {
+      "id": "gb_no5",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Lee-Enfield No. 5 Mk I",
+      "availability": {
+        "introduced": "1944-09",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Shortened carbine with a flared muzzle."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 8,
+        "damage": 12,
+        "interval": 20,
+        "range": 91,
+        "reload_ticks": 48,
+        "recoil": 3.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_rifle",
+        "reload_sound": "reload.bolt",
+        "spread": 4,
+        "aim_spread": 0.38,
+        "automatic": false,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Lee Enfield .303 in No 5 Mk I bolt action rifle, 1944 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1964-05-59-24-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_no5.geo.json",
+        "texture": "textures/item/model/gb_no5.png",
+        "blockbench": "art/blockbench/british/gb_no5.bbmodel",
+        "animation": "animations/item/gb_no5.animation.json"
+      }
+    },
+    {
+      "id": "gb_p14",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Pattern 1914 Enfield (No. 3)",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "US-built reserve stock, no domestic recipe."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 8,
+        "damage": 12,
+        "interval": 20,
+        "range": 91,
+        "reload_ticks": 48,
+        "recoil": 3.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_rifle",
+        "reload_sound": "reload.bolt",
+        "spread": 4,
+        "aim_spread": 0.38,
+        "automatic": false,
+        "imported": true,
+        "origin_country": "united_states",
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Enfield, Pattern 1914 No 3 .303 inch bolt action rifle, 1916",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1983-02-13-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_p14.geo.json",
+        "texture": "textures/item/model/gb_p14.png",
+        "blockbench": "art/blockbench/british/gb_p14.bbmodel",
+        "animation": "animations/item/gb_p14.animation.json"
+      }
+    },
+    {
+      "id": "gb_long_branch",
+      "country": "canada",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Long Branch No. 4 Mk I*",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Canadian simplified No. 4 pattern."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 8,
+        "damage": 12,
+        "interval": 20,
+        "range": 91,
+        "reload_ticks": 48,
+        "recoil": 3.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_rifle",
+        "reload_sound": "reload.bolt",
+        "spread": 4,
+        "aim_spread": 0.38,
+        "automatic": false,
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Short Magazine Lee-Enfield .303 inch bolt action rifle No 4 Mk I* 1943",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1982-04-759--4"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_long_branch.geo.json",
+        "texture": "textures/item/model/gb_long_branch.png",
+        "blockbench": "art/blockbench/british/gb_long_branch.bbmodel",
+        "animation": "animations/item/gb_long_branch.animation.json"
+      }
+    },
+    {
+      "id": "gb_lithgow",
+      "country": "australia",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Lithgow SMLE Mk III*",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Australian short rifle with local timber furniture."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 8,
+        "damage": 12,
+        "interval": 20,
+        "range": 91,
+        "reload_ticks": 48,
+        "recoil": 3.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_rifle",
+        "reload_sound": "reload.bolt",
+        "spread": 4,
+        "aim_spread": 0.38,
+        "automatic": false,
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Short Magazine Lee-Enfield No 1 Mk III* (SMLE) Rifle",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/collection/C1173340"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_lithgow.geo.json",
+        "texture": "textures/item/model/gb_lithgow.png",
+        "blockbench": "art/blockbench/british/gb_lithgow.bbmodel",
+        "animation": "animations/item/gb_lithgow.animation.json"
+      }
+    },
+    {
+      "id": "gb_ishapore",
+      "country": "india",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Ishapore SMLE Mk III*",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar"
+        ],
+        "note": "Indian production under British administration.",
+        "retired": "1947-08-14"
+      },
+      "gameplay": {
+        "type": "rifle",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 8,
+        "damage": 12,
+        "interval": 20,
+        "range": 91,
+        "reload_ticks": 48,
+        "recoil": 3.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_rifle",
+        "reload_sound": "reload.bolt",
+        "spread": 4,
+        "aim_spread": 0.38,
+        "automatic": false,
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Short Magazine Lee-Enfield No 1 Mk III* Rifle",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/collection/C1211475"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_ishapore.geo.json",
+        "texture": "textures/item/model/gb_ishapore.png",
+        "blockbench": "art/blockbench/british/gb_ishapore.bbmodel",
+        "animation": "animations/item/gb_ishapore.animation.json"
+      }
+    },
+    {
+      "id": "gb_lanchester",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Lanchester Mk I",
+      "availability": {
+        "introduced": "1941-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Naval issue with timber stock and brass housing."
+      },
+      "gameplay": {
+        "type": "smg",
+        "ammo": "gb_light_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "interval": 3,
+        "range": 52,
+        "reload_ticks": 38,
+        "recoil": 1.2,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_smg",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Automatic Sub-Machine Gun",
+          "institution": "www.warmuseum.ca",
+          "url": "https://www.warmuseum.ca/collections/artifact/1035098"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_lanchester.geo.json",
+        "texture": "textures/item/model/gb_lanchester.png",
+        "blockbench": "art/blockbench/british/gb_lanchester.bbmodel",
+        "animation": "animations/item/gb_lanchester.animation.json"
+      }
+    },
+    {
+      "id": "gb_sten1",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Sten Mk I",
+      "availability": {
+        "introduced": "1941-09",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Early model with a wooden fore-end and folding grip."
+      },
+      "gameplay": {
+        "type": "smg",
+        "ammo": "gb_light_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "interval": 3,
+        "range": 52,
+        "reload_ticks": 38,
+        "recoil": 1.2,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_smg",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "9 mm Sten Mk II sub machine gun, 1941",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1978-11-73-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_sten1.geo.json",
+        "texture": "textures/item/model/gb_sten1.png",
+        "blockbench": "art/blockbench/british/gb_sten1.bbmodel",
+        "animation": "animations/item/gb_sten1.animation.json"
+      }
+    },
+    {
+      "id": "gb_sten2",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Sten Mk II",
+      "availability": {
+        "introduced": "1941-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Tubular steel stock and short barrel jacket."
+      },
+      "gameplay": {
+        "type": "smg",
+        "ammo": "gb_light_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "interval": 3,
+        "range": 52,
+        "reload_ticks": 38,
+        "recoil": 1.2,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_smg",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "9 mm Sten Mk II sub machine gun, 1941",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1978-11-73-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_sten2.geo.json",
+        "texture": "textures/item/model/gb_sten2.png",
+        "blockbench": "art/blockbench/british/gb_sten2.bbmodel",
+        "animation": "animations/item/gb_sten2.animation.json"
+      }
+    },
+    {
+      "id": "gb_sten3",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Sten Mk III",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Long pressed jacket with a raised seam."
+      },
+      "gameplay": {
+        "type": "smg",
+        "ammo": "gb_light_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "interval": 3,
+        "range": 52,
+        "reload_ticks": 38,
+        "recoil": 1.2,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_smg",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Sten Mk III 9 mm sub machine gun used by National Organisation of Cypriot Fighters (EOKA), 1955 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1996-08-271-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_sten3.geo.json",
+        "texture": "textures/item/model/gb_sten3.png",
+        "blockbench": "art/blockbench/british/gb_sten3.bbmodel",
+        "animation": "animations/item/gb_sten3.animation.json"
+      }
+    },
+    {
+      "id": "gb_sten5",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Sten Mk V",
+      "availability": {
+        "introduced": "1944-06",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Late wooden furniture and protected front sight."
+      },
+      "gameplay": {
+        "type": "smg",
+        "ammo": "gb_light_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "interval": 3,
+        "range": 52,
+        "reload_ticks": 38,
+        "recoil": 1.2,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_smg",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Sten Mk V 9 mm sub-machine gun, 1944-1950 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1976-08-23-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_sten5.geo.json",
+        "texture": "textures/item/model/gb_sten5.png",
+        "blockbench": "art/blockbench/british/gb_sten5.bbmodel",
+        "animation": "animations/item/gb_sten5.animation.json"
+      }
+    },
+    {
+      "id": "gb_thompson",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Thompson M1928A1 (British issue)",
+      "availability": {
+        "introduced": "1940-09",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "American import for British service."
+      },
+      "gameplay": {
+        "type": "smg",
+        "ammo": "gb_light_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "interval": 3,
+        "range": 52,
+        "reload_ticks": 38,
+        "recoil": 1.2,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_smg",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "imported": true,
+        "origin_country": "united_states",
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Thompson M1928A1 .45 inch sub machine gun, 1940 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1982-04-806-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_thompson.geo.json",
+        "texture": "textures/item/model/gb_thompson.png",
+        "blockbench": "art/blockbench/british/gb_thompson.bbmodel",
+        "animation": "animations/item/gb_thompson.animation.json"
+      }
+    },
+    {
+      "id": "gb_owen",
+      "country": "australia",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Owen Mk I",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Australian top-fed model in jungle finish."
+      },
+      "gameplay": {
+        "type": "smg",
+        "ammo": "gb_light_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "interval": 3,
+        "range": 52,
+        "reload_ticks": 38,
+        "recoil": 1.2,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_smg",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Owen Mk 1 Sub-machine Gun : Australian Army",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/collection/C242457"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_owen.geo.json",
+        "texture": "textures/item/model/gb_owen.png",
+        "blockbench": "art/blockbench/british/gb_owen.bbmodel",
+        "animation": "animations/item/gb_owen.animation.json"
+      }
+    },
+    {
+      "id": "gb_austen",
+      "country": "australia",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Austen Mk I",
+      "availability": {
+        "introduced": "1942-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Australian pattern with twin grips and folding stock."
+      },
+      "gameplay": {
+        "type": "smg",
+        "ammo": "gb_light_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "interval": 3,
+        "range": 52,
+        "reload_ticks": 38,
+        "recoil": 1.2,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_smg",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "Austen Mk 1 Submachine Gun",
+          "institution": "www.awm.gov.au",
+          "url": "https://www.awm.gov.au/collection/C236360"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_austen.geo.json",
+        "texture": "textures/item/model/gb_austen.png",
+        "blockbench": "art/blockbench/british/gb_austen.bbmodel",
+        "animation": "animations/item/gb_austen.animation.json"
+      }
+    },
+    {
+      "id": "gb_patchett",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Patchett Mk I (experimental)",
+      "availability": {
+        "introduced": "1944-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Trials specimen only. No factory recipe or licence."
+      },
+      "gameplay": {
+        "type": "smg",
+        "ammo": "gb_light_ammo",
+        "magazine": 24,
+        "damage": 5,
+        "interval": 3,
+        "range": 52,
+        "reload_ticks": 38,
+        "recoil": 1.2,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_smg",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "production_status": "prototype",
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Patchett 9 mm Mk I experimental sub machine gun, 1944 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1963-12-251-7"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_patchett.geo.json",
+        "texture": "textures/item/model/gb_patchett.png",
+        "blockbench": "art/blockbench/british/gb_patchett.bbmodel",
+        "animation": "animations/item/gb_patchett.animation.json"
+      }
+    },
+    {
+      "id": "gb_bren1",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Bren Mk I",
+      "availability": {
+        "introduced": "1938-12",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Early light machine gun with drum rear sight."
+      },
+      "gameplay": {
+        "type": "mg",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "interval": 4,
+        "range": 78,
+        "reload_ticks": 78,
+        "recoil": 2.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_mg",
+        "reload_sound": "reload.belt",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Bren .303 inch Mk I light machine gun, 1942",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1993-07-242-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_bren1.geo.json",
+        "texture": "textures/item/model/gb_bren1.png",
+        "blockbench": "art/blockbench/british/gb_bren1.bbmodel",
+        "animation": "animations/item/gb_bren1.animation.json"
+      }
+    },
+    {
+      "id": "gb_bren2",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Bren Mk II",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Simplified wartime rear sight and bipod."
+      },
+      "gameplay": {
+        "type": "mg",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "interval": 4,
+        "range": 78,
+        "reload_ticks": 78,
+        "recoil": 2.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_mg",
+        "reload_sound": "reload.belt",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Bren .303 inch Mk II light machine gun, 1942",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1992-03-170--1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_bren2.geo.json",
+        "texture": "textures/item/model/gb_bren2.png",
+        "blockbench": "art/blockbench/british/gb_bren2.bbmodel",
+        "animation": "animations/item/gb_bren2.animation.json"
+      }
+    },
+    {
+      "id": "gb_bren3",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Bren Mk III",
+      "availability": {
+        "introduced": "1944-12",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Shortened late-war variant."
+      },
+      "gameplay": {
+        "type": "mg",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "interval": 4,
+        "range": 78,
+        "reload_ticks": 78,
+        "recoil": 2.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_mg",
+        "reload_sound": "reload.belt",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Bren .303 inch Mk III light machine gun, 1944",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1966-02-86-2-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_bren3.geo.json",
+        "texture": "textures/item/model/gb_bren3.png",
+        "blockbench": "art/blockbench/british/gb_bren3.bbmodel",
+        "animation": "animations/item/gb_bren3.animation.json"
+      }
+    },
+    {
+      "id": "gb_inglis_bren",
+      "country": "canada",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Inglis Bren Mk II",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Canadian production at John Inglis, Toronto."
+      },
+      "gameplay": {
+        "type": "mg",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "interval": 4,
+        "range": 78,
+        "reload_ticks": 78,
+        "recoil": 2.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_mg",
+        "reload_sound": "reload.belt",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "british_tab": "commonwealth"
+      },
+      "references": [
+        {
+          "title": "BREN GUNS (CONTRACT, CANADA). (Hansard, 9 May 1939)",
+          "institution": "api.parliament.uk",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1939/may/09/bren-guns-contract-canada"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_inglis_bren.geo.json",
+        "texture": "textures/item/model/gb_inglis_bren.png",
+        "blockbench": "art/blockbench/british/gb_inglis_bren.bbmodel",
+        "animation": "animations/item/gb_inglis_bren.animation.json"
+      }
+    },
+    {
+      "id": "gb_vickers",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Vickers Mk I",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Jacketed support gun, represented as a portable game item."
+      },
+      "gameplay": {
+        "type": "mg",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "interval": 4,
+        "range": 78,
+        "reload_ticks": 78,
+        "recoil": 2.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_mg",
+        "reload_sound": "reload.belt",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Vickers machine gun crew, Italy, 1944 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1957-10-8--82"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_vickers.geo.json",
+        "texture": "textures/item/model/gb_vickers.png",
+        "blockbench": "art/blockbench/british/gb_vickers.bbmodel",
+        "animation": "animations/item/gb_vickers.animation.json"
+      }
+    },
+    {
+      "id": "gb_vickers_k",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Vickers K (VGO)",
+      "availability": {
+        "introduced": "1940",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Aircraft pattern with pan magazine and rear grip."
+      },
+      "gameplay": {
+        "type": "mg",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "interval": 4,
+        "range": 78,
+        "reload_ticks": 78,
+        "recoil": 2.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_mg",
+        "reload_sound": "reload.belt",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Vickers .303 inch gas operated Class K light machine gun 1940 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1996-03-29--1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_vickers_k.geo.json",
+        "texture": "textures/item/model/gb_vickers_k.png",
+        "blockbench": "art/blockbench/british/gb_vickers_k.bbmodel",
+        "animation": "animations/item/gb_vickers_k.animation.json"
+      }
+    },
+    {
+      "id": "gb_lewis",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Lewis Mk I",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Reserve gun with cooling jacket and pan magazine."
+      },
+      "gameplay": {
+        "type": "mg",
+        "ammo": "gb_rifle_ammo",
+        "magazine": 36,
+        "damage": 7,
+        "interval": 4,
+        "range": 78,
+        "reload_ticks": 78,
+        "recoil": 2.7,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_mg",
+        "reload_sound": "reload.belt",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": true,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Lewis .303 inch Mk I light machine gun, 1914",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1978-11-58-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_lewis.geo.json",
+        "texture": "textures/item/model/gb_lewis.png",
+        "blockbench": "art/blockbench/british/gb_lewis.bbmodel",
+        "animation": "animations/item/gb_lewis.animation.json"
+      }
+    },
+    {
+      "id": "gb_boys",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Boys Mk I anti-tank rifle",
+      "availability": {
+        "introduced": "1938",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Heavy infantry model with a padded stock."
+      },
+      "gameplay": {
+        "type": "rifle",
+        "ammo": "gb_support_ammo",
+        "magazine": 4,
+        "damage": 16,
+        "interval": 32,
+        "range": 91,
+        "reload_ticks": 48,
+        "recoil": 5,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_rifle",
+        "reload_sound": "reload.bolt",
+        "spread": 4,
+        "aim_spread": 0.38,
+        "automatic": false,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "British .55 inch Boys Mk I anti-tank rifle, 1939 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1964-05-60-69"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_boys.geo.json",
+        "texture": "textures/item/model/gb_boys.png",
+        "blockbench": "art/blockbench/british/gb_boys.bbmodel",
+        "animation": "animations/item/gb_boys.animation.json"
+      }
+    },
+    {
+      "id": "gb_piat",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "PIAT",
+      "availability": {
+        "introduced": "1943-07",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Infantry support with fictional HNA projectiles."
+      },
+      "gameplay": {
+        "type": "launcher",
+        "ammo": "gb_support_ammo",
+        "magazine": 1,
+        "damage": 9,
+        "interval": 32,
+        "range": 46,
+        "reload_ticks": 65,
+        "recoil": 4.3,
+        "trail": true,
+        "durability": 850,
+        "sound": "shot.gb_launcher",
+        "reload_sound": "reload.magazine",
+        "spread": 4,
+        "aim_spread": 1.09,
+        "automatic": false,
+        "power": 1.65,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Projector Infantry Anti-Tank (PIAT), 1942 (c)",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1963-12-251--28"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_piat.geo.json",
+        "texture": "textures/item/model/gb_piat.png",
+        "blockbench": "art/blockbench/british/gb_piat.bbmodel",
+        "animation": "animations/item/gb_piat.animation.json"
+      }
+    },
+    {
+      "id": "gb_mills",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "Mills No. 36M",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Segmented cast body. Uses the shared HNA throwable effect."
+      },
+      "gameplay": {
+        "type": "grenade",
+        "stack": 4,
+        "sound": "grenade.throw",
+        "power": 1.25,
+        "fuse": 56,
+        "interval": 34,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Grenade No 36M, 1944",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=2008-12-225-1"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_mills.geo.json",
+        "texture": "textures/item/model/gb_mills.png",
+        "blockbench": "art/blockbench/british/gb_mills.bbmodel",
+        "animation": "animations/item/gb_mills.animation.json"
+      }
+    },
+    {
+      "id": "gb_no69",
+      "country": "united_kingdom",
+      "category": "weapon",
+      "behavior": "firearm",
+      "historical_name": "No. 69 Mk I grenade",
+      "availability": {
+        "introduced": "1941",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Lightweight moulded body. Uses the shared HNA throwable effect."
+      },
+      "gameplay": {
+        "type": "grenade",
+        "stack": 4,
+        "sound": "grenade.throw",
+        "power": 0.9,
+        "fuse": 56,
+        "interval": 34,
+        "shared_issue": true,
+        "british_tab": "weapons"
+      },
+      "references": [
+        {
+          "title": "Inventory – Grenade, No 69 Mk I, 1940",
+          "institution": "collection.nam.ac.uk",
+          "url": "https://collection.nam.ac.uk/inventory/objects/results.php?associatedName=&campaign=&event=&flag=1&keyword=&otArc=1&page=243&placeNotes=&productionNotes=&shortDescription=&unit="
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "recruits"
+      ],
+      "model": {
+        "model": "geo/item/gb_no69.geo.json",
+        "texture": "textures/item/model/gb_no69.png",
+        "blockbench": "art/blockbench/british/gb_no69.bbmodel",
+        "animation": "animations/item/gb_no69.animation.json"
+      }
+    }
+  ]
+}

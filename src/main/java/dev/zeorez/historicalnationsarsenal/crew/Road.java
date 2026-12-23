@@ -10,8 +10,8 @@ import java.lang.reflect.Field;
 import java.util.*;
 
 final class Road implements Vehicle {
-    /** Ground vehicle packs NPC crews may drive: German (v0.9) and Soviet (v0.12). */
-    static final Set<String> PACKS=Set.of("hna_de","hna_su");
+    /** Ground vehicle packs NPC crews may drive: German (v0.9), Soviet (v0.12) and British (v0.13). */
+    static final Set<String> PACKS=Set.of("hna_de","hna_su","hna_gb");
     private static final Field LINK;
     static {
         try{LINK=BuilderEntityExisting.class.getDeclaredField("entity");LINK.setAccessible(true);}
@@ -36,7 +36,11 @@ final class Road implements Vehicle {
     }
     public Entity body(){return body;}
     public UUID id(){return car.uniqueUUID;}
-    public boolean military(){return dev.zeorez.historicalnationsarsenal.compat.mts.TankMount.supports(car) || car.definition.systemName.matches("de_(pz_.*|tiger.*|panther.*|stug.*|251_.*|vw_type82|horch_901|bmw_r75)"
+    public boolean military(){
+        // the British pack states it in the catalogue: kits of the MILITARY factory sector
+        if(car.definition.packID.equals("hna_gb"))return dev.zeorez.historicalnationsarsenal.content.ContentRegistry.catalog().get(car.definition.systemName)
+            .map(d->"MILITARY".equals(d.gameplay().getString("sector",""))).orElse(false);
+        return dev.zeorez.historicalnationsarsenal.compat.mts.TankMount.supports(car) || car.definition.systemName.matches("de_(pz_.*|tiger.*|panther.*|stug.*|251_.*|vw_type82|horch_901|bmw_r75)"
         +"|su_(gaz_m1_nkvd|gaz_61|gaz_aa|gaz_mm|gaz_aaa|gaz_55|gaz_aaa_prm|gaz_63|zis_5|zis_6|zis_6_bz35|yag_10|zis_151|studebaker_us6"
         +"|gaz_64|gaz_67|gaz_67b|kommunar|s_60|s_65|pmz_a750_sidecar|tiz_am600_sidecar|m72|m72_sidecar)");}
     public List<String> roles(){
@@ -75,7 +79,7 @@ final class Road implements Vehicle {
     public void leave(Mob e,int i){if(aboard(e,i))seats.get(i).removeRider();}
     public net.minecraftforge.items.IItemHandler hold(){
         for(Object p:car.allParts)if(p instanceof PartInteractable part&&part.inventory!=null
-            &&(part.definition.systemName.startsWith("de_storage")||part.definition.systemName.startsWith("su_storage")))return TruckHold.of(part.inventory);
+            &&(part.definition.systemName.startsWith("de_storage")||part.definition.systemName.startsWith("su_storage")||part.definition.systemName.startsWith("gb_storage")))return TruckHold.of(part.inventory);
         return null;
     }
     public double fuel(){return car.fuelTank.getFluidLevel();}
@@ -113,7 +117,7 @@ final class Road implements Vehicle {
         car.parkingBrakeVar.setTo(0,true);
         boolean ready=false;
         for(Object o:car.engines)if(o instanceof PartEngine e){
-            if(!e.running){if(!e.magnetoVar.isActive)e.autoStartEngine();continue;}
+            if(!e.running){if(!e.magnetoVar.isActive)VehicleServices.start(e);continue;}
             if(e.currentGearVar.currentValue*(back?-1:1)<0){if(speed()<.04)e.shiftNeutral();continue;}
             if(e.currentGearVar.currentValue==0){if(back)e.shiftDown();else e.shiftUp();}
             ready=true;

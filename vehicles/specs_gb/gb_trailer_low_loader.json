@@ -1,0 +1,103 @@
+{
+ "id": "gb_trailer_low_loader",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [],
+  "crates": [
+   {
+    "pos": [
+     0,
+     0.94,
+     0.2
+    ],
+    "part": "truck"
+   }
+  ],
+  "barrels": [],
+  "carry": [
+   0,
+   0.64,
+   0.2
+  ],
+  "kind": "trailer",
+  "wheel": "gb_wheel_wd20",
+  "hookup": [
+   0,
+   0.62,
+   4.78
+  ],
+  "wheels": [
+   {
+    "pos": [
+     0.9675,
+     0.53,
+     2.78
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.9675,
+     0.53,
+     2.78
+    ],
+    "steer": false,
+    "mirror": true
+   },
+   {
+    "pos": [
+     0.9675,
+     0.53,
+     -2.35
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.9675,
+     0.53,
+     -2.35
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "body": [
+   [
+    0,
+    0.85,
+    -2.7,
+    2.2,
+    0.6
+   ],
+   [
+    0,
+    0.85,
+    0.0,
+    2.2,
+    0.6
+   ],
+   [
+    0,
+    0.85,
+    2.7,
+    2.2,
+    0.6
+   ]
+  ],
+  "size": [
+   8.169,
+   2.296,
+   1.4
+  ]
+ }
+}

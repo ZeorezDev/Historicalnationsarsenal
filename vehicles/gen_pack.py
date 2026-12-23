@@ -267,6 +267,8 @@ Requires Immersive Vehicles 1.20.1 and Historical Nations Arsenal (assembly kits
         if c["id"] not in ledger["ids"]:
             ledger["ids"].append(c["id"])
     led.write_text(json.dumps(ledger, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    import ride
+    ride.apply(PACK)
     print(f"pack {PACK} {VERSION}: {len(defs)} vehicles, {len(engines)} engines, {len(wheels_)} wheels, "
           f"{len(en)} pack language keys, {len(hna_en)} kit language keys")
 

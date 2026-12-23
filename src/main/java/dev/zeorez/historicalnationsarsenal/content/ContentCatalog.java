@@ -1,5 +1,6 @@
 package dev.zeorez.historicalnationsarsenal.content;
 
+import dev.zeorez.historicalnationsarsenal.country.Commonwealth;
 import dev.zeorez.historicalnationsarsenal.country.CountryProfile;
 
 import java.util.*;
@@ -56,7 +57,7 @@ public final class ContentCatalog {
     }
 
     /**
-     * A loadout may only combine existing items of its own country that fit the slot they are put in, and it may not
+     * A loadout may only combine existing items of its own country or explicitly shared patterns that fit the slot they are put in, and it may not
      * claim an earlier date or a period that any of its items does not have.
      */
     static void checkLoadout(ContentDefinition d, Map<String, ContentDefinition> defs, ValidationReport r) {
@@ -74,7 +75,7 @@ public final class ContentCatalog {
             ContentDefinition item = defs.get(p[1]);
             String at = d.id() + " " + p[0] + " '" + p[1] + "'";
             if (item == null || !item.category().itemBacked()) { r.error(where, at + ": no such item"); continue; }
-            if (!item.country().equals(d.country())) r.error(where, at + ": belongs to country '" + item.country() + "'");
+            if (!Commonwealth.canIssue(item, d.country())) r.error(where, at + ": belongs to country '" + item.country() + "'");
             if (item.retired()) r.error(where, at + ": item is retired");
             switch (p[0]) {
                 case "head", "chest", "legs", "feet" -> {

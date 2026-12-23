@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_db_rear",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   1.24,
+   0.29,
+   0.62
+  ]
+ }
+}

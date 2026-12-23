@@ -75,7 +75,7 @@ def roster():
         if carrier:
             seats.append(['passenger',-.37,driver_z])
             for i in range(c-2):
-                seats.append(['passenger',(-1 if i%2 else 1)*w*.27,round(-.39-(i//2)*(l*.44/((c-3)//2)),3)])
+                seats.append(['passenger',(-1 if i%2 else 1)*w*.27,round(-.39-(i//2)*(l*(.287 if key=='btr40' else .3575)/((c-3)//2)),3)])
         else:
             seats.append(['gunner',round(tx+(.32 if t>1.35 else 0),3),round(z+.12,3)])
             if c>=3: seats.append(['loader',round(tx-.32,3),round(z+.12,3)])

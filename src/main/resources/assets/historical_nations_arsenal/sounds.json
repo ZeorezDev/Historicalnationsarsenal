@@ -376,5 +376,40 @@
       }
     ],
     "subtitle": "subtitles.historical_nations_arsenal.naval.cannon"
+  },
+  "shot.gb_rifle": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.rifle",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_rifle1",
+      "historical_nations_arsenal:shot/gb_rifle2"
+    ]
+  },
+  "shot.gb_pistol": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.pistol",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_pistol1",
+      "historical_nations_arsenal:shot/gb_pistol2"
+    ]
+  },
+  "shot.gb_smg": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.smg",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_smg1",
+      "historical_nations_arsenal:shot/gb_smg2"
+    ]
+  },
+  "shot.gb_mg": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.mg",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_mg1",
+      "historical_nations_arsenal:shot/gb_mg2"
+    ]
+  },
+  "shot.gb_launcher": {
+    "subtitle": "subtitles.historical_nations_arsenal.shot.launcher",
+    "sounds": [
+      "historical_nations_arsenal:shot/gb_launcher1",
+      "historical_nations_arsenal:shot/gb_launcher2"
+    ]
   }
 }

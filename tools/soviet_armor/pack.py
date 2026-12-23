@@ -130,7 +130,7 @@ def package(s):
             motion(name,None,'spin'+side,[1,0,0],True)
             if i<s.N:
                 a=anim[-1]['animations']
-                if s.car and not i:a.insert(0,dict(animationType='rotation',variable='rudder',axis=[0,.65,0],centerPoint=piv['$'+name]))
+                if s.car and not i:a.insert(0,dict(animationType='rotation',variable='rudder',axis=[0,-.65,0],centerPoint=piv['$'+name]))
                 a.insert(0,dict(animationType='translation',variable='hna_suspension',axis=[0,.052*piv['$'+name][2]/L,0]))
         if not s.car:
             motion('track_'+side,None,'phase'+side,[0,0,s.step])

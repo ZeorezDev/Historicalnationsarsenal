@@ -35,7 +35,7 @@
   "width": 0.19,
   "height": 0.8,
   "flatHeight": 0.69,
-  "climbHeight": 0.56,
+  "climbHeight": 0.72,
   "motiveFriction": 0.93,
   "lateralFriction": 0.89,
   "frictionModifiers": {
@@ -49,5 +49,49 @@
    "ice": 0.3,
    "clay": 0.65
   }
+ },
+ "rendering": {
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     0,
+     -0.35000000000000003,
+     0
+    ],
+    "initialVelocity": [
+     0,
+     0.02,
+     0
+    ],
+    "spreadRandomness": [
+     0.05,
+     0.01,
+     0.05
+    ],
+    "scale": 0.12,
+    "toScale": 0.5,
+    "transparency": 0.16,
+    "toTransparency": 0.01,
+    "duration": 16,
+    "quantity": 1,
+    "color": "#b4b2ac",
+    "toColor": "#a8a6a0",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "ground_slipping",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ]
  }
 }

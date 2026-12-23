@@ -27,7 +27,10 @@
   "hasHeadlights": true,
   "hasRunningLights": true,
   "brakingFactor": 1.0,
-  "hasOpenTop": true
+  "hasOpenTop": true,
+  "crashSpeedMin": 22,
+  "crashSpeedMax": 70,
+  "crashSpeedDestroyed": 1000
  },
  "parts": [
   {
@@ -150,8 +153,8 @@
   },
   {
    "pos": [
-    0.4576,
-    1.17,
+    0.3776,
+    1.1968,
     0.37
    ],
    "types": [
@@ -164,12 +167,17 @@
     1.63,
     0.3,
     0.77
+   ],
+   "playerScale": [
+    0.836,
+    0.836,
+    0.836
    ]
   },
   {
    "pos": [
-    -0.4576,
-    1.17,
+    -0.3263,
+    1.2194,
     0.37
    ],
    "types": [
@@ -181,12 +189,17 @@
     -1.63,
     0.3,
     0.77
+   ],
+   "playerScale": [
+    0.842,
+    0.842,
+    0.842
    ]
   },
   {
    "pos": [
-    0.86,
-    1.62,
+    0.7825,
+    1.72,
     -0.54
    ],
    "types": [
@@ -198,12 +211,22 @@
     1.9,
     0.3,
     -0.54
+   ],
+   "playerScale": [
+    0.85,
+    0.85,
+    0.85
+   ],
+   "rot": [
+    0,
+    -90,
+    0
    ]
   },
   {
    "pos": [
-    -0.86,
-    1.62,
+    -0.7825,
+    1.72,
     -0.54
    ],
    "types": [
@@ -215,12 +238,22 @@
     -1.9,
     0.3,
     -0.54
+   ],
+   "playerScale": [
+    0.85,
+    0.85,
+    0.85
+   ],
+   "rot": [
+    0,
+    90,
+    0
    ]
   },
   {
    "pos": [
     0.86,
-    1.62,
+    1.72,
     -1.24
    ],
    "types": [
@@ -232,12 +265,22 @@
     1.9,
     0.3,
     -1.24
+   ],
+   "playerScale": [
+    0.85,
+    0.85,
+    0.85
+   ],
+   "rot": [
+    0,
+    -90,
+    0
    ]
   },
   {
    "pos": [
     -0.86,
-    1.62,
+    1.72,
     -1.24
    ],
    "types": [
@@ -249,12 +292,22 @@
     -1.9,
     0.3,
     -1.24
+   ],
+   "playerScale": [
+    0.85,
+    0.85,
+    0.85
+   ],
+   "rot": [
+    0,
+    90,
+    0
    ]
   },
   {
    "pos": [
     0.86,
-    1.62,
+    1.72,
     -1.94
    ],
    "types": [
@@ -266,12 +319,22 @@
     1.9,
     0.3,
     -1.94
+   ],
+   "playerScale": [
+    0.85,
+    0.85,
+    0.85
+   ],
+   "rot": [
+    0,
+    -90,
+    0
    ]
   },
   {
    "pos": [
     -0.86,
-    1.62,
+    1.72,
     -1.94
    ],
    "types": [
@@ -283,6 +346,16 @@
     -1.9,
     0.3,
     -1.94
+   ],
+   "playerScale": [
+    0.85,
+    0.85,
+    0.85
+   ],
+   "rot": [
+    0,
+    90,
+    0
    ]
   },
   {
@@ -303,7 +376,6 @@
  "collisionGroups": [
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack",
     "click"
@@ -331,7 +403,6 @@
   },
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack"
    ],
@@ -607,28 +678,248 @@
      }
     }
    ]
+  },
+  {
+   "collisionTypes": [],
+   "collisions": [
+    {
+     "pos": [
+      0.25,
+      1.335,
+      2.31
+     ],
+     "width": 0.5,
+     "height": 0.57
+    },
+    {
+     "pos": [
+      -0.25,
+      1.335,
+      2.31
+     ],
+     "width": 0.5,
+     "height": 0.57
+    },
+    {
+     "pos": [
+      0.55,
+      1.605,
+      -2.81
+     ],
+     "width": 1.1,
+     "height": 1.11
+    },
+    {
+     "pos": [
+      -0.55,
+      1.605,
+      -2.81
+     ],
+     "width": 1.1,
+     "height": 1.11
+    },
+    {
+     "pos": [
+      0.55,
+      1.605,
+      -1.53
+     ],
+     "width": 1.1,
+     "height": 1.11
+    },
+    {
+     "pos": [
+      -0.55,
+      1.605,
+      -1.53
+     ],
+     "width": 1.1,
+     "height": 1.11
+    },
+    {
+     "pos": [
+      0.55,
+      1.605,
+      -0.25
+     ],
+     "width": 1.1,
+     "height": 1.11
+    },
+    {
+     "pos": [
+      -0.55,
+      1.605,
+      -0.25
+     ],
+     "width": 1.1,
+     "height": 1.11
+    },
+    {
+     "pos": [
+      0.44,
+      1.605,
+      1.03
+     ],
+     "width": 0.88,
+     "height": 1.11
+    },
+    {
+     "pos": [
+      -0.44,
+      1.605,
+      1.03
+     ],
+     "width": 0.88,
+     "height": 1.11
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.25,
+      1.3375,
+      2.31
+     ],
+     "width": 0.5,
+     "height": 0.565
+    },
+    {
+     "pos": [
+      -0.25,
+      1.3375,
+      2.31
+     ],
+     "width": 0.5,
+     "height": 0.565
+    },
+    {
+     "pos": [
+      0.55,
+      1.6075,
+      -2.81
+     ],
+     "width": 1.1,
+     "height": 1.105
+    },
+    {
+     "pos": [
+      -0.55,
+      1.6075,
+      -2.81
+     ],
+     "width": 1.1,
+     "height": 1.105
+    },
+    {
+     "pos": [
+      0.55,
+      1.6075,
+      -1.53
+     ],
+     "width": 1.1,
+     "height": 1.105
+    },
+    {
+     "pos": [
+      -0.55,
+      1.6075,
+      -1.53
+     ],
+     "width": 1.1,
+     "height": 1.105
+    },
+    {
+     "pos": [
+      0.55,
+      1.6075,
+      -0.25
+     ],
+     "width": 1.1,
+     "height": 1.105
+    },
+    {
+     "pos": [
+      -0.55,
+      1.6075,
+      -0.25
+     ],
+     "width": 1.1,
+     "height": 1.105
+    },
+    {
+     "pos": [
+      0.44,
+      1.6075,
+      1.03
+     ],
+     "width": 0.88,
+     "height": 1.105
+    },
+    {
+     "pos": [
+      -0.44,
+      1.6075,
+      1.03
+     ],
+     "width": 0.88,
+     "height": 1.105
+    }
+   ]
   }
  ],
  "rendering": {
   "animatedObjects": [
    {
-    "objectName": "$steering_wheel",
+    "objectName": "body",
     "animations": [
      {
-      "animationType": "rotation",
-      "variable": "rudder",
-      "centerPoint": [
-       0.4576,
-       1.61,
-       0.96
-      ],
+      "animationType": "translation",
+      "variable": "hna_heave",
       "axis": [
        0,
-       -3.694,
-       4.7281
+       1,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_pitch",
+      "axis": [
+       0.8,
+       0,
+       0
+      ],
+      "centerPoint": [
+       0,
+       0.45,
+       0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_roll",
+      "axis": [
+       0,
+       0,
+       0.9
+      ],
+      "centerPoint": [
+       0,
+       0.45,
+       0
       ]
      }
     ]
+   },
+   {
+    "objectName": "window",
+    "animations": [],
+    "applyAfter": "body"
    },
    {
     "objectName": "$door_l",
@@ -650,7 +941,8 @@
       "forwardsEasing": "easeoutquad",
       "reverseEasing": "easeinquad"
      }
-    ]
+    ],
+    "applyAfter": "body"
    },
    {
     "objectName": "$door_r",
@@ -672,7 +964,58 @@
       "forwardsEasing": "easeoutquad",
       "reverseEasing": "easeinquad"
      }
-    ]
+    ],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "$steering_wheel",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "rudder",
+      "centerPoint": [
+       0.4576,
+       1.61,
+       0.96
+      ],
+      "axis": [
+       0,
+       -3.694,
+       4.7281
+      ]
+     }
+    ],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&headlight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&headlight_r",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&taillight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&brakelight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&taillight_r",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&brakelight_r",
+    "animations": [],
+    "applyAfter": "body"
    },
    {
     "objectName": "$window_door_l",
@@ -834,31 +1177,86 @@
      -2.95
     ],
     "initialVelocity": [
-     0.0,
-     -0.05,
-     -0.25
+     0,
+     0.01,
+     -0.1
     ],
-    "scale": 0.22,
-    "toScale": 0.44,
-    "transparency": 0.3,
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.16,
+    "toScale": 0.48,
+    "transparency": 0.18,
     "toTransparency": 0.01,
-    "duration": 18,
+    "duration": 22,
     "quantity": 1,
-    "color": "#7d8084",
-    "toColor": "#b8bcc0",
+    "color": "#9a9ea2",
+    "toColor": "#8a8a88",
     "activeAnimations": [
      {
       "animationType": "visibility",
       "variable": "engine_running_1",
       "clampMin": 1.0,
       "clampMax": 1.0
-     }
-    ],
-    "spawningAnimations": [
+     },
      {
       "animationType": "visibility",
       "variable": "throttle",
-      "clampMin": 0.0,
+      "clampMin": 0,
+      "clampMax": 0.3
+     },
+     {
+      "animationType": "visibility",
+      "variable": "7_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "type": "smoke",
+    "pos": [
+     -0.59,
+     0.46,
+     -2.95
+    ],
+    "initialVelocity": [
+     0,
+     0.01,
+     -0.1
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.2,
+    "toScale": 0.6000000000000001,
+    "transparency": 0.28,
+    "toTransparency": 0.01,
+    "duration": 28,
+    "quantity": 1,
+    "color": "#9a9ea2",
+    "toColor": "#8a8a88",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0.3,
+      "clampMax": 1
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
       "clampMax": 1.0
      }
     ]
@@ -981,6 +1379,10 @@
      }
     ]
    }
+  ],
+  "customVariables": [
+   "pump",
+   "siren"
   ]
  },
  "connectionGroups": [
@@ -997,6 +1399,21 @@
       -3.57
      ],
      "distance": 2.0
+    }
+   ]
+  },
+  {
+   "groupName": "Front towing eye",
+   "isHookup": true,
+   "connections": [
+    {
+     "type": "hna_recovery",
+     "pos": [
+      0,
+      0.55,
+      2.61
+     ],
+     "distance": 4.0
     }
    ]
   }

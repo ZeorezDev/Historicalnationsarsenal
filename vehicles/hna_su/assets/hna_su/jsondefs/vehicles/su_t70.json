@@ -243,7 +243,6 @@
  "collisionGroups": [
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack"
    ],
@@ -274,6 +273,49 @@
      ],
      "width": 1.6704,
      "height": 1.017
+    },
+    {
+     "pos": [
+      0.27,
+      1.6985,
+      -0.23
+     ],
+     "width": 0.95,
+     "height": 0.583
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.2035,
+      -1.1682
+     ],
+     "width": 1.6704,
+     "height": 0.307
+    },
+    {
+     "pos": [
+      0,
+      1.2035,
+      0.0
+     ],
+     "width": 1.6704,
+     "height": 0.307
+    },
+    {
+     "pos": [
+      0,
+      1.2035,
+      1.1682
+     ],
+     "width": 1.6704,
+     "height": 0.307
     },
     {
      "pos": [
@@ -1076,13 +1118,11 @@
       "variable": "engine_running_1",
       "clampMin": 1.0,
       "clampMax": 1.0
-     }
-    ],
-    "spawningAnimations": [
+     },
      {
       "animationType": "visibility",
-      "variable": "throttle",
-      "clampMin": 0.0,
+      "variable": "3_1_0_cycle",
+      "clampMin": 1.0,
       "clampMax": 1.0
      }
     ]

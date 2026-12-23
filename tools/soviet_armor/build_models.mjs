@@ -31,8 +31,8 @@ try{
         fs.writeFileSync('build/su_armor/'+name+'.check.txt',check)
         await call('save_project',{path:dest('art/blockbench/vehicles/'+name+'.bbmodel')})
         await call('export_model',{codec:'obj',path:dest('build/su_armor/'+name+'.raw.obj')})
-        const status=JSON.parse(await call('get_status'))
-        if(status.project?.name!==name)throw Error('Active project changed')
+        const status=await call('get_status')          // newer servers append hints after the JSON
+        if(!status.includes(`"name": "${name}"`))throw Error('Active project changed')
         await call('close_project')
     }
 } finally {await client.close()}

@@ -43,7 +43,7 @@ for d, z in (("fl", 0.62), ("rl", 0.02)):
 G += [{"name": "windscreen", "origin": [0, 0.98, 0.62], "rotation": [-8, 0, 0]},
       {"name": "top", "origin": [0, 1.4, -0.2]},
       {"name": "spare_wheel", "origin": [0, 0.84, 1.50], "rotation": [39, 0, 0]},
-      {"name": "$steering_wheel", "origin": [0.33, 1.00, 0.40], "rotation": [-32, 0, 0]},
+      {"name": "$steering_wheel", "origin": [0.33, 1.00, 0.40], "rotation": [32, 0, 0]},
       {"name": "&headlight_l", "origin": [0.68, 0.81, 1.535]}, {"name": "&headlight_r", "origin": [-0.68, 0.81, 1.535]},
       {"name": "&taillight_l", "origin": [0.57, 0.75, -1.86]}, {"name": "&taillight_r", "origin": [-0.57, 0.75, -1.86]}]
 
@@ -91,7 +91,7 @@ box("seat_back_l", 0.12, 0.56, 0.58, 1.06, -0.12, -0.05, rot=[-10, 0, 0], origin
 box("bench_base", -0.62, 0.62, 0.48, 0.58, -0.86, -0.46)
 box("bench_back", -0.62, 0.62, 0.58, 1.02, -0.92, -0.86, rot=[-8, 0, 0], origin=[0, 0.58, -0.89])
 box("dash", -0.70, 0.70, 0.80, 0.94, 0.54, 0.60)
-box("steering_column", 0.31, 0.35, 0.80, 1.00, 0.42, 0.62, rot=[-32, 0, 0], origin=[0.33, 0.90, 0.52])
+box("steering_column", 0.31, 0.35, 0.98, 1.02, 0.40, 0.62, rot=[32, 0, 0], origin=[0.33, 1.00, 0.40])
 box("front_bumper", -0.80, 0.80, 0.38, 0.45, 1.88, 1.94)
 box("front_bumper_bracket_l", 0.40, 0.46, 0.38, 0.45, 1.80, 1.88, mirror=True)
 box("rear_bumper", -0.78, 0.78, 0.40, 0.47, -1.94, -1.88)

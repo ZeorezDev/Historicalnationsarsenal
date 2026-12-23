@@ -25,6 +25,7 @@ public final class EquipmentTools {
         return switch (fn) {
             case "shovel" -> new Shovel(def, DefinitionTier.of(def), speed);
             case "pickaxe" -> new Pickaxe(def, DefinitionTier.of(def), speed);
+            case "bayonet" -> new Bayonet(def, DefinitionTier.of(def), speed);
             case "axe" -> new Axe(def, DefinitionTier.of(def), speed);
             default -> new EquipmentItem(def);
         };
@@ -48,6 +49,14 @@ public final class EquipmentTools {
         Pickaxe(ContentDefinition d, Tier t, float speed) { super(t, 1, speed, new Properties()); this.d = d; }
         @Override public ContentDefinition definition() { return d; }
         @Override public void appendHoverText(ItemStack s, Level l, List<Component> t, TooltipFlag f) { tooltip(d, "pickaxe", t); }
+        @Override public void initializeClient(Consumer<IClientItemExtensions> c) { c.accept(dev.zeorez.historicalnationsarsenal.client.item.ClientItems.plain()); }
+    }
+
+    static final class Bayonet extends SwordItem implements HistoricalItem {
+        private final ContentDefinition d;
+        Bayonet(ContentDefinition d, Tier tier, float speed) { super(tier, 2, speed, new Properties()); this.d = d; }
+        @Override public ContentDefinition definition() { return d; }
+        @Override public void appendHoverText(ItemStack s, Level l, List<Component> t, TooltipFlag f) { tooltip(d, "bayonet", t); }
         @Override public void initializeClient(Consumer<IClientItemExtensions> c) { c.accept(dev.zeorez.historicalnationsarsenal.client.item.ClientItems.plain()); }
     }
 

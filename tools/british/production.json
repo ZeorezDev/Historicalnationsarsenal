@@ -1,0 +1,717 @@
+{
+  "gb_webley6": [
+    "iron_bars",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "gb_webley4": [
+    "iron_bars",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "gb_enfield2": [
+    "iron_bars",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "gb_hp_uk": [
+    "iron_bars",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "gb_hp_ca": [
+    "iron_bars",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "gb_smle": [
+    "iron_bars",
+    "shaft",
+    "MILITARY"
+  ],
+  "gb_no4": [
+    "iron_bars",
+    "brass_sheet",
+    "MILITARY"
+  ],
+  "gb_no4t": [
+    "iron_bars",
+    "golden_sheet",
+    "MILITARY"
+  ],
+  "gb_no5": [
+    "iron_bars",
+    "cogwheel",
+    "MILITARY"
+  ],
+  "gb_long_branch": [
+    "iron_bars",
+    "large_cogwheel",
+    "MILITARY"
+  ],
+  "gb_lithgow": [
+    "iron_trapdoor",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "gb_ishapore": [
+    "iron_trapdoor",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "gb_lanchester": [
+    "iron_trapdoor",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "gb_sten1": [
+    "iron_trapdoor",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "gb_sten2": [
+    "iron_trapdoor",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "gb_sten3": [
+    "iron_trapdoor",
+    "shaft",
+    "MILITARY"
+  ],
+  "gb_sten5": [
+    "iron_trapdoor",
+    "brass_sheet",
+    "MILITARY"
+  ],
+  "gb_owen": [
+    "iron_trapdoor",
+    "golden_sheet",
+    "MILITARY"
+  ],
+  "gb_austen": [
+    "iron_trapdoor",
+    "cogwheel",
+    "MILITARY"
+  ],
+  "gb_bren1": [
+    "iron_trapdoor",
+    "large_cogwheel",
+    "MILITARY"
+  ],
+  "gb_bren2": [
+    "oak_planks",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "gb_bren3": [
+    "oak_planks",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "gb_inglis_bren": [
+    "oak_planks",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "gb_vickers": [
+    "oak_planks",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "gb_vickers_k": [
+    "oak_planks",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "gb_lewis": [
+    "oak_planks",
+    "shaft",
+    "MILITARY"
+  ],
+  "gb_boys": [
+    "oak_planks",
+    "brass_sheet",
+    "MILITARY"
+  ],
+  "gb_piat": [
+    "oak_planks",
+    "golden_sheet",
+    "MILITARY"
+  ],
+  "gb_mills": [
+    "oak_planks",
+    "cogwheel",
+    "MILITARY"
+  ],
+  "gb_no69": [
+    "oak_planks",
+    "large_cogwheel",
+    "MILITARY"
+  ],
+  "gb_pack": [
+    "spruce_planks",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "gb_webbing": [
+    "spruce_planks",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "gb_pouches": [
+    "spruce_planks",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "gb_flask": [
+    "spruce_planks",
+    "sturdy_sheet",
+    "MILITARY"
+  ],
+  "gb_binoculars": [
+    "spruce_planks",
+    "electron_tube",
+    "MILITARY"
+  ],
+  "gb_radio": [
+    "spruce_planks",
+    "shaft",
+    "MILITARY"
+  ],
+  "gb_medical": [
+    "spruce_planks",
+    "brass_sheet",
+    "MILITARY"
+  ],
+  "gb_spade": [
+    "spruce_planks",
+    "golden_sheet",
+    "MILITARY"
+  ],
+  "gb_bayonet07": [
+    "spruce_planks",
+    "cogwheel",
+    "MILITARY"
+  ],
+  "gb_spike": [
+    "spruce_planks",
+    "large_cogwheel",
+    "MILITARY"
+  ],
+  "gb_rifle_ammo": [
+    "dark_oak_planks",
+    "iron_sheet",
+    "MILITARY"
+  ],
+  "gb_light_ammo": [
+    "dark_oak_planks",
+    "copper_sheet",
+    "MILITARY"
+  ],
+  "gb_support_ammo": [
+    "dark_oak_planks",
+    "precision_mechanism",
+    "MILITARY"
+  ],
+  "gb_service_cap": [
+    "magenta_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_officer_cap": [
+    "magenta_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_general_cap": [
+    "magenta_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_mk2": [
+    "magenta_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_mk3": [
+    "magenta_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_airborne": [
+    "magenta_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_tank_beret": [
+    "magenta_carpet",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_marine_cap": [
+    "magenta_carpet",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_commando_cap": [
+    "magenta_carpet",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_para_cap": [
+    "magenta_carpet",
+    "large_cogwheel",
+    "TEXTILE"
+  ],
+  "gb_raf_cap": [
+    "pink_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_navy_cap": [
+    "pink_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_naval_peak": [
+    "pink_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_ats_cap": [
+    "pink_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_wrns_hat": [
+    "pink_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_flight_helmet": [
+    "pink_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_type_c": [
+    "pink_carpet",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_goggles": [
+    "pink_carpet",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_mask": [
+    "pink_carpet",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_ca_wedge": [
+    "pink_carpet",
+    "large_cogwheel",
+    "TEXTILE"
+  ],
+  "gb_slouch": [
+    "light_blue_carpet",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_lemon": [
+    "light_blue_carpet",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_pugri": [
+    "light_blue_carpet",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_sa_mk1": [
+    "light_blue_carpet",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_wa_fez": [
+    "light_blue_carpet",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_service": [
+    "light_blue_carpet",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_officer": [
+    "light_blue_carpet",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_general": [
+    "light_blue_carpet",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_parade": [
+    "light_blue_carpet",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_battle": [
+    "light_blue_carpet",
+    "large_cogwheel",
+    "TEXTILE"
+  ],
+  "gb_austerity": [
+    "white_banner",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_battle49": [
+    "white_banner",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_drill": [
+    "white_banner",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_desert": [
+    "white_banner",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_denison": [
+    "white_banner",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_commando": [
+    "white_banner",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_tank": [
+    "white_banner",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_pixie": [
+    "white_banner",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_raf": [
+    "white_banner",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_flight": [
+    "white_banner",
+    "large_cogwheel",
+    "TEXTILE"
+  ],
+  "gb_sailor": [
+    "gray_banner",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_naval_officer": [
+    "gray_banner",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_marine": [
+    "gray_banner",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_engineer": [
+    "gray_banner",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_artillery": [
+    "gray_banner",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_medic": [
+    "gray_banner",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_home": [
+    "gray_banner",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_ats": [
+    "gray_banner",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_waaf": [
+    "gray_banner",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_wrns": [
+    "gray_banner",
+    "large_cogwheel",
+    "TEXTILE"
+  ],
+  "gb_greatcoat": [
+    "green_banner",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_navy_vest": [
+    "green_banner",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_mae_west": [
+    "green_banner",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_chute": [
+    "green_banner",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_ca_battle": [
+    "green_banner",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_au_jacket": [
+    "green_banner",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_nz_jacket": [
+    "green_banner",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_in_drill": [
+    "green_banner",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_za_drill": [
+    "green_banner",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_wa_bush": [
+    "green_banner",
+    "large_cogwheel",
+    "TEXTILE"
+  ],
+  "gb_trousers": [
+    "blue_banner",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_battle_legs": [
+    "blue_banner",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_shorts": [
+    "blue_banner",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_navy_legs": [
+    "blue_banner",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_crew_legs": [
+    "blue_banner",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_raf_legs": [
+    "blue_banner",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_ats_skirt": [
+    "blue_banner",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_waaf_skirt": [
+    "blue_banner",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_wrns_skirt": [
+    "blue_banner",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_boots": [
+    "blue_banner",
+    "large_cogwheel",
+    "TEXTILE"
+  ],
+  "gb_gaiters": [
+    "brown_banner",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_flying_boots": [
+    "brown_banner",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_shoes": [
+    "brown_banner",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_worker_cap": [
+    "brown_banner",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_miner_cap": [
+    "brown_banner",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_rail_cap": [
+    "brown_banner",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_police_hat": [
+    "brown_banner",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_fire_hat": [
+    "brown_banner",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_nurse_cap": [
+    "brown_banner",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_factory": [
+    "brown_banner",
+    "large_cogwheel",
+    "TEXTILE"
+  ],
+  "gb_miner": [
+    "black_banner",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_farmer": [
+    "black_banner",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_railway": [
+    "black_banner",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_dock": [
+    "black_banner",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_fisher": [
+    "black_banner",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_merchant": [
+    "black_banner",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_pilot": [
+    "black_banner",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_builder": [
+    "black_banner",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_official": [
+    "black_banner",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_doctor": [
+    "black_banner",
+    "large_cogwheel",
+    "TEXTILE"
+  ],
+  "gb_nurse": [
+    "yellow_banner",
+    "iron_sheet",
+    "TEXTILE"
+  ],
+  "gb_police": [
+    "yellow_banner",
+    "copper_sheet",
+    "TEXTILE"
+  ],
+  "gb_fireman": [
+    "yellow_banner",
+    "precision_mechanism",
+    "TEXTILE"
+  ],
+  "gb_suit": [
+    "yellow_banner",
+    "sturdy_sheet",
+    "TEXTILE"
+  ],
+  "gb_dress": [
+    "yellow_banner",
+    "electron_tube",
+    "TEXTILE"
+  ],
+  "gb_civil_winter": [
+    "yellow_banner",
+    "shaft",
+    "TEXTILE"
+  ],
+  "gb_tropical": [
+    "yellow_banner",
+    "brass_sheet",
+    "TEXTILE"
+  ],
+  "gb_work_legs": [
+    "yellow_banner",
+    "golden_sheet",
+    "TEXTILE"
+  ],
+  "gb_skirt": [
+    "yellow_banner",
+    "cogwheel",
+    "TEXTILE"
+  ],
+  "gb_work_boots": [
+    "yellow_banner",
+    "large_cogwheel",
+    "TEXTILE"
+  ]
+}

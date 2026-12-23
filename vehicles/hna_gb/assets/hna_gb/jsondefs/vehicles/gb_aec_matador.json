@@ -1,0 +1,1445 @@
+{
+ "definitions": [
+  {
+   "subName": "",
+   "name": "AEC Matador medium artillery tractor",
+   "extraMaterialLists": [
+    []
+   ]
+  }
+ ],
+ "general": {
+  "description": "Diesel gun tractor for the 5.5-inch gun, with a winch and seats for the whole detachment. Built to pull trailers and guns.",
+  "materialLists": [
+   [
+    "historical_nations_arsenal:gb_aec_matador:0:1"
+   ]
+  ],
+  "stackSize": 1,
+  "health": 210
+ },
+ "motorized": {
+  "emptyMass": 7190,
+  "climbSpeed": 0.085,
+  "brakingFactor": 3.0,
+  "hasRunningLights": true,
+  "axleRatio": 5.34,
+  "fuelCapacity": 182000,
+  "defaultFuelQty": 0,
+  "hasHeadlights": true,
+  "steeringForceFactor": 0.04,
+  "dragCoefficient": 2.8,
+  "isRearWheelDrive": true,
+  "isFrontWheelDrive": true,
+  "crashSpeedMin": 22,
+  "crashSpeedMax": 70,
+  "crashSpeedDestroyed": 1000
+ },
+ "parts": [
+  {
+   "pos": [
+    0.92,
+    0.635,
+    1.92
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_scammell",
+   "minValue": 1.142,
+   "maxValue": 1.396,
+   "turnsWithSteer": true
+  },
+  {
+   "pos": [
+    -0.92,
+    0.635,
+    1.92
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_scammell",
+   "minValue": 1.142,
+   "maxValue": 1.396,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true,
+   "turnsWithSteer": true
+  },
+  {
+   "pos": [
+    0.92,
+    0.635,
+    -1.92
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_scammell",
+   "minValue": 1.142,
+   "maxValue": 1.396
+  },
+  {
+   "pos": [
+    -0.92,
+    0.635,
+    -1.92
+   ],
+   "types": [
+    "ground_wheel"
+   ],
+   "defaultPart": "hna_gb:gb_wheel_scammell",
+   "minValue": 1.142,
+   "maxValue": 1.396,
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "isMirrored": true
+  },
+  {
+   "pos": [
+    0.0,
+    1.225,
+    1.82
+   ],
+   "types": [
+    "engine_car"
+   ],
+   "defaultPart": "hna_gb:gb_engine_aec_77",
+   "minValue": 1.05,
+   "maxValue": 2.98,
+   "linkedParts": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "pos": [
+    -0.6416,
+    1.71,
+    2.14
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat",
+   "isPermanent": true,
+   "dismountPos": [
+    -1.945,
+    0.3,
+    2.14
+   ],
+   "isController": true,
+   "playerScale": [
+    0.742,
+    0.742,
+    0.742
+   ]
+  },
+  {
+   "pos": [
+    0.6411,
+    1.71,
+    2.14
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat",
+   "isPermanent": true,
+   "dismountPos": [
+    1.945,
+    0.3,
+    2.14
+   ],
+   "playerScale": [
+    0.742,
+    0.742,
+    0.742
+   ]
+  },
+  {
+   "pos": [
+    -0.687,
+    1.84,
+    0.78
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat",
+   "isPermanent": true,
+   "dismountPos": [
+    -1.995,
+    0.3,
+    0.78
+   ],
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "playerScale": [
+    0.968,
+    0.968,
+    0.968
+   ]
+  },
+  {
+   "pos": [
+    0.0,
+    1.84,
+    0.78
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat",
+   "isPermanent": true,
+   "dismountPos": [
+    1.995,
+    0.3,
+    0.78
+   ],
+   "playerScale": [
+    0.968,
+    0.968,
+    0.968
+   ]
+  },
+  {
+   "pos": [
+    0.687,
+    1.84,
+    0.78
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat",
+   "isPermanent": true,
+   "dismountPos": [
+    1.995,
+    0.3,
+    0.78
+   ],
+   "rot": [
+    0,
+    -90,
+    0
+   ],
+   "playerScale": [
+    0.968,
+    0.968,
+    0.968
+   ]
+  },
+  {
+   "pos": [
+    -0.687,
+    1.84,
+    -1.148
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat",
+   "isPermanent": true,
+   "dismountPos": [
+    -1.995,
+    0.3,
+    -1.148
+   ],
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "playerScale": [
+    0.968,
+    0.968,
+    0.968
+   ]
+  },
+  {
+   "pos": [
+    0.0,
+    1.84,
+    -1.148
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat",
+   "isPermanent": true,
+   "dismountPos": [
+    1.995,
+    0.3,
+    -1.148
+   ],
+   "playerScale": [
+    0.968,
+    0.968,
+    0.968
+   ]
+  },
+  {
+   "pos": [
+    0.687,
+    1.84,
+    -1.148
+   ],
+   "types": [
+    "seat"
+   ],
+   "defaultPart": "hna_gb:gb_seat",
+   "isPermanent": true,
+   "dismountPos": [
+    1.995,
+    0.3,
+    -1.148
+   ],
+   "rot": [
+    0,
+    -90,
+    0
+   ],
+   "playerScale": [
+    0.968,
+    0.968,
+    0.968
+   ]
+  },
+  {
+   "pos": [
+    0.0,
+    1.85,
+    -2.454
+   ],
+   "types": [
+    "interactable_crate"
+   ],
+   "defaultPart": "hna_gb:gb_storage_truck",
+   "isPermanent": true,
+   "minValue": 0,
+   "maxValue": 64
+  }
+ ],
+ "collisionGroups": [
+  {
+   "collisionTypes": [
+    "entity",
+    "attack",
+    "click"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.55,
+      1.887,
+      -0.205
+     ],
+     "width": 1.1,
+     "height": 2.025
+    },
+    {
+     "pos": [
+      -0.55,
+      1.887,
+      -0.205
+     ],
+     "width": 1.1,
+     "height": 2.025
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "entity",
+    "attack"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.55,
+      1.887,
+      -2.8
+     ],
+     "width": 1.1,
+     "height": 2.025
+    },
+    {
+     "pos": [
+      -0.55,
+      1.887,
+      -2.8
+     ],
+     "width": 1.1,
+     "height": 2.025
+    },
+    {
+     "pos": [
+      0.55,
+      1.887,
+      -1.503
+     ],
+     "width": 1.1,
+     "height": 2.025
+    },
+    {
+     "pos": [
+      -0.55,
+      1.887,
+      -1.503
+     ],
+     "width": 1.1,
+     "height": 2.025
+    },
+    {
+     "pos": [
+      0.55,
+      1.887,
+      1.092
+     ],
+     "width": 1.1,
+     "height": 2.025
+    },
+    {
+     "pos": [
+      -0.55,
+      1.887,
+      1.092
+     ],
+     "width": 1.1,
+     "height": 2.025
+    },
+    {
+     "pos": [
+      0.55,
+      1.723,
+      2.39
+     ],
+     "width": 1.1,
+     "height": 1.695
+    },
+    {
+     "pos": [
+      -0.55,
+      1.723,
+      2.39
+     ],
+     "width": 1.1,
+     "height": 1.695
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "click"
+   ],
+   "applyAfter": "$door_fl",
+   "collisions": [
+    {
+     "pos": [
+      1.0366,
+      1.585,
+      1.8385
+     ],
+     "width": 0.16,
+     "height": 0.9248,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    },
+    {
+     "pos": [
+      1.0366,
+      1.585,
+      1.9912
+     ],
+     "width": 0.16,
+     "height": 0.9248,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    },
+    {
+     "pos": [
+      1.0366,
+      1.585,
+      2.1439
+     ],
+     "width": 0.16,
+     "height": 0.9248,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    },
+    {
+     "pos": [
+      1.0366,
+      1.585,
+      2.2966
+     ],
+     "width": 0.16,
+     "height": 0.9248,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    },
+    {
+     "pos": [
+      1.0366,
+      1.585,
+      2.4493
+     ],
+     "width": 0.16,
+     "height": 0.9248,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    },
+    {
+     "pos": [
+      1.0366,
+      1.585,
+      2.602
+     ],
+     "width": 0.16,
+     "height": 0.9248,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    },
+    {
+     "pos": [
+      1.0366,
+      1.585,
+      2.7547
+     ],
+     "width": 0.16,
+     "height": 0.9248,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fl"
+     }
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "click"
+   ],
+   "applyAfter": "$door_fr",
+   "collisions": [
+    {
+     "pos": [
+      -1.0371,
+      1.5839,
+      1.8384
+     ],
+     "width": 0.16,
+     "height": 0.9236,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    },
+    {
+     "pos": [
+      -1.0371,
+      1.5839,
+      1.9909
+     ],
+     "width": 0.16,
+     "height": 0.9236,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    },
+    {
+     "pos": [
+      -1.0371,
+      1.5839,
+      2.1434
+     ],
+     "width": 0.16,
+     "height": 0.9236,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    },
+    {
+     "pos": [
+      -1.0371,
+      1.5839,
+      2.2959
+     ],
+     "width": 0.16,
+     "height": 0.9236,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    },
+    {
+     "pos": [
+      -1.0371,
+      1.5839,
+      2.4484
+     ],
+     "width": 0.16,
+     "height": 0.9236,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    },
+    {
+     "pos": [
+      -1.0371,
+      1.5839,
+      2.6009
+     ],
+     "width": 0.16,
+     "height": 0.9236,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    },
+    {
+     "pos": [
+      -1.0371,
+      1.5839,
+      2.7535
+     ],
+     "width": 0.16,
+     "height": 0.9236,
+     "action": {
+      "action": "toggle",
+      "variable": "door_fr"
+     }
+    }
+   ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0.55,
+      1.9747,
+      -0.205
+     ],
+     "width": 1.1,
+     "height": 1.8495
+    },
+    {
+     "pos": [
+      -0.55,
+      1.9747,
+      -0.205
+     ],
+     "width": 1.1,
+     "height": 1.8495
+    },
+    {
+     "pos": [
+      0.55,
+      1.9747,
+      -2.8
+     ],
+     "width": 1.1,
+     "height": 1.8495
+    },
+    {
+     "pos": [
+      -0.55,
+      1.9747,
+      -2.8
+     ],
+     "width": 1.1,
+     "height": 1.8495
+    },
+    {
+     "pos": [
+      0.55,
+      1.9747,
+      -1.503
+     ],
+     "width": 1.1,
+     "height": 1.8495
+    },
+    {
+     "pos": [
+      -0.55,
+      1.9747,
+      -1.503
+     ],
+     "width": 1.1,
+     "height": 1.8495
+    },
+    {
+     "pos": [
+      0.55,
+      1.9747,
+      1.092
+     ],
+     "width": 1.1,
+     "height": 1.8495
+    },
+    {
+     "pos": [
+      -0.55,
+      1.9747,
+      1.092
+     ],
+     "width": 1.1,
+     "height": 1.8495
+    },
+    {
+     "pos": [
+      0.55,
+      1.8102,
+      2.39
+     ],
+     "width": 1.1,
+     "height": 1.5205
+    },
+    {
+     "pos": [
+      -0.55,
+      1.8102,
+      2.39
+     ],
+     "width": 1.1,
+     "height": 1.5205
+    }
+   ]
+  }
+ ],
+ "rendering": {
+  "animatedObjects": [
+   {
+    "objectName": "body",
+    "animations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_heave",
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_pitch",
+      "axis": [
+       0.7,
+       0.0,
+       0.0
+      ],
+      "centerPoint": [
+       0.0,
+       0.45,
+       0.0
+      ]
+     },
+     {
+      "animationType": "rotation",
+      "variable": "hna_roll",
+      "axis": [
+       0.0,
+       0.0,
+       0.8
+      ],
+      "centerPoint": [
+       0.0,
+       0.45,
+       0.0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "$door_fl",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "door_fl",
+      "axis": [
+       0.0,
+       -68.0,
+       0.0
+      ],
+      "centerPoint": [
+       1.084,
+       1.12,
+       2.82
+      ],
+      "duration": 12,
+      "forwardsEasing": "easeoutquad",
+      "reverseEasing": "easeinquad"
+     }
+    ],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "$window_door_fl",
+    "animations": [],
+    "applyAfter": "$door_fl"
+   },
+   {
+    "objectName": "$door_fr",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "door_fr",
+      "axis": [
+       0.0,
+       68.0,
+       0.0
+      ],
+      "centerPoint": [
+       -1.084,
+       1.12,
+       2.82
+      ],
+      "duration": 12,
+      "forwardsEasing": "easeoutquad",
+      "reverseEasing": "easeinquad"
+     }
+    ],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "$window_door_fr",
+    "animations": [],
+    "applyAfter": "$door_fr"
+   },
+   {
+    "objectName": "window",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&headlight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&headlight_r",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "$steering_wheel",
+    "animations": [
+     {
+      "animationType": "rotation",
+      "variable": "rudder",
+      "axis": [
+       0.0,
+       -5.1962,
+       3.0
+      ],
+      "centerPoint": [
+       -0.5616,
+       1.99,
+       2.58
+      ]
+     }
+    ],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&taillight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&brakelight_l",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&taillight_r",
+    "animations": [],
+    "applyAfter": "body"
+   },
+   {
+    "objectName": "&brakelight_r",
+    "animations": [],
+    "applyAfter": "body"
+   }
+  ],
+  "lightObjects": [
+   {
+    "objectName": "&headlight_l",
+    "color": "#ffeebb",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       0.73,
+       1.2308,
+       3.1106
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 15.0
+     }
+    ]
+   },
+   {
+    "objectName": "&headlight_r",
+    "color": "#ffeebb",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "headlight",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "blendableComponents": [
+     {
+      "pos": [
+       -0.73,
+       1.2308,
+       3.1106
+      ],
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "beamDiameter": 3.0,
+      "beamLength": 15.0
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_l",
+    "color": "#b82018",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&brakelight_l",
+    "color": "#ff2a1a",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "brake",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "clampMin": 0.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "objectName": "&taillight_r",
+    "color": "#b82018",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "running_light",
+      "axis": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "objectName": "&brakelight_r",
+    "color": "#ff2a1a",
+    "emissive": true,
+    "isElectric": true,
+    "brightnessAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "brake",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "clampMin": 0.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ],
+  "sounds": [
+   {
+    "name": "hna_gb:tyre_road",
+    "looping": true,
+    "maxDistance": 24,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_road",
+      "clampMin": 0.03,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_road",
+      "axis": [
+       0,
+       0.75,
+       0
+      ],
+      "offset": 0
+     }
+    ],
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_road",
+      "axis": [
+       0,
+       0.7,
+       0
+      ],
+      "offset": 0.6
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:tyre_rough",
+    "looping": true,
+    "maxDistance": 28,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_rough",
+      "clampMin": 0.03,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_rough",
+      "axis": [
+       0,
+       0.85,
+       0
+      ],
+      "offset": 0
+     }
+    ],
+    "pitchAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_rough",
+      "axis": [
+       0,
+       0.6,
+       0
+      ],
+      "offset": 0.6
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:skid",
+    "looping": true,
+    "maxDistance": 40,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_skid",
+      "clampMin": 0.1,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_skid",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "offset": 0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:wet",
+    "looping": true,
+    "maxDistance": 28,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_wet",
+      "clampMin": 0.03,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "hna_wet",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "offset": 0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:spring",
+    "maxDistance": 20,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "hna_bump",
+      "clampMin": 0.5,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "tick",
+      "axis": [
+       0,
+       0,
+       0.0001
+      ],
+      "offset": 0.7,
+      "clampMin": 0.7,
+      "clampMax": 0.7
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:horn_truck",
+    "looping": true,
+    "maxDistance": 96,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "horn",
+      "clampMin": 1.0,
+      "clampMax": 9999
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "horn",
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "offset": 0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:door_open",
+    "maxDistance": 16,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "door_fl",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "tick",
+      "axis": [
+       0,
+       0,
+       0.0001
+      ],
+      "offset": 1.0,
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:door_close",
+    "maxDistance": 16,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "door_fl",
+      "clampMin": 0,
+      "clampMax": 0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "tick",
+      "axis": [
+       0,
+       0,
+       0.0001
+      ],
+      "offset": 1.0,
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:door_open",
+    "maxDistance": 16,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "door_fr",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "tick",
+      "axis": [
+       0,
+       0,
+       0.0001
+      ],
+      "offset": 1.0,
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "name": "hna_gb:door_close",
+    "maxDistance": 16,
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "door_fr",
+      "clampMin": 0,
+      "clampMax": 0
+     }
+    ],
+    "volumeAnimations": [
+     {
+      "animationType": "translation",
+      "variable": "tick",
+      "axis": [
+       0,
+       0,
+       0.0001
+      ],
+      "offset": 1.0,
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ],
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     0.965,
+     0.755,
+     -0.88
+    ],
+    "initialVelocity": [
+     0,
+     0.01,
+     -0.1
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.16,
+    "toScale": 0.48,
+    "transparency": 0.34,
+    "toTransparency": 0.01,
+    "duration": 22,
+    "quantity": 1,
+    "color": "#5a5a58",
+    "toColor": "#9a9a98",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0,
+      "clampMax": 0.3
+     },
+     {
+      "animationType": "visibility",
+      "variable": "7_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "type": "smoke",
+    "pos": [
+     0.965,
+     0.755,
+     -0.88
+    ],
+    "initialVelocity": [
+     0,
+     0.01,
+     -0.1
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.24,
+    "toScale": 0.72,
+    "transparency": 0.55,
+    "toTransparency": 0.01,
+    "duration": 28,
+    "quantity": 1,
+    "color": "#262624",
+    "toColor": "#9a9a98",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0.3,
+      "clampMax": 1
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "connectionGroups": [
+  {
+   "groupName": "Tow hitch",
+   "isHitch": true,
+   "canInitiateConnections": true,
+   "connections": [
+    {
+     "type": "tow",
+     "pos": [
+      0.0,
+      0.875,
+      -3.32
+     ],
+     "distance": 2.5
+    }
+   ]
+  },
+  {
+   "groupName": "Front towing eye",
+   "isHookup": true,
+   "connections": [
+    {
+     "type": "hna_recovery",
+     "pos": [
+      0.0,
+      0.55,
+      2.99
+     ],
+     "distance": 4.0
+    }
+   ]
+  }
+ ]
+}

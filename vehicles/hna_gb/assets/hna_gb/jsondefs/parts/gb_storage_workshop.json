@@ -1,0 +1,24 @@
+{
+ "general": {
+  "name": "Workshop locker",
+  "description": "Iron used up to repair vehicles nearby.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 1.0,
+  "height": 0.75
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 3
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

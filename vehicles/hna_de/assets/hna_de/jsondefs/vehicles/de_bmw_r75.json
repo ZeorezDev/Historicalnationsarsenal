@@ -26,7 +26,10 @@
   "hasOpenTop": true,
   "hasHeadlights": true,
   "hasRunningLights": true,
-  "brakingFactor": 1.0
+  "brakingFactor": 1.0,
+  "crashSpeedMin": 22,
+  "crashSpeedMax": 70,
+  "crashSpeedDestroyed": 1000
  },
  "parts": [
   {
@@ -109,13 +112,18 @@
     0.9,
     0.3,
     -0.25
+   ],
+   "playerScale": [
+    1.0,
+    1.0,
+    1.0
    ]
   },
   {
    "pos": [
     0,
     0.9,
-    -0.7
+    -0.82
    ],
    "types": [
     "seat"
@@ -126,6 +134,11 @@
     0.9,
     0.3,
     -0.7
+   ],
+   "playerScale": [
+    1.0,
+    1.0,
+    1.0
    ]
   },
   {
@@ -143,6 +156,11 @@
     -1.7,
     0.3,
     -0.45
+   ],
+   "playerScale": [
+    0.62,
+    0.62,
+    0.62
    ]
   },
   {
@@ -163,7 +181,6 @@
  "collisionGroups": [
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack",
     "click"
@@ -191,7 +208,6 @@
   },
   {
    "collisionTypes": [
-    "block",
     "entity",
     "attack"
    ],
@@ -233,6 +249,22 @@
      "height": 0.6
     }
    ]
+  },
+  {
+   "collisionTypes": [
+    "block"
+   ],
+   "collisions": [
+    {
+     "pos": [
+      0,
+      1.15,
+      0
+     ],
+     "width": 0.9,
+     "height": 0.2
+    }
+   ]
   }
  ],
  "rendering": {
@@ -246,15 +278,20 @@
       "centerPoint": [
        0,
        0.98,
-       0.622
+       0.419
       ],
       "axis": [
        0,
-       0.906,
-       -0.423
+       -0.906,
+       0.423
       ]
      }
     ]
+   },
+   {
+    "objectName": "&headlight_c",
+    "applyAfter": "$steering_wheel",
+    "animations": []
    }
   ],
   "lightObjects": [
@@ -305,6 +342,100 @@
        1,
        0
       ]
+     }
+    ]
+   }
+  ],
+  "particles": [
+   {
+    "type": "smoke",
+    "pos": [
+     0.2,
+     0.3,
+     -1.09
+    ],
+    "initialVelocity": [
+     0,
+     0.01,
+     -0.1
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.16,
+    "toScale": 0.48,
+    "transparency": 0.18,
+    "toTransparency": 0.01,
+    "duration": 22,
+    "quantity": 1,
+    "color": "#9a9ea2",
+    "toColor": "#8a8a88",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0,
+      "clampMax": 0.3
+     },
+     {
+      "animationType": "visibility",
+      "variable": "7_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     }
+    ]
+   },
+   {
+    "type": "smoke",
+    "pos": [
+     0.2,
+     0.3,
+     -1.09
+    ],
+    "initialVelocity": [
+     0,
+     0.01,
+     -0.1
+    ],
+    "spreadRandomness": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "scale": 0.2,
+    "toScale": 0.6000000000000001,
+    "transparency": 0.28,
+    "toTransparency": 0.01,
+    "duration": 28,
+    "quantity": 1,
+    "color": "#9a9ea2",
+    "toColor": "#8a8a88",
+    "activeAnimations": [
+     {
+      "animationType": "visibility",
+      "variable": "engine_running_1",
+      "clampMin": 1.0,
+      "clampMax": 1.0
+     },
+     {
+      "animationType": "visibility",
+      "variable": "throttle",
+      "clampMin": 0.3,
+      "clampMax": 1
+     },
+     {
+      "animationType": "visibility",
+      "variable": "2_1_0_cycle",
+      "clampMin": 1.0,
+      "clampMax": 1.0
      }
     ]
    }

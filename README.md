@@ -1,6 +1,6 @@
 # Historical Nations Arsenal
 
-Historical equipment, uniforms and weapons (1936–1950) for the **Hearts of Steel** server.
+Historical equipment, uniforms and weapons (1936–1950) for the **Hearts of Steel II** server.
 Forge 1.20.1 · Forge 47.4.28 · Java 17 · mod ID `historical_nations_arsenal`.
 
 Historical Nations Core (HNC) remains the only geopolitical authority: nations, citizenship, manpower,
@@ -8,7 +8,9 @@ military recruitment, territory, economy and the historical calendar all stay in
 equipment content and reads HNC; it never creates factions, citizens, soldiers or a second calendar.
 
 ## Status
-The current local development build is **0.12.0**. Select the Soviet Union in `/hna profile`. The Soviet expansion is complete in five phases. See the [naval guide](docs/NAVAL.md), [ship gallery](docs/soviet/naval/gallery.jpg), [Soviet equipment catalogue](CONTENT_CATALOG.md), [Minecraft preview](docs/soviet/collection.png) and [test results and remaining checks](DEVELOPMENT_PROGRESS.md). Open the [crew and commercial fishing guide](docs/CREW.md) or watch the [gameplay capture](docs/crew/HNA-0.11.0-gameplay.mp4). Press K beside the vehicle and Shift+K to edit the selected route. See the [naval guide and test record](docs/NAVAL.md) and [Z1 gameplay](docs/naval/HNA-0.10.0-Z1.mp4). See the [aviation guide](docs/AVIATION.md), the [armour guide in English and Turkish](docs/ARMOUR.md), [development progress](DEVELOPMENT_PROGRESS.md), [vehicles](docs/COMPAT_VEHICLES.md), [factory production](docs/INDUSTRY.md) and [technology and licenses](docs/TECHNOLOGY.md).
+The current local development build is **0.13.0**. British Empire Phase II adds 127 British and Commonwealth ground vehicles in the separate `hna_british_vehicles` pack ([pictures](docs/british/vehicles/cars.jpg), [catalogue](CONTENT_CATALOG.md)). British Empire Phase I adds seven equipment profiles, 146 items and 33 personnel sets. Use `/hna profile select united_kingdom` as a national official. [Player sets](docs/british/loadouts.jpg) · [Range recording](docs/british/range.mp4) · [Production and issue](CONTENT_CATALOG.md) · [Installation](COMPATIBILITY.md) · [Local tests](DEVELOPMENT_PROGRESS.md)
+
+For the earlier Soviet expansion, select the Soviet Union in `/hna profile`. The Soviet expansion is complete in five phases. See the [naval guide](docs/NAVAL.md), [ship gallery](docs/soviet/naval/gallery.jpg), [Soviet equipment catalogue](CONTENT_CATALOG.md), [Minecraft preview](docs/soviet/collection.png) and [test results and remaining checks](DEVELOPMENT_PROGRESS.md). Open the [crew and commercial fishing guide](docs/CREW.md) or watch the [gameplay capture](docs/crew/HNA-0.11.0-gameplay.mp4). Press K beside the vehicle and Shift+K to edit the selected route. See the [naval guide and test record](docs/NAVAL.md) and [Z1 gameplay](docs/naval/HNA-0.10.0-Z1.mp4). See the [aviation guide](docs/AVIATION.md), the [armour guide in English and Turkish](docs/ARMOUR.md), [development progress](DEVELOPMENT_PROGRESS.md), [vehicles](docs/COMPAT_VEHICLES.md), [factory production](docs/INDUSTRY.md) and [technology and licenses](docs/TECHNOLOGY.md).
 
 | Version | Scope | State |
 |---|---|---|
@@ -26,6 +28,7 @@ The current local development build is **0.12.0**. Select the Soviet Union in `/
 | 0.10.0 | German naval engine, 32 vessels, industrial docks | Local acceptance build |
 | 0.11.0 | NPC operators, commercial fishing and transport | Local candidate, wider multiplayer QA remains |
 | 0.12.0 | Soviet Union, five phases: 98 personal items and 22 loadouts, 49 ground vehicles, 47 armoured vehicles, 54 aircraft, 61 ships | Local development build ([status](DEVELOPMENT_PROGRESS.md)) |
+| 0.13.0 | British Empire Phases I and II: weapons, clothing and personal equipment, 127 ground vehicles and trailers | Local development build ([scope and test limits](DEVELOPMENT_PROGRESS.md)) |
 
 ## Building
 ```

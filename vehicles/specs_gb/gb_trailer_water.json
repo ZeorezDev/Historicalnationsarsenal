@@ -1,0 +1,74 @@
+{
+ "id": "gb_trailer_water",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$jack",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [],
+  "crates": [],
+  "barrels": [
+   {
+    "pos": [
+     0,
+     1.02,
+     0
+    ],
+    "part": "water"
+   }
+  ],
+  "kind": "trailer",
+  "wheel": "gb_wheel_trailer",
+  "hookup": [
+   0,
+   0.62,
+   2.03
+  ],
+  "wheels": [
+   {
+    "pos": [
+     0.78,
+     0.37,
+     -0.06
+    ],
+    "steer": false,
+    "mirror": false
+   },
+   {
+    "pos": [
+     -0.78,
+     0.37,
+     -0.06
+    ],
+    "steer": false,
+    "mirror": true
+   }
+  ],
+  "body": [
+   [
+    0,
+    1.13,
+    -0.4,
+    1.75,
+    1.34
+   ],
+   [
+    0,
+    1.13,
+    0.4,
+    1.75,
+    1.34
+   ]
+  ],
+  "size": [
+   3.155,
+   1.78,
+   1.62
+  ]
+ }
+}

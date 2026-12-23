@@ -1,0 +1,15 @@
+{
+ "id": "gb_implement_mower",
+ "kind": "parts",
+ "groups": [
+  "body",
+  "$knife"
+ ],
+ "layout": {
+  "size": [
+   1.261,
+   2.06,
+   0.5
+  ]
+ }
+}

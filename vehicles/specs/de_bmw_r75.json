@@ -448,7 +448,7 @@
      0.6,
      1.1913442141545831
     ],
-    "parent": "body",
+    "parent": "$steering_wheel",
     "rotation": [
      -139.84,
      0,
@@ -472,7 +472,7 @@
      0.74,
      0.822
     ],
-    "parent": "body"
+    "parent": "$steering_wheel"
    },
    {
     "name": "guard_front_back",
@@ -486,7 +486,7 @@
      0.665,
      0.544065556157337
     ],
-    "parent": "body",
+    "parent": "$steering_wheel",
     "rotation": [
      145.01,
      0,
@@ -602,7 +602,7 @@
      0.72,
      0.742
     ],
-    "parent": "body"
+    "parent": "$steering_wheel"
    },
    {
     "name": "guard_front_stay_right",
@@ -616,7 +616,7 @@
      0.72,
      0.742
     ],
-    "parent": "body"
+    "parent": "$steering_wheel"
    },
    {
     "name": "guard_rear_stay_left",
@@ -1114,7 +1114,7 @@
      0.92,
      0.702
     ],
-    "parent": "body"
+    "parent": "$steering_wheel"
    },
    {
     "name": "taillight",
@@ -1324,7 +1324,7 @@
      0.8600000000000001,
      0.872
     ],
-    "parent": "body"
+    "parent": "$steering_wheel"
    },
    {
     "name": "plate_rear",
@@ -1522,7 +1522,7 @@
      0.53,
      0.762
     ],
-    "parent": "body"
+    "parent": "$steering_wheel"
    },
    {
     "name": "fork_gaiter_right",
@@ -1536,7 +1536,7 @@
      0.53,
      0.762
     ],
-    "parent": "body"
+    "parent": "$steering_wheel"
    },
    {
     "name": "carburettor_left",
@@ -1790,7 +1790,7 @@
    "length": 0.12,
    "axis": "z",
    "sides": 12,
-   "parent": "body"
+   "parent": "$steering_wheel"
   },
   {
    "name": "headlight_lens",

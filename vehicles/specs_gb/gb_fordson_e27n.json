@@ -1,0 +1,159 @@
+{
+ "id": "gb_fordson_e27n",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "&headlight_l",
+  "&headlight_r",
+  "$steering_wheel",
+  "&taillight_l",
+  "&brakelight_l",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [
+   {
+    "pos": [
+     0,
+     1.095,
+     -0.998
+    ],
+    "controller": true,
+    "dismount": [
+     1.575,
+     0.3,
+     -0.998
+    ]
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     -0.42,
+     0.825,
+     -0.998
+    ],
+    "part": "toolbox"
+   }
+  ],
+  "barrels": [],
+  "spin": [],
+  "exhaust": [
+   -0.31,
+   2.08,
+   0.302
+  ],
+  "exhaust_up": true,
+  "headlights": [
+   [
+    "l",
+    0.31,
+    1.22,
+    1.098
+   ],
+   [
+    "r",
+    -0.31,
+    1.22,
+    1.098
+   ]
+  ],
+  "steering": {
+   "center": [
+    -0.0,
+    1.52,
+    -0.538
+   ],
+   "tilt": 50
+  },
+  "hitch": [
+   0,
+   0.46,
+   -1.538
+  ],
+  "implement": [
+   0,
+   0.48,
+   -1.568
+  ],
+  "fan": null,
+  "kind": "wheeled_tractor",
+  "wheel": "gb_wheel_tractor_rear",
+  "wheels": [
+   {
+    "pos": [
+     0.62,
+     0.365,
+     0.978
+    ],
+    "steer": true,
+    "mirror": false,
+    "part": "gb_wheel_tractor_front"
+   },
+   {
+    "pos": [
+     -0.62,
+     0.365,
+     0.978
+    ],
+    "steer": true,
+    "mirror": true,
+    "part": "gb_wheel_tractor_front"
+   },
+   {
+    "pos": [
+     0.66,
+     0.625,
+     -0.978
+    ],
+    "steer": false,
+    "mirror": false,
+    "part": "gb_wheel_tractor_rear"
+   },
+   {
+    "pos": [
+     -0.66,
+     0.625,
+     -0.978
+    ],
+    "steer": false,
+    "mirror": true,
+    "part": "gb_wheel_tractor_rear"
+   }
+  ],
+  "engine": [
+   0,
+   0.755,
+   0.43
+  ],
+  "body": [
+   [
+    0,
+    0.938,
+    -1.038,
+    0.68,
+    0.965
+   ],
+   [
+    0,
+    0.938,
+    -0.08,
+    0.68,
+    0.965
+   ],
+   [
+    0,
+    0.938,
+    0.878,
+    0.68,
+    0.965
+   ]
+  ],
+  "size": [
+   2.84,
+   1.65,
+   2.06
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "general": {
+  "name": "Toolbox and seed box",
+  "description": "Tools and crops. A seed drill sows from this box and a mower fills it.",
+  "hideOnCreativeTab": true,
+  "materialLists": [
+   [
+    "minecraft:chest:0:1"
+   ]
+  ]
+ },
+ "generic": {
+  "type": "interactable_crate",
+  "width": 0.5,
+  "height": 0.4
+ },
+ "interactable": {
+  "interactionType": "crate",
+  "inventoryUnits": 1,
+  "feedsVehicles": true
+ },
+ "rendering": {
+  "modelType": "none"
+ }
+}

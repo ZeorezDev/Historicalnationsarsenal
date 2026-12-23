@@ -1,10 +1,11 @@
 package dev.zeorez.historicalnationsarsenal.crew;
 
+import dev.zeorez.historicalnationsarsenal.country.Commonwealth;
 import dev.zeorez.historicalnationsarsenal.HistoricalNationsArsenal;
 import dev.zeorez.historicalnationsarsenal.compat.hnc.HncBridge;
 import dev.zeorez.historicalnationsarsenal.compat.recruits.RecruitsCompat;
 import dev.zeorez.historicalnationsarsenal.content.ContentCategory;
-import dev.zeorez.historicalnationsarsenal.country.NationEquipmentProfiles;
+import dev.zeorez.historicalnationsarsenal.country.ProfileService;
 import dev.zeorez.historicalnationsarsenal.loadout.Loadout;
 import dev.zeorez.historicalnationsarsenal.loadout.LoadoutService;
 import dev.zeorez.historicalnationsarsenal.registry.clothing.ClothingItem;
@@ -28,8 +29,11 @@ public final class UniformIssue {
     static void crew(ServerPlayer player, Vehicle vehicle, Mob mob, int seat) {
         if (!vehicle.military() || vehicle.roles().get(seat).equals("passenger") || !RecruitsCompat.isSoldier(mob)) return;
         var nation = HncBridge.entityNation(mob);
-        if (nation.isEmpty() || !soviet(player,nation.get())) return;
-        String kit = vehicle.aircraft() ? "su_air_crew" : vehicle instanceof Sea ? "su_sea_crew" : "su_tank_crew";
+        if (nation.isEmpty()) return;
+        String profile = ProfileService.current(player.server,nation.get()).orElse("");
+        if (!Commonwealth.strict(profile)) return;
+        String prefix = Commonwealth.PROFILES.contains(profile) ? "gb_" : "su_";
+        String kit = prefix + (vehicle.aircraft() ? "air_crew" : vehicle instanceof Sea ? "sea_crew" : "tank_crew");
         Loadout.byId(kit).ifPresent(loadout -> {
             // Keep deliberate custom outfits. The loadout command can explicitly replace them.
             if (loadout.slots().keySet().stream().anyMatch(s -> !mob.getItemBySlot(s).isEmpty())) return;
@@ -41,11 +45,6 @@ public final class UniformIssue {
             if (!supplied || !LoadoutService.apply(player,mob,loadout).ok())
                 player.displayClientMessage(Component.translatable("hna.su.crew.denied"),true);
         });
-    }
-
-    private static boolean soviet(ServerPlayer player, java.util.UUID nation) {
-        return NationEquipmentProfiles.get(player.server).get(nation)
-                .filter(e -> e.profile().equals("soviet_union")).isPresent();
     }
 
     @SubscribeEvent
@@ -61,7 +60,7 @@ public final class UniformIssue {
 
     private static boolean civilian(ClothingItem item) {
         var d=item.definition();
-        return d.country().equals("soviet_union") && (d.category()==ContentCategory.CIVILIAN_CLOTHING
+        return Commonwealth.strict(d.country()) && (d.category()==ContentCategory.CIVILIAN_CLOTHING
                 || d.category()==ContentCategory.INDUSTRIAL_CLOTHING);
     }
 
@@ -78,7 +77,7 @@ public final class UniformIssue {
                 || !mob.getPersistentData().hasUUID("HncCitizen") || !HncBridge.available()
                 || HncBridge.historicalDate(player.server).filter(item.definition().availability()::availableOn).isEmpty()) return false;
         try {
-            if (!Employment.allowed(player,mob)) return false;
+            if (!Employment.allowed(player,mob,item)) return false;
         } catch (RuntimeException | LinkageError incompatible) { return false; }
         var slot=item.getEquipmentSlot();
         var old=mob.getItemBySlot(slot);
@@ -91,13 +90,14 @@ public final class UniformIssue {
     }
 
     private static final class Employment {
-        static boolean allowed(ServerPlayer player,Mob mob) {
+        static boolean allowed(ServerPlayer player,Mob mob,ClothingItem item) {
             var citizen=dev.zeorez.historicalnations.population.PopulationMilitary.byEntity(player.server,mob.getUUID()).orElse(null);
             if (citizen==null || !citizen.id().equals(mob.getPersistentData().getUUID("HncCitizen"))
                     || !citizen.adult() || !citizen.employed() || !citizen.status().name().equals("LOADED")
                     || citizen.kind().name().equals("SOLDIER")) return false;
             var nation=dev.zeorez.historicalnations.core.WorldRegistry.get(player.server).getTownNation(citizen.town()).orElse(null);
-            return nation!=null && soviet(player,nation.id()) && HncBridge.playerNation(player.server,player.getUUID())
+            return nation!=null && ProfileService.current(player.server,nation.id())
+                    .filter(profile -> Commonwealth.canIssue(item.definition(),profile)).isPresent() && HncBridge.playerNation(player.server,player.getUUID())
                     .filter(n -> n.id().equals(nation.id())).isPresent();
         }
     }

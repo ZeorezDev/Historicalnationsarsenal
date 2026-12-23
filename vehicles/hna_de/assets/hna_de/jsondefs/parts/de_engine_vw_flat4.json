@@ -30,7 +30,8 @@
    1.25,
    0.8
   ],
-  "clutchTime": 10
+  "clutchTime": 10,
+  "coolingCoefficient": 6.0
  },
  "rendering": {
   "modelType": "none"

@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_truck20_dual",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   0.9,
+   0.445,
+   0.45
+  ]
+ }
+}

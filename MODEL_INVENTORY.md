@@ -1,5 +1,344 @@
 # Model inventory
 
+<!-- gb-vehicles:begin -->
+## 0.13.0 — British Empire Phase II: ground vehicles · 23 December 2026
+
+175 models (127 vehicles and trailers, 48 wheels, tracks and implements; 24,517 elements) were built in a live Blockbench through Blockbench MCP by `tools/british_vehicles/build.mjs` from the specs in `vehicles/specs_gb`. No paid or generative model service was used. The editable sources are in `art/blockbench/vehicles`. `export.py` checks every exported face against the project. Vehicles are right-hand drive at 1:1 scale, except the left-hand-drive American imports.
+
+| id | elements | texture | groups | size |
+|---|---|---|---|---|
+| gb_aec_marshal | 300 | 512×512 | 11 | 7.05 × 2.65 × 3.05 m |
+| gb_aec_matador | 293 | 512×512 | 13 | 6.46 × 2.69 × 3.1 m |
+| gb_aec_refueller | 215 | 512×512 | 13 | 7.76 × 2.69 × 2.75 m |
+| gb_aec_regal | 226 | 512×512 | 13 | 8.52 × 2.71 × 3.09 m |
+| gb_aec_regal_sydney | 227 | 512×512 | 13 | 8.52 × 2.86 × 3.07 m |
+| gb_aec_regent | 273 | 512×512 | 11 | 8.06 × 2.73 × 4.34 m |
+| gb_aec_regent_rt | 271 | 512×512 | 11 | 8.09 × 2.73 × 4.38 m |
+| gb_albion_by5 | 300 | 512×512 | 11 | 6.9 × 2.62 × 3.15 m |
+| gb_austin_10 | 184 | 512×512 | 17 | 4.08 × 1.52 × 1.62 m |
+| gb_austin_10_ambulance | 174 | 512×512 | 13 | 4.66 × 1.86 × 2.25 m |
+| gb_austin_12 | 188 | 512×512 | 17 | 4.39 × 1.7 × 1.67 m |
+| gb_austin_8 | 183 | 512×512 | 17 | 3.83 × 1.47 × 1.59 m |
+| gb_austin_8_military | 149 | 512×512 | 11 | 3.86 × 1.42 × 1.52 m |
+| gb_austin_a40 | 172 | 512×512 | 17 | 3.94 × 1.61 × 1.62 m |
+| gb_austin_fx3 | 195 | 512×512 | 17 | 4.46 × 1.8 × 1.85 m |
+| gb_austin_k2 | 218 | 512×512 | 13 | 5.67 × 3.19 × 2.78 m |
+| gb_austin_k2y | 223 | 512×512 | 11 | 5.77 × 2.42 × 2.87 m |
+| gb_austin_k3 | 275 | 512×512 | 13 | 6.57 × 2.45 × 3.02 m |
+| gb_austin_k4_fire | 242 | 512×512 | 13 | 6.71 × 2.45 × 2.65 m |
+| gb_austin_k5 | 290 | 512×512 | 13 | 6.13 × 2.6 × 3.02 m |
+| gb_austin_seven | 166 | 512×512 | 13 | 3.23 × 1.35 × 1.56 m |
+| gb_aveling_roller | 76 | 512×512 | 9 | 3.91 × 1.96 × 2.92 m |
+| gb_bedford_mw | 236 | 512×512 | 11 | 4.48 × 2.26 × 2.28 m |
+| gb_bedford_o | 256 | 512×512 | 13 | 6.5 × 2.44 × 2.14 m |
+| gb_bedford_o_fridge | 228 | 512×512 | 13 | 6.5 × 2.45 × 3.09 m |
+| gb_bedford_o_tipper | 167 | 512×512 | 14 | 5.05 × 2.44 × 2.14 m |
+| gb_bedford_o_van | 215 | 512×512 | 13 | 6.5 × 2.45 × 2.95 m |
+| gb_bedford_ob | 205 | 512×512 | 11 | 7.45 × 2.66 × 2.86 m |
+| gb_bedford_owb | 199 | 512×512 | 11 | 7.38 × 2.66 × 2.79 m |
+| gb_bedford_ox | 244 | 512×512 | 13 | 5.21 × 2.45 × 2.75 m |
+| gb_bedford_oy | 278 | 512×512 | 13 | 6.33 × 2.45 × 3.05 m |
+| gb_bedford_oy_tanker | 212 | 512×512 | 13 | 6.4 × 2.45 × 2.48 m |
+| gb_bedford_ql | 291 | 512×512 | 13 | 6.12 × 2.65 × 3.0 m |
+| gb_bedford_ql_ambulance | 241 | 512×512 | 13 | 6.28 × 2.65 × 3.03 m |
+| gb_bentley_mk6 | 183 | 512×512 | 17 | 4.93 × 1.84 × 1.63 m |
+| gb_bristol_k | 261 | 512×512 | 11 | 8.04 × 2.73 × 4.3 m |
+| gb_bsa_a7 | 102 | 512×512 | 4 | 2.14 × 0.7 × 1.07 m |
+| gb_bsa_m20 | 114 | 512×512 | 4 | 2.12 × 0.77 × 1.11 m |
+| gb_bsa_m21_aa | 120 | 512×512 | 4 | 2.12 × 1.49 × 0.97 m |
+| gb_climax_forklift | 78 | 512×512 | 10 | 3.09 × 1.04 × 2.12 m |
+| gb_cmp_ambulance | 242 | 512×512 | 13 | 5.84 × 2.53 × 2.93 m |
+| gb_cmp_australian_ambulance | 241 | 512×512 | 13 | 5.74 × 2.53 × 2.88 m |
+| gb_cmp_australian_blitz | 264 | 512×512 | 13 | 6.32 × 2.53 × 2.36 m |
+| gb_cmp_chevrolet_c15 | 254 | 512×512 | 13 | 4.46 × 2.52 × 2.28 m |
+| gb_cmp_chevrolet_c30 | 277 | 512×512 | 13 | 5.32 × 2.52 × 2.9 m |
+| gb_cmp_chevrolet_c60 | 294 | 512×512 | 13 | 6.32 × 2.53 × 3.02 m |
+| gb_cmp_chevrolet_c8 | 252 | 512×512 | 13 | 4.34 × 2.5 × 2.28 m |
+| gb_cmp_ford_f15 | 252 | 512×512 | 13 | 4.42 × 2.52 × 2.28 m |
+| gb_cmp_ford_f30 | 277 | 512×512 | 13 | 5.3 × 2.52 × 2.95 m |
+| gb_cmp_ford_f60 | 294 | 512×512 | 13 | 6.32 × 2.53 × 3.02 m |
+| gb_cmp_hup | 222 | 512×512 | 13 | 4.42 × 2.52 × 2.28 m |
+| gb_cmp_indian_f60 | 286 | 512×512 | 13 | 6.37 × 2.53 × 3.05 m |
+| gb_cmp_petrol_tanker | 213 | 512×512 | 13 | 6.29 × 2.53 × 2.43 m |
+| gb_cmp_wrecker | 212 | 512×512 | 13 | 7.02 × 2.53 × 2.97 m |
+| gb_crossley_q | 293 | 512×512 | 13 | 6.39 × 2.68 × 3.05 m |
+| gb_daimler_cwa6 | 261 | 512×512 | 11 | 8.04 × 2.73 × 4.36 m |
+| gb_david_brown_cropmaster | 88 | 512×512 | 8 | 2.77 × 1.63 × 1.58 m |
+| gb_david_brown_vak1 | 81 | 512×512 | 8 | 2.76 × 1.67 × 1.78 m |
+| gb_david_brown_vig1 | 88 | 512×512 | 8 | 3.01 × 1.67 × 1.52 m |
+| gb_dennis_light4 | 233 | 512×512 | 13 | 6.65 × 2.4 × 2.57 m |
+| gb_dodge_wc51 | 148 | 512×512 | 9 | 4.39 × 2.21 × 2.07 m |
+| gb_dodge_wc54 | 194 | 512×512 | 13 | 5.14 × 2.09 × 2.28 m |
+| gb_ferguson_te20 | 91 | 512×512 | 8 | 2.71 × 1.6 × 1.42 m |
+| gb_field_marshall_1 | 94 | 512×512 | 10 | 2.86 × 1.67 × 2.02 m |
+| gb_field_marshall_2 | 94 | 512×512 | 10 | 2.86 × 1.71 × 2.02 m |
+| gb_foden_dg | 288 | 512×512 | 13 | 7.08 × 2.69 × 2.52 m |
+| gb_foden_dg6 | 200 | 512×512 | 13 | 8.33 × 2.69 × 2.52 m |
+| gb_ford_anglia | 164 | 512×512 | 13 | 3.92 × 1.48 × 1.59 m |
+| gb_ford_prefect | 183 | 512×512 | 17 | 4.0 × 1.49 × 1.6 m |
+| gb_ford_woa2 | 189 | 512×512 | 17 | 4.47 × 1.94 × 1.8 m |
+| gb_ford_y | 166 | 512×512 | 13 | 3.7 × 1.43 × 1.59 m |
+| gb_fordson_e27n | 100 | 512×512 | 8 | 2.84 × 1.65 × 2.06 m |
+| gb_fordson_n | 86 | 512×512 | 6 | 2.46 × 1.42 × 1.44 m |
+| gb_fordson_n_war | 86 | 512×512 | 6 | 2.48 × 1.45 × 1.44 m |
+| gb_fordson_wot2 | 245 | 512×512 | 11 | 4.61 × 2.28 × 2.28 m |
+| gb_fordson_wot6 | 292 | 512×512 | 13 | 6.2 × 2.67 × 3.15 m |
+| gb_fordson_wot8 | 270 | 512×512 | 13 | 5.23 × 2.67 × 2.85 m |
+| gb_fowler_vf | 152 | 512×512 | 35 | 2.52 × 1.66 × 2.15 m |
+| gb_hillman_minx | 183 | 512×512 | 17 | 4.01 × 1.58 × 1.59 m |
+| gb_humber_fwd | 190 | 512×512 | 17 | 4.37 × 1.94 × 1.96 m |
+| gb_humber_snipe_staff | 196 | 512×512 | 17 | 4.53 × 1.8 × 1.7 m |
+| gb_land_rover_s1 | 140 | 512×512 | 11 | 3.45 × 1.81 × 1.88 m |
+| gb_land_rover_s1_tilt | 148 | 512×512 | 11 | 3.48 × 1.81 × 1.9 m |
+| gb_leyland_hippo | 325 | 512×512 | 13 | 8.45 × 2.69 × 3.33 m |
+| gb_leyland_retriever | 283 | 512×512 | 11 | 7.12 × 2.42 × 3.12 m |
+| gb_leyland_tiger | 227 | 512×512 | 13 | 8.52 × 2.71 × 3.12 m |
+| gb_leyland_titan | 274 | 512×512 | 11 | 8.06 × 2.73 × 4.32 m |
+| gb_matchless_g3 | 116 | 512×512 | 4 | 2.09 × 0.77 × 1.11 m |
+| gb_matchless_g3l | 113 | 512×512 | 4 | 2.09 × 0.77 × 1.11 m |
+| gb_morris_10 | 184 | 512×512 | 17 | 4.07 × 1.55 × 1.59 m |
+| gb_morris_8 | 166 | 512×512 | 13 | 3.78 × 1.44 × 1.57 m |
+| gb_morris_c4 | 235 | 512×512 | 11 | 4.65 × 2.26 × 2.18 m |
+| gb_morris_c8 | 171 | 512×512 | 17 | 4.57 × 2.37 × 2.26 m |
+| gb_morris_cs8 | 235 | 512×512 | 11 | 4.41 × 2.21 × 2.1 m |
+| gb_morris_minor | 153 | 512×512 | 13 | 3.81 × 1.62 × 1.51 m |
+| gb_morris_z_van | 167 | 512×512 | 13 | 3.71 × 1.51 × 1.82 m |
+| gb_muirhill_dumper | 79 | 512×512 | 9 | 3.17 × 1.91 × 1.92 m |
+| gb_norton_16h | 114 | 512×512 | 4 | 2.12 × 0.77 × 1.11 m |
+| gb_norton_big4 | 133 | 512×512 | 4 | 2.12 × 1.49 × 1.11 m |
+| gb_re_wdco | 114 | 512×512 | 4 | 2.12 × 0.77 × 1.11 m |
+| gb_re_wdre | 90 | 512×512 | 4 | 1.89 × 0.77 × 1.05 m |
+| gb_retriever_workshop | 233 | 512×512 | 11 | 7.12 × 2.42 × 3.15 m |
+| gb_rolls_phantom_iii | 201 | 512×512 | 17 | 5.5 × 1.95 × 1.82 m |
+| gb_rover_10 | 189 | 512×512 | 17 | 4.29 × 1.64 × 1.59 m |
+| gb_rover_p3 | 189 | 512×512 | 17 | 4.42 × 1.74 × 1.6 m |
+| gb_scammell_pioneer | 207 | 512×512 | 13 | 6.92 × 2.55 × 3.11 m |
+| gb_scammell_r100 | 269 | 512×512 | 13 | 6.44 × 2.55 × 2.97 m |
+| gb_standard_8 | 163 | 512×512 | 13 | 3.58 × 1.47 × 1.51 m |
+| gb_standard_vanguard | 178 | 512×512 | 17 | 4.28 × 1.92 × 1.62 m |
+| gb_tilly_austin | 198 | 512×512 | 13 | 4.1 × 1.6 × 1.98 m |
+| gb_tilly_hillman | 198 | 512×512 | 13 | 3.98 × 1.58 × 1.95 m |
+| gb_tilly_morris | 199 | 512×512 | 13 | 4.12 × 1.6 × 1.98 m |
+| gb_tilly_standard | 200 | 512×512 | 13 | 4.28 × 1.63 × 1.95 m |
+| gb_trailer_10cwt | 67 | 512×512 | 6 | 3.07 × 1.73 × 1.55 m |
+| gb_trailer_box | 110 | 512×512 | 6 | 6.2 × 2.28 × 3.05 m |
+| gb_trailer_drawbar | 146 | 512×512 | 6 | 6.2 × 2.29 × 1.62 m |
+| gb_trailer_farm | 112 | 512×512 | 6 | 4.88 × 1.99 × 1.76 m |
+| gb_trailer_fire_pump | 63 | 512×512 | 6 | 2.8 × 1.48 × 1.27 m |
+| gb_trailer_harvest | 144 | 512×512 | 6 | 5.61 × 2.09 × 2.3 m |
+| gb_trailer_low_loader | 58 | 512×512 | 5 | 8.17 × 2.3 × 1.4 m |
+| gb_trailer_tank | 96 | 512×512 | 6 | 6.2 × 2.25 × 2.51 m |
+| gb_trailer_water | 56 | 512×512 | 6 | 3.15 × 1.78 × 1.62 m |
+| gb_triumph_3hw | 114 | 512×512 | 4 | 2.09 × 0.77 × 1.11 m |
+| gb_triumph_speed_twin | 105 | 512×512 | 4 | 2.15 × 0.7 × 1.07 m |
+| gb_vauxhall_10 | 184 | 512×512 | 17 | 4.0 × 1.59 × 1.59 m |
+| gb_willys_mb | 137 | 512×512 | 9 | 3.53 × 1.73 × 1.45 m |
+| gb_wolseley_1885_police | 194 | 512×512 | 17 | 4.42 × 1.72 × 1.8 m |
+| gb_implement_drill | 26 | 512×512 | 1 | part |
+| gb_implement_mower | 17 | 512×512 | 2 | part |
+| gb_implement_plough | 21 | 512×512 | 1 | part |
+| gb_wheel_bus | 8 | 512×512 | 1 | part |
+| gb_wheel_bus_dual | 6 | 512×512 | 1 | part |
+| gb_wheel_cmp16 | 6 | 512×512 | 1 | part |
+| gb_wheel_cmp20 | 6 | 512×512 | 1 | part |
+| gb_wheel_db_front | 6 | 512×512 | 1 | part |
+| gb_wheel_db_rear | 7 | 512×512 | 1 | part |
+| gb_wheel_easi16 | 6 | 512×512 | 1 | part |
+| gb_wheel_easi17 | 6 | 512×512 | 1 | part |
+| gb_wheel_easi17_cream | 6 | 512×512 | 1 | part |
+| gb_wheel_easi17_wd | 6 | 512×512 | 1 | part |
+| gb_wheel_farm_trailer | 6 | 512×512 | 1 | part |
+| gb_wheel_fm_front | 6 | 512×512 | 1 | part |
+| gb_wheel_fm_rear | 7 | 512×512 | 1 | part |
+| gb_wheel_fork_front | 6 | 512×512 | 1 | part |
+| gb_wheel_fork_rear | 6 | 512×512 | 1 | part |
+| gb_wheel_heavy20 | 6 | 512×512 | 1 | part |
+| gb_wheel_heavy20_civ | 6 | 512×512 | 1 | part |
+| gb_wheel_heavy20_civ_dual | 6 | 512×512 | 1 | part |
+| gb_wheel_heavy20_dual | 6 | 512×512 | 1 | part |
+| gb_wheel_landrover | 6 | 512×512 | 1 | part |
+| gb_wheel_large16 | 6 | 512×512 | 1 | part |
+| gb_wheel_large16_wd | 6 | 512×512 | 1 | part |
+| gb_wheel_moto19 | 8 | 512×512 | 1 | part |
+| gb_wheel_moto_flea | 8 | 512×512 | 1 | part |
+| gb_wheel_ndt16 | 6 | 512×512 | 1 | part |
+| gb_wheel_roll_front | 3 | 512×512 | 1 | part |
+| gb_wheel_roll_rear | 3 | 512×512 | 1 | part |
+| gb_wheel_rolls18 | 7 | 512×512 | 1 | part |
+| gb_wheel_scammell | 6 | 512×512 | 1 | part |
+| gb_wheel_small14 | 6 | 512×512 | 1 | part |
+| gb_wheel_steel_front | 4 | 512×512 | 1 | part |
+| gb_wheel_steel_rear | 4 | 512×512 | 1 | part |
+| gb_wheel_te20_front | 6 | 512×512 | 1 | part |
+| gb_wheel_te20_rear | 7 | 512×512 | 1 | part |
+| gb_wheel_tractor_front | 6 | 512×512 | 1 | part |
+| gb_wheel_tractor_rear | 7 | 512×512 | 1 | part |
+| gb_wheel_trailer | 6 | 512×512 | 1 | part |
+| gb_wheel_truck16 | 6 | 512×512 | 1 | part |
+| gb_wheel_truck20 | 6 | 512×512 | 1 | part |
+| gb_wheel_truck20_civ | 6 | 512×512 | 1 | part |
+| gb_wheel_truck20_civ_dual | 6 | 512×512 | 1 | part |
+| gb_wheel_truck20_dual | 6 | 512×512 | 1 | part |
+| gb_wheel_wd16 | 6 | 512×512 | 1 | part |
+| gb_wheel_wd20 | 6 | 512×512 | 1 | part |
+| gb_wheel_wire19 | 6 | 512×512 | 1 | part |
+<!-- gb-vehicles:end -->
+
+## 0.13.0 — British Empire Phase I · 22 December 2026
+
+The 146 editable Bedrock projects are in [art/blockbench/british](art/blockbench/british). Each carries an embedded 320 × 320 texture on a 160 × 160 UV grid. The matching item or armor JSON is under `assets/historical_nations_arsenal/geo`. There are 5,350 cubes across 33 weapons, 13 other held items and 100 wearables. Clothing follows the existing humanoid bones. Handheld clips reuse HNA's Bedrock animation player. The 33 loadouts assemble these assets.
+
+The live Blockbench MCP ran [blockbench.js](tools/british/blockbench.js) through execute_script. To regenerate on the project drive, run `python tools/british/models.py`, pass each batch JSON in order to the live tool, then run `python tools/british/audit.py` and `python tools/british/bundle.py`. Each batch creates and closes only its own projects. The batch script uses the project's D drive path. The audit checks dimensions, atlas bounds, faces, bone references, oriented-box contact at rest and overlapping parallel faces of unrotated boxes. Separate left and right lower limbs are intentional. Review the generated Blockbench contact prints in `build/gb-review` and compare them with the [Forge captures](docs/british).
+
+| Project | Slot | Cubes | Clips | Runtime geometry |
+|---|---|---|---|---|
+| [gb_webley6.bbmodel](art/blockbench/british/gb_webley6.bbmodel) | hand | 56 | 3 | geo/item/gb_webley6.geo.json |
+| [gb_webley4.bbmodel](art/blockbench/british/gb_webley4.bbmodel) | hand | 56 | 3 | geo/item/gb_webley4.geo.json |
+| [gb_enfield2.bbmodel](art/blockbench/british/gb_enfield2.bbmodel) | hand | 56 | 3 | geo/item/gb_enfield2.geo.json |
+| [gb_hp_uk.bbmodel](art/blockbench/british/gb_hp_uk.bbmodel) | hand | 47 | 3 | geo/item/gb_hp_uk.geo.json |
+| [gb_hp_ca.bbmodel](art/blockbench/british/gb_hp_ca.bbmodel) | hand | 46 | 3 | geo/item/gb_hp_ca.geo.json |
+| [gb_smle.bbmodel](art/blockbench/british/gb_smle.bbmodel) | hand | 56 | 3 | geo/item/gb_smle.geo.json |
+| [gb_no4.bbmodel](art/blockbench/british/gb_no4.bbmodel) | hand | 54 | 3 | geo/item/gb_no4.geo.json |
+| [gb_no4t.bbmodel](art/blockbench/british/gb_no4t.bbmodel) | hand | 79 | 3 | geo/item/gb_no4t.geo.json |
+| [gb_no5.bbmodel](art/blockbench/british/gb_no5.bbmodel) | hand | 58 | 3 | geo/item/gb_no5.geo.json |
+| [gb_p14.bbmodel](art/blockbench/british/gb_p14.bbmodel) | hand | 60 | 3 | geo/item/gb_p14.geo.json |
+| [gb_long_branch.bbmodel](art/blockbench/british/gb_long_branch.bbmodel) | hand | 58 | 3 | geo/item/gb_long_branch.geo.json |
+| [gb_lithgow.bbmodel](art/blockbench/british/gb_lithgow.bbmodel) | hand | 60 | 3 | geo/item/gb_lithgow.geo.json |
+| [gb_ishapore.bbmodel](art/blockbench/british/gb_ishapore.bbmodel) | hand | 60 | 3 | geo/item/gb_ishapore.geo.json |
+| [gb_lanchester.bbmodel](art/blockbench/british/gb_lanchester.bbmodel) | hand | 59 | 3 | geo/item/gb_lanchester.geo.json |
+| [gb_sten1.bbmodel](art/blockbench/british/gb_sten1.bbmodel) | hand | 66 | 3 | geo/item/gb_sten1.geo.json |
+| [gb_sten2.bbmodel](art/blockbench/british/gb_sten2.bbmodel) | hand | 36 | 3 | geo/item/gb_sten2.geo.json |
+| [gb_sten3.bbmodel](art/blockbench/british/gb_sten3.bbmodel) | hand | 25 | 3 | geo/item/gb_sten3.geo.json |
+| [gb_sten5.bbmodel](art/blockbench/british/gb_sten5.bbmodel) | hand | 72 | 3 | geo/item/gb_sten5.geo.json |
+| [gb_thompson.bbmodel](art/blockbench/british/gb_thompson.bbmodel) | hand | 69 | 3 | geo/item/gb_thompson.geo.json |
+| [gb_owen.bbmodel](art/blockbench/british/gb_owen.bbmodel) | hand | 98 | 3 | geo/item/gb_owen.geo.json |
+| [gb_austen.bbmodel](art/blockbench/british/gb_austen.bbmodel) | hand | 78 | 3 | geo/item/gb_austen.geo.json |
+| [gb_patchett.bbmodel](art/blockbench/british/gb_patchett.bbmodel) | hand | 62 | 3 | geo/item/gb_patchett.geo.json |
+| [gb_bren1.bbmodel](art/blockbench/british/gb_bren1.bbmodel) | hand | 72 | 3 | geo/item/gb_bren1.geo.json |
+| [gb_bren2.bbmodel](art/blockbench/british/gb_bren2.bbmodel) | hand | 68 | 3 | geo/item/gb_bren2.geo.json |
+| [gb_bren3.bbmodel](art/blockbench/british/gb_bren3.bbmodel) | hand | 68 | 3 | geo/item/gb_bren3.geo.json |
+| [gb_inglis_bren.bbmodel](art/blockbench/british/gb_inglis_bren.bbmodel) | hand | 69 | 3 | geo/item/gb_inglis_bren.geo.json |
+| [gb_vickers.bbmodel](art/blockbench/british/gb_vickers.bbmodel) | hand | 34 | 3 | geo/item/gb_vickers.geo.json |
+| [gb_vickers_k.bbmodel](art/blockbench/british/gb_vickers_k.bbmodel) | hand | 54 | 3 | geo/item/gb_vickers_k.geo.json |
+| [gb_lewis.bbmodel](art/blockbench/british/gb_lewis.bbmodel) | hand | 92 | 3 | geo/item/gb_lewis.geo.json |
+| [gb_boys.bbmodel](art/blockbench/british/gb_boys.bbmodel) | hand | 66 | 3 | geo/item/gb_boys.geo.json |
+| [gb_piat.bbmodel](art/blockbench/british/gb_piat.bbmodel) | hand | 87 | 3 | geo/item/gb_piat.geo.json |
+| [gb_mills.bbmodel](art/blockbench/british/gb_mills.bbmodel) | hand | 78 | 3 | geo/item/gb_mills.geo.json |
+| [gb_no69.bbmodel](art/blockbench/british/gb_no69.bbmodel) | hand | 50 | 3 | geo/item/gb_no69.geo.json |
+| [gb_service_cap.bbmodel](art/blockbench/british/gb_service_cap.bbmodel) | head | 10 | 0 | geo/armor/gb_service_cap.geo.json |
+| [gb_officer_cap.bbmodel](art/blockbench/british/gb_officer_cap.bbmodel) | head | 11 | 0 | geo/armor/gb_officer_cap.geo.json |
+| [gb_general_cap.bbmodel](art/blockbench/british/gb_general_cap.bbmodel) | head | 11 | 0 | geo/armor/gb_general_cap.geo.json |
+| [gb_mk2.bbmodel](art/blockbench/british/gb_mk2.bbmodel) | head | 31 | 0 | geo/armor/gb_mk2.geo.json |
+| [gb_mk3.bbmodel](art/blockbench/british/gb_mk3.bbmodel) | head | 36 | 0 | geo/armor/gb_mk3.geo.json |
+| [gb_airborne.bbmodel](art/blockbench/british/gb_airborne.bbmodel) | head | 24 | 0 | geo/armor/gb_airborne.geo.json |
+| [gb_tank_beret.bbmodel](art/blockbench/british/gb_tank_beret.bbmodel) | head | 15 | 0 | geo/armor/gb_tank_beret.geo.json |
+| [gb_marine_cap.bbmodel](art/blockbench/british/gb_marine_cap.bbmodel) | head | 10 | 0 | geo/armor/gb_marine_cap.geo.json |
+| [gb_commando_cap.bbmodel](art/blockbench/british/gb_commando_cap.bbmodel) | head | 15 | 0 | geo/armor/gb_commando_cap.geo.json |
+| [gb_para_cap.bbmodel](art/blockbench/british/gb_para_cap.bbmodel) | head | 15 | 0 | geo/armor/gb_para_cap.geo.json |
+| [gb_raf_cap.bbmodel](art/blockbench/british/gb_raf_cap.bbmodel) | head | 10 | 0 | geo/armor/gb_raf_cap.geo.json |
+| [gb_navy_cap.bbmodel](art/blockbench/british/gb_navy_cap.bbmodel) | head | 14 | 0 | geo/armor/gb_navy_cap.geo.json |
+| [gb_naval_peak.bbmodel](art/blockbench/british/gb_naval_peak.bbmodel) | head | 11 | 0 | geo/armor/gb_naval_peak.geo.json |
+| [gb_ats_cap.bbmodel](art/blockbench/british/gb_ats_cap.bbmodel) | head | 11 | 0 | geo/armor/gb_ats_cap.geo.json |
+| [gb_wrns_hat.bbmodel](art/blockbench/british/gb_wrns_hat.bbmodel) | head | 12 | 0 | geo/armor/gb_wrns_hat.geo.json |
+| [gb_flight_helmet.bbmodel](art/blockbench/british/gb_flight_helmet.bbmodel) | head | 53 | 0 | geo/armor/gb_flight_helmet.geo.json |
+| [gb_type_c.bbmodel](art/blockbench/british/gb_type_c.bbmodel) | head | 53 | 0 | geo/armor/gb_type_c.geo.json |
+| [gb_goggles.bbmodel](art/blockbench/british/gb_goggles.bbmodel) | head | 24 | 0 | geo/armor/gb_goggles.geo.json |
+| [gb_mask.bbmodel](art/blockbench/british/gb_mask.bbmodel) | head | 69 | 0 | geo/armor/gb_mask.geo.json |
+| [gb_ca_wedge.bbmodel](art/blockbench/british/gb_ca_wedge.bbmodel) | head | 10 | 0 | geo/armor/gb_ca_wedge.geo.json |
+| [gb_slouch.bbmodel](art/blockbench/british/gb_slouch.bbmodel) | head | 25 | 0 | geo/armor/gb_slouch.geo.json |
+| [gb_lemon.bbmodel](art/blockbench/british/gb_lemon.bbmodel) | head | 24 | 0 | geo/armor/gb_lemon.geo.json |
+| [gb_pugri.bbmodel](art/blockbench/british/gb_pugri.bbmodel) | head | 17 | 0 | geo/armor/gb_pugri.geo.json |
+| [gb_sa_mk1.bbmodel](art/blockbench/british/gb_sa_mk1.bbmodel) | head | 33 | 0 | geo/armor/gb_sa_mk1.geo.json |
+| [gb_wa_fez.bbmodel](art/blockbench/british/gb_wa_fez.bbmodel) | head | 11 | 0 | geo/armor/gb_wa_fez.geo.json |
+| [gb_service.bbmodel](art/blockbench/british/gb_service.bbmodel) | chest | 45 | 0 | geo/armor/gb_service.geo.json |
+| [gb_officer.bbmodel](art/blockbench/british/gb_officer.bbmodel) | chest | 47 | 0 | geo/armor/gb_officer.geo.json |
+| [gb_general.bbmodel](art/blockbench/british/gb_general.bbmodel) | chest | 49 | 0 | geo/armor/gb_general.geo.json |
+| [gb_parade.bbmodel](art/blockbench/british/gb_parade.bbmodel) | chest | 30 | 0 | geo/armor/gb_parade.geo.json |
+| [gb_battle.bbmodel](art/blockbench/british/gb_battle.bbmodel) | chest | 56 | 0 | geo/armor/gb_battle.geo.json |
+| [gb_austerity.bbmodel](art/blockbench/british/gb_austerity.bbmodel) | chest | 59 | 0 | geo/armor/gb_austerity.geo.json |
+| [gb_battle49.bbmodel](art/blockbench/british/gb_battle49.bbmodel) | chest | 34 | 0 | geo/armor/gb_battle49.geo.json |
+| [gb_drill.bbmodel](art/blockbench/british/gb_drill.bbmodel) | chest | 31 | 0 | geo/armor/gb_drill.geo.json |
+| [gb_desert.bbmodel](art/blockbench/british/gb_desert.bbmodel) | chest | 61 | 0 | geo/armor/gb_desert.geo.json |
+| [gb_denison.bbmodel](art/blockbench/british/gb_denison.bbmodel) | chest | 60 | 0 | geo/armor/gb_denison.geo.json |
+| [gb_commando.bbmodel](art/blockbench/british/gb_commando.bbmodel) | chest | 65 | 0 | geo/armor/gb_commando.geo.json |
+| [gb_tank.bbmodel](art/blockbench/british/gb_tank.bbmodel) | chest | 24 | 0 | geo/armor/gb_tank.geo.json |
+| [gb_pixie.bbmodel](art/blockbench/british/gb_pixie.bbmodel) | chest | 24 | 0 | geo/armor/gb_pixie.geo.json |
+| [gb_raf.bbmodel](art/blockbench/british/gb_raf.bbmodel) | chest | 41 | 0 | geo/armor/gb_raf.geo.json |
+| [gb_flight.bbmodel](art/blockbench/british/gb_flight.bbmodel) | chest | 16 | 0 | geo/armor/gb_flight.geo.json |
+| [gb_sailor.bbmodel](art/blockbench/british/gb_sailor.bbmodel) | chest | 20 | 0 | geo/armor/gb_sailor.geo.json |
+| [gb_naval_officer.bbmodel](art/blockbench/british/gb_naval_officer.bbmodel) | chest | 31 | 0 | geo/armor/gb_naval_officer.geo.json |
+| [gb_marine.bbmodel](art/blockbench/british/gb_marine.bbmodel) | chest | 65 | 0 | geo/armor/gb_marine.geo.json |
+| [gb_engineer.bbmodel](art/blockbench/british/gb_engineer.bbmodel) | chest | 61 | 0 | geo/armor/gb_engineer.geo.json |
+| [gb_artillery.bbmodel](art/blockbench/british/gb_artillery.bbmodel) | chest | 61 | 0 | geo/armor/gb_artillery.geo.json |
+| [gb_medic.bbmodel](art/blockbench/british/gb_medic.bbmodel) | chest | 32 | 0 | geo/armor/gb_medic.geo.json |
+| [gb_home.bbmodel](art/blockbench/british/gb_home.bbmodel) | chest | 45 | 0 | geo/armor/gb_home.geo.json |
+| [gb_ats.bbmodel](art/blockbench/british/gb_ats.bbmodel) | chest | 52 | 0 | geo/armor/gb_ats.geo.json |
+| [gb_waaf.bbmodel](art/blockbench/british/gb_waaf.bbmodel) | chest | 39 | 0 | geo/armor/gb_waaf.geo.json |
+| [gb_wrns.bbmodel](art/blockbench/british/gb_wrns.bbmodel) | chest | 29 | 0 | geo/armor/gb_wrns.geo.json |
+| [gb_greatcoat.bbmodel](art/blockbench/british/gb_greatcoat.bbmodel) | chest | 26 | 0 | geo/armor/gb_greatcoat.geo.json |
+| [gb_navy_vest.bbmodel](art/blockbench/british/gb_navy_vest.bbmodel) | chest | 26 | 0 | geo/armor/gb_navy_vest.geo.json |
+| [gb_mae_west.bbmodel](art/blockbench/british/gb_mae_west.bbmodel) | chest | 26 | 0 | geo/armor/gb_mae_west.geo.json |
+| [gb_chute.bbmodel](art/blockbench/british/gb_chute.bbmodel) | chest | 29 | 0 | geo/armor/gb_chute.geo.json |
+| [gb_ca_battle.bbmodel](art/blockbench/british/gb_ca_battle.bbmodel) | chest | 56 | 0 | geo/armor/gb_ca_battle.geo.json |
+| [gb_au_jacket.bbmodel](art/blockbench/british/gb_au_jacket.bbmodel) | chest | 45 | 0 | geo/armor/gb_au_jacket.geo.json |
+| [gb_nz_jacket.bbmodel](art/blockbench/british/gb_nz_jacket.bbmodel) | chest | 45 | 0 | geo/armor/gb_nz_jacket.geo.json |
+| [gb_in_drill.bbmodel](art/blockbench/british/gb_in_drill.bbmodel) | chest | 63 | 0 | geo/armor/gb_in_drill.geo.json |
+| [gb_za_drill.bbmodel](art/blockbench/british/gb_za_drill.bbmodel) | chest | 61 | 0 | geo/armor/gb_za_drill.geo.json |
+| [gb_wa_bush.bbmodel](art/blockbench/british/gb_wa_bush.bbmodel) | chest | 63 | 0 | geo/armor/gb_wa_bush.geo.json |
+| [gb_trousers.bbmodel](art/blockbench/british/gb_trousers.bbmodel) | legs | 11 | 0 | geo/armor/gb_trousers.geo.json |
+| [gb_battle_legs.bbmodel](art/blockbench/british/gb_battle_legs.bbmodel) | legs | 14 | 0 | geo/armor/gb_battle_legs.geo.json |
+| [gb_shorts.bbmodel](art/blockbench/british/gb_shorts.bbmodel) | legs | 12 | 0 | geo/armor/gb_shorts.geo.json |
+| [gb_navy_legs.bbmodel](art/blockbench/british/gb_navy_legs.bbmodel) | legs | 8 | 0 | geo/armor/gb_navy_legs.geo.json |
+| [gb_crew_legs.bbmodel](art/blockbench/british/gb_crew_legs.bbmodel) | legs | 11 | 0 | geo/armor/gb_crew_legs.geo.json |
+| [gb_raf_legs.bbmodel](art/blockbench/british/gb_raf_legs.bbmodel) | legs | 11 | 0 | geo/armor/gb_raf_legs.geo.json |
+| [gb_ats_skirt.bbmodel](art/blockbench/british/gb_ats_skirt.bbmodel) | legs | 18 | 0 | geo/armor/gb_ats_skirt.geo.json |
+| [gb_waaf_skirt.bbmodel](art/blockbench/british/gb_waaf_skirt.bbmodel) | legs | 18 | 0 | geo/armor/gb_waaf_skirt.geo.json |
+| [gb_wrns_skirt.bbmodel](art/blockbench/british/gb_wrns_skirt.bbmodel) | legs | 18 | 0 | geo/armor/gb_wrns_skirt.geo.json |
+| [gb_boots.bbmodel](art/blockbench/british/gb_boots.bbmodel) | feet | 28 | 0 | geo/armor/gb_boots.geo.json |
+| [gb_gaiters.bbmodel](art/blockbench/british/gb_gaiters.bbmodel) | feet | 32 | 0 | geo/armor/gb_gaiters.geo.json |
+| [gb_flying_boots.bbmodel](art/blockbench/british/gb_flying_boots.bbmodel) | feet | 28 | 0 | geo/armor/gb_flying_boots.geo.json |
+| [gb_shoes.bbmodel](art/blockbench/british/gb_shoes.bbmodel) | feet | 20 | 0 | geo/armor/gb_shoes.geo.json |
+| [gb_pack.bbmodel](art/blockbench/british/gb_pack.bbmodel) | hand | 19 | 1 | geo/item/gb_pack.geo.json |
+| [gb_webbing.bbmodel](art/blockbench/british/gb_webbing.bbmodel) | hand | 29 | 1 | geo/item/gb_webbing.geo.json |
+| [gb_pouches.bbmodel](art/blockbench/british/gb_pouches.bbmodel) | hand | 23 | 1 | geo/item/gb_pouches.geo.json |
+| [gb_flask.bbmodel](art/blockbench/british/gb_flask.bbmodel) | hand | 14 | 1 | geo/item/gb_flask.geo.json |
+| [gb_binoculars.bbmodel](art/blockbench/british/gb_binoculars.bbmodel) | hand | 82 | 1 | geo/item/gb_binoculars.geo.json |
+| [gb_radio.bbmodel](art/blockbench/british/gb_radio.bbmodel) | hand | 39 | 1 | geo/item/gb_radio.geo.json |
+| [gb_medical.bbmodel](art/blockbench/british/gb_medical.bbmodel) | hand | 13 | 1 | geo/item/gb_medical.geo.json |
+| [gb_spade.bbmodel](art/blockbench/british/gb_spade.bbmodel) | hand | 18 | 1 | geo/item/gb_spade.geo.json |
+| [gb_bayonet07.bbmodel](art/blockbench/british/gb_bayonet07.bbmodel) | hand | 47 | 1 | geo/item/gb_bayonet07.geo.json |
+| [gb_spike.bbmodel](art/blockbench/british/gb_spike.bbmodel) | hand | 18 | 1 | geo/item/gb_spike.geo.json |
+| [gb_rifle_ammo.bbmodel](art/blockbench/british/gb_rifle_ammo.bbmodel) | hand | 13 | 1 | geo/item/gb_rifle_ammo.geo.json |
+| [gb_light_ammo.bbmodel](art/blockbench/british/gb_light_ammo.bbmodel) | hand | 12 | 1 | geo/item/gb_light_ammo.geo.json |
+| [gb_support_ammo.bbmodel](art/blockbench/british/gb_support_ammo.bbmodel) | hand | 14 | 1 | geo/item/gb_support_ammo.geo.json |
+| [gb_worker_cap.bbmodel](art/blockbench/british/gb_worker_cap.bbmodel) | head | 11 | 0 | geo/armor/gb_worker_cap.geo.json |
+| [gb_miner_cap.bbmodel](art/blockbench/british/gb_miner_cap.bbmodel) | head | 37 | 0 | geo/armor/gb_miner_cap.geo.json |
+| [gb_rail_cap.bbmodel](art/blockbench/british/gb_rail_cap.bbmodel) | head | 11 | 0 | geo/armor/gb_rail_cap.geo.json |
+| [gb_police_hat.bbmodel](art/blockbench/british/gb_police_hat.bbmodel) | head | 38 | 0 | geo/armor/gb_police_hat.geo.json |
+| [gb_fire_hat.bbmodel](art/blockbench/british/gb_fire_hat.bbmodel) | head | 35 | 0 | geo/armor/gb_fire_hat.geo.json |
+| [gb_nurse_cap.bbmodel](art/blockbench/british/gb_nurse_cap.bbmodel) | head | 10 | 0 | geo/armor/gb_nurse_cap.geo.json |
+| [gb_factory.bbmodel](art/blockbench/british/gb_factory.bbmodel) | chest | 22 | 0 | geo/armor/gb_factory.geo.json |
+| [gb_miner.bbmodel](art/blockbench/british/gb_miner.bbmodel) | chest | 23 | 0 | geo/armor/gb_miner.geo.json |
+| [gb_farmer.bbmodel](art/blockbench/british/gb_farmer.bbmodel) | chest | 18 | 0 | geo/armor/gb_farmer.geo.json |
+| [gb_railway.bbmodel](art/blockbench/british/gb_railway.bbmodel) | chest | 31 | 0 | geo/armor/gb_railway.geo.json |
+| [gb_dock.bbmodel](art/blockbench/british/gb_dock.bbmodel) | chest | 25 | 0 | geo/armor/gb_dock.geo.json |
+| [gb_fisher.bbmodel](art/blockbench/british/gb_fisher.bbmodel) | chest | 29 | 0 | geo/armor/gb_fisher.geo.json |
+| [gb_merchant.bbmodel](art/blockbench/british/gb_merchant.bbmodel) | chest | 24 | 0 | geo/armor/gb_merchant.geo.json |
+| [gb_pilot.bbmodel](art/blockbench/british/gb_pilot.bbmodel) | chest | 20 | 0 | geo/armor/gb_pilot.geo.json |
+| [gb_builder.bbmodel](art/blockbench/british/gb_builder.bbmodel) | chest | 22 | 0 | geo/armor/gb_builder.geo.json |
+| [gb_official.bbmodel](art/blockbench/british/gb_official.bbmodel) | chest | 18 | 0 | geo/armor/gb_official.geo.json |
+| [gb_doctor.bbmodel](art/blockbench/british/gb_doctor.bbmodel) | chest | 28 | 0 | geo/armor/gb_doctor.geo.json |
+| [gb_nurse.bbmodel](art/blockbench/british/gb_nurse.bbmodel) | chest | 25 | 0 | geo/armor/gb_nurse.geo.json |
+| [gb_police.bbmodel](art/blockbench/british/gb_police.bbmodel) | chest | 53 | 0 | geo/armor/gb_police.geo.json |
+| [gb_fireman.bbmodel](art/blockbench/british/gb_fireman.bbmodel) | chest | 26 | 0 | geo/armor/gb_fireman.geo.json |
+| [gb_suit.bbmodel](art/blockbench/british/gb_suit.bbmodel) | chest | 18 | 0 | geo/armor/gb_suit.geo.json |
+| [gb_dress.bbmodel](art/blockbench/british/gb_dress.bbmodel) | chest | 18 | 0 | geo/armor/gb_dress.geo.json |
+| [gb_civil_winter.bbmodel](art/blockbench/british/gb_civil_winter.bbmodel) | chest | 26 | 0 | geo/armor/gb_civil_winter.geo.json |
+| [gb_tropical.bbmodel](art/blockbench/british/gb_tropical.bbmodel) | chest | 31 | 0 | geo/armor/gb_tropical.geo.json |
+| [gb_work_legs.bbmodel](art/blockbench/british/gb_work_legs.bbmodel) | legs | 14 | 0 | geo/armor/gb_work_legs.geo.json |
+| [gb_skirt.bbmodel](art/blockbench/british/gb_skirt.bbmodel) | legs | 18 | 0 | geo/armor/gb_skirt.geo.json |
+| [gb_work_boots.bbmodel](art/blockbench/british/gb_work_boots.bbmodel) | feet | 28 | 0 | geo/armor/gb_work_boots.geo.json |
+
 ## 0.12.0 — Soviet Union Phase V: naval and maritime · 22 December 2026
 
 61 editable Blockbench projects (`art/blockbench/naval/su_*.bbmodel`) with 41,759 elements, built through the real Blockbench MCP by `tools/soviet_naval/build_models.mjs` from the hull descriptions in `tools/fleet/soviet_*.py`. No German model was recoloured, and no paid or generative 3D service was used. [In-game gallery](docs/soviet/naval/gallery.jpg) · [interiors](docs/soviet/naval/interiors.jpg).

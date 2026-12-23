@@ -15,9 +15,10 @@ public final class GameplayRules {
 
     public static final Set<String> FIREARM_TYPES = Set.of("rifle", "pistol", "smg", "mg", "assault", "launcher", "grenade");
     public static final Set<String> EQUIPMENT_FUNCTIONS = Set.of("binoculars", "canteen", "medical_kit", "storage",
-            "field_telephone", "toolkit", "shovel", "pickaxe", "axe", "ammunition", "passive");
+            "field_telephone", "toolkit", "shovel", "pickaxe", "axe", "bayonet", "ammunition", "passive");
     public static final Set<String> SOUND_KEYS = Set.of("shot.rifle", "shot.pistol", "shot.smg", "shot.mg", "shot.assault",
-            "shot.launcher", "shot.su_rifle", "shot.su_pistol", "shot.su_smg", "shot.su_mg", "shot.su_assault", "reload.bolt", "reload.magazine", "reload.belt", "reload.pistol", "empty", "grenade.throw",
+            "shot.launcher", "shot.su_rifle", "shot.su_pistol", "shot.su_smg", "shot.su_mg", "shot.su_assault",
+            "shot.gb_pistol", "shot.gb_rifle", "shot.gb_smg", "shot.gb_mg", "shot.gb_launcher", "reload.bolt", "reload.magazine", "reload.belt", "reload.pistol", "empty", "grenade.throw",
             "equipment.binoculars", "equipment.bandage", "equipment.telephone", "equipment.toolkit", "equipment.pack");
 
     public static void check(String behavior, JsonObject g, String where, ValidationReport r) {
@@ -84,6 +85,10 @@ public final class GameplayRules {
                 r.error(where, "unknown aircraft key gameplay." + k);
     }
 
+    /** Creative groups of the British and Commonwealth ground vehicles (0.13.0). */
+    public static final java.util.List<String> BRITISH_VEHICLE_TABS = java.util.List.of("vehicles_cars", "vehicles_utility", "vehicles_trucks",
+            "vehicles_dominion", "vehicles_buses", "vehicles_bikes", "vehicles_farm", "vehicles_emergency", "vehicles_trailers");
+
     /** An assembly kit names the Immersive Vehicles item it builds and the HNC factory sector that makes it. */
     private static void vehicle(JsonObject g, String where, ValidationReport r) {
         String mts = str(g, "mts_item");
@@ -107,8 +112,10 @@ public final class GameplayRules {
             r.error(where, "an imported vehicle needs gameplay.origin_country");
         for (String k : g.keySet())
             if (!Set.of("mts_item", "sector", "length_m", "width_m", "height_m", "seats", "subtab", "role", "imported",
-                    "origin_country", "production_status").contains(k))
+                    "origin_country", "production_status", "british_tab").contains(k))
                 r.error(where, "unknown vehicle key gameplay." + k);
+        if (g.has("british_tab") && !BRITISH_VEHICLE_TABS.contains(str(g, "british_tab")))
+            r.error(where, "gameplay.british_tab must be one of " + BRITISH_VEHICLE_TABS);
     }
 
     /** Slots a loadout may fill; ids are cross-checked against the catalog in {@link ContentCatalog}. */
@@ -132,7 +139,7 @@ public final class GameplayRules {
         }
         if (!any) r.error(where, "a loadout must fill at least one slot or supply");
         for (String k : g.keySet())
-            if (!LOADOUT_SLOTS.contains(k) && !k.equals("role") && !k.equals("supplies"))
+            if (!LOADOUT_SLOTS.contains(k) && !k.equals("role") && !k.equals("supplies") && !k.equals("shared_issue"))
                 r.error(where, "unknown loadout key gameplay." + k);
     }
 

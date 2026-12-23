@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_moto19",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   0.658,
+   0.19,
+   0.329
+  ]
+ }
+}

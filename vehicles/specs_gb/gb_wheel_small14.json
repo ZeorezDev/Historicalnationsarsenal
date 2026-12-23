@@ -1,0 +1,14 @@
+{
+ "id": "gb_wheel_small14",
+ "kind": "parts",
+ "groups": [
+  "body"
+ ],
+ "layout": {
+  "size": [
+   0.6,
+   0.144,
+   0.3
+  ]
+ }
+}

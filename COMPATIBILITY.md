@@ -1,5 +1,33 @@
 # Arsenal compatibility
 
+<!-- gb-phase2:begin -->
+## 0.13.0 — British Empire Phase II: ground vehicles · 23 December 2026
+
+Install `hna_british_vehicles-0.13.0.jar` next to the main JAR on the server and every client. It needs Immersive Vehicles (MTS) 23.0.0. Replace all Arsenal JARs together: the German and Soviet packs changed as well, under the same file names.
+
+- Existing vehicles keep their IDs, owners, cargo and parts. The older packs gain smoke, body movement and towing eyes, and stop differently at walls and steps.
+- Military vehicles of the British pack follow their factory sector. Workers citizens may drive civilian types only, Recruits soldiers may drive both.
+- `workingVehicles = false` in the `vehicles` section of the server config switches refuelling, repair, treatment, firefighting, tipping, rolling, lifting and field work off.
+- Tankers and workshops work with the handbrake on. Every working vehicle uses only its own tank or storage, and changes blocks only where its driver, or the player who sent its NPC crew, may build.
+- The crews of closed armoured vehicles are hidden on the client only. They stay in their seats and can be hit as before.
+- Driving effects follow the existing client setting for effect quality and stop beyond 44 blocks.
+- With the current HNC and MTS versions the log still shows `Failed to load entity on builder` once or twice on entering a world. It also occurs without the British pack, and no vehicle was lost in the restart trial.
+
+<!-- gb-phase2:end -->
+
+## 0.13.0 — British Empire Phase I · 22 December 2026
+
+### Installation and existing saves
+
+Use Java 17, Minecraft 1.20.1 and Forge 47.4.28 for the tested setup. Install one copy of `historical_nations_arsenal-0.13.0.jar` on the client and server. The British items ship in the main JAR. If the existing setup uses the companion packs, matching builds are `hna_aviation-0.13.0.jar`, `hna_german_vehicles-0.13.0.jar` and `hna_soviet_vehicles-0.13.0.jar`. Keep the respective dependencies. Avoid loading two versions of the same mod. Test on a copy before deployment.
+
+- HNC remains authoritative for nation membership, calendar, industry permissions and military roles. The equipment selector stores only a profile. It never rewrites sovereignty, ideology or diplomacy. This release adds no separate calendar or currency.
+- The seven identifiers are `united_kingdom`, `canada`, `australia`, `new_zealand`, `india`, `south_africa` and `british_west_africa`. A shared set can consume UK stocks across these profiles. Shared production is restricted to explicitly marked supplies and clothing. An imported British Hi-Power requires Canadian production rights or a valid licence. US stock has no Create route in this release. The Patchett is an experimental preview.
+- Create factories consume an actual substrate and fitting. Existing HNC/OPaC owner and sector checks apply. The player inventory supplies Recruit kits, with transfers to the existing soldier inventory. Equipped items retain their stack data. Worker exchanges use the employment record and return the old piece. The three crew paths skip a custom outfit and never use the assigning player's worn armor for automatic issue.
+- Armor slots are exclusive. Eye protection, respirators, parachute equipment and life vests use regular clothing behavior. They confer no extra protection from gas, falls or drowning. The radio reuses the national field communication channel. The two bayonets are separate melee items.
+- Firearms use existing HNA attack events, NPC target checks and effects. No separate damage or block-destruction path was introduced. The trial does not cover every possible claim, war state or diplomatic combination.
+- See [development notes](DEVELOPMENT_PROGRESS.md) for actual coverage. The isolated integrated flat save logged a missing MTS builder entity provider on load. A comparable warning occurs in earlier trials. This test did not establish the cause or verify existing MTS vehicle saves. No production save was touched.
+
 ## 0.12.0 — Soviet Union Phase V: naval and maritime · 22 December 2026
 
 Replace all four Arsenal JARs together on the server and every client. Older 0.12.0 builds have the same file names but different content, so a mixed set will not work. The naval part needs no other mod. Forge 47.4.28, Java 17, Create 6.0.8 and HNC 14.2.1 are unchanged.

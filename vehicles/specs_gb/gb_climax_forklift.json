@@ -1,0 +1,162 @@
+{
+ "id": "gb_climax_forklift",
+ "kind": "vehicles",
+ "groups": [
+  "body",
+  "$steering_wheel",
+  "$mast_inner",
+  "$carriage",
+  "&headlight_l",
+  "&taillight_l",
+  "&brakelight_l",
+  "&headlight_r",
+  "&taillight_r",
+  "&brakelight_r"
+ ],
+ "layout": {
+  "seats": [
+   {
+    "pos": [
+     0,
+     1.2,
+     -0.4
+    ],
+    "controller": true,
+    "dismount": [
+     1.25,
+     0.3,
+     -0.4
+    ]
+   }
+  ],
+  "crates": [
+   {
+    "pos": [
+     0,
+     0.1,
+     1.365
+    ],
+    "part": "pallet",
+    "lift": true
+   }
+  ],
+  "barrels": [],
+  "spin": [],
+  "steering": {
+   "center": [
+    0.0,
+    1.22,
+    0.24
+   ],
+   "tilt": 55
+  },
+  "headlights": [
+   [
+    "l",
+    0.3,
+    1.12,
+    0.58
+   ],
+   [
+    "r",
+    -0.3,
+    1.12,
+    0.58
+   ]
+  ],
+  "lift": {
+   "inner": "$mast_inner",
+   "carriage": "$carriage",
+   "h1": 1.1,
+   "h2": 2.2
+  },
+  "kind": "wheeled_tractor",
+  "wheel": "gb_wheel_fork_front",
+  "exhaust": [
+   -0.25,
+   0.24,
+   -1.24
+  ],
+  "engine": [
+   0,
+   0.7,
+   -0.52
+  ],
+  "rear_steer": true,
+  "hitch": [
+   0,
+   0.42,
+   -1.22
+  ],
+  "wheels": [
+   {
+    "pos": [
+     0.41,
+     0.28,
+     0.62
+    ],
+    "steer": false,
+    "mirror": false,
+    "part": "gb_wheel_fork_front"
+   },
+   {
+    "pos": [
+     -0.41,
+     0.28,
+     0.62
+    ],
+    "steer": false,
+    "mirror": true,
+    "part": "gb_wheel_fork_front"
+   },
+   {
+    "pos": [
+     0.37,
+     0.22,
+     -0.62
+    ],
+    "steer": true,
+    "mirror": false,
+    "part": "gb_wheel_fork_rear"
+   },
+   {
+    "pos": [
+     -0.37,
+     0.22,
+     -0.62
+    ],
+    "steer": true,
+    "mirror": true,
+    "part": "gb_wheel_fork_rear"
+   }
+  ],
+  "body": [
+   [
+    0,
+    0.75,
+    -0.6,
+    0.9,
+    0.8
+   ],
+   [
+    0,
+    0.75,
+    0.1,
+    0.9,
+    0.7
+   ],
+   [
+    0,
+    1.15,
+    0.72,
+    0.7,
+    1.8
+   ]
+  ],
+  "size": [
+   3.086,
+   1.04,
+   2.12
+  ]
+ }
+}

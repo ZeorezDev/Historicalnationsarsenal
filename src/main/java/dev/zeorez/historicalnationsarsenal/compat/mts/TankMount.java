@@ -57,6 +57,11 @@ public final class TankMount implements ArmourRound.Platform {
         return spec!=null && seatIs(seat,spec.gunner());
     }
 
+    public static boolean commander(PartSeat seat) {
+        var spec=spec(seat.vehicleOn);
+        return spec!=null && seatIs(seat,spec.commander());
+    }
+
     private static class State {
         float yaw,pitch;
         int reload,total,mg;

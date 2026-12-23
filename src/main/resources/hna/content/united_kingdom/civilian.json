@@ -1,0 +1,1164 @@
+{
+  "items": [
+    {
+      "id": "gb_worker_cap",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Worker’s flat cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_worker_cap.geo.json",
+        "texture": "textures/models/armor/gb_worker_cap.png",
+        "blockbench": "art/blockbench/british/gb_worker_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_miner_cap",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Miner’s lamp helmet",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Picturing working life",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=104"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_miner_cap.geo.json",
+        "texture": "textures/models/armor/gb_miner_cap.png",
+        "blockbench": "art/blockbench/british/gb_miner_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_rail_cap",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Railway cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_rail_cap.geo.json",
+        "texture": "textures/models/armor/gb_rail_cap.png",
+        "blockbench": "art/blockbench/british/gb_rail_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_police_hat",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Constable’s helmet",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_police_hat.geo.json",
+        "texture": "textures/models/armor/gb_police_hat.png",
+        "blockbench": "art/blockbench/british/gb_police_hat.bbmodel"
+      }
+    },
+    {
+      "id": "gb_fire_hat",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Fire service helmet",
+      "availability": {
+        "introduced": "1939",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_fire_hat.geo.json",
+        "texture": "textures/models/armor/gb_fire_hat.png",
+        "blockbench": "art/blockbench/british/gb_fire_hat.bbmodel"
+      }
+    },
+    {
+      "id": "gb_nurse_cap",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Nurse’s cap",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "head",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_nurse_cap.geo.json",
+        "texture": "textures/models/armor/gb_nurse_cap.png",
+        "blockbench": "art/blockbench/british/gb_nurse_cap.bbmodel"
+      }
+    },
+    {
+      "id": "gb_factory",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Factory overalls",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_factory.geo.json",
+        "texture": "textures/models/armor/gb_factory.png",
+        "blockbench": "art/blockbench/british/gb_factory.bbmodel"
+      }
+    },
+    {
+      "id": "gb_miner",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Miner’s work shirt",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Picturing working life",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=104"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_miner.geo.json",
+        "texture": "textures/models/armor/gb_miner.png",
+        "blockbench": "art/blockbench/british/gb_miner.bbmodel"
+      }
+    },
+    {
+      "id": "gb_farmer",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Farmer’s waistcoat",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Picturing working life",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=104"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_farmer.geo.json",
+        "texture": "textures/models/armor/gb_farmer.png",
+        "blockbench": "art/blockbench/british/gb_farmer.bbmodel"
+      }
+    },
+    {
+      "id": "gb_railway",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Railway guard’s tunic",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_railway.geo.json",
+        "texture": "textures/models/armor/gb_railway.png",
+        "blockbench": "art/blockbench/british/gb_railway.bbmodel"
+      }
+    },
+    {
+      "id": "gb_dock",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Dockworker’s jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_dock.geo.json",
+        "texture": "textures/models/armor/gb_dock.png",
+        "blockbench": "art/blockbench/british/gb_dock.bbmodel"
+      }
+    },
+    {
+      "id": "gb_fisher",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Fisherman’s oilskin",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Picturing working life",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=104"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_fisher.geo.json",
+        "texture": "textures/models/armor/gb_fisher.png",
+        "blockbench": "art/blockbench/british/gb_fisher.bbmodel"
+      }
+    },
+    {
+      "id": "gb_merchant",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Merchant Navy reefer",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Royal Naval Volunteer Reserve uniform: pattern 1921",
+          "institution": "www.rmg.co.uk",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-72294"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_merchant.geo.json",
+        "texture": "textures/models/armor/gb_merchant.png",
+        "blockbench": "art/blockbench/british/gb_merchant.bbmodel"
+      }
+    },
+    {
+      "id": "gb_pilot",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Civil pilot’s jacket",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_pilot.geo.json",
+        "texture": "textures/models/armor/gb_pilot.png",
+        "blockbench": "art/blockbench/british/gb_pilot.bbmodel"
+      }
+    },
+    {
+      "id": "gb_builder",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Builder’s overalls",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Picturing working life",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=104"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_builder.geo.json",
+        "texture": "textures/models/armor/gb_builder.png",
+        "blockbench": "art/blockbench/british/gb_builder.bbmodel"
+      }
+    },
+    {
+      "id": "gb_official",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Civil service suit",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_official.geo.json",
+        "texture": "textures/models/armor/gb_official.png",
+        "blockbench": "art/blockbench/british/gb_official.bbmodel"
+      }
+    },
+    {
+      "id": "gb_doctor",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Doctor’s coat",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_doctor.geo.json",
+        "texture": "textures/models/armor/gb_doctor.png",
+        "blockbench": "art/blockbench/british/gb_doctor.bbmodel"
+      }
+    },
+    {
+      "id": "gb_nurse",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Nurse’s apron dress",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_nurse.geo.json",
+        "texture": "textures/models/armor/gb_nurse.png",
+        "blockbench": "art/blockbench/british/gb_nurse.bbmodel"
+      }
+    },
+    {
+      "id": "gb_police",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Constable’s tunic",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_police.geo.json",
+        "texture": "textures/models/armor/gb_police.png",
+        "blockbench": "art/blockbench/british/gb_police.bbmodel"
+      }
+    },
+    {
+      "id": "gb_fireman",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Fire brigade tunic",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_fireman.geo.json",
+        "texture": "textures/models/armor/gb_fireman.png",
+        "blockbench": "art/blockbench/british/gb_fireman.bbmodel"
+      }
+    },
+    {
+      "id": "gb_suit",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Men’s lounge suit",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Fashion on the Ration",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/press-release/FOTR%20North%20launch%20press%20release%20final.pdf#page=2"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_suit.geo.json",
+        "texture": "textures/models/armor/gb_suit.png",
+        "blockbench": "art/blockbench/british/gb_suit.bbmodel"
+      }
+    },
+    {
+      "id": "gb_dress",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Women’s utility dress",
+      "availability": {
+        "introduced": "1942",
+        "periods": [
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Fashion on the Ration",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/press-release/FOTR%20North%20launch%20press%20release%20final.pdf#page=2"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_dress.geo.json",
+        "texture": "textures/models/armor/gb_dress.png",
+        "blockbench": "art/blockbench/british/gb_dress.bbmodel"
+      }
+    },
+    {
+      "id": "gb_civil_winter",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Winter overcoat",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Fashion on the Ration",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/press-release/FOTR%20North%20launch%20press%20release%20final.pdf#page=2"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_civil_winter.geo.json",
+        "texture": "textures/models/armor/gb_civil_winter.png",
+        "blockbench": "art/blockbench/british/gb_civil_winter.bbmodel"
+      }
+    },
+    {
+      "id": "gb_tropical",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Tropical linen shirt",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "chest",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_tropical.geo.json",
+        "texture": "textures/models/armor/gb_tropical.png",
+        "blockbench": "art/blockbench/british/gb_tropical.bbmodel"
+      }
+    },
+    {
+      "id": "gb_work_legs",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Work trousers",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Ministry of Information, Official Home Front photographs, 1939–45",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=98"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_work_legs.geo.json",
+        "texture": "textures/models/armor/gb_work_legs.png",
+        "blockbench": "art/blockbench/british/gb_work_legs.bbmodel"
+      }
+    },
+    {
+      "id": "gb_skirt",
+      "country": "united_kingdom",
+      "category": "civilian_clothing",
+      "behavior": "clothing",
+      "historical_name": "Pleated skirt",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "legs",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Fashion on the Ration",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/press-release/FOTR%20North%20launch%20press%20release%20final.pdf#page=2"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_skirt.geo.json",
+        "texture": "textures/models/armor/gb_skirt.png",
+        "blockbench": "art/blockbench/british/gb_skirt.bbmodel"
+      }
+    },
+    {
+      "id": "gb_work_boots",
+      "country": "united_kingdom",
+      "category": "industrial_clothing",
+      "behavior": "clothing",
+      "historical_name": "Work boots",
+      "availability": {
+        "introduced": "1936",
+        "periods": [
+          "prewar",
+          "wartime",
+          "early_postwar",
+          "postwar"
+        ],
+        "note": "Work and everyday wear. Does not alter employment."
+      },
+      "gameplay": {
+        "slot": "feet",
+        "protection": 0,
+        "durability": 215,
+        "equip_sound": "leather",
+        "repair_item": "minecraft:leather",
+        "shared_issue": true,
+        "shared_production": true,
+        "british_tab": "civilian"
+      },
+      "references": [
+        {
+          "title": "Picturing working life",
+          "institution": "www.iwm.org.uk",
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/blavatnik_art_film_and_photography_galleries_large_print_guide.pdf#page=104"
+        }
+      ],
+      "integrations": [
+        "hnc_calendar",
+        "workers"
+      ],
+      "model": {
+        "model": "geo/armor/gb_work_boots.geo.json",
+        "texture": "textures/models/armor/gb_work_boots.png",
+        "blockbench": "art/blockbench/british/gb_work_boots.bbmodel"
+      }
+    }
+  ]
+}
